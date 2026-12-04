@@ -9,6 +9,7 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'faucet-repair-replacement',
   serviceName: 'Faucet Repair & Replacement',
+  localHeadingName: 'Faucet Repair',
   eyebrow: 'Plumbing',
   hubLabel: 'Faucet Repair & Replacement',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -77,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Is faucet replacement a good investment for my home?', a: 'Often, yes. If a faucet is old, corroded, or repeatedly failing, a new fixture stops the repeated repairs, saves water, and refreshes the look of the room — usually for a modest cost.' },
     { q: 'What types of faucets do you install?', a: 'We install all common types — kitchen faucets with pull-down sprayers, bathroom sink faucets, tub and shower fixtures, and touchless or single-handle models — in just about any finish or brand.' },
   ],
+  steps: {
+    heading: 'What to Expect From Faucet Repair in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find What Failed', text: 'We look inside the faucet and check the shutoffs and connections, then tell you whether a repair will hold or a new faucet is the better buy.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear the options and the price before the water goes off, and nothing starts without your yes.' },
+      { icon: 'droplet', title: 'Installed and Leak-Tested', text: 'We repair or install the faucet, test every connection under the sink and check the flow before we leave.' },
+    ],
+  },
   related: [
     { label: 'Faucet Repair & Replacement (overview)', href: '/services/faucet-repair-replacement' },
     { label: 'Plumbing Repair', href: '/services/plumbing-repair' },
