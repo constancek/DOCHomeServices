@@ -33,7 +33,7 @@ const yoursVsTheirs = [
 const damageWeRepair = [
   { lead: 'Meter Box Pulled Off the Wall', text: 'A falling limb or a downed line can rip the meter box and its conduit clean off the siding.' },
   { lead: 'Bent or Snapped Service Mast', text: 'The pipe carrying the line to your roof takes the load when a branch comes down on the drop.' },
-  { lead: 'Broken Weatherhead', text: 'The fitting at the top of the mast keeps water out of the entrance cable. Broken, it lets water straight into the service.' },
+  { lead: 'Broken Weatherhead', text: 'The fitting at the top of the mast keeps water out of the entrance cable, so when a storm breaks it, water has a straight path into the service.' },
   { lead: 'Damaged Entrance Cable', text: 'Frayed, stretched, or crushed cable between the weatherhead and the meter has to be replaced, not taped.' },
   { lead: 'Burned or Scorched Meter Base', text: 'Scorch marks or melted plastic at the socket mean heat damage, and that equipment is not going back into service.' },
   { lead: 'Surge Damage Inside the Panel', text: 'A nearby strike can take out breakers and the panel bus while leaving the outside looking untouched.' },
@@ -43,7 +43,7 @@ const damageWeRepair = [
 const faqs = [
   {
     q: 'The power is out. How do I know if it is Duke Energy’s problem or mine?',
-    a: 'Look at your neighbours. If their lights are out too, it is a utility outage, Duke already knows, and you wait. If your house is the only dark one on a lit street, the fault is almost certainly on equipment you own: the mast, the weatherhead, the entrance cable, the meter box, or the panel. That is the case we fix.',
+    a: 'Look at your neighbors. If their lights are out too, it is a utility outage, Duke already knows, and you wait. If your house is the only dark one on a lit street, the fault is almost certainly on equipment you own, such as the mast, the weatherhead, the entrance cable, the meter box or the panel, and that is the case we fix.',
   },
   {
     q: 'Duke restored my street but my house is still dark. Why?',
@@ -67,15 +67,15 @@ const faqs = [
   },
   {
     q: 'Will my insurance cover this?',
-    a: 'Storm damage to a mast or meter base is often covered under a homeowner policy, though deductibles vary and so do carriers. We document the damage with photographs and give you an itemised invoice, which is what an adjuster will ask for.',
+    a: 'Storm damage to a mast or meter base is often covered under a homeowner policy, though deductibles vary and so do carriers. We document the damage with photographs and give you an itemized invoice, which is what an adjuster will ask for.',
   },
   {
     q: 'Do I need a permit for a storm repair?',
-    a: 'For mast, meter base, or entrance cable work, yes, and it needs an inspection before reconnect. We pull it. Emergency work can usually begin before the paperwork is filed (most local authorities allow the permit to follow on the next business day), but it still has to be filed and inspected. A repair that skips it altogether is one Duke will not energise.',
+    a: 'For mast, meter base, or entrance cable work, yes, and it needs an inspection before reconnect, so we pull it for you. Emergency work can usually begin before the paperwork is filed (most local authorities allow the permit to follow on the next business day), but it still has to be filed and inspected. A repair that skips it altogether is one Duke will not energize.',
   },
   {
     q: 'Everything looks fine outside but half my house has no power. What is that?',
-    a: 'That pattern usually points at a lost leg of the service or damage inside the panel rather than storm damage you can see. Do not keep resetting breakers to find out. It is worth an hour of diagnosis, and it sometimes ends in a panel replacement.',
+    a: 'That pattern usually points at a lost leg of the service or damage inside the panel rather than storm damage you can see. Resetting breakers will not tell you which, and repeated resets can make the damage worse. It is worth an hour of diagnosis to find the cause, and since the fault is often inside the panel, it sometimes ends in a panel replacement.',
   },
   {
     q: 'How do I avoid this next time?',
@@ -157,33 +157,35 @@ export default function StormElectricityOutagePage() {
             with it. A storm can leave one house dark on a lit street, and that pattern points to
             equipment the homeowner owns rather than anything Duke Energy maintains. Our
             electricians repair the damaged service equipment and handle the permit and the Duke
-            reconnect. You approve a flat-rate price before the crew starts on the mast.
+            reconnect, and since that repair sits on your side of the meter and is billed to you,
+            you approve a flat-rate price before the crew starts on the mast.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Emergency Storm Electricity Outage Repair in {site.serviceArea}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A dark house after a storm means no heat or cooling and no sump pump, often while the
-            rain is still falling. Treat every downed line as live: stay well back and call 911 and
-            Duke Energy. The morning after a big storm books up fast, and most calls still get an
-            electrician the same day, weekends included.
+            A dark house after a storm means no heat or cooling and no sump pump, often while
+            the rain is still falling, so getting power back can’t wait long. Before anything
+            else, treat every downed line as live: stay well back and call 911 and Duke Energy.
+            The morning after a big storm books up fast, but most calls still get an electrician
+            the same day, weekends included.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             When the Lights Come Back On Everywhere Except Your House
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Start with the window test. If the whole street is dark, it is a utility outage. Report it, and
-            wait. There is nothing an electrician can do about a line Duke Energy owns, and you should not be
-            paying anyone a call-out fee to come and tell you that.
+            Start with the window test and look at the houses around yours. If the whole street is dark, it
+            is a utility outage, so report it and wait. There is nothing an electrician can do about a line
+            Duke Energy owns, and you should not be paying anyone a call-out fee to come and tell you that.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">After the Storm, Call Before You Clear the Yard</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            So if you wake up to damage at the meter or the mast, call it in before you start dragging
-            branches. The repair itself is usually a single day. The wait to begin it is what turns into a
-            week.
+            If you wake up to damage at the meter or the mast, call it in before you start dragging
+            branches. The repair itself is usually a single day, but after a storm every household with a
+            pulled mast is calling at once, and the wait to begin the work is what turns into a week.
           </p>
         </MainWithSidebar>
       </section>
@@ -206,13 +208,13 @@ export default function StormElectricityOutagePage() {
               ))}
             </ul>
           </div>
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2" style={{ backgroundImage: 'url(/services/surge-hero.webp)' }} role="img" aria-label="Electrical panel and surge protection equipment" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/surge-hero.webp)' }} role="img" aria-label="Electrical panel and surge protection equipment" />
         </div>
       </section>
 
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center" style={{ backgroundImage: 'url(/services/storm-outage-crews.webp)' }} role="img" aria-label="Utility bucket trucks restoring overhead power lines after a storm" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/storm-outage-crews.webp)' }} role="img" aria-label="Utility bucket trucks restoring overhead power lines after a storm" />
           <div>
             <h2 className="section-title">
               Who Owns What
@@ -271,8 +273,9 @@ export default function StormElectricityOutagePage() {
           </p>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
             <span className="font-bold text-brand-700">Do not keep resetting the main.</span> If a breaker
-            trips repeatedly after a storm, something is wrong downstream. Each reset sends fault current
-            through equipment that may already be damaged.
+            trips repeatedly after a storm, something is wrong downstream, and the breaker is doing its job
+            by cutting it off. Each reset sends fault current back through equipment that may already be
+            damaged, which can turn a small repair into a bigger one.
           </p>
 
           <h2 className="mt-12 section-title text-brand-700">How the Repair Runs</h2>
@@ -296,8 +299,10 @@ export default function StormElectricityOutagePage() {
 
           <h3 className="mt-8 font-display text-xl font-extrabold text-brand-700">Repair and Permit</h3>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            New mast pipe, weatherhead, entrance cable, or meter socket as needed, with the roof penetration
-            resealed properly rather than smeared with tar. Where the panel took a hit, that becomes a{' '}
+            We replace the mast pipe, weatherhead, entrance cable or meter socket as needed, and where the
+            mast passes through the roof, we reseal the penetration properly rather than smearing it with
+            tar. The storm does not always stop at the outside equipment, though. Where the panel took a
+            hit, that becomes a{' '}
             <Link href="/services/electrical-panel-replacement" className="font-semibold text-pink-600 hover:text-pink-700 hover:underline">
               panel replacement
             </Link>{' '}
@@ -338,8 +343,9 @@ export default function StormElectricityOutagePage() {
 
           <h2 className="mt-12 section-title text-brand-700">Why Homeowners Call {site.name}</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            Family-owned since {site.founded}, with crews who have worked every bad storm this valley has thrown at us. We will
-            also tell you plainly when the problem is Duke&rsquo;s and there is nothing to buy.
+            We have been family-owned since {site.founded}, with crews who have worked every bad
+            storm this valley has thrown at us. That experience cuts both ways, so we will also
+            tell you plainly when the problem is Duke&rsquo;s and there is nothing to buy.
           </p>
 
         </div>
@@ -387,9 +393,9 @@ export default function StormElectricityOutagePage() {
           <div className="container-page max-w-4xl">
             <h2 className="section-title text-brand-700">Storm outage repair by neighborhood</h2>
             <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-              Storm damage is local. Tree cover, terrain, and how old the service entrances are decide
-              which streets stay dark once Duke has restored the line. All {locations.length}{' '}
-              neighborhoods we cover are below, each with the detail that matters where you live.
+              Storm damage is local: tree cover, terrain and the age of the service entrances
+              decide which streets stay dark even after Duke has restored the line. All {locations.length} neighborhoods
+              we cover are below, each with the detail that matters where you live.
             </p>
             <NeighborhoodLinks
               copy={stormElectricityOutageCopy}

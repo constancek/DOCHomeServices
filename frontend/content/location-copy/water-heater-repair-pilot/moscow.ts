@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'In Moscow few homes heat with gas, so a no-hot-water call is often an electric heater with a burned-out element or a tripped breaker. Census figures show most homes in the village went up before 1940, which puts the tank in an old basement or utility corner with shutoff valves nobody has turned in years. Ohio River high water reaches those basements too. We find what failed, explain it plainly, and you approve the price before we start.',
+    'In Moscow few homes heat with gas, so a no-hot-water call is often an electric heater with a burned-out element or a tripped breaker. Census figures show most homes in the village went up before 1940, which puts the tank in an old basement or utility corner with shutoff valves nobody has turned in years, and Ohio River high water reaches those basements too. Whatever the cause turns out to be, we find what failed, explain it plainly, and you approve the price before we start.',
   emergencyParagraph:
-    'If a Moscow tank starts spilling water, shut the cold-side supply valve, then the breaker or gas cock. Smell gas and you walk out, lights untouched, and phone the utility from the road. A carbon monoxide alarm empties the house first. Infants, elderly parents and sick family feel it soonest; most calls get a visit that day, weekends too.',
+    'If the tank in a house in Moscow starts spilling water, shut the cold-side supply valve, then the breaker or gas cock. If you smell gas, walk out without touching the lights and phone the utility from the road. A carbon monoxide alarm means everyone leaves the house first. Infants, elderly parents and sick family feel it soonest, and most calls get a visit that day, weekends too.',
   commonIntro:
     'Most Moscow homes are small, older houses close to the river, and the water heater calls we get there tend to look like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const moscow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Moscow calls turn out to need no visit. A household that just ran the washer and two showers has used up the tank; wait and it recovers. Somebody may have nudged the thermostat knob. For an electric unit, look in the breaker box for a handle sitting off-center. A gas unit can lose its pilot to a draft, and the instructions on the jacket show how to light it again, provided nothing smells of gas. Book us for a wet floor around the base or water the color of tea. We find the cause, explain it, agree a flat price and run the taps after.',
+        body: 'Plenty of calls in Moscow turn out to need no visit. A household that just ran the washer and two showers has used up the tank, and it recovers if you wait, or somebody may have nudged the thermostat knob. On an electric unit, look in the breaker box for a handle sitting off-center. On a gas unit, a draft can blow out the pilot, and the instructions on the jacket show how to light it again, provided nothing smells of gas. A wet floor around the base or water the color of tea is a different matter, and that’s when to book us: we find the cause, explain it, agree a flat price and run the taps after.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Moscow?',
@@ -46,7 +46,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater in Moscow?',
-        a: 'Keep it if the shell is sound and a single component quit. Read the install date printed on the side, because a century-old river house can hide a young tank. Seepage from the shell itself can’t be patched. We write up both options for Moscow owners to compare.',
+        a: 'Keep it if the shell is sound and a single component quit. Don’t judge by the house, though: read the install date printed on the side, because a century-old river house can hide a young tank. What no repair can save is seepage from the shell itself, which can’t be patched. We write up both options for owners in Moscow to compare.',
       },
       {
         q: 'Why does my Moscow hot water run out fast, or not come at all?',

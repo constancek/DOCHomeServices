@@ -27,11 +27,11 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before booking, rule out the easy stuff. When a bathroom or kitchen outlet goes dark, the culprit is usually a GFCI upstream, maybe in the garage or on the back porch; push its reset button. A breaker that kicks off once and then stays on usually means too much was running. You don’t need us for that. You do need an inspection if the house still has ungrounded outlets in most rooms, a fuse panel, cords acting as permanent wiring, or flicker on more than one circuit, and especially before buying or selling a mid-century New Miami house nobody has rewired.',
+        body: 'Before booking, rule out the easy stuff. When a bathroom or kitchen outlet goes dark, the culprit is usually a GFCI upstream, maybe in the garage or on the back porch, so push its reset button. A breaker that kicks off once and then stays on usually means too much was running at the same time. You don’t need us for that. You do need an inspection if the house still has ungrounded outlets in most rooms, a fuse panel, cords acting as permanent wiring, or flicker on more than one circuit, and especially before buying or selling a mid-century house in New Miami that nobody has rewired.',
       },
       {
         title: 'Inspection, Repair or Rewire in New Miami?',
-        body: 'The report, not the build date, tells you which way to go. Most findings in New Miami houses are ordinary repairs: a neutral that’s worked loose, a breaker past its prime, a laundry outlet missing GFCI protection. When the panel itself is undersized, scorched or out of room, replacing it is the fix. Cloth-sheathed wiring in most rooms is when a rewire quote sits next to the repair quote. You own the report and can hand the work to any electrician. Permitted work gets its own sign-off from the official inspector; we file for it.',
+        body: 'The report, not the build date, tells you which way to go. Most findings in houses in New Miami are ordinary repairs: a neutral that’s worked loose, a breaker past its prime, a laundry outlet missing GFCI protection. When the panel itself is undersized, scorched or out of room, replacing it is the fix, and when cloth-sheathed wiring runs through most rooms, a rewire quote sits next to the repair quote. You own the report and can hand the work to any electrician. Permitted work then gets its own sign-off from the official inspector, and we file for it.',
       },
     ],
     whyTitle: 'Why New Miami Homeowners and Landlords Call Us',

@@ -29,11 +29,11 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in New Richmond',
-        body: 'Some masts in New Richmond need a small fix and others need starting over. A pipe that is still upright and firm usually gets a new strap, a weatherhead resealed or the roof flashing redone. Bent, rust-eaten or storm-mangled pipe gets replaced, and so do conductors with cracked or chalky jackets, every time. On the older village houses those conductors can be the originals. We look inside the panel and meter socket before planning, so the new mast suits this house rather than a kit. Worn wiring indoors can lead to a talk about home rewiring.',
+        body: 'Some masts in New Richmond need a small fix and others need starting over. A pipe that is still upright and firm usually gets a new strap, a weatherhead resealed or the roof flashing redone. Bent, rust-eaten or storm-mangled pipe gets replaced, and so do conductors with cracked or chalky jackets, every time, and on the older village houses those conductors can be the originals. We look inside the panel and meter socket before planning, so the new mast suits this house rather than a kit, and if that look turns up worn wiring indoors, it can lead to a talk about home rewiring.',
       },
       {
         title: 'Storm Damage to Service Masts in New Richmond',
-        body: 'Wind and falling limbs account for most of the masts we straighten out along the river here. Picture a branch landing across the wires from the pole. The pole barely notices, but your mast takes the whole tug and leans. Gusts can do it too, a little each season. Once the lean opens the seal on the roof or loosens where those wires are fastened, rain gets in, and the utility keeps the power off on a service in that shape. Storm damage to the homeowner’s side is something to raise with your own insurance company. Afterward, step out front and see whether the pipe still points straight up.',
+        body: 'Wind and falling limbs account for most of the masts we straighten out along the river here. Picture a branch landing across the wires from the pole: the pole barely notices, but your mast takes the whole tug and leans. Gusts can do the same thing, a little each season. Once the lean opens the seal on the roof or loosens where those wires are fastened, rain gets in, and the utility keeps the power off on a service in that shape. If a storm did the damage on the homeowner’s side, raise it with your own insurance company. After any big wind, step out front and check whether the pipe still points straight up.',
       },
       {
         title: 'The Utility’s Side and Yours in New Richmond',
@@ -54,7 +54,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         q: 'Is a storm usually behind a bent mast in New Richmond?',
-        a: 'Usually. Once a heavy limb hangs on the wires from the street, the pipe gets wrenched sideways, the flashing at the roof can tear, and rain finds a path down the conductors to the meter base. Wind on its own leans a mast over several seasons. Damage on the homeowner’s side is for your insurer to assess, not the utility.',
+        a: 'Usually. Once a heavy limb hangs on the wires from the street, the pipe gets wrenched sideways, the flashing at the roof can tear, and rain finds a path down the conductors to the meter base. Wind on its own works more slowly, leaning a mast over several seasons. Whichever caused it, damage on the homeowner’s side is for your insurer to assess, not the utility.',
       },
     ],
   },

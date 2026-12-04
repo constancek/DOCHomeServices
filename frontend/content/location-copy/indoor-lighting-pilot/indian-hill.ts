@@ -27,11 +27,11 @@ export const indianHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Indian Hill',
-        body: 'Generous rooms need more than a grander chandelier. Across a big living room we stack the light, a broad ceiling wash first, then accents singling out paintings, shelving or a hearth. Kitchens get focused light at worktops and the island so nobody chops in their own shade. Recessed fittings serve galleries and open spaces that call for an even wash without glare spots. A finished lower level or home gym gets uniform coverage, and the garage gets the same. Bedrooms and baths receive fittings that echo each room’s style. Every space ends up laid out around how your household lives in it.',
+        body: 'Generous rooms need more than a grander chandelier. Across a big living room we stack the light, a broad ceiling wash first, then accents singling out paintings, shelving or a hearth. Kitchens get focused light at worktops and the island so nobody chops in their own shade, and recessed fittings serve galleries and open spaces that call for an even wash without glare spots. Rooms used for activity, like a finished lower level or home gym, get uniform coverage, and the garage gets the same. Bedrooms and baths are quieter, so they receive fittings that echo each room’s style. Every space ends up laid out around how your household lives in it.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Indian Hill',
-        body: 'Surprises cluster in the oldest wing of a house. Lacking a bonding conductor, a ceiling box restricts which fittings may hang from it, and lacking a neutral, a wall switch box leaves most app switches lifeless. Both get corrected, and catching them before anything is ordered avoids sending fittings back. If a space calls for a dedicated circuit or a rewired run, we explain why and what it costs ahead of time. Planning the runs, mounting, testing the light in place and confirming each splice meets today’s code follow. We take out a permit wherever the job requires one.',
+        body: 'Surprises cluster in the oldest wing of a house. Lacking a bonding conductor, a ceiling box restricts which fittings may hang from it, and lacking a neutral, a wall switch box leaves most app switches lifeless. Both get corrected, and catching them before anything is ordered avoids sending fittings back. If a space calls for a dedicated circuit or a rewired run, we explain why and what it costs ahead of time. Once that is settled, we plan the runs, mount the fittings, test the light in place and confirm each splice meets today’s code, taking out a permit wherever the job requires one.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Indian Hill',
@@ -48,7 +48,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         q: 'How do you decide what lighting each room should get?',
-        a: 'Purpose comes first. Worktops get concentrated light, while living spaces benefit from a gentle overall glow plus accents. Lower levels and garages want an even spread that leaves no corner murky. From there we draw a bespoke layout honoring each room’s character.',
+        a: 'Purpose comes first, because the right light depends on what happens in the room. Worktops get concentrated light, while living spaces benefit from a gentle overall glow plus accents. Lower levels and garages want an even spread that leaves no corner murky. Once each room’s use is clear, we draw a bespoke layout honoring its character.',
       },
       {
         q: 'What lighting problems come up in older parts of a house?',

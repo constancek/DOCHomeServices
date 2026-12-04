@@ -35,7 +35,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Millvale',
-        body: 'Households remain in their homes. The crew moves from one unit to the next, keeping water flowing wherever possible and posting notice before each short interruption to tie in new lines. A single townhome needs a few days to a week depending on home size, and a full block takes longer. Shared areas stay tidy, and owners get updates at each stage.',
+        body: 'Households remain in their homes while the repipe goes on, because the crew moves from one unit to the next instead of shutting the whole row down. Water keeps flowing wherever possible, and notice goes up before each short interruption needed to tie in new lines, so nobody is caught at the sink. A single townhome needs a few days to a week depending on home size, and a full block takes longer as the crew works through it. Throughout, shared areas stay tidy, and owners get updates at each stage.',
       },
     ],
     whyTitle: 'Why Property Owners in Millvale Choose Us for Repiping',

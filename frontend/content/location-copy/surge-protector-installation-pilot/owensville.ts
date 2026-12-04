@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median year built in Owensville at 1974, and most homes heat with electricity, which means heat pumps and electric furnaces whose control boards take the brunt of surges. A panel from that decade has usually picked up a string of extra breakers since, so it may have no open slot left, and our check settles placement. Most households in the village rent. You’ll hear plainly if strips are enough, and the price is fixed before any work.',
+    'Census figures put the median year built in Owensville at 1974, and most homes heat with electricity, which means heat pumps and electric furnaces whose control boards take the brunt of surges. A panel from that decade has usually picked up a string of extra breakers since, so it may have no open slot left, and our check settles placement. Most households in the village rent, and whoever owns the panel hears plainly if strips are enough, with the price fixed before any work.',
   commonIntro:
     'With most homes here built in the 1960s and 1970s and heated by electricity, these signs come up most in Owensville.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Owensville',
-        body: 'Where electricity does the heating, as it does in most of the village, the costliest thing a surge can reach is usually the heat pump or the electric furnace. A protector bolted in at the panel, the spot where power branches out to every circuit, bleeds excess voltage off to ground before it travels. The heating and cooling gear keeps its boards, the fridge, washer and range get the same cover, and smart devices see cleaner power. Fire risk from spikes drops too, and the equipment tends to last. Summer storms become less of an event.',
+        body: 'Where electricity does the heating, as it does in most of the village, the costliest thing a surge can reach is usually the heat pump or the electric furnace. A protector bolted in at the panel, the spot where power branches out to every circuit, bleeds excess voltage off to ground before it travels. The heating and cooling gear keeps its boards, the fridge, washer and range get the same cover, and smart devices see cleaner power. With spikes stopped at the panel, the fire risk from them drops too and the equipment tends to last, so summer storms become less of an event.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Owensville',
@@ -35,7 +35,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Owensville',
-        body: 'Many panels put in during the 1970s have no slot to spare, and the protector has to land in a usable spot, so we look inside before quoting. A crowded or failing panel is dealt with first, by Electrical Panel Replacement, if you agree. We mount and wire the device to code and to the maker’s guide. In the village, Clermont County Building Inspection issues permits, and we file for one and book the inspection where required.',
+        body: 'Many panels put in during the 1970s have no slot to spare, and the protector has to land in a usable spot, so we look inside before quoting. If the panel is crowded or failing, we deal with that first through Electrical Panel Replacement, if you agree. Once there is room, we mount and wire the device to code and to the maker’s guide. In the village, Clermont County Building Inspection issues permits, and we file for one and book the inspection where required.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Owensville Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const owensville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of a whole-home surge protector in Owensville?',
-        a: 'Your panel sets most of it. Its configuration and where the device must mount drive the flat rate, along with any installation requirements under code. We quote after the panel check, financing is available for qualifying homeowners, and nothing starts until you approve the number.',
+        a: 'Your panel sets most of it, since its configuration and the spot where the device must mount drive the flat rate, along with any installation requirements under code. For that reason we quote only after the panel check, and nothing starts until you approve the number. Financing is available for qualifying homeowners.',
       },
       {
         q: 'Can one surge protector at the panel protect everything in my home?',

@@ -27,7 +27,7 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in New Richmond',
-        body: 'Plug the car in once supper’s over and it’s topped off by breakfast, a better deal than driving across to a public station and idling in its queue. Level 2 equipment refills a battery a great deal quicker than a household receptacle, so each session stretches further and downtime shrinks. Charging at your own house tends to cost less than paying at those stations, and plenty of utilities price overnight power lower, so ask yours. With electric heat sharing the panel, a properly sized breaker, correct wire and solid grounding keep everything cool under load. Buyers in New Richmond are starting to look for a wall charger.',
+        body: 'Plug the car in once supper’s over and it’s topped off by breakfast, a better deal than driving across to a public station and idling in its queue. Level 2 equipment refills a battery a great deal quicker than a household receptacle, so each session stretches further and downtime shrinks. Charging at your own house tends to cost less than paying at those stations, and plenty of utilities price overnight power lower, so ask yours. With electric heat sharing the panel, a properly sized breaker, correct wire and solid grounding keep everything cool under load. Buyers in New Richmond are starting to look for a wall charger as well, so a clean install stays with the house if you ever sell.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in New Richmond',
@@ -35,7 +35,7 @@ export const newRichmond: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in New Richmond',
-        body: 'Numbers from the load calculation make the call, never the house’s age. Headroom means a dedicated 240-volt circuit matched to the charger. A tight panel gets two quotes from us, load management or a bigger panel or a service upgrade, and the pick is yours. Clermont County Building Inspection handles permits in the village, and we file it and stand with the inspector at the final.',
+        body: 'Numbers from the load calculation make the call, never the house’s age. With headroom in the panel, the charger gets a dedicated 240-volt circuit matched to it. A tight panel gets two quotes from us, load management or a bigger panel or a service upgrade, and the pick is yours. Clermont County Building Inspection handles permits in the village, and we file the permit and stand with the inspector at the final.',
       },
     ],
     whyTitle: 'Why Homeowners in New Richmond Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const newRichmond: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a charger install in New Richmond?',
-        a: 'One flat figure arrives after we’ve looked at your panel. Your choice of charger, the length of cable between panel and parking, and any panel work drive it. Nothing starts until you’ve agreed, and financing is on offer if that helps.',
+        a: 'One flat figure arrives after we’ve looked at your panel, and it’s driven by your choice of charger, the length of cable between panel and parking, and any panel work the house needs. Nothing starts until you’ve agreed to it, and financing is on offer if spreading the cost helps.',
       },
       {
         q: 'Will a charger install take all day in New Richmond?',

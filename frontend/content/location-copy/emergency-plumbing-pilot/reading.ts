@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'Reading’s plumbing emergencies often start in the basement, where the water heater, the floor drain and the sump pump take the brunt when Mill Creek overflows its banks. Revised FEMA maps put many households in the floodplain. Most homes are mid-century or older, close to a quarter from 1939 or earlier, and about four in ten households rent. We stop the water first, then quote a fixed price you approve before anything is repaired.',
+    'Reading’s plumbing emergencies often start in the basement, where the water heater, the floor drain and the sump pump take the brunt when Mill Creek overflows its banks, and revised FEMA maps put many households in the floodplain. The age of the houses adds to it, since most are mid-century or older, close to a quarter from 1939 or earlier, and about four in ten households rent, so a landlord is often part of the call. We stop the water first, then quote a fixed price you approve before anything is repaired.',
   emergencyParagraph:
-    'Sewage spreading over a basement where children play, or a broken pipe leaking onto a finished room, gets worse the longer it runs. Around Cincinnati, NOAA normals record about 100 freezing nights, any of which can split an exposed basement line or a pipe on a cold wall. Most homes in Reading get a plumber that day, Sunday no exception.',
+    'Sewage spreading over a basement where children play, or a broken pipe leaking onto a finished room, gets worse the longer it runs. Cold weather makes those breaks more common, because around Cincinnati NOAA normals record about 100 freezing nights, and any of them can split an exposed basement line or a pipe on a cold wall. When it happens, most homes in Reading get a plumber that day, Sunday no exception.',
   commonIntro:
     'Older basements, a creek that floods and a big share of rental units shape the calls we answer in Reading.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Reading',
-        body: 'When Mill Creek runs high or a storm dumps heavy rain, basements here see backups through floor drains and tubs, and a main line plugged with debris shows up as every drain slowing at once. We clear the line, and a camera inspection follows if it plugs again. A basement water heater that has started leaking from the tank, or simply stopped heating, gets repaired, or we install a new tank or tankless model on the same call. Running toilets and a sudden loss of pressure across the house are on our list too. We stop the hazard first and handle the permanent repair after.',
+        body: 'When Mill Creek runs high or a storm dumps heavy rain, basements here see backups through floor drains and tubs, and a main line plugged with debris shows up as every drain slowing at once. We clear the line, and a camera inspection follows if it plugs again. A basement water heater that has started leaking from the tank, or simply stopped heating, gets repaired, or we install a new tank or tankless model on the same call. Smaller trouble, such as running toilets or a sudden loss of pressure across the house, is on our list too. Whatever the call, we stop the hazard first and handle the permanent repair after.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Reading',
-        body: 'Shut the valve on the incoming water line, which usually comes through the basement foundation wall in houses in Reading, and keep it closed. Don’t flush or drain anything that is already backing up, and bar children and pets from the basement stairs while sewage is down there. A smell of gas changes the plan, so get everyone out and call the gas utility or 911 from the sidewalk. A dispatcher talks you through it.',
+        body: 'Shut the valve on the incoming water line, which usually comes through the basement foundation wall in houses in Reading, and keep it closed. Don’t flush or drain anything that is already backing up, and bar children and pets from the basement stairs while sewage is down there. A smell of gas changes the plan, so get everyone out and call the gas utility or 911 from the sidewalk. When you call us, a dispatcher talks you through each of these steps.',
       },
     ],
     whyTitle: 'Why Households and Landlords in Reading Call Us for Emergency Plumbing',

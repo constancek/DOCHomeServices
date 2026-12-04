@@ -4,7 +4,7 @@ export const fairfield: LocationServiceCopy = {
   localParagraph:
     'In Fairfield, a lot of the AC we fix is a heat pump. Census figures show more than half the homes here heat with electricity, so the outdoor unit runs in January as well as July and wears faster than a cooling-only condenser. Most houses date from the 1960s through the 90s, and about a quarter of homes are in apartment buildings, where the landlord or manager decides on repairs. We test the system, find what failed and quote a price before any work begins.',
   emergencyParagraph:
-    'Top-floor Fairfield apartments heat up fast once the cooling stops, and so do homes where an older parent or a newborn lives. Expect roughly 21 days of 90 degrees or hotter each year here, going by the National Weather Service. Heat pumps and central air both get fixed on the day you call in most cases, Saturdays and Sundays too.',
+    'Top-floor apartments in Fairfield heat up fast once the cooling stops, and so do homes where an older parent or a newborn lives. Hot spells come often enough to plan for, with roughly 21 days of 90 degrees or hotter each year here, going by the National Weather Service, so heat pumps and central air both get fixed on the day you call in most cases, Saturdays and Sundays too.',
   commonIntro:
     'Fairfield has more heat pumps than gas furnaces, plus plenty of apartments. These are the AC problems we see most:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Fairfield?',
-        body: 'Go by the age of the heat pump or condenser, not the house. A heat pump works year-round, so one past ten years with a failed compressor is usually ready to retire, while a newer unit with a single bad part is a quick repair. Replacement in Fairfield needs a city HVAC permit, which we pull. Your electric bill gives early warning. When a heat pump loses refrigerant it runs longer in summer and leans on its backup electric heat in winter, so a bill that jumps without a change in the weather deserves a look.',
+        body: 'Go by the age of the heat pump or condenser, not the house. A heat pump works year-round, so one past ten years with a failed compressor is usually ready to retire, while a newer unit with a single bad part is a quick repair. If replacement is the answer, Fairfield requires a city HVAC permit, which we pull. Before it gets that far, your electric bill gives early warning: when a heat pump loses refrigerant it runs longer in summer and leans on its backup electric heat in winter, so a bill that jumps without a change in the weather deserves a look.',
       },
     ],
     whyTitle: 'Why Fairfield Homeowners and Landlords Call Us',
     whyParagraph:
-      'We work on Fairfield heat pumps and gas-furnace systems in houses and apartment buildings alike. Licensed technicians, background-checked and drug-tested, give you a flat-rate price to approve before work starts, and evening calls cost no extra.',
+      'We work on heat pumps and gas-furnace systems in Fairfield, in houses and apartment buildings alike. The technicians we send are licensed, background-checked and drug-tested, and they give you a flat-rate price to approve before work starts, with no extra charge for an evening call.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Fairfield?',
-        a: 'That depends on the fault, so we price it after testing. A stuck reversing valve on a heat pump is a bigger job than a bad contactor, and a slow refrigerant leak takes time to find. You approve one flat-rate price before we start, with no overtime charge for nights or weekends.',
+        a: 'That depends on the fault, so we price it after testing. A stuck reversing valve on a heat pump is a bigger job than a bad contactor, and a slow refrigerant leak takes time to find, so the spread between repairs is real. Once we know which it is, you approve one flat-rate price before we start, with no overtime charge for nights or weekends.',
       },
       {
         q: 'Should I repair or replace my Fairfield AC?',
@@ -50,7 +50,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'Why is my Fairfield AC blowing warm air?',
-        a: 'Most Fairfield homes run heat pumps, and a reversing valve stuck on the heating side is the classic summer culprit there. First rule out the easy causes: thermostat mode and a dusty filter. A silent condenser fan usually traces to the capacitor. A system short on refrigerant blows lukewarm air, and only gauges confirm it.',
+        a: 'In Fairfield, where most homes run heat pumps, the classic summer culprit is a reversing valve stuck on the heating side. Before blaming it, rule out the easy causes: thermostat mode and a dusty filter. If the condenser fan outside is silent, the capacitor is the usual reason. A system short on refrigerant also blows lukewarm air, but only gauges confirm that, so we measure before naming it.',
       },
     ],
   },

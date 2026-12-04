@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Loveland Park has old river-lot houses alongside much newer ones. Census figures put 37.1% before 1960, many on lots handed out with newspaper subscriptions in the 1920s, and gas heats just 25.8%. Electricity, heat pumps included, is more common, and some older places still burn fuel oil. In the old houses a replacement furnace usually sits in a low basement, so venting gets scrutiny. Newer ones need the ordinary filter, blower and safety pass. Price first, and plain words if nothing needs work.',
+    'Loveland Park has old river-lot houses alongside much newer ones. Census figures put 37.1% of homes before 1960, many on lots handed out with newspaper subscriptions in the 1920s, and gas heats just 25.8% of them. Electricity, heat pumps included, is more common, and some older places still burn fuel oil, so a furnace visit here starts with what the house actually heats with. In the old houses a replacement furnace usually sits in a low basement, which puts the venting under extra scrutiny. Newer ones need the ordinary filter, blower and safety pass. Either way, you get the price first, and plain words if nothing needs work.',
   commonIntro:
     'From the 1920s river lots to the recent builds, here is what usually prompts a booking in Loveland Park:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Loveland Park',
-        body: 'Filter out, inspected, and changed if it’s dirty. Blower motor and wheel checked and cleaned. Thermostat and controls exercised through a heat call. Electrical connections tightened, then the safety devices proven: limit switch on every unit, plus flame sensor and pressure switch on gas. Gas units also get their burners, igniter and flame examined and the heat exchanger inspected for cracks. Venting and flue are followed end to end, and in a river-lot basement that path can be long and crooked. Low joists slow us down; they don’t shorten the list. One full heating cycle finishes. Fixes are quoted before we lift a wrench.',
+        body: 'We pull the filter, inspect it and change it if it’s dirty, then check and clean the blower motor and wheel. The thermostat and controls get exercised through a heat call, the electrical connections get tightened, and then the safety devices are proven: the limit switch on every unit, plus the flame sensor and pressure switch on gas. Gas units also get their burners, igniter and flame examined and the heat exchanger inspected for cracks. Venting and flue are followed end to end, and in a river-lot basement that path can be long and crooked; low joists slow us down, but they don’t shorten the list. One full heating cycle finishes the visit, and any fixes are quoted before we lift a wrench.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Go ahead in Loveland Park for a furnace without records, a house you’ve just moved into, a new squeal or rattle, short cycling, or a scorched smell that refuses to clear. Hold off if a professional went through it last fall and it behaves. A furnace that has given up heating is a Furnace Repair job. When we’ve already found a cracked heat exchanger, steer the tune-up money toward replacing it. Homes on a heat pump or a boiler should book that service. Your part between visits: a clean filter and an uncluttered furnace corner. Once a year suits most.',
+        body: 'Go ahead and book in Loveland Park for a furnace without records, a house you’ve just moved into, a new squeal or rattle, short cycling, or a scorched smell that refuses to clear. Hold off if a professional went through it last fall and it behaves. A tune-up isn’t the right visit for every problem, though: a furnace that has given up heating is a Furnace Repair job, and when we’ve already found a cracked heat exchanger, the tune-up money is better steered toward replacing it. Homes on a heat pump or a boiler should book that service instead. Between visits, your part is a clean filter and an uncluttered furnace corner, and once a year suits most.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Loveland Park',
-        body: 'Electric heat leads in Loveland Park, partly heat pumps. An electric furnace has its heating elements, sequencers and wiring checked, plus airflow across the element bank. Gas units are a smaller group here; for those we go over the burners, igniter, flame sensor, gas fitting, heat exchanger and venting. Tell us which fuel when you book so the right parts ride along.',
+        body: 'Electric heat leads in Loveland Park, and part of it comes from heat pumps. On an electric furnace we check the heating elements, sequencers and wiring, plus the airflow across the element bank. Gas units are a smaller group here, and for those we go over the burners, igniter, flame sensor, gas fitting, heat exchanger and venting. Because the two fuels call for different checks, tell us which one you have when you book so the right parts ride along.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Book Furnace Maintenance With Us',

@@ -27,7 +27,7 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Villa Hills',
-        body: 'Living rooms in Villa Hills are often the darkest rooms in the house, because the original plan expected lamps. We fix that in layers, adding recessed cans or a ceiling fixture for general light and sconces or picture lights for evenings. Kitchens get light aimed at the counters rather than the floor. Halls and stairs need enough brightness to read each tread, bedrooms and baths get fixtures matched to how they’re finished, and basements and garages get light carried evenly into every corner. If a fixture goes dark, try another bulb, then the wall switch and the breaker panel.',
+        body: 'Living rooms in Villa Hills are often the darkest rooms in the house, because the original plan expected lamps. We fix that in layers, adding recessed cans or a ceiling fixture for general light and sconces or picture lights for evenings. Kitchens get light aimed at the counters rather than the floor. Halls and stairs need enough brightness to read each tread, bedrooms and baths get fixtures matched to how they’re finished, and basements and garages get light carried evenly into every corner. Once it’s all in, a fixture that goes dark usually has a simple cause, so try another bulb, then the wall switch and the breaker panel.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Villa Hills',

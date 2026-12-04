@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madeira: LocationServiceCopy = {
   localParagraph:
-    'No decade built more homes in Madeira than the 1950s, and the median house dates from 1960, according to Census figures. Nine in ten homes are detached and almost all are owner-occupied. A mast on a house of that era has ridden out decades of storms, and it may still carry its first flashing and cable. Insulation gone brittle or a weatherhead seal turned hard is common at that age. We check the entire service entrance and fix the price with you before any work.',
+    'No decade built more homes in Madeira than the 1950s, and the median house dates from 1960, according to Census figures. Nine in ten homes are detached and almost all are owner-occupied, so the mast on each one is usually the family’s own to look after. A mast on a house of that era has ridden out decades of storms, and it may still carry its first flashing and cable, which is why insulation gone brittle or a weatherhead seal turned hard is common. We check the entire service entrance and fix the price with you before any work.',
   emergencyParagraph:
     'A mast wrenched off the wall, an arcing weatherhead or a house where half the lights have quit all call for us right away. Treat a fallen wire as live, stay well clear and report it to Duke Energy Ohio. For the homeowner’s equipment, we can usually be out that same day, Saturdays and Sundays included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Madeira',
-        body: 'Storm season, more than age, keeps us busy with masts across Madeira. A limb resting on the service wires from the street drags the roof pipe sideways while the pole holds its ground. Gusts wear at it more gradually. Once the lean splits the roof seal or loosens the wire clamp, water starts coming in and the power company won’t restore service until the fix is made. On the homeowner’s side, storm damage is something to raise with your insurer, not the utility. When the weather settles, walk to the street and check that the mast is plumb and the meter housing lies snug against the siding.',
+        body: 'Storm season, more than age, keeps us busy with masts across Madeira. A limb resting on the service wires from the street drags the roof pipe sideways while the pole holds its ground, and gusts wear at it more gradually over time. Once the lean splits the roof seal or loosens the wire clamp, water starts coming in, and the power company won’t restore service until the fix is made. Because that damage came from a storm, it is something homeowners raise with their insurer, not the utility. When the weather settles, walk to the street and check that the mast is plumb and the meter housing lies snug against the siding.',
       },
       {
         title: 'The Utility’s Side and Yours in Madeira',
@@ -46,7 +46,7 @@ export const madeira: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a mast repair priced in Madeira?',
-        a: 'Two things set most of the price in Madeira, whether the old mast can be saved and how much cable and flashing has to be renewed. The permit is the last piece. After inspecting the entrance, our electrician names a single flat figure, and you approve it before work starts. Qualifying homeowners can use financing.',
+        a: 'Two things set most of the price in Madeira, whether the old mast can be saved and how much cable and flashing has to be renewed, with the permit making up the last piece. After inspecting the entrance, our electrician names a single flat figure, and you approve it before work starts. Qualifying homeowners can use financing to spread that figure out.',
       },
       {
         q: 'How long does mast repair take for a house in Madeira?',
@@ -54,7 +54,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'Do storms damage older service masts?',
-        a: 'Storms are the leading cause. Weight on the service wires leans the mast, breaks the flashing seal and lets water run inside the cable to the meter. Wind can do it slowly. After storm damage, your insurer handles questions about the homeowner’s side, and the utility doesn’t.',
+        a: 'Storms are the leading cause. Weight on the service wires leans the mast, breaks the flashing seal and lets water run inside the cable to the meter, and wind can do the same slowly over time. After storm damage, your insurer handles questions about the homeowner’s side, not the utility.',
       },
     ],
   },

@@ -35,7 +35,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Ross',
-        body: 'Frying and boiling throw steam, heat and grease into the room, and month by month that leaves a tacky coat on cabinet fronts and the ceiling over the range. Plenty of kitchens in houses from the 1970s in Ross are still running their first hood fan. We repair or replace kitchen exhaust fans and send the ducts outdoors, so cooking feels cooler and the cabinets wipe clean more easily.',
+        body: 'Frying and boiling throw steam, heat and grease into the room, and month by month that leaves a tacky coat on cabinet fronts and the ceiling over the range. A worn fan stops pulling it out, and plenty of kitchens in houses from the 1970s in Ross are still running their first hood fan. We repair or replace kitchen exhaust fans and send the ducts outdoors, so cooking feels cooler and the cabinets wipe clean more easily.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Exhaust Fans',

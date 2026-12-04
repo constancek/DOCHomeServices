@@ -40,7 +40,7 @@ export const loveland: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents in Loveland Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians begin with airflow and the duct’s endpoint. A fan worth saving gets fixed. A replacement goes in wired and vented to code, and you settle the price with us before anything starts.',
+      'Our licensed electricians begin with airflow and the duct’s endpoint, because those show whether the fan is worth saving. If it is, it gets fixed, and if not, a replacement goes in wired and vented to code, with the price settled with you before anything starts.',
     sharedFaqs: [
       {
         q: 'How is the price of exhaust fan work set in Loveland?',

@@ -4,7 +4,7 @@ export const mountCarmel: LocationServiceCopy = {
   localParagraph:
     'Census figures put the median year built in Mount Carmel at 1973, and roughly six homes in ten went up between 1940 and 1979. Ductwork from those decades seldom stretched to a finished basement, a converted garage or a sunroom bolted on later, so that is where the ductless heads hang. About a quarter of the housing is in apartment buildings, where the landlord books the work. Before the cover comes off, you know which part failed and what the fix costs.',
   emergencyParagraph:
-    'Normal July highs reach 86F by National Weather Service figures, and a glassed-in sunroom heats fast once its only cooling quits. If an older parent, a baby or someone with breathing problems uses that room, phone us. Most calls get a same-day visit, weekends included. Water spreading across the floor means shut the breaker and leave it.',
+    'Normal July highs reach 86F by National Weather Service figures, and a glassed-in sunroom heats fast once its only cooling quits. If an older parent, a baby or someone with breathing problems uses that room, phone us, and most calls get a same-day visit, weekends included. If water is spreading across the floor in the meantime, shut the breaker and leave it off.',
   commonIntro:
     'In Mount Carmel, ductless systems mostly serve rooms added after the house was built. These are the calls we get most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Sudden silence from a ductless system often has a dull cause. Fresh remote batteries, and a setting of cool, heat or dry instead of fan, end more service calls than people expect. Two switches feed the system, the panel breaker and the disconnect on the house wall near the outdoor unit, so check both. Wash the head’s filters and let them dry. Rake clippings off the outdoor coil. If a storm cut the power, flip the breaker off briefly and back. Past that, a puddle under the head, summer ice on the lines or grinding from a fan wants a technician, who reads the code, prices it and tests.',
+        body: 'Sudden silence from a ductless system often has a dull cause. Fresh remote batteries, and a setting of cool, heat or dry instead of fan, end more service calls than people expect. Two switches feed the system, the panel breaker and the disconnect on the house wall near the outdoor unit, so check both before assuming a part has failed. While you are at it, wash the head’s filters and let them dry, and rake clippings off the outdoor coil so air can move through it. If a storm cut the power, flip the breaker off briefly and back on. Past those checks, a puddle under the head, summer ice on the lines or grinding from a fan wants a technician, who reads the code, prices the repair and tests the system afterward.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Mount Carmel',

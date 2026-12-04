@@ -27,7 +27,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Mariemont',
-        body: 'A lantern by the front door, a sconce at the kitchen entrance and a motion head over the rear steps all hang on the house, so they take line voltage straight off the panel. Out among the flower beds, path lights, step lights and gentle uplights take their power from a 12-volt transformer instead. We hang nothing outside without a wet-location label, since an indoor fixture under an eave corrodes inside a season or two. LED sips current and outlives the old incandescent it replaces. If an existing lamp fails, try a fresh bulb, the switch and the breaker, and check the timer or photocell.',
+        body: 'A lantern by the front door, a sconce at the kitchen entrance and a motion head over the rear steps all hang on the house, so they take line voltage straight off the panel. Out among the flower beds, path lights, step lights and gentle uplights take their power from a 12-volt transformer instead. We hang nothing outside without a wet-location label, since an indoor fixture under an eave corrodes inside a season or two. Where an old incandescent comes down, the LED that replaces it sips current and outlives it. If an existing lamp fails, try a fresh bulb, the switch and the breaker, and check the timer or photocell.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Mariemont',
@@ -35,7 +35,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Mariemont',
-        body: 'Up on the bluff above the Little Miami, garden cable sits through sleet and about 100 freezing nights a year in NOAA normals. So every run is burial-rated, every splice gets a sealed connector, GFCI sits upstream, and a fresh circuit goes in when an old house can’t spare capacity. Digging is quoted first. The Inspection Bureau, Inc. does electrical plan review and inspections for the village, and we pull the permit where one is needed.',
+        body: 'Up on the bluff above the Little Miami, garden cable sits through sleet and about 100 freezing nights a year in NOAA normals, so every run is burial-rated, every splice gets a sealed connector, GFCI sits upstream, and a fresh circuit goes in when an old house can’t spare capacity. Any digging that takes is quoted before it starts. The Inspection Bureau, Inc. does electrical plan review and inspections for the village, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Outdoor Lighting',

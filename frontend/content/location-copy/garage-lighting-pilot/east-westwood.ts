@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'In East Westwood, owners mostly want the single light next to the door opener retired and new fixtures hung over the car and the bench. The neighborhood’s median house was built in 1958 by Census figures, and garages from that decade tend to be attached one-car spaces. Most homes are rented, and apartments make up much of the housing, so the garages belong to the houses, and we write for the owners and landlords who keep them up. We size up use and circuit, then name a price.',
+    'In East Westwood, owners mostly want the single light next to the door opener retired and new fixtures hung over the car and the bench. The neighborhood’s median house was built in 1958 by Census figures, and garages from that decade tend to be attached one-car spaces where one bulb leaves most of the room in shadow. Most homes are rented, and apartments make up much of the housing, so the garages belong to the houses, and we write for the owners and landlords who keep them up. Before naming a price, we size up how the garage is used and the circuit feeding it.',
   commonIntro:
     'Landlords around Harrison Avenue and owners across East Westwood tend to describe one of these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const eastWestwood: LocationServiceCopy = {
     },
     {
       q: 'Is it worth adding tool outlets while the garage lights go in?',
-      a: 'Usually, yes. When a rental garage is turning into somebody’s workshop, putting receptacles on the new lighting circuit now means one trip and one permit rather than two. Both items appear together in the quote, so the owner sees the total first.',
+      a: 'Usually, yes. When a rental garage is turning into somebody’s workshop, the electrician is already running a new lighting circuit, so putting receptacles on it now means one trip and one permit rather than two. Both items appear together in the quote, so the owner sees the total first.',
     },
   ],
   overrides: {

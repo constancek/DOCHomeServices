@@ -35,7 +35,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Finneytown',
-        body: 'Totaling the house tells us what the panel can carry, and its age only hints. With headroom, the charger gets its own circuit. Without it, a load manager and more panel or service come quoted side by side, and you pick. Because Finneytown is unincorporated, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, and we deal with both.',
+        body: 'Totaling the house’s load tells us what the panel can carry, while its age only hints at it. With headroom, the charger gets its own circuit. Without it, a load manager and more panel or service come quoted side by side, and you pick between them. Permitting works a little differently here: because Finneytown is unincorporated, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, and we deal with both steps.',
       },
     ],
     whyTitle: 'Why Families in Finneytown Choose Us for EV Charger Installation',

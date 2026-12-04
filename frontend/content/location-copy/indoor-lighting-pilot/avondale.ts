@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Avondale has the zoo, the hospital campus next door and a lot of rental housing, about three in four homes by Census figures. More than four in ten went up before 1940. For lighting, that means we mostly work for landlords and associations relighting units and shared halls, and for people who own the neighborhood’s two-families and houses. Older buildings tend to have plaster ceilings, one fixture to a room and boxes without a ground or neutral. We open a box, show the owner its contents and price it first.',
+    'Avondale has the zoo, the hospital campus next door and a lot of rental housing, about three in four homes by Census figures, and more than four in ten went up before 1940. For lighting, that mix means we mostly work for landlords and associations relighting units and shared halls, and for people who own the neighborhood’s two-families and houses. Buildings that old tend to have plaster ceilings, one fixture to a room and boxes without a ground or neutral, which limits what a new fixture can do until the box is sorted out. So we open a box, show the owner what’s inside and price the work before it starts.',
   commonIntro:
     'The neighborhood mixes apartment blocks, two-families and older single houses, and lighting trouble looks a bit different in each. These turn up most.',
   localFaqs: [
     {
       q: 'I rent in Avondale and my ceiling light keeps cutting out. Who handles that?',
-      a: 'The landlord or the building’s manager. Ohio’s ORC 5321.04 (A)(4) leaves the landlord responsible for supplied electrical fixtures staying safe and working, so a dated written note is your best move. Residents of managed complexes go through the management office, which books the electrician. Leases sit outside our trade.',
+      a: 'The landlord or the building’s manager handles it. Ohio’s ORC 5321.04 (A)(4) leaves the landlord responsible for supplied electrical fixtures staying safe and working, so a dated written note is your best move. In a managed complex, that note goes to the management office, which books the electrician. Leases sit outside our trade, so we take the job once the owner or office calls us.',
     },
     {
       q: 'Can you relight the corridors and stairs of an apartment building in Avondale?',
@@ -31,7 +31,7 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Avondale',
-        body: 'A rental unit and a family house need the same basic thinking, light matched to what happens in each room. In a kitchen that means brightness over the counters, often from small recessed lights, instead of one globe overhead. In a living room it means a soft base layer plus accents for a wall of photos or a bookshelf. Bedrooms and bathrooms get fixtures that suit them, and corridors, stairs and basements get light without gaps. For landlords, we design a layout that repeats from unit to unit, which keeps spare parts simple. If a light dies, a new bulb, the switch and the breaker come first.',
+        body: 'A rental unit and a family house need the same basic thinking, light matched to what happens in each room. In a kitchen that means brightness over the counters, often from small recessed lights, instead of one globe overhead. In a living room it means a soft base layer plus accents for a wall of photos or a bookshelf. Bedrooms and bathrooms get fixtures that suit them, and corridors, stairs and basements get light without gaps. For landlords, we design a layout that repeats from unit to unit, which keeps spare parts simple. When a light dies, a new bulb, the switch and the breaker are the first things to check.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Avondale',
@@ -52,7 +52,7 @@ export const avondale: LocationServiceCopy = {
       },
       {
         q: 'How should the rooms in a house or rental unit be lit?',
-        a: 'Begin with what each room is for. Kitchens want concentrated light where the food gets cut, living rooms feel best with a soft base layer and a few accents, and basements want light carried evenly to the walls. We draw a custom layout that can repeat across units.',
+        a: 'Begin with what each room is for. Kitchens want concentrated light where the food gets cut, living rooms feel best with a soft base layer and a few accents, and basements want light carried evenly to the walls. From those needs we draw a custom layout, and in a rental building that layout can repeat across units.',
       },
       {
         q: 'What should owners know about lighting an older building in Avondale?',

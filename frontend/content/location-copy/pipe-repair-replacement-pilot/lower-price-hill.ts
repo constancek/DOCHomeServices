@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'In Lower Price Hill, pipe repair usually means very old buildings. Census figures put the median year built at 1938, and many houses here date from the 1850s, so iron soil stacks and threaded steel risers are often well past their working life. Most homes are attached houses, two-family buildings and small apartment blocks, and more than four in five are rented. This page speaks to owners and landlords, and to tenants, who should tell management. Owners see the fault and a written flat price before we cut.',
   emergencyParagraph:
-    'One ruptured riser in a building full of flats can soak every unit underneath it until the main is closed, so learn where that valve sits. Mold then creeps into wet walls, and anyone with asthma feels it first. Burst pipes in Lower Price Hill usually get a plumber that same day, weekends too.',
+    'One ruptured riser in a building full of flats can soak every unit underneath it until the main is closed, so learn where that valve sits before you need it. Water left in the walls brings mold next, and anyone with asthma feels it first. Burst pipes in Lower Price Hill usually get a plumber that same day, weekends too.',
   commonIntro:
     'Among the attached houses and small flats of Lower Price Hill, failing pipe tends to give itself away like this.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Lower Price Hill',
-        body: 'One cracked hub or a single bad length of riser can be cut out and replaced, and in an old building that’s often the sensible opening move. Once a stack or riser has rotted through on more than one floor, a new run costs the owner less than a string of return visits. Trenchless methods can help beneath a concrete floor when the layout allows. Repiping the whole building only comes up if failures keep multiplying. The owner signs off on a written price before we cut, and every joint we touch is pressure-checked.',
+        body: 'One cracked hub or a single bad length of riser can be cut out and replaced, and in an old building that’s often the sensible opening move. The math changes once a stack or riser has rotted through on more than one floor, because then a new run costs the owner less than a string of return visits. Trenchless methods can help beneath a concrete floor when the layout allows. Repiping the whole building only comes up if failures keep multiplying. Whichever route the owner takes, they sign off on a written price before we cut, and every joint we touch is pressure-checked.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Lower Price Hill',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'In the county seat, plumbing repair usually starts with a dripping tub spout or a sink faucet that won’t close. Village houses in Batavia are older than the township around them, with a midpoint of 1955 and about one in three built before 1940. Roughly four households in ten rent, many in apartment buildings. Valves from those decades wear at the seats and stems, and older supply lines can narrow inside. Owners, landlords and tenants all reach us. We find the cause, and you approve a set price first.',
+    'In the county seat, plumbing repair usually starts with a dripping tub spout or a sink faucet that won’t close. Village houses in Batavia are older than the township around them, with a midpoint of 1955 and about one in three built before 1940, and valves from those decades wear at the seats and stems while older supply lines can narrow inside. Roughly four households in ten rent, many in apartment buildings, so owners, landlords and tenants all reach us about the same worn parts. Whoever calls, we find the cause first, and you approve a set price before the repair begins.',
   emergencyParagraph:
-    'A toilet spilling over upstairs or a split line under a sink can drench the ceiling and floor beneath, and every hour widens the mess. Close the main and keep elderly relatives off slippery floors. When nights turn bitterly cold, lines in outer walls may freeze. Most calls get a plumber that day, weekends too.',
+    'A toilet spilling over upstairs or a split line under a sink can drench the ceiling and floor beneath, and every hour widens the mess. Close the main to stop it, and keep elderly relatives off the slippery floors. Cold brings its own risk, since lines in outer walls may freeze when nights turn bitterly cold. Most calls get a plumber that day, weekends too.',
   commonIntro:
     'Older village houses and apartment buildings fill Batavia, and these are the warnings that usually prompt a call.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const batavia: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Batavia',
-        body: 'Faucets plus tub and shower trim account for most of our work in the village. Houses from the 1940s and 50s often keep their first valves, and worn parts there mean steady drips and handles that spin without closing. Toilets rank next, usually a tired fill valve or a warped flapper. Apartment buildings bring repeat calls to busy kitchens and baths. Some outdated fixtures have to come out entirely. We carry the usual parts, finish most visits in one trip and show you what failed and why it happened.',
+        body: 'Faucets plus tub and shower trim account for most of our work in the village. Houses from the 1940s and 50s often keep their first valves, and worn parts there mean steady drips and handles that spin without closing, while some of those outdated fixtures have to come out entirely. Toilets rank next, usually a tired fill valve or a warped flapper, and apartment buildings bring repeat calls to busy kitchens and baths. We carry the usual parts, finish most visits in one trip and show you what failed and why it happened.',
       },
       {
         title: 'Plumbing Leak Repair in Batavia',
@@ -37,7 +37,7 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Batavia',
-        body: 'One slow faucet usually means a plugged aerator, so rinse that first. Slow flow throughout an older house points to the line feeding it. A drain that keeps plugging may have a bad trap or trouble deeper down. We figure out which one it is, level the pressure across fixtures and offer periodic checkups, so the fix isn’t needed a second time.',
+        body: 'One slow faucet usually means a plugged aerator, so rinse that first. Slow flow throughout an older house is a bigger matter and points back to the line feeding it. Drains work the same way, since one that keeps plugging may have a bad trap or trouble deeper down. We figure out which one it is, level the pressure across fixtures and offer periodic checkups, so the fix isn’t needed a second time.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Batavia Choose Us for Plumbing Repair',
@@ -46,11 +46,11 @@ export const batavia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which problems can plumbing repair fix in a home in Batavia?',
-        a: 'Dripping faucets, running or leaking toilets, worn tub and shower valves, slow drains, weak or uneven pressure, leaks inside walls, and washer or dishwasher hookups. In older village houses it often means swapping a fixture whose insides are worn beyond rebuilding.',
+        a: 'Plumbing repair covers dripping faucets, running or leaking toilets, worn tub and shower valves, slow drains, weak or uneven pressure, leaks inside walls, and washer or dishwasher hookups. In older village houses it often means swapping a fixture whose insides are worn beyond rebuilding.',
       },
       {
         q: 'How do you price plumbing work in Batavia?',
-        a: 'One set price, given once we know the cause and based on the house and the job. You okay it before we start. When an old valve has to be reached through a wall, that access is already in the number you see.',
+        a: 'One set price, given once we know the cause and based on the house and the job, and you okay it before we start. Hidden work is counted in it too: when an old valve has to be reached through a wall, that access is already in the number you see.',
       },
       {
         q: 'Are toilet repairs part of the service in Batavia?',

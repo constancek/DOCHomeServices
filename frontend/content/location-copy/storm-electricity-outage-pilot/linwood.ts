@@ -14,7 +14,7 @@ export const linwood: LocationServiceCopy = {
     },
     {
       q: 'Who books the repair if my rented unit in Linwood is dark after a storm?',
-      a: 'Whoever owns the building. Message your landlord about the outage in writing, attach a snapshot of the meter or mast if anything looks wrong, and hold on to that message. Ohio’s ORC 5321.04 puts upkeep of supplied electrical systems on the landlord. Our job is the power, not the lease, so the owner is the one who hires us.',
+      a: 'Whoever owns the building. Message your landlord about the outage in writing, attach a snapshot of the meter or mast if anything looks wrong, and hold on to that message. Ohio’s ORC 5321.04 puts upkeep of supplied electrical systems on the landlord, which is why the request has to go through them. Our job is the power, not the lease, so the owner is the one who hires us.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Linwood',
-        body: 'Get your mast or meter on our list early, ideally before the first branch goes to the curb, since storm repairs are taken strictly in order. A downed wire is a separate matter for 911 and the utility. Until their crews show up, assume it’s energised, give it a wide margin, keep the kids and the cat inside and don’t touch the limb lying on it. Generators belong outdoors, out from the walls and clear of any window, with appliances on cords. Wiring one to an outlet or the panel without a transfer switch backfeeds the street and can kill a lineworker. A main breaker that trips twice stays off.',
+        body: 'Get your mast or meter on our list early, ideally before the first branch goes to the curb, since storm repairs are taken strictly in order. A downed wire is a separate matter for 911 and the utility. Until their crews show up, assume it’s energized, give it a wide margin, keep the kids and the cat inside and don’t touch the limb lying on it. If you run a generator while you wait, it belongs outdoors, out from the walls and clear of any window, with appliances on cords. Wiring one to an outlet or the panel without a transfer switch backfeeds the street and can kill a lineworker. And if the main breaker trips twice, leave it off.',
       },
       {
         title: 'Surge Damage After a Storm in Linwood',
@@ -46,11 +46,11 @@ export const linwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does my house in Linwood have no power when the rest of the block does?',
-        a: 'Poles, the wire to the house and the meter are the utility’s to fix. Everything from the weatherhead down, meaning the mast, its brackets, the meter box and your panel, is the homeowner’s, and the box catches a lot of people out. Until those are repaired and inspected, the crew won’t bring them back on.',
+        a: 'Usually because the damage sits on the part of the service you own. Poles, the wire to the house and the meter are the utility’s to fix, but everything from the weatherhead down, meaning the mast, its brackets, the meter box and your panel, is the homeowner’s, and the box catches a lot of people out. Until those are repaired and inspected, the crew won’t bring your house back on.',
       },
       {
         q: 'What should I keep for my insurer after storm damage in Linwood?',
-        a: 'Hang on to the photos we take on arrival and the itemised invoice we hand over when we finish, because adjusters nearly always ask for both. Storm damage on equipment you own is something your homeowner’s insurer weighs, not the utility, and what it pays depends on the policy. Qualifying homeowners can finance the work.',
+        a: 'Hang on to the photos we take on arrival and the itemized invoice we hand over when we finish, because adjusters nearly always ask for both. Storm damage on equipment you own is something your homeowner’s insurer weighs, not the utility, and what it pays depends on the policy. If you would rather not wait on the claim, qualifying homeowners can finance the work.',
       },
       {
         q: 'How long until an electrician can reach Linwood after a storm?',

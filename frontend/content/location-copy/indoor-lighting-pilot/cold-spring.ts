@@ -48,7 +48,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'How do I decide on lighting for each room in a newer house?',
-        a: 'Picture what goes on in each room. The island and counters want light trained on them, a living room wants a soft overall glow topped with accents, and a garage or basement wants brightness right to the corners. That becomes one drawing for your house in Cold Spring.',
+        a: 'Picture what goes on in each room, because the use sets the light. The island and counters want light trained on them where the cutting board sits, a living room wants a soft overall glow topped with accents, and a garage or basement wants brightness right to the corners. Once we’ve walked each room with you, those choices become one drawing for your house in Cold Spring.',
       },
       {
         q: 'Is lighting trickier in an older house in Cold Spring?',

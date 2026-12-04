@@ -4,7 +4,7 @@ export const bellevue: LocationServiceCopy = {
   localParagraph:
     'Most heat pumps in Bellevue are half of a dual fuel pair. Census figures put gas heat at 81.6% of homes and electric at 15.2%, so the heat pump usually covers mild days and the gas furnace picks up the hard freezes. Nearly two-thirds of the housing dates from before 1940, and those ducts were run long before anyone pictured a heat pump on them. On a call we check the heat pump, the furnace and the switchover control as one system, then give you a price to approve first.',
   emergencyParagraph:
-    'Freezing nights are routine here: NOAA counts close to 100 a year at the Cincinnati airport. When a Bellevue heat pump quits and the furnace fails to cover for it, a pre-war house cools quickly, and a baby, an older relative or someone sick at home is at real risk. Most calls get a same-day visit, weekends included.',
+    'Freezing nights are routine here: NOAA counts close to 100 a year at the Cincinnati airport. When a heat pump in Bellevue quits and the furnace fails to cover for it, a pre-war house cools quickly, and a baby, an older relative or someone sick at home is at real risk. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Bellevue heat pump calls mostly involve pre-1940 houses where a heat pump shares the work with a gas furnace. These four come up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const bellevue: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A few checks cost nothing. A thermostat left on cool or off is the most common reason a Bellevue house goes cold, so make sure it says heat. Put in a fresh filter. Two breakers matter: the unit out back and the furnace inside. Brush snow, ice or blown leaves off the cabinet. Steam, a thin coat of frost and a silent fan for a few minutes mean a defrost cycle is running, not a breakdown. Warm again? Then skip the call. Ring us for ice that never melts off, grinding, or a fan blade that won’t turn. Gas smell by the furnace: get out, then phone Duke Energy Kentucky.',
+        body: 'A few checks cost nothing. A thermostat left on cool or off is the most common reason a house in Bellevue goes cold, so make sure it says heat, and put in a fresh filter while you are there. Two breakers matter, the one for the unit out back and the one for the furnace inside, so check both. Brush snow, ice or blown leaves off the outdoor cabinet. Steam, a thin coat of frost and a silent fan for a few minutes mean a defrost cycle is running, not a breakdown. If the house warms again after that, skip the call. Ring us for ice that never melts off, grinding, or a fan blade that won’t turn. If you smell gas by the furnace, get out, then phone Duke Energy Kentucky.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Bellevue?',
@@ -38,11 +38,11 @@ export const bellevue: LocationServiceCopy = {
     ],
     whyTitle: 'Why Bellevue Homeowners Call Us',
     whyParagraph:
-      'Bellevue homes are old and mostly gas heated, and we repair the heat pumps paired with those furnaces. Technicians are licensed, background checked and drug tested, and every price is flat-rate and approved first.',
+      'Homes in Bellevue are old and mostly heated with gas, and we repair the heat pumps paired with those furnaces. The technicians who come out are licensed, background checked and drug tested, and every price is flat-rate and approved by you before work starts.',
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Bellevue?',
-        a: 'We find the cause, then quote. A bad contactor or defrost sensor is a short repair, while a refrigerant leak or a dual fuel control fault takes longer. You approve one flat-rate price before any work begins, and a weekend visit costs the same as a weekday one.',
+        a: 'We find the cause, then quote, because the range of repairs is wide. A bad contactor or defrost sensor is a short repair, while a refrigerant leak or a dual fuel control fault takes longer. Either way you approve one flat-rate price before any work begins, and a weekend visit costs the same as a weekday one.',
       },
       {
         q: 'Should I repair or replace my Bellevue heat pump?',
@@ -50,7 +50,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         q: 'Why does my Bellevue heat pump blow cool air?',
-        a: 'Compared with the hot rush from a gas furnace, heat pump air seems mild, and that is how it works. Truly cold air while the outdoor unit is frozen or silent points to a fault. On a hard freeze the furnace should take over; if it never does, the switchover control needs checking too.',
+        a: 'It may be normal. Compared with the hot rush from a gas furnace, heat pump air seems mild, and that is how it works. Truly cold air while the outdoor unit is frozen or silent points to a fault. On a hard freeze the furnace should take over, and if it never does, the switchover control needs checking too.',
       },
     ],
   },

@@ -27,15 +27,15 @@ export const indianHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Indian Hill',
-        body: 'Big rooms expose sloppy spacing fastest. Cans spread too wide make bright pools with dusk in between; jammed together, they flatten a room that was meant to feel generous. We begin with what happens where, the prep sink, the island, the sofa grouping, the hall to the terrace, and then recommend the number of fixtures that keeps it all balanced. Next come the ceiling review, placement, housing choice, wiring, installation and a brightness test. If one of your existing lights quits, a fresh bulb, the breaker and an LED-rated dimmer are worth checking first.',
+        body: 'Big rooms expose sloppy spacing fastest. Cans spread too wide make bright pools with dusk in between; jammed together, they flatten a room that was meant to feel generous. We begin with what happens where, the prep sink, the island, the sofa grouping, the hall to the terrace, and then recommend the number of fixtures that keeps it all balanced. Next come the ceiling review, placement, housing choice, wiring, installation and a brightness test. Once the new layout is in, if one of your existing lights quits, a fresh bulb, the breaker and an LED-rated dimmer are worth checking first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Indian Hill',
-        body: 'Above top-floor rooms in Indian Hill, there is usually a deep attic blanket, so housings that touch it need an IC rating. A ceiling separating a garage from a bedroom over it is typically fire-rated, and cutting into one calls for a plan that keeps that protection intact. Most layouts here justify their own circuit, and at minimum the existing one gets a load review. We keep the original runs of cable safe as we work. During a renovation the framing is wide open; a finished ceiling needs small, deliberate openings. We pull the permit where one is needed.',
+        body: 'Above top-floor rooms in Indian Hill, there is usually a deep attic blanket, so housings that touch it need an IC rating. A ceiling separating a garage from a bedroom over it is typically fire-rated, and cutting into one calls for a plan that keeps that protection intact. The wiring needs the same care: most layouts here justify their own circuit, at minimum the existing one gets a load review, and we keep the original runs of cable safe as we work. How we get in depends on timing, because during a renovation the framing is wide open, while a finished ceiling needs small, deliberate openings. We pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Indian Hill',
-        body: 'A large kitchen gets steady, even LED light across every counter and the island. Primary baths take damp-listed trims over the shower and tub. Adjustable accent trims can graze a stone hearth or light artwork without a picture lamp. Long halls and stair landings lose their shadows. LED fixtures run for many years between changes and draw less power than the incandescent bulbs they replace.',
+        body: 'In a large kitchen in Indian Hill, recessed LEDs give steady, even light across every counter and the island, so no part of the work space falls into shadow. The same planning carries into primary baths, where damp-listed trims sit over the shower and tub. Adjustable accent trims can graze a stone hearth or light artwork without a picture lamp, and long halls and stair landings lose the shadows older fixtures left behind. Once installed, LED fixtures run for many years between changes and draw less power than the incandescent bulbs they replace.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const indianHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a recessed lighting job priced for a home in Indian Hill?',
-        a: 'Once the layout is drawn, you approve one flat rate before work begins. The total follows the fixture count, how we reach the ceiling and the cable it takes. Doing it during a renovation is the simpler path. Financing is available for qualifying homeowners.',
+        a: 'Once the layout is drawn, you approve one flat rate before work begins. The total follows the fixture count, how we reach the ceiling and the cable it takes, so doing it during a renovation, while the ceiling is open, is the simpler path. Financing is available for qualifying homeowners.',
       },
       {
         q: 'Are recessed lights safe above a steam shower or soaking tub?',

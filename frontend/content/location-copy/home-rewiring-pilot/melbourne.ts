@@ -27,15 +27,15 @@ export const melbourne: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Melbourne',
-        body: 'Less fire risk comes first. Faulty wiring is a leading cause of house fires, and insulation in the oldest houses here has had decades to crack and flake. New wire grounds every circuit, meets current code and carries the load without overheating. It also clears the way for modern HVAC, which matters where some homes still burn fuel oil, because switching to a heat pump means a new dedicated circuit. After that come larger appliances, extra lighting and smart devices, a steadier system overall, and a house buyers like better.',
+        body: 'The first payoff is less fire risk. Faulty wiring is a leading cause of house fires, and insulation in the oldest houses here has had decades to crack and flake. New wire grounds every circuit, meets current code and carries the load without overheating. It also clears the way for modern HVAC, which matters where some homes still burn fuel oil, because switching to a heat pump means a new dedicated circuit. With that capacity in place, the house can take larger appliances, extra lighting and smart devices, the whole system runs steadier, and buyers like the house better when it’s time to sell.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Melbourne',
-        body: 'A 1950s house can test clean and a 1930s house may have been redone long ago, so the test readings decide, not the date. Smaller work covers a few bad runs, a single bedroom, two new kitchen circuits, or swapping ungrounded receptacles for three-prong ones with a proper ground. Original wire in every room, or knob-and-tube or aluminum turning up all over, gets a second quote for the whole house, which includes fresh breakers, circuits shared out evenly and a bigger panel if the old one has no space. Compare and choose. A fuse box sitting on healthy wire might only call for replacing the panel itself.',
+        body: 'A 1950s house can test clean and a 1930s house may have been redone long ago, so the test readings decide, not the date. Smaller work covers a few bad runs, a single bedroom, two new kitchen circuits, or swapping ungrounded receptacles for three-prong ones with a proper ground. Original wire in every room, or knob-and-tube or aluminum turning up all over, gets a second quote for the whole house, which includes fresh breakers, circuits shared out evenly and a bigger panel if the old one has no space, so you can compare the two and choose. A fuse box sitting on healthy wire might only call for replacing the panel itself.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Melbourne',
-        body: 'Hardly anyone moves out of a house in Melbourne for a rewire. We split the work into parts of the house, warn you before a circuit is shut down, and the written scope lists every opening in plaster or drywall. We take out the permit and book the final inspection. When a whole-home job brings a new service, the meter and service line are Duke Energy Kentucky’s, so we work that out with them.',
+        body: 'Hardly anyone moves out of a house in Melbourne for a rewire. We split the work into parts of the house and warn you before a circuit is shut down, and the written scope lists every opening in plaster or drywall so you know where we will cut. We take out the permit and book the final inspection. When a whole-home job brings a new service, the meter and service line belong to Duke Energy Kentucky, so we work that part out with them.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Home Rewiring',

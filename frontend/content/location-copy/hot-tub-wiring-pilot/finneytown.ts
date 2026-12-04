@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const finneytown: LocationServiceCopy = {
   localParagraph:
-    'In Finneytown, a spa hookup takes a 240-volt circuit dedicated to the tub, with a GFCI on it, a disconnect the tub can be seen from while staying well clear of it, bonding of the shell’s metal, and an inspection at the end. Census figures date the median house to 1959. Boxes put in around then are often short a slot or short on capacity, which we fix first. We hold the box up against the spa maker’s list and price it all before conduit goes in.',
+    'In Finneytown, a spa hookup takes a 240-volt circuit dedicated to the tub, with a GFCI on it, a disconnect the tub can be seen from while staying well clear of it, bonding of the shell’s metal, and an inspection at the end. The panel is where houses here often fall short. Census figures date the median house to 1959, and boxes put in around then are often short a slot or short on capacity, which we fix first. We hold the box up against the spa maker’s list and price it all before conduit goes in.',
   commonIntro:
     'Across the mid-century streets around Winton and Galbraith roads, these four signs come up most when owners call us about a spa in Finneytown.',
   localFaqs: [

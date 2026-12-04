@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'Most houses in Villa Hills were built between the 1960s and the 1990s, with a median build year of 1981 by Census figures, so plumbing repair here usually means original parts finally quitting. Shower cartridges stiffen, toilet tanks seep around their bolts, and shut-off valves that haven’t been turned in decades seize. Four in five homes are single detached houses, and the large majority are lived in by their owners. We find which part has given out and quote a set price before any work starts.',
   emergencyParagraph:
-    'When a toilet overflows or a supply line breaks upstairs, water runs into the room below and the stain widens hour by hour. Turn off the main valve and keep older parents away from slick floors. After the first freeze near October 25, pipes in outside walls are at risk. Most repairs are handled the same day, weekends too.',
+    'When a toilet overflows or a supply line breaks upstairs, water runs into the room below and the stain widens hour by hour. Turn off the main valve right away, and keep older parents away from the slick floors while the water is down. Cold brings its own risk here, since after the first freeze near October 25, pipes in outside walls are at risk. Most repairs are handled the same day, weekends too.',
   commonIntro:
     'In the single houses of Villa Hills, most of them forty years old or more, these signs bring the bulk of our calls.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Villa Hills',
-        body: 'If only one faucet runs weak, clean its aerator, since that often clears it. When every tap is down, the problem sits further back in the supply, and we trace it. A drain clogged at the trap is a quick fix, while one that backs up again and again hides a deeper blockage. We fix the cause, even out pressure where it’s uneven, and a preventive visit spots the next worn part early.',
+        body: 'If only one faucet runs weak, clean its aerator, since that often clears it. When every tap is down, the problem sits further back in the supply, and we trace it to the source. With drains, one clogged at the trap is a quick fix, while one that backs up again and again hides a deeper blockage. Either way we fix the cause and even out pressure where it’s uneven, and a preventive visit spots the next worn part early.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who work out why a valve or fitting gave up, explain it in plain terms, and set the price before starting. Most repairs are done in one visit, and we usually come the same day.',
+      'Our licensed plumbers work out why a valve or fitting gave up, explain it in plain terms, and set the price before starting. Most repairs are done in one visit, and we usually come the same day.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair cover for a house in Villa Hills?',

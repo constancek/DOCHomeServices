@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'The Villages of Roll Hill is mostly one large complex of garden apartments and townhomes, so new water heaters here are ordered through property management. Census figures show 86.4% of nearby homes are rented, and the complex was renovated from 2010 to 2012. Each unit usually has its own tank in a utility closet, and with lots of children living here, a dead heater hits families fast. We give managers a flat price, and when a part swap will fix the old heater, we say so.',
   emergencyParagraph:
-    'When the tank leaks, close the cold-water valve on top, then the gas valve or breaker. When there’s a gas smell, leave the unit, avoid every switch, relight nothing, and call the gas company outside. A carbon monoxide alarm means getting the family out. Babies and sick kids need hot water soon. Most replacements are same day, weekends included.',
+    'When the tank leaks, close the cold-water valve on top, then the gas valve or breaker. When there’s a gas smell, leave the unit, avoid every switch, relight nothing, and call the gas company from outside. A carbon monoxide alarm means getting the family out. Because babies and sick kids need hot water soon, we treat a dead tank as urgent, and most replacements are same day, weekends included.',
   commonIntro:
     'In the apartments and townhomes at the Villages of Roll Hill, these are the usual reasons a unit gets a new tank:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in the Villages of Roll Hill',
-        body: 'Size each unit’s heater to its bedrooms and the number of people living there, not just to the old tank. Keep the fuel the unit already has, gas or electric, so nothing new has to be run. A closet install has to fit the space and keep its clearances, and gas units need the vent and gas connection checked. Inside the city, the Department of Buildings & Inspections issues the permit, and we pull it. We remove old tanks from the site. Where a repair is the honest answer, management hears that first.',
+        body: 'Size each unit’s heater to its bedrooms and the number of people living there, not just to the old tank. Keep the fuel the unit already has, gas or electric, so nothing new has to be run. A closet install has to fit the space and keep its clearances, and gas units need the vent and gas connection checked. Inside the city, the Department of Buildings & Inspections issues the permit, and we pull it, then haul the old tanks off the site once the new ones are in. Where a repair is the honest answer instead, management hears that first.',
       },
       {
         title: 'Financing a New Water Heater in the Villages of Roll Hill',
-        body: 'Owners and managers can finance new water heaters, with an instant credit decision on approval and no prepayment penalties. The flat-rate price is approved before work starts, so a family isn’t left without hot water while payment is arranged. Replacing tanks across several units on one plan is an option too. We can quote a single unit or a full building, and the financing works the same either way.',
+        body: 'Owners and managers can finance new water heaters, with an instant credit decision on approval and no prepayment penalties. Because the flat-rate price is approved before work starts, a family isn’t left without hot water while payment is arranged. The same plan can cover replacing tanks across several units, and whether we quote a single unit or a full building, the financing works the same way.',
       },
     ],
     whyTitle: 'Why Property Managers in the Villages of Roll Hill Choose Us for Water Heater Installation',
     whyParagraph:
-      'We work in occupied apartments and keep closet installs tidy and quick. Licensed, insured technicians with background checks and drug tests, a flat price approved first, and same-day replacement on most calls.',
+      'We work in occupied apartments and keep closet installs tidy and quick. Our technicians are licensed and insured and have passed background checks and drug tests, the flat price is approved first, and most calls get a same-day replacement.',
     sharedFaqs: [
       {
         q: 'How are new water heaters priced for units at the Villages of Roll Hill?',

@@ -27,7 +27,7 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Forest Park',
-        body: 'Fixtures bolted to a split-level or ranch run at line voltage, so the front door lantern, a light by the side gate, the garage pair and motion floods at the back corners. Fixtures out in the lawn run low-voltage off a 12-volt transformer, meaning walk lights along the front path, small accents in the beds and patio lights. Every one carries a wet-location label, because a fitting meant for indoors gives out on an outside wall after a season or two. LED keeps the draw small. For a dead light, try a new bulb, the switch, the breaker and a GFCI reset before anything else.',
+        body: 'Fixtures bolted to a split-level or ranch run at line voltage, which covers the front door lantern, a light by the side gate, the garage pair and motion floods at the back corners. Out in the lawn, fixtures run low-voltage off a 12-volt transformer, meaning walk lights along the front path, small accents in the beds and patio lights. Whether bolted on or staked in, every one carries a wet-location label, because a fitting meant for indoors gives out on an outside wall after a season or two, and LED keeps the draw small. For a dead light, try a new bulb, the switch, the breaker and a GFCI reset before anything else.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Forest Park',

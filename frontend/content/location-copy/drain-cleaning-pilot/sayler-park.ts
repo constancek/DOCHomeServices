@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'In Sayler Park, a slow main line under a pre-war basement usually betrays itself at the cast-iron stack or by flooding the floor drain first. Census figures say about half the houses were built in 1939 or earlier, and roughly three in five are owner-occupied. Houses that age commonly empty through a long-serving lateral that roots from big yard trees can invade. We trace the blockage, and you accept a fixed price before any cable goes down.',
+    'In Sayler Park, a slow main line under a pre-war basement usually betrays itself at the cast-iron stack or by flooding the floor drain first. Census figures say about half the houses were built in 1939 or earlier, and roughly three in five are owner-occupied. Houses that age commonly still empty through a long-serving lateral, and roots from big yard trees can invade it. We trace the blockage to its spot first, and you accept a fixed price before any cable goes down.',
   emergencyParagraph:
-    'Sewage climbing out of a basement floor drain threatens toddlers, infants and anyone with a weakened immune system, and old plaster and floorboards draw it in further the longer it sits. MSD asks residents to report each backup within 48 hours. Leave toilets idle. Most backups in Sayler Park are opened the day you reach us, weekends included.',
+    'Sewage climbing out of a basement floor drain threatens toddlers, infants and anyone with a weakened immune system, and old plaster and floorboards draw it in further the longer it sits. Leave toilets idle so you don’t add to it, and report the backup, since MSD asks residents to report each one within 48 hours. Most backups in Sayler Park are opened the day you reach us, weekends included.',
   commonIntro:
     'Sayler Park, the westernmost neighborhood in the city, is mostly older single houses with some two-family homes mixed in. The drain signs we hear about here are these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Sayler Park',
-        body: 'In Sayler Park, kitchen sinks clog more than anything else, since fat cools against the pipe and the disposal adds scraps for it to grab. Bathroom drains thicken with hair bound in soap film, and an upstairs tub usually stalls first. Clean out the strainer and work a plunger on a lazy shower, and keep chemical jugs away from it. Greater Cincinnati Water Works lists hardness at 126 to 140 mg/L, and scale coating aging iron gives soap and hair a rough shelf to settle on. If drains on two floors quit together, the clog sits in the main.',
+        body: 'In Sayler Park, kitchen sinks clog more than anything else, since fat cools against the pipe and the disposal adds scraps for it to grab. Bathroom drains thicken with hair bound in soap film, and an upstairs tub usually stalls first. For a lazy shower, clean out the strainer and work a plunger, but keep chemical jugs away from it. Hard water adds to the trouble: Greater Cincinnati Water Works lists hardness at 126 to 140 mg/L, and scale coating aging iron gives soap and hair a rough shelf to settle on. If drains on two floors quit together, the clog sits in the main rather than at any one fixture.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Sayler Park',

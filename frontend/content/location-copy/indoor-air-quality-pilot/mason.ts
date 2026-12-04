@@ -31,11 +31,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Buy equipment when the house gives you a reason. Good ones in Mason include a child with asthma, a dog shedding on the carpet, allergies that ease the moment you leave, and a sealed 2000s house where the upstairs smells of last night’s dinner. Static shocks every January point to dry air, which a humidifier fixes. Skip it when the filter is grey and packed, since swapping that may solve everything. A portable unit can handle one stuffy bedroom. Treat a gas smell or a carbon monoxide alarm as an emergency instead. On your own, swap dirty filters, use the exhaust fans and keep furniture off the returns.',
+        body: 'Buy equipment when the house gives you a reason, and several good ones turn up in Mason. They include a child with asthma, a dog shedding on the carpet, allergies that ease the moment you leave, or a sealed 2000s house where the upstairs smells of last night’s dinner. Static shocks every January point to dry air, and a humidifier fixes that. Skip the purchase when the filter is gray and packed, since swapping it may solve everything, and a portable unit can handle one stuffy bedroom on its own. A gas smell or a carbon monoxide alarm is a different matter, so treat either as an emergency. Between visits, swap dirty filters, use the exhaust fans and keep furniture off the returns.',
       },
       {
         title: 'Humidity and Filtration for Homes in Mason',
-        body: 'Ohio Valley summers stay muggy, and by midwinter the heat has dried the house out. Tight construction makes both swings easy to feel in Mason. A dehumidifier tied into the ductwork wrings out the July air, and a furnace humidifier adds moisture back from about Thanksgiving on, sparing sinuses and hardwood. A whole-home purifier or media filter at the air handler treats every ducted room at once, trapping pet dander and eliminating airborne germs and mold spores.',
+        body: 'Ohio Valley summers stay muggy, and by midwinter the heat has dried the house out. In Mason, tight construction makes both swings easy to feel. A dehumidifier tied into the ductwork wrings out the July air, and a furnace humidifier adds moisture back from about Thanksgiving on, sparing sinuses and hardwood. Moisture is only half of it, so a whole-home purifier or media filter at the air handler treats every ducted room at once, trapping pet dander and eliminating airborne germs and mold spores.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Indoor Air Quality',

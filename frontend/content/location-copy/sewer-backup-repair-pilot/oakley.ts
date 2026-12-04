@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Silt is the cause to rule out first in Oakley since Duck Creek overflowed in July 2026, when MSD logged more than 900 reports of sewer backups and flooded basements across the city. Roots in an older lateral come next. Census figures date nearly half the homes here to before 1940. The newer apartment buildings more often clog with grease. The camera tells us whether the blockage is on your side or in the public sewer, and you approve a fixed written price before work.',
+    'Silt is the cause to rule out first in Oakley since Duck Creek overflowed in July 2026, when MSD logged more than 900 reports of sewer backups and flooded basements across the city. Roots in an older lateral come next, and older laterals are common here, since Census figures date nearly half the homes to before 1940. The newer apartment buildings more often clog with grease. Whatever the cause, the camera tells us whether the blockage is on your side or in the public sewer, and you approve a fixed written price before work.',
   emergencyParagraph:
-    'Whatever is coming up is raw sewage, so keep little ones and pets elsewhere. Nobody uses toilets, sinks or the washer. If it keeps climbing and the main valve is safe to reach, turn it off. Report the backup to MSD within 48 hours. In Oakley, we usually have a plumber there the same day, weekend or not.',
+    'Whatever is coming up is raw sewage, so keep little ones and pets elsewhere, and make sure nobody uses toilets, sinks or the washer while it’s rising. If it keeps climbing and the main valve is safe to reach, turn it off. Report the backup to MSD within 48 hours. In Oakley, we usually have a plumber there the same day, weekend or not.',
   commonIntro:
     'Signs differ a little between the pre-war houses and the newer apartment blocks in Oakley, though these four turn up in both.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Oakley',
-        body: 'Floodwater carries fine silt into sewer lines, and it settles in the low parts of a main or lateral. A pipe partly buried in silt still lets a trickle by, so it often goes unnoticed in Oakley until a full load of laundry or a run of showers comes back up. Roots are the other big cause, especially under the pre-1940 houses, where clay and cast-iron joints give them a way in. Grease builds up in the apartment buildings. A dip, a crack or a fault in the public main can also be to blame, and each takes its own repair.',
+        body: 'Floodwater carries fine silt into sewer lines, and it settles in the low parts of a main or lateral. A pipe partly buried in silt still lets a trickle by, so it often goes unnoticed in Oakley until a full load of laundry or a run of showers comes back up. Roots are the other big cause, especially under the pre-1940 houses, where clay and cast-iron joints give them a way in. In the apartment buildings, grease building up in the lines is the usual culprit. A dip, a crack or a fault in the public main can also be to blame, and because each takes its own repair, the cause gets pinned down before the fix is chosen.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Oakley',
@@ -37,7 +37,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Oakley',
-        body: 'A snake only bores through. In Oakley that means a tunnel in the silt or grease with the rest left clinging to the pipe, or a hole through roots that keep growing, and a low spot nobody touched. The line plugs again on its own clock. Paying for the same snaking twice is paying twice to skip the diagnosis. The camera shows what is really there.',
+        body: 'A snake only bores through. In Oakley that means a tunnel in the silt or grease with the rest left clinging to the pipe, or a hole through roots that keep growing, while any low spot goes untouched, so the line plugs again on its own clock. Paying for the same snaking twice is paying twice to skip the diagnosis, and the camera ends that by showing what is really there.',
       },
     ],
     whyTitle: 'Why Owners and Renters in Oakley Choose Us for Sewer Backup Repair',

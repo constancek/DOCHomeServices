@@ -8,7 +8,7 @@ export const corryville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'As a tenant in Corryville, can I get the water heater serviced myself?',
-      a: 'Not on the landlord’s heater. Tell your landlord or manager about the noise or short hot water in writing. Ohio’s ORC 5321.04, divisions (A)(4) and (A)(6), puts supplied appliances and reasonable hot water on the owner. We service water heaters, not leases. A shared building heater is management’s to schedule.',
+      a: 'Not on the landlord’s heater. Tell your landlord or manager about the noise or short hot water in writing, because Ohio’s ORC 5321.04, divisions (A)(4) and (A)(6), puts supplied appliances and reasonable hot water on the owner. A shared building heater works the same way and is management’s to schedule. We service the water heater once the owner calls, and the lease stays between the two of you.',
     },
     {
       q: 'Can one visit cover every water heater in a building in Corryville?',
@@ -31,7 +31,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'For an owner of closet tanks that still run but have never been drained, a yearly round across the building is the sensible plan. It also suits a rental just bought with no history, or units where tenants mention popping. It’s pointless on a tank already leaking from its shell; that unit needs a replacement, not a flush. If a unit’s hot water comes out brown, or its heater is clearly finished, we’ll tell you to put the service money toward the new one. The usual advice is once a year, every unit on the same visit.',
+        body: 'For an owner of closet tanks that still run but have never been drained, a round once a year across the building is the sensible plan, with every unit done on the same visit. The same plan suits a rental just bought with no history, or units where tenants mention popping. It’s pointless on a tank already leaking from its shell, because that unit needs a replacement, not a flush. If a unit’s hot water comes out brown, or its heater is clearly finished, we’ll tell you to put the service money toward the new one.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Corryville',
@@ -40,11 +40,11 @@ export const corryville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Property Managers in Corryville Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most of our maintenance work in Corryville comes from owners and managers with a building’s worth of closet tanks. Licensed and insured technicians, background checks and drug tests on every employee, and flat prices approved up front.',
+      'Most of our maintenance work in Corryville comes from owners and managers with a building’s worth of closet tanks. Every technician who opens those closets is licensed and insured, every employee has passed background checks and drug tests, and each flat price is approved up front.',
     sharedFaqs: [
       {
         q: 'How is a water heater service priced in Corryville?',
-        a: 'Flat rate per heater, given before we begin, and a building is quoted as one round. Tank or tankless, gas or electric, and reach all count; a ground-floor closet is quicker than a basement down a tight stair. Worn parts are quoted separately, with the owner signing off.',
+        a: 'We charge a flat rate per heater, given before we begin, and a building is quoted as one round. Tank or tankless, gas or electric, and reach all count, since a ground-floor closet is quicker than a basement down a tight stair. Worn parts are quoted separately, with the owner signing off.',
       },
       {
         q: 'How often should rental water heaters get maintenance?',

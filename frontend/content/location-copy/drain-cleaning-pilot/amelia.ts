@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amelia: LocationServiceCopy = {
   localParagraph:
-    'Since 2019, Amelia has been unincorporated, split between Pierce and Batavia townships. Census figures show over four in ten homes went up after 2000, so most clogs we see are kitchen grease and bathroom hair in fairly new pipe. A quarter of homes are in apartment complexes on shared stacks and nearly four in ten households rent, so this page is for owners, landlords, associations and tenants, who report to management. Whoever owns the place approves a flat rate before work starts.',
+    'Since 2019, Amelia has been unincorporated, split between Pierce and Batavia townships. Census figures show over four in ten homes went up after 2000, so most clogs we see are kitchen grease and bathroom hair in fairly new pipe. A quarter of homes are in apartment complexes on shared stacks, and nearly four in ten households rent, so this page is for owners, landlords, associations and tenants alike. Tenants report to management, and whoever owns the place approves a flat rate before work starts.',
   emergencyParagraph:
-    'Sewage pushing into a first-floor tub is a health threat, most of all to babies, young children and anyone with a compromised immune system. Each hour, more of it soaks into drywall, baseboards and floors. Hold off on flushing, laundry and dishes until it clears. Most backups in Amelia are fixed the same day, weekend calls included.',
+    'Sewage pushing into a first-floor tub is a health threat, most of all to babies, young children and anyone with a compromised immune system. Each hour, more of it soaks into drywall, baseboards and floors, so hold off on flushing, laundry and dishes until it clears, because every drain you use feeds the backup. Most backups in Amelia are fixed the same day, weekend calls included.',
   commonIntro:
     'In the newer subdivisions and apartment complexes around Amelia, on both the Pierce and Batavia Township sides, these signs bring most calls.',
   localFaqs: [

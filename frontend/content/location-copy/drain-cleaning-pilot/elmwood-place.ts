@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Elmwood Place was laid out in 1875, and its drains show it. Census figures put the median home at 1938, with about six in ten dating from 1939 or earlier, and many have since been divided into two-family or small apartment buildings on tight lots. Expect cast iron, a basement floor drain and an old lateral, often carrying two households at once. More than six in ten homes are rented, so tenants report to the landlord. The owner sees a fixed price and agrees before work starts.',
+    'Elmwood Place was laid out in 1875, and its drains show it. Census figures put the median home at 1938, with about six in ten dating from 1939 or earlier, and many have since been divided into two-family or small apartment buildings on tight lots. Expect cast iron, a basement floor drain and an old lateral, often carrying two households at once. More than six in ten homes are rented, so tenants report a slow or backed-up drain to the landlord, and the owner sees a fixed price and agrees before work starts.',
   emergencyParagraph:
     'If the sewer backs up, it surfaces at the lowest opening, usually the basement floor drain or a downstairs tub. Keep infants and anyone with a weak immune response away from it, stop flushing in both units and expect drywall to wick it up while it waits. Most get cleared that day, weekends included.',
   commonIntro:
@@ -14,7 +14,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     },
     {
       q: 'Who arranges drain cleaning for a rental in Elmwood Place?',
-      a: 'Your landlord. Put the fixture and the start date in writing. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied plumbing fixtures in good, safe working order. We deal with the pipe, not the lease, and send the quote to the owner.',
+      a: 'Your landlord. Put the fixture and the start date in writing, since Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep supplied plumbing fixtures in good, safe working order. We deal with the pipe, not the lease, and send the quote to the owner.',
     },
     {
       q: 'Why does my basement floor drain smell like sewer in Elmwood Place?',
@@ -33,11 +33,11 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Elmwood Place',
-        body: 'In Elmwood Place, the old houses stop up in familiar spots. Kitchen sinks collect bacon fat, rice and coffee grounds. Bathroom drains gather hair matted with soap, and toilets refuse to flush once the pipe beneath them narrows. Clean the strainer and plunge a slow shower first. When the bathroom, kitchen and basement all misbehave together, the blockage is in the sewer, and in a double that sewer usually carries both households. Clearing it end to end restores the flow, removes the smell of rotting debris and keeps the next backup at bay.',
+        body: 'In Elmwood Place, the old houses stop up in familiar spots. Kitchen sinks collect bacon fat, rice and coffee grounds. Bathroom drains gather hair matted with soap, and toilets refuse to flush once the pipe beneath them narrows. A slow shower is worth a try yourself: clean the strainer and plunge it first. When the bathroom, kitchen and basement all misbehave together, though, the blockage is in the sewer, and in a double that sewer usually carries both households. Clearing it end to end restores the flow, removes the smell of rotting debris and keeps the next backup at bay.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Elmwood Place',
-        body: 'We size up the problem before we clear it, and the inspection camera goes in when the drain has stopped before or the sewer is involved. An auger handles a stoppage in one spot. Hydro jetting scrubs the pipe bore with pressurized water, and we bring it for grease, recurring stoppages and sewers. Roots, or a pipe that has cracked or sagged, show up on the monitor, and a damaged run is a repair we quote separately. After everything drains, we test each fixture, pass along prevention habits and offer an optional annual cleaning.',
+        body: 'We size up the problem before we clear it, and the inspection camera goes in when the drain has stopped before or the sewer is involved. The tool depends on what we find: an auger handles a stoppage in one spot, while hydro jetting scrubs the pipe bore with pressurized water, and we bring it for grease, recurring stoppages and sewers. Roots, or a pipe that has cracked or sagged, show up on the monitor, and a damaged run is a repair we quote separately. After everything drains, we test each fixture, pass along prevention habits and offer an optional annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Elmwood Place',

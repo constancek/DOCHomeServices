@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bridgetown: LocationServiceCopy = {
   localParagraph:
-    'In Bridgetown, four houses in ten date from 1940 to 1959, Census figures show, and the median year built is 1962. A kitchen of that era held a fridge, a range and a toaster, so today the same couple of circuits carry a microwave, a dishwasher and an air fryer. Some 1960s and 1970s houses may have aluminum branch wiring. Our meter goes on first, you hear it straight if nothing’s wrong, and a written scope with a flat price comes before any wall is touched.',
+    'In Bridgetown, four houses in ten date from 1940 to 1959, Census figures show, and the median year built is 1962. A kitchen of that era held a fridge, a range and a toaster, so today the same couple of circuits carry a microwave, a dishwasher and an air fryer. Slightly later houses bring a different concern, since some from the 1960s and 1970s may have aluminum branch wiring. Either way, our meter goes on first, you hear it straight if nothing’s wrong, and a written scope with a flat price comes before any wall is touched.',
   commonIntro:
     'Along Bridgetown Road and the postwar streets around it, wiring that has fallen behind usually shows one of these:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const bridgetown: LocationServiceCopy = {
     },
     {
       q: 'Is a shock from a lamp a sign of bad wiring in a house in Bridgetown?',
-      a: 'It can be. An ungrounded receptacle, cracked insulation or a loose splice can leave current on a metal lamp base, an appliance or a cover plate. Even a light tingle is a warning. We trace that circuit, find out if it’s one device or the wiring behind it, and quote the repair before doing it.',
+      a: 'It can be. An ungrounded receptacle, cracked insulation or a loose splice can leave current on a metal lamp base, an appliance or a cover plate, and even a light tingle from one of them is a warning worth acting on. We trace that circuit, find out if it’s one device or the wiring behind it, and quote the repair before doing it.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Bridgetown',
-        body: 'How much gets rewired comes down to what the meter finds. Owners here most often need the partial version, which might be fresh circuits for the kitchen, one bedroom wing, or grounded three-slot receptacles where the two-slot ones are now. Original wiring in every room, or aluminum on circuit after circuit, earns a second quote for the whole house, covering replacement breakers, circuits shared out more evenly at the panel, and a bigger panel if the current one is out of spaces. You pick. Look first for a GFCI whose test button has popped, since resetting it can bring a dead outlet back to life.',
+        body: 'How much gets rewired comes down to what the meter finds. Owners here most often need the partial version, which might be fresh circuits for the kitchen, one bedroom wing, or grounded three-slot receptacles where the two-slot ones are now. Original wiring in every room, or aluminum on circuit after circuit, earns a second quote for the whole house, covering replacement breakers, circuits shared out more evenly at the panel, and a bigger panel if the current one is out of spaces. With both quotes in hand, you pick. Before any of that, look for a GFCI whose test button has popped, since resetting it can bring a dead outlet back to life.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Bridgetown',
-        body: 'Green Township is unincorporated, so for Bridgetown, the electrical permit and its inspection run through Inspection Bureau, Inc., and we file for it and meet the inspector. People almost always live at home through the job. We open, wire and close one area before the next, you get word before the power drops, and the scope names each wall and ceiling we’ll cut into and patch.',
+        body: 'Green Township is unincorporated, so for Bridgetown, the electrical permit and its inspection run through Inspection Bureau, Inc., and we file for it and meet the inspector. People almost always live at home through the job, which is why we open, wire and close one area before moving to the next. You get word before the power drops, and the scope names each wall and ceiling we’ll cut into and patch, so no opening in the plaster comes as a surprise.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Home Rewiring',

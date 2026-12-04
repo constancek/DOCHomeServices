@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'Lakeside Park’s typical house is mid-century, with a median build of 1964 by Census figures, and its AC usually means a coil sitting on the basement furnace and a condenser at the side of the house. Those are quick to service. The exceptions are older; 17.5% of homes predate 1940, including the big post-WWI houses on Dixie Highway, where cooling came later through attic ducts that need more attention. We quote a flat price before starting and tell you straight when the system needs nothing.',
+    'Lakeside Park’s typical house is mid-century, with a median build of 1964 by Census figures, and its AC usually means a coil sitting on the basement furnace and a condenser at the side of the house. That setup is easy to reach, so those systems are quick to service. The exceptions are older, since 17.5% of homes predate 1940, including the big post-WWI houses on Dixie Highway, where cooling came later through attic ducts that need more attention. We quote a flat price before starting and tell you straight when the system needs nothing.',
   commonIntro:
     'In the mid-century houses and older homes of Lakeside Park, these usually come before a booking:',
   localFaqs: [
@@ -27,20 +27,20 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Lakeside Park',
-        body: 'Downstairs, we pull the old filter and fit a fresh one when it’s grey, then take the access panel off the coil box on top of the furnace. Mid-century drain pans rust, so we look closely before flushing the condensate line. Outside, leaves and grass come out of the condenser fins and the coil gets a wash. A gauge reading tells us if the refrigerant charge has dropped; a drop is a leak, quoted as a repair of its own rather than topped up. The capacitor, contactor and wiring are metered, airflow and the thermostat checked, and a complete cooling cycle run. Nothing is replaced without your nod.',
+        body: 'Downstairs, we pull the old filter and fit a fresh one when it’s gray, then take the access panel off the coil box on top of the furnace. Mid-century drain pans rust, so we look closely at the pan before flushing the condensate line. Outside, leaves and grass come out of the condenser fins and the coil gets a wash. A gauge reading tells us if the refrigerant charge has dropped, and since a drop means a leak, it gets quoted as a repair of its own rather than topped up. The capacitor, contactor and wiring are metered, airflow and the thermostat checked, and a complete cooling cycle run. Nothing is replaced without your nod.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it if the sellers handed over no AC paperwork, if a pan downstairs is holding water, if the condenser fan has started to squeal, or if the back bedroom never catches up. Owners with a few apartments in town get value too. Leave it a year if the system was tuned last spring and still behaves, and skip it for window units altogether. Once the AC is blowing warm or the copper has iced, it’s an AC Repair call. If we’ve said the system is finished, put the money toward AC Installation & Replacement. Filters and a clear condenser are your end of the job.',
+        body: 'Book it if the sellers handed over no AC paperwork, if a pan downstairs is holding water, if the condenser fan has started to squeal, or if the back bedroom never catches up, and owners with a few apartments in town get value from it too. Leave it a year if the system was tuned last spring and still behaves, and skip it for window units altogether. Some problems are past a tune-up: once the AC is blowing warm or the copper has iced, it’s an AC Repair call, and if we’ve said the system is finished, put the money toward AC Installation & Replacement. Between visits, filters and a clear condenser are your end of the job.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Lakeside Park',
-        body: 'Gas furnaces heat 57.5% of homes in Lakeside Park, and the air conditioner on one of those gets a single spring visit. Electric heat covers 32.6%, a figure that mixes heat pumps with electric furnaces and baseboard. A heat pump never rests between seasons, so it gets two visits, the fall one including the reversing valve and defrost controls. Mini-splits get their heads cleaned.',
+        body: 'Gas furnaces heat 57.5% of homes in Lakeside Park, and the air conditioner on one of those gets a single spring visit. Electric heat covers 32.6%, a figure that mixes heat pumps with electric furnaces and baseboard. A heat pump never rests between seasons, so it gets two visits, the fall one including the reversing valve and defrost controls, and any mini-splits get their heads cleaned as part of the visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Lakeside Park Book AC Maintenance With Us',
     whyParagraph:
-      'Mid-century basement systems and a handful of early houses with attic cooling make up our AC work in Lakeside Park. Our technicians are licensed and insured, and you hear one flat price, with no overtime fees, before work begins.',
+      'Mid-century basement systems and a handful of early houses with attic cooling make up our AC work in Lakeside Park, and the technicians servicing them are licensed and insured. You hear one flat price before work begins, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much is AC maintenance in Lakeside Park?',
@@ -52,7 +52,7 @@ export const lakesidePark: LocationServiceCopy = {
       },
       {
         q: 'Which AC chores are safe for a homeowner in Lakeside Park?',
-        a: 'Put in a fresh filter when the old one turns grey, pull leaves and grass away from the condenser, keep furniture off the returns, and change thermostat batteries. Don’t unscrew the condenser panels, comb the fins or touch the copper lines; that work is ours.',
+        a: 'Put in a fresh filter when the old one turns gray, pull leaves and grass away from the condenser, keep furniture off the returns, and change thermostat batteries; all of that keeps air moving without opening the unit. Don’t unscrew the condenser panels, comb the fins or touch the copper lines, because those reach parts that bend easily or carry power; that work is ours.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Before we sketch a single light in Golf Manor, we climb into the attic or find out who lives upstairs. Census figures date the median home here to 1954, and close to half of all units share a building with a second household, which puts some ceilings directly under somebody else’s floorboards. Renters occupy about half the homes. A postwar attic usually offers fair working room. Every opening gets pencilled on the plaster or drywall, and you sign off on a fixed price, before our saw touches it.',
+    'Before we sketch a single light in Golf Manor, we climb into the attic or find out who lives upstairs. Census figures date the median home here to 1954, and close to half of all units share a building with a second household, which puts some ceilings directly under somebody else’s floorboards. Renters occupy about half the homes. Where we can get above the ceiling, a postwar attic usually offers fair working room. Either way, every opening gets pencilled on the plaster or drywall, and you sign off on a fixed price, before our saw touches it.',
   commonIntro:
     'Small postwar kitchens and lamp-lit front rooms account for most requests we get in Golf Manor. Here is what those calls tend to look like.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Golf Manor',
-        body: 'LED downlights earn their keep in compact postwar rooms. Over a short run of counter they spread clean, even light for slicing and stirring. Above a tub, a damp-rated trim shrugs off shower steam. A newly finished basement keeps its headroom with nothing dangling from the joists, and the hallway finally loses that lonely globe. They run for many years on less electricity than incandescent bulbs, so ladder trips become rare.',
+        body: 'LED downlights earn their keep in compact postwar rooms, where every inch counts. Over a short run of counter they spread clean, even light for slicing and stirring, and above a tub a damp-rated trim shrugs off shower steam. A newly finished basement keeps its headroom with nothing dangling from the joists, and the hallway finally loses that lonely globe. Because they run for many years on less electricity than incandescent bulbs, ladder trips become rare.',
       },
     ],
     whyTitle: 'Why Homeowners in Golf Manor Choose Us for Recessed Lighting',

@@ -31,7 +31,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Owensville',
-        body: 'Houses from the 1960s and 1970s in Owensville usually came with one fixture by the opener, fine for pulling in and not much more. Once the garage also holds a workbench, garden gear or a craft table, that light leaves each task in your shadow. We spread fixtures over the ceiling so the bench, the shelving and each parking space have their own light, and we brighten the step into the house. Hoses and tools on the floor become easy to see. A few hours usually covers it, depending on the number of fixtures and wiring.',
+        body: 'Houses from the 1960s and 1970s in Owensville usually came with one fixture by the opener, fine for pulling in and not much more. Once the garage also holds a workbench, garden gear or a craft table, that light leaves each task in your shadow. We spread fixtures over the ceiling so the bench, the shelving and each parking space have their own light, and we brighten the step into the house, where hoses and tools left on the floor become easy to see before someone trips on them. A few hours usually covers it, depending on the number of fixtures and wiring.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Owensville',

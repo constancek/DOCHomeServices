@@ -4,13 +4,13 @@ export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
     'By Census figures, close to two-thirds of the houses in Arlington Heights were built in 1939 or earlier. A house that age may still have screw-in fuses or an early breaker box, neither sized for central air or an electric dryer. We start at the meter base and work in through the panel, the breakers and their wiring. If a tightened lug or one breaker solves it, we say so. Otherwise a new panel is priced before the old one comes down.',
   emergencyParagraph:
-    'Burning smells, crackling, heat on the panel door, sparks or scorching can’t wait, and neither can a breaker that pops off after a reset. If a leak has wet the panel, leave it. Flip a breaker only with dry hands and nothing hot. With smoke or fire, get out and call 911. Most get a same-day visit, weekends included.',
+    'Burning smells, crackling, heat on the panel door, sparks or scorching can’t wait, and neither can a breaker that pops off after a reset. If a leak has wet the panel, leave it alone, and flip a breaker only with dry hands and nothing hot to the touch. With smoke or fire, get out and call 911. For the rest, most get a same-day visit, weekends included.',
   commonIntro:
     'With so many of the houses here built before 1940, these are the panel signs that bring us out:',
   localFaqs: [
     {
       q: 'What can I do about flickering lights in my rental in Arlington Heights?',
-      a: 'Put the problem in a letter or email to your landlord with the dates it happened, and keep a copy. Under ORC 5321.04 (A)(4), safe, working electrical fixtures are the landlord’s duty in Ohio. We replace panels, not leases, so your landlord is the one who books us.',
+      a: 'Put the problem in a letter or email to your landlord with the dates it happened, and keep a copy. Under ORC 5321.04 (A)(4), safe, working electrical fixtures are the landlord’s duty in Ohio, so flickering lights in a rental are theirs to have checked. We replace panels, not leases, which means your landlord is the one who books us.',
     },
     {
       q: 'Does a fuse box in an old house in Arlington Heights have to be replaced?',
@@ -29,7 +29,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Arlington Heights',
-        body: 'The change is plain in daily life. A screw-in fuse box or a first-generation breaker box was meant for lights, a fridge and perhaps one window unit. Its replacement handles central air, an electric dryer and range, a heat pump or an EV charger, and keeps empty spaces for later. Nobody has to keep spare fuses in a drawer. Circuits get labeled on the door, a help in a double where tenants come and go. When the house sells, the buyer’s inspector meets a current panel rather than a fuse box to write up.',
+        body: 'The change is plain in daily life. A screw-in fuse box or a first-generation breaker box was meant for lights, a fridge and perhaps one window unit, while its replacement handles central air, an electric dryer and range, a heat pump or an EV charger, and keeps empty spaces for later. Nobody has to keep spare fuses in a drawer anymore. Circuits get labeled on the door, a help in a double where tenants come and go, and when the house sells, the buyer’s inspector meets a current panel rather than a fuse box to write up.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Arlington Heights',
@@ -37,12 +37,12 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Arlington Heights',
-        body: 'We size from a load count of the house as it runs today, plus the EV charger, attic bedroom or heat pump you’re planning. The number on the old panel doesn’t enter into it. An undersized meter base or service line on a house this old enlarges the job, and the quote spells that out. The electric utility cuts the power for the swap and brings it back. Permit and inspection are ours.',
+        body: 'We size from a load count of the house as it runs today, plus the EV charger, attic bedroom or heat pump you’re planning, and the number on the old panel doesn’t enter into it. On a house this old, that count can expose an undersized meter base or service line, which enlarges the job, and the quote spells that out. For the swap itself, the electric utility cuts the power and brings it back, while the permit and inspection are ours.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Old houses and small rental buildings are most of what Arlington Heights has, and we work on both. You get a licensed, insured electrician with a clean background check and drug test, and a flat price before any work.',
+      'Old houses and small rental buildings are most of what Arlington Heights has, and we work on both. Whichever you own, you get a licensed, insured electrician with a clean background check and drug test, and a flat price before any work.',
     sharedFaqs: [
       {
         q: 'What does replacing an electrical panel cost in Arlington Heights?',
@@ -54,7 +54,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to swap a fuse box myself in Arlington Heights?',
-        a: 'No. The cable from the meter is live with the fuses pulled or the main off, and at that voltage a slip can be fatal. The utility disconnects service, and the job needs a permit and inspection. A licensed electrician should do it.',
+        a: 'No. The cable from the meter stays live with the fuses pulled or the main off, and at that voltage a slip can be fatal. The utility has to disconnect service first, and the job needs a permit and inspection on top of that, so a licensed electrician should do it.',
       },
     ],
   },

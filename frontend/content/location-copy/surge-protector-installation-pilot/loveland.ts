@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Houses on the hills of Loveland run younger than the old downtown suggests. Census figures place the typical house at 1985, with the bulk built after 1980, so the panel usually has room and the house is loaded with what surges chew up, from a newer furnace and central air to smart speakers and a kitchen run on boards. Roughly one household in four in Loveland rents. We open your panel first, mention it when strips would do, and name the price before work.',
+    'Houses on the hills of Loveland run younger than the old downtown suggests. Census figures place the typical house at 1985, with the bulk built after 1980, so the panel usually has room and the house is loaded with what surges chew up, from a newer furnace and central air to smart speakers and a kitchen run on boards. Roughly one household in four in Loveland rents, so some of those panels answer to a landlord. We open your panel first, mention it when strips would do, and name the price before work.',
   commonIntro:
     'From the older blocks near downtown to subdivisions up the hills of Loveland, these signs lead owners to ask about surge protection.',
   localFaqs: [
     {
       q: 'We just put in a new air conditioner in Loveland. Should it be protected?',
-      a: 'That’s one of the strongest cases for a panel device. The new condenser and the furnace paired with it both rely on circuit boards, and repeated surges wear those down. The protector diverts the excess to ground before it reaches them. We check the panel, then give a flat price for your house.',
+      a: 'That’s one of the strongest cases for a panel device. The new condenser and the furnace paired with it both rely on circuit boards, and repeated surges wear those boards down over time. A protector at the panel diverts the excess to ground before it reaches either one. To size it, we check your panel first, then give a flat price for your house.',
     },
     {
       q: 'Can I get a whole-home surge protector for my apartment in Loveland?',
@@ -31,11 +31,11 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Loveland',
-        body: 'Renters in Loveland, and owners who’d only grieve over a TV and a desktop, are fine with a few good plug-in strips, and we’ll tell them that. A whole-home unit belongs where central air, a furnace, appliances that run on boards and a houseful of gadgets live under one roof, with strips kept on the delicate electronics regardless. Run two quick checks first. Frequent flicker or tripping in Loveland can be a loose wire or a tired panel rather than surges, and we track that down before selling anything. A strip that has already swallowed a heavy surge may have quietly quit protecting.',
+        body: 'Renters in Loveland, and owners who’d only grieve over a TV and a desktop, are fine with a few good plug-in strips, and we’ll tell them that. A whole-home unit belongs where central air, a furnace, appliances that run on boards and a houseful of gadgets live under one roof, with strips kept on the delicate electronics regardless. Before deciding, keep two things in mind. Frequent flicker or tripping in Loveland can be a loose wire or a tired panel rather than surges, and we track that down before selling anything. And a strip that has already swallowed a heavy surge may have quietly quit protecting.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Loveland',
-        body: 'We confirm the panel has a slot to spare and a sensible place for the protector, and if it’s packed or worn out, Electrical Panel Replacement goes first, and you decide. The install meets code and the maker’s directions and gets tested before our truck pulls away. The City of Loveland has Inspection Bureau, Inc. (IBI) handle electrical permits and inspections, so we file with IBI and meet the inspector.',
+        body: 'We confirm the panel has a slot to spare and a sensible place for the protector. If it’s packed or worn out, Electrical Panel Replacement goes first, and you decide whether to go ahead. Once the panel is ready, the install meets code and the maker’s directions and gets tested before our truck pulls away. The City of Loveland has Inspection Bureau, Inc. (IBI) handle electrical permits and inspections, so we file with IBI and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Surge Protection',

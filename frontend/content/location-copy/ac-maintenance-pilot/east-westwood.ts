@@ -8,7 +8,7 @@ export const eastWestwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment AC is running loud. Can I book a tune-up as a tenant?',
-      a: 'The landlord or manager has to book it, since the equipment is theirs. Send them a written note about the noise or any water. Ohio’s ORC 5321.04 (A)(4) requires supplied air conditioning be kept in good and safe working order. We service air conditioners, not leases.',
+      a: 'The landlord or manager has to book it, since the equipment is theirs. Send them a written note about the noise or any water, which also leaves a record that the problem was reported. Ohio’s ORC 5321.04 (A)(4) requires supplied air conditioning be kept in good and safe working order, so the owner is the one obliged to act on it. We service air conditioners, not leases, so the booking has to come from them.',
     },
     {
       q: 'Can one visit cover all the AC units in my building?',
@@ -31,7 +31,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A yearly round makes sense for a building where no one knows the service history, a property just purchased, or units where tenants report drips, rattles or weak cooling. It’s not worth it for a unit serviced in the last year that’s running fine. Units that have stopped cooling, or show ice on the lines, need AC Repair, not a tune-up. Where we’ve said a system is at the end, put the money into AC Installation & Replacement. Window units aren’t part of this. Maintenance staff can change filters and keep the outdoor units clear between our visits.',
+        body: 'A yearly round makes sense for a building where no one knows the service history, a property just purchased, or units where tenants report drips, rattles or weak cooling. It’s not worth it for a unit serviced in the last year that’s running fine. Some problems are also past what a tune-up can fix: units that have stopped cooling, or show ice on the lines, need AC Repair, and where we’ve said a system is at the end, the money belongs in AC Installation & Replacement. Window units aren’t part of this service. Between our visits, maintenance staff can change filters and keep the outdoor units clear.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in East Westwood',
@@ -40,7 +40,7 @@ export const eastWestwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords in East Westwood Book AC Maintenance With Us',
     whyParagraph:
-      'Much of our work here is apartment buildings with many systems under one roof. Licensed and insured technicians, background checks and drug tests on every employee, and a per-unit flat price the owner signs off on.',
+      'Much of our work here is apartment buildings with many systems under one roof. Our technicians are licensed and insured, every employee passes background checks and drug tests, and the owner signs off on a per-unit flat price.',
     sharedFaqs: [
       {
         q: 'How much does AC maintenance cost per unit in East Westwood?',

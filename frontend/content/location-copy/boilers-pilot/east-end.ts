@@ -4,7 +4,7 @@ export const eastEnd: LocationServiceCopy = {
   localParagraph:
     'The East End has two kinds of housing. Along Eastern Avenue the homes are old, and Census figures put 54.4% of the neighborhood’s homes at 1939 or earlier; those are the ones with boilers and radiators. The newer homes toward Riverside Drive, mostly built from the 1990s on, generally use ducted heat, so if yours has vents, our furnace repair service fits better. For boilers we see pressure loss, failed pumps and flood-damaged controls, and we price the repair first.',
   emergencyParagraph:
-    'About 100 nights a year fall to freezing or below at the CVG station (NOAA normals), and an older East End house without boiler heat cools fast. Babies, older relatives and anyone ill are the people to worry about, and radiator lines suffer in a long cold spell. Most calls get a same-day visit, weekends too.',
+    'About 100 nights a year fall to freezing or below at the CVG station (NOAA normals), and an older house in the East End without boiler heat cools fast on any of them. Babies, older relatives and anyone ill feel it first, and radiator lines suffer too once a long cold spell sets in. Most calls get a same-day visit, weekends too.',
   commonIntro:
     'East End boiler calls come from the older houses along Eastern Avenue, many of them close to the river. What we fix most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in East End?',
-        body: 'Base the decision on the boiler. Its label carries the install date, and a boiler that took river water is a different case from one that simply aged. Pumps, valves, igniters and expansion tanks can be replaced on a sound unit. When the vessel or heat exchanger leaks, a flood ruined more than the controls, or it needs repairs every winter, we quote replacement beside the repair, with financing available. A yearly 60 to 90 minute service before cold weather checks pressure, the expansion tank, safety controls, burner and venting, looks for leaks and bleeds the radiators.',
+        body: 'Base the decision on the boiler, not the house. Its label carries the install date, and a boiler that took river water is a different case from one that simply aged. On a sound unit, pumps, valves, igniters and expansion tanks can be replaced. When the vessel or heat exchanger leaks, a flood ruined more than the controls, or it needs repairs every winter, we quote replacement beside the repair, with financing available. For a boiler worth keeping, a yearly 60 to 90 minute service before cold weather checks pressure, the expansion tank, safety controls, burner and venting, looks for leaks and bleeds the radiators.',
       },
     ],
     whyTitle: 'Why East End Homeowners Call Us',
@@ -42,7 +42,7 @@ export const eastEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an East End boiler repair cost?',
-        a: 'The cause sets the cost. Topping up pressure is small; replacing controls damaged by flood water is larger. We diagnose, give you a flat-rate price and only then start, once you have approved it. There are no overtime fees for weekend or evening visits.',
+        a: 'The cause sets the cost. Topping up pressure is a small job, while replacing controls damaged by flood water is a larger one. We diagnose first, give you a flat-rate price and start only once you have approved it, and there are no overtime fees for weekend or evening visits.',
       },
       {
         q: 'Should I replace my East End boiler after a flood?',

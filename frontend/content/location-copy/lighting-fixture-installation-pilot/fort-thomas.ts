@@ -16,7 +16,7 @@ export const fortThomas: LocationServiceCopy = {
     },
     {
       q: 'Can a renter put up a new light in Fort Thomas?',
-      a: 'Only with the landlord’s approval, and the landlord books us. A tenant can always change a bulb. Let the landlord know in writing about anything loose, buzzing or scorched. We work with owners and managers on houses and apartment buildings alike.',
+      a: 'Only with the landlord’s approval, and the landlord books us. A tenant can always change a bulb, but anything loose, buzzing or scorched should go to the landlord in writing so the owner can arrange the repair. We work with owners and managers on houses and apartment buildings alike.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Fort Thomas',
-        body: 'In Fort Thomas, swapping one fixture changes the feel of a room faster than paint does. If a light dies, grab a bulb from a lamp that works, test the switch, check the panel, and see whether the dimmer is labelled for LED. Once the old one is lowered, we inspect the box and its anchoring, the insulation on every lead and the ground. Shortfalls against code are corrected before anything new is hung. Crumbly plaster at the canopy edge is tidied so the new piece sits flush, then the switch gets a final test.',
+        body: 'In Fort Thomas, swapping one fixture changes the feel of a room faster than paint does. When a light dies, though, rule out the simple causes before blaming the fixture: grab a bulb from a lamp that works, test the switch, check the panel, and see whether the dimmer is labeled for LED. When a new fixture is going up, we lower the old one and inspect the box and its anchoring, the insulation on every lead and the ground. Shortfalls against code are corrected before anything new is hung. Crumbly plaster at the canopy edge is tidied so the new piece sits flush, and then the switch gets a final test.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Fort Thomas',
@@ -39,7 +39,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Fort Thomas',
-        body: 'In Fort Thomas, kitchens that have been opened up usually want more than one fixture. A ceiling light handles the room while pendants above the island put light on the cutting board. A dining fixture belongs over the middle of the table, and living rooms look best with overhead light joined by sconces. LED fixtures shine evenly on modest power, run cool and seldom ask for a new bulb.',
+        body: 'In Fort Thomas, kitchens that have been opened up usually want more than one fixture: a ceiling light handles the room while pendants above the island put light on the cutting board. The same layering works through the rest of the house. A dining fixture belongs over the middle of the table, and living rooms look best with overhead light joined by sconces. Whichever fixtures go up, LED models shine evenly on modest power, run cool and seldom ask for a new bulb, which counts for more in rooms with several lights.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Light Fixtures',
@@ -52,7 +52,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'How long do new kitchen lights take to install?',
-        a: 'Most installs finish in a single visit. A kitchen with pendants and a new ceiling fixture takes longer than a swap, depending on how many fixtures and connections are involved and whether new cable has to be run.',
+        a: 'Most installs finish in a single visit. How long that visit runs depends on how many fixtures and connections are involved and whether new cable has to be run, so a kitchen getting pendants and a new ceiling fixture takes longer than a straight swap of one light for another.',
       },
       {
         q: 'Is switching to LED fixtures worth it?',

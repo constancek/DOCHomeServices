@@ -4,13 +4,13 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'Along the Ohio Pike in Withamsville, water heaters account for much of our emergency work, whether a tank is seeping onto the floor or has gone cold, and in an apartment building that seepage can creep into the units next door and underneath. Roughly four in ten homes share a large multi-unit building, the Census median is 1980, and renters outnumber owners. Owners, landlords and managers can book us, and tenants will find what to do too. We halt the water, and the owner okays a flat price first.',
   emergencyParagraph:
-    'Sewage spreading across a floor where toddlers crawl, or a burst supply line soaking a finished ceiling, gets costlier with each passing hour. Exterior-wall pipe may crack once nights drop below freezing. Anyone who notices a gas smell should step outside, then phone 911 or the gas utility. Most calls in Withamsville get a plumber that day, weekends too.',
+    'Sewage spreading across a floor where toddlers crawl, or a burst supply line soaking a finished ceiling, gets costlier with each passing hour, and once nights drop below freezing, pipe in exterior walls may crack as well. A gas smell calls for a different response, and anyone who notices one should step outside first, then phone 911 or the gas utility. Most calls in Withamsville get a plumber that day, weekends too.',
   commonIntro:
     'With apartment buildings and mid-century houses side by side in Union Township, these four come up most.',
   localFaqs: [
     {
       q: 'My apartment water heater in Withamsville is leaking. What should I do?',
-      a: 'Let the landlord or manager know at once. If the heater’s cold-water inlet valve is within reach, close it so the tank stops filling, and pull rugs and stored boxes out of the puddle. After the owner schedules us, we fix the heater or put in a new one, frequently that same day.',
+      a: 'Let the landlord or manager know at once, since they arrange the repair. Meanwhile, if the heater’s cold-water inlet valve is within reach, close it so the tank stops filling, and pull rugs and stored boxes out of the puddle. After the owner schedules us, we fix the heater or put in a new one, frequently that same day.',
     },
     {
       q: 'Can you fix a burst pipe the same day in an older house in Withamsville?',
@@ -29,11 +29,11 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Withamsville',
-        body: 'In Withamsville, houses from right after the war stand near apartment complexes from the 1980s and 1990s, and each breaks in its own way. Older steel supply line wears thin and splits in deep cold, while newer buildings lose a washer hose or a frozen line in an exterior wall. A rupture left running can unload hundreds of gallons of water a day through ceilings and around wiring, and in apartments it spreads to neighbors and brings mold. Our plumber kills the supply, cuts out the damaged section, fits new pipe and runs every fixture. Then we flag the lines to protect.',
+        body: 'In Withamsville, houses from right after the war stand near apartment complexes from the 1980s and 1990s, and each breaks in its own way. Older steel supply line wears thin and splits in deep cold, while the newer buildings tend to lose a washer hose or a frozen line in an exterior wall. Either way, a rupture left running can unload hundreds of gallons of water a day through ceilings and around wiring, and in an apartment that water spreads to the neighbors and brings mold with it. Our plumber kills the supply, cuts out the damaged section, fits new pipe and runs every fixture to confirm the repair holds. Before leaving, we point out the other lines in the house exposed to the same kind of failure so you can protect them.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Withamsville',
-        body: 'Water heaters top the remaining list. Once a tank leaks through its shell it cannot be saved, so we fit a new tank or tankless heater that day if one is in stock, or repair a heater that has merely quit making hot water. Shared building drains plug as well, pushing wastewater into the bottom-floor tub or shower, and we clear them and send a camera in if the blockage returns. A whole building suddenly without water is equally urgent. Safe, usable plumbing comes back first, and the permanent fix follows.',
+        body: 'Water heaters top the rest of the list. Once a tank leaks through its shell it cannot be saved, so we fit a new tank or tankless heater that day if one is in stock, while a heater that has merely quit making hot water gets repaired. Shared building drains plug as well, and because the bottom floor sits lowest, the wastewater pushes up into that tub or shower first. We clear the line and send a camera in if the blockage returns. A whole building suddenly without water is just as urgent, and on every one of these calls safe, usable plumbing comes back first, with the permanent fix following.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Withamsville',
@@ -42,7 +42,7 @@ export const withamsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Residents and Landlords in Withamsville Call Us for Emergency Plumbing',
     whyParagraph:
-      'Calls are answered seven days a week by a team of licensed, background-checked plumbers, and most addresses in Withamsville get a visit that day. We stop the leak, hold one flat price with no weekend extra and fix the source.',
+      'Calls are answered seven days a week by a team of licensed, background-checked plumbers, and most addresses in Withamsville get a visit that day. Once there, we stop the leak first and then fix the source, all at one flat price with no weekend extra.',
     sharedFaqs: [
       {
         q: 'What kind of problem is a plumbing emergency in Withamsville?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'Yard lighting in Elmwood Place is a small-lot craft. The village was platted in 1875, and Census figures show nearly two in three homes predate 1940, set shoulder to shoulder on a square-mile fraction of ground. A handful of walk lights, one fixture by the porch stairs and an uplight on the yard tree often make up the entire plan. Renters fill most of these houses, so the calls come from owners and landlords. We pace the lot, pin down each fixture and settle a flat price before digging.',
+    'Yard lighting in Elmwood Place is a small-lot craft. The village was platted in 1875, and Census figures show nearly two in three homes predate 1940, set shoulder to shoulder on a square-mile fraction of ground. A handful of walk lights, one fixture by the porch stairs and an uplight on the yard tree often make up the entire plan. Since renters fill most of these houses, the calls come from owners and landlords, and for each one we pace the lot, pin down each fixture and settle a flat price before digging.',
   commonIntro:
     'Tight lots around Vine Street keep the requests short and practical. Here are the four we hear most often.',
   localFaqs: [
@@ -12,11 +12,11 @@ export const elmwoodPlace: LocationServiceCopy = {
     },
     {
       q: 'I own a rental in Elmwood Place. Who is responsible for the yard lights?',
-      a: 'The landlord is, once those lights are supplied with the house. ORC 5321.04 (A)(4) makes Ohio landlords keep furnished electrical fixtures in good and safe working order. We handle wire and fixtures, and leases stay your business. A tenant wanting lights needs your consent, and you or your manager set up the visit.',
+      a: 'The landlord is, once those lights are supplied with the house, because ORC 5321.04 (A)(4) makes Ohio landlords keep furnished electrical fixtures in good and safe working order. Adding lights works through you as well: a tenant who wants them needs your consent, and you or your manager set up the visit. We handle the wire and fixtures, and leases stay your business.',
     },
     {
       q: 'What should I do with yard lights after Mill Creek floods near Elmwood Place?',
-      a: 'FEMA lists the village with the communities touched by Mill Creek flooding. Should high water ever reach your yard, get every fixture, joint and transformer it covered tested before you switch the system back on. Properly sealed joints usually come through it. Cheap twist-on caps seldom manage.',
+      a: 'Get every fixture, joint and transformer the water covered tested before you switch the system back on. FEMA lists the village with the communities touched by Mill Creek flooding, so high water reaching a yard here is a real possibility. Properly sealed joints usually come through a soaking, while cheap twist-on caps seldom manage.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Elmwood Place',
-        body: 'Little yards call for little fixtures. Squat path heads line a short front walk, riser lights slip into the porch stairs, and an in-ground well light lifts the tree without staking anything in the grass. Between houses, a slim wall-mounted head covers the side passage. Every fixture is LED, so the draw on the cable stays tiny and nothing at the end of the run fades. A dusk photocell switches it on, a timer cuts it off, and motion sensing suits the back walk. When the yard goes dark, try the GFCI receptacle before anything else.',
+        body: 'Little yards call for little fixtures. Squat path heads line a short front walk, riser lights slip into the porch stairs, and an in-ground well light lifts the tree without staking anything in the grass. Between houses, a slim wall-mounted head covers the side passage. Every fixture is LED, so the draw on the cable stays tiny and nothing at the end of the run fades. A dusk photocell switches it on, a timer cuts it off, and motion sensing suits the back walk. If the whole yard goes dark at once, the GFCI receptacle is the first thing to try.',
       },
       {
         title: 'Landscape Lighting Design in Elmwood Place',
@@ -39,12 +39,12 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Elmwood Place',
-        body: 'Head count and cable length set the cost, and small lots keep the cable short. Nearly every yard in the village runs best on low-voltage fed by a 12-volt transformer. We lay cable rated for burial, make watertight splices in place of twist-ons and hang the transformer, with headroom, on a GFCI receptacle high enough to dodge snow. A new circuit or household-voltage fixtures may need a permit, and we handle it.',
+        body: 'Head count and cable length set the cost, and the small lots in the village keep the cable short. Nearly every yard here runs best on low-voltage fed by a 12-volt transformer. We lay cable rated for burial, make watertight splices in place of twist-ons, and hang the transformer, with headroom, on a GFCI receptacle high enough to dodge snow. A new circuit or household-voltage fixtures may need a permit, and we handle it when they do.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for Landscape Lighting',
     whyParagraph:
-      'Licensed electricians fit the layout to a narrow lot, make watertight splices on burial-rated cable and choose a transformer that can take extra heads later. Owners sign off on a flat price before any trench opens.',
+      'Our licensed electricians fit the layout to a narrow lot, make watertight splices on burial-rated cable and choose a transformer that can take extra heads later, so the system can grow without being rebuilt. Owners sign off on a flat price before any trench opens.',
     sharedFaqs: [
       {
         q: 'How much does landscape lighting cost in Elmwood Place?',

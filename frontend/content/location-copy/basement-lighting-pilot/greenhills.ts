@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'In Greenhills, the New Deal townhomes built from 1935 were planned without basements, and some sit over a crawl space, so basement lighting here is work for the houses that have one. Census figures put the median house at 1955, which puts most basements under the postwar houses, full height, finished somewhere along the way, often behind a drop grid and still tied to the first lighting circuit. Landlords own a fair share of them. We peek above the grid, test the circuit’s spare room and only then quote.',
+    'In Greenhills, the New Deal townhomes built from 1935 were planned without basements, and some sit over a crawl space, so basement lighting here is work for the houses that have one. Census figures put the median house at 1955, which puts most basements under the postwar houses, full height, finished somewhere along the way, often behind a drop grid and still tied to the first lighting circuit. Landlords own a fair share of them, and for owner and landlord alike the order is the same: we peek above the grid, test the circuit’s spare room and only then quote.',
   commonIntro:
     'For the houses in Greenhills that do have a basement, these bring most of the calls.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Greenhills',
-        body: 'In Greenhills, few upgrades suit a finished basement better than recessed lights, especially under a drop grid or a low beam. Every fixture rides up inside the ceiling plane, so the room reads tidy, light reaches each corner and nobody ducks. Swap the old bulbs for LED and the glow holds steady while drawing less power and throwing off less heat. Our process begins with what the room is for, then ceiling height and layout, then where each fixture and wire goes, then the install, a brightness check and a code check. When a light dies, a fresh bulb and the breaker are the first things to try.',
+        body: 'In Greenhills, few upgrades suit a finished basement better than recessed lights, especially under a drop grid or a low beam. Every fixture rides up inside the ceiling plane, so the room reads tidy, light reaches each corner and nobody ducks. Swap the old bulbs for LED and the glow holds steady while drawing less power and throwing off less heat. Planning starts with what the room is for, then moves to ceiling height, layout and where each fixture and wire goes, before the install, a brightness check and a code check. Later, if a light dies, a fresh bulb and the breaker are the first things to try.',
       },
       {
         title: 'Basement Lighting Layouts in Greenhills',
@@ -48,11 +48,11 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'How long does a basement lighting job in Greenhills usually run?',
-        a: 'Most installs are done within a day. Exposed joists are the quickest case, a drop grid runs a close second, and drywall we have to work over or open up is the slowest. The number of fixtures nudges it either way.',
+        a: 'Most installs are done within a day, and the ceiling sets the pace. Exposed joists are the quickest case, a drop grid runs a close second, and drywall we have to work over or open up is the slowest. The number of fixtures nudges it either way.',
       },
       {
         q: 'Will new basement lighting help when we sell a house in Greenhills?',
-        a: 'Appraisers give lighting little weight by itself. Buyers feel it, though, because a bright finished basement passes for living space while a gloomy one passes for storage. Unfinished, it’s best lit for the household that uses it today, not for a future listing.',
+        a: 'Appraisers give lighting little weight by itself. Buyers feel it, though, because a bright finished basement passes for living space while a gloomy one passes for storage, and that impression colors how they see the whole house. If the basement is unfinished, its lighting is best planned for the household that uses it today, not for a future listing.',
       },
     ],
   },

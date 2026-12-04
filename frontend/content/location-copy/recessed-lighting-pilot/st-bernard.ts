@@ -27,7 +27,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in St. Bernard',
-        body: 'Rooms in older doubles were usually given one ceiling box, so a brighter bulb only makes the middle glare while the counters and corners stay dim. When a light stops, a new bulb, the wall switch, the breaker and an LED-rated dimmer are the first things to check. For a fresh layout, we mark the sink, the sofa and the walk to the door, since light belongs there. Wide spacing leaves dark bands across the ceiling, and tight spacing flattens the whole room. Then we settle on a count, choose housings to suit each bay, wire, mount and test.',
+        body: 'Rooms in older doubles were usually given one ceiling box, so a brighter bulb only makes the middle glare while the counters and corners stay dim. If the trouble is simply a light that stops, a new bulb, the wall switch, the breaker and an LED-rated dimmer are the first things to check. For a fresh layout, we mark the sink, the sofa and the walk to the door, since light belongs there, and then work the spacing around those spots, because wide spacing leaves dark bands across the ceiling and tight spacing flattens the whole room. With that settled we choose a count, pick housings to suit each bay, then wire, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in St. Bernard',
@@ -35,7 +35,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in St. Bernard',
-        body: 'Over the counters, LED downlights light the work without glare off the backsplash. A postwar basement turned rec room gets a flat ceiling and every bit of headroom, and the bathroom gets a trim sealed against steam. In the front room, a handful of well-placed cans replaces a dated flush mount and a crowd of lamps. LEDs use far less power and keep going for years.',
+        body: 'Over the counters, LED downlights light the work without glare off the backsplash. A postwar basement turned rec room gets a flat ceiling and every bit of headroom, and the bathroom gets a trim sealed against steam. In the front room, a handful of well-placed cans replaces a dated flush mount and a crowd of lamps. Across all of those rooms, the LEDs use far less power and keep going for years.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Recessed Lighting',

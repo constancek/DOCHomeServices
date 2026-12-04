@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Beckett Ridge was begun in the 1970s as what was then the largest planned unit development in Ohio, laid out around its golf course on old Beckett family farmland. Census numbers place the typical house at 1990, so the trees planted with those homes have had decades to fill out, and beds along the fronts have matured. Roughly one in four units is a condo or townhome, where an association decides about shared grounds. For single houses, we pace the yard, plan it and fix one figure first.',
+    'Beckett Ridge was begun in the 1970s as what was then the largest planned unit development in Ohio, laid out around its golf course on old Beckett family farmland. Census numbers place the typical house at 1990, so the trees planted with those homes have had decades to fill out, and the beds along the fronts have matured into something worth lighting. Roughly one in four units is a condo or townhome, where an association decides about shared grounds, so lighting there goes through the board. For single houses, we pace the yard, plan the lighting around those grown trees and beds, and fix one figure before work begins.',
   commonIntro:
     'Across Beckett Ridge, lots planted in the 1980s and 90s bring four requests most.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Beckett Ridge',
-        body: 'Yards from the 1980s and 90s here take a mix. Uplights and well lights handle trees and beds, slim path lights trace the walk from the drive, and a spotlight or wall wash can pick out stone on the house front or a retaining wall out back. We install LED only, and because each head draws almost nothing, a fixture by the back fence glows as strongly as one near the garage. Owners mostly pick dusk sensing tied to a shutoff schedule, distinct circuits for each side of the house, dimming and app control. When heads fail, reset the GFCI and hunt for a spade-cut wire.',
+        body: 'Yards from the 1980s and 90s here take a mix of fixtures. Uplights and well lights handle trees and beds, slim path lights trace the walk from the drive, and a spotlight or wall wash can pick out stone on the house front or a retaining wall out back. We install LED only, and because each head draws almost nothing, a fixture by the back fence glows as strongly as one near the garage. Owners mostly pick dusk sensing tied to a shutoff schedule, distinct circuits for each side of the house, dimming and app control. If heads fail later on, reset the GFCI first and then hunt along the beds for a spade-cut wire.',
       },
       {
         title: 'Landscape Lighting Design in Beckett Ridge',
@@ -35,7 +35,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Beckett Ridge',
-        body: 'Your quote reflects head count and how much wire runs out to them, explained up front. Homes across this planned community usually get a 12-volt step-down box at a GFCI plug, saving household-voltage fixtures for special cases, and any permit those need is ours to pull. Wire built to sit bare in dirt gets waterproof gel splices, never twist caps that rust. That box mounts high above blowing snow, oversized.',
+        body: 'Your quote reflects head count and how much wire runs out to them, and we explain both up front. Homes across this planned community usually get a 12-volt step-down box at a GFCI plug, saving household-voltage fixtures for special cases, and any permit those need is ours to pull. Out in the beds, wire built to sit bare in dirt gets waterproof gel splices, never twist caps that rust. The box itself is oversized and mounted high, well above blowing snow.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Landscape Lighting',
@@ -48,7 +48,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'Are LED landscape lights worth switching to in Beckett Ridge?',
-        a: 'Usually. An LED head needs so little power that wire length stops starving distant lamps, which older halogen sets did, leaving amber glows at their ends. Digging through mulch for dead bulbs also ends, a relief for anyone who has done it.',
+        a: 'Usually. An LED head needs so little power that wire length stops starving distant lamps, the problem that left older halogen sets with amber glows at their far ends. With LEDs, digging through mulch for dead bulbs also ends, a relief for anyone who has done it.',
       },
       {
         q: 'What keeps landscape lighting working through winter in Beckett Ridge?',

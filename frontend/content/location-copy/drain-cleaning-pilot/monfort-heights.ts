@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monfortHeights: LocationServiceCopy = {
   localParagraph:
-    'Along North Bend Road in Monfort Heights, drain work changes from block to block. The Census puts the median house at 1975 and spreads the rest across every era, with close to half built from the forties through the seventies. Those ranches and split-levels tend to have long sewer laterals beneath shade trees as old as the house. Nearly a quarter date from 2000 on, and there the clogs are kitchen fat and shower hair. You agree to a flat rate before we start.',
+    'Along North Bend Road in Monfort Heights, drain work changes from block to block. The Census puts the median house at 1975 and spreads the rest across every era, with close to half built from the forties through the seventies. Those ranches and split-levels tend to have long sewer laterals beneath shade trees as old as the house, and those trees are what we look for first. Nearly a quarter date from 2000 on, and there the clogs are kitchen fat and shower hair instead. Whichever kind of house you have, you agree to a flat rate before we start.',
   emergencyParagraph:
-    'When sewage wells up from the floor drain of a house in Monfort Heights, keep toddlers and anyone with a compromised immune system out of that room. Carpet and drywall absorb more of it with each passing hour. Stop using water until the line clears. Our plumbers clear most such backups the day you phone, weekends too.',
+    'When sewage wells up from the floor drain of a house in Monfort Heights, keep toddlers and anyone with a compromised immune system out of that room. Stop using water until the line clears, because every drain you run adds to the overflow, and carpet and drywall absorb more of it with each passing hour. Our plumbers clear most such backups the day you phone, weekends too.',
   commonIntro:
     'Between the older ranches and the newer streets off West Fork Road, these are the signs we hear about most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const monfortHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Monfort Heights',
-        body: 'In the older ranches, trouble usually begins in the main line, because roots and crust in the lateral hold back every fixture at once. Several drains misbehaving together points there. Newer houses clog first in the kitchen, from fat, scraps and disposal sludge, and then in the bathrooms, from hair bound up with soap. For one sluggish tub, clear the hair off the strainer and try a plunger. A thorough cleaning removes the buildup instead of punching a gap in it, which means fewer clogs down the road and no lingering odor.',
+        body: 'In the older ranches, trouble usually begins in the main line, because roots and crust in the lateral hold back every fixture at once, so several drains misbehaving together points there. Newer houses clog first in the kitchen, from fat, scraps and disposal sludge, and then in the bathrooms, from hair bound up with soap. If only one tub runs slow, clear the hair off the strainer and try a plunger before anything else. When the problem sits deeper, a thorough cleaning removes the buildup instead of punching a gap in it, which means fewer clogs down the road and no lingering odor.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Monfort Heights',

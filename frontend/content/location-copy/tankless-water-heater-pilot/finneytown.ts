@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'Finneytown is a suburb of 1950s houses: just over half were built between 1940 and 1959, per Census figures, and the median is 1959. Nearly all have a basement with a bare wall for a tankless heater. The usual extra work is a heavier gas pipe brought to that wall and a dedicated vent out through the rim joist, since the old flue serving the furnace isn’t an option. A 1950s breaker panel may also rule out an electric model. Everything is priced before work begins.',
   emergencyParagraph:
-    'Water running from the heater: shut the valve on its cold line, then gas or breaker. Gas odor: everybody up and out, nothing switched, nothing relit, utility called from outdoors. Carbon monoxide alarm: same, people first. With a newborn, an elderly parent or someone ill at home, hot water can’t wait; same day on most calls, weekends included.',
+    'Water running from the heater means shutting the valve on its cold line, then the gas or breaker. At any gas odor, everybody gets out, nothing gets switched or relit, and the utility is called from outdoors. A carbon monoxide alarm gets the same treatment, people first. A newborn, an elderly parent or someone ill at home means hot water can’t wait, and most calls get us out the same day, weekends included.',
   commonIntro:
     'Around Winton and Galbraith in Finneytown, tankless calls usually start with one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Finneytown',
-        body: 'A tankless heater fires when a tap opens and warms water as it passes, so it keeps pace through a string of showers, and it bolts to the wall. In a 1950s house in Finneytown the questions are supply and demand: can a gas pipe and new flue reach the basement wall, and how many fixtures overlap? Electric models depend on panel headroom. Financing is available, with no prepayment penalties. If two people share the house and the tank still works, or the switch needs a long gas run for little gain, keep a tank.',
+        body: 'A tankless heater fires when a tap opens and warms water on its way through, so it keeps pace through a string of showers, and it bolts to the wall. In a 1950s house in Finneytown, it comes down to supply and demand, meaning whether a gas pipe and a new flue can reach the basement wall and how many fixtures run at once. Electric models depend on panel headroom. Keep a tank if two people share the house and it still works, or if switching would take a long gas run for little gain. Financing is available, with no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Finneytown, and When You Don’t Need It',
@@ -42,7 +42,7 @@ export const finneytown: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Finneytown Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'We’ve worked in plenty of 1950s basements around Winton Road, with their gas pipes and old flues. Licensed and insured technicians, background checks and drug tests on every employee, and a flat price you approve before work.',
+      'Around Winton Road we’ve worked in plenty of 1950s basements, gas pipes and old flues included. Every technician is licensed and insured, every employee has passed background checks and drug tests, and the flat price is yours to approve before work begins.',
     sharedFaqs: [
       {
         q: 'What goes into the price of a tankless water heater in Finneytown?',

@@ -135,7 +135,7 @@ export default function GasLinePage() {
 
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center" style={{ backgroundImage: 'url(/services/gasline-signs.webp)' }} role="img" aria-label="Plumber working on a gas pipe" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/gasline-signs.webp)' }} role="img" aria-label="Plumber working on a gas pipe" />
           <div>
             <h2 className="section-title">
               Signs of a Problem With Your Gas Line
@@ -182,7 +182,7 @@ export default function GasLinePage() {
               Need help? Call us today. We’re standing by to assist you across {site.serviceArea}.
             </p>
           </div>
-          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Plumber reviewing a gas line plan" />
+          <div className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch" style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }} role="img" aria-label="Plumber reviewing a gas line plan" />
         </div>
       </section>
 

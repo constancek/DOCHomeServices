@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const florence: LocationServiceCopy = {
   localParagraph:
-    'In Florence, most pipe calls involve middle-aged housing. Census numbers show two in three homes predate 1980, with a median year of 1972, and just over half of households rent. At that age the copper is usually fine, but the valves, joints and supply connectors are tiring. Owners, landlords and renters will find this page useful, and renters should report leaks to the manager. Before a single cut, you get the cause and a set price in writing.',
+    'In Florence, most pipe calls involve middle-aged housing. Census numbers show two in three homes predate 1980, with a median year of 1972, and just over half of households rent. At that age the copper is usually fine, but the valves, joints and supply connectors are tiring. This page is written for owners, landlords and renters alike, and renters should report leaks to the manager. Before a single cut, you get the cause and a set price in writing.',
   emergencyParagraph:
-    'Water from a split line in an upstairs unit reaches the apartment below quickly. Close the unit shutoff or the main, then call the manager. Walls that stay wet grow mold, rough on residents with asthma. A January night near 23°F can freeze a line in an exterior wall. In Florence, we reach most bursts the same day, weekends included.',
+    'Water from a split line in an upstairs unit reaches the apartment below quickly, so close the unit shutoff or the main first, then call the manager. The ceiling below is only part of the damage: walls that stay wet grow mold, which is rough on residents with asthma. Winter raises the odds, since a January night near 23°F can freeze a line in an exterior wall. In Florence, we reach most bursts the same day, weekends included.',
   commonIntro:
     'In Florence, both houses and apartment buildings tend to show pipe failure through these signs.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         q: 'What does a leak repair visit involve for an apartment in Florence?',
-        a: 'Detection first, so we cut one opening rather than several. Then the water to that line goes off, the failing valve, joint or corroded piece is swapped, and the line is brought back up to pressure and checked. In shared buildings we limit the shutoff to the units involved.',
+        a: 'It starts with detection, so we cut one opening rather than several. Then the water to that line goes off, the failing valve, joint or corroded piece is swapped, and the line is brought back up to pressure and checked. In shared buildings we limit the shutoff to the units involved.',
       },
     ],
   },

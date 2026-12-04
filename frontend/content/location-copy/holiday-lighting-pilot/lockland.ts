@@ -27,7 +27,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Lockland',
-        body: 'On narrow, upright houses in Lockland, a display looks best when the lights climb the front instead of sprawling across the yard. We usually start at the peak, run the eave line down both slopes, then frame the porch posts, the handrails and the front windows. Garland with a lit wreath can hang above the door. Pick warm white for a quiet look or colored bulbs if the kids get a vote, and name what should stand out. Spacing stays even from clip to clip so nothing looks lopsided from across the street. Our commercial-grade sets hold their brightness, where big-box strings dim and drop out by mid-December.',
+        body: 'On narrow, upright houses in Lockland, a display looks best when the lights climb the front instead of sprawling across the yard. We usually start at the peak, run the eave line down both slopes, then frame the porch posts, the handrails and the front windows, and garland with a lit wreath can hang above the door. Pick warm white for a quiet look or colored bulbs if the kids get a vote, and name what should stand out. Spacing stays even from clip to clip so nothing looks lopsided from across the street, and the strings hold up their end too: our commercial-grade sets keep their brightness, where big-box strings dim and drop out by mid-December.',
       },
       {
         title: 'Safe Holiday Light Installation in Lockland',
@@ -35,7 +35,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Lockland',
-        body: 'In Lockland, old houses seldom have more than a plug or two outside, so we divide the display between separate circuits and put each outdoor leg behind GFCI protection with sealed, weather-rated joints. A dark stretch often comes back after you press the GFCI reset or flip the breaker. A strand with a split socket or a hot plug should come out of service. We return mid-season for repairs, and the January takedown is on the books from day one.',
+        body: 'In Lockland, old houses seldom have more than a plug or two outside, so we divide the display between separate circuits and put each outdoor leg behind GFCI protection with sealed, weather-rated joints. That setup also makes trouble easy to trace: a dark stretch often comes back after you press the GFCI reset or flip the breaker, while a strand with a split socket or a hot plug should come out of service. We return mid-season for repairs like that, and the January takedown is on the books from day one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const lockland: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of holiday lights on a house in Lockland?',
-        a: 'Three things drive it, namely the size of the place, the amount of detail in the design and the materials used. Porch posts, rails and window frames add to a bare roof edge. You get one fixed number after we see the house, and the crew only starts once you accept it.',
+        a: 'It turns on the size of the place, the amount of detail in the design and the materials used. Detail adds up fastest, since outlining porch posts, rails and window frames takes more time and material than a bare roof edge. You get one fixed number after we see the house, and the crew only starts once you accept it.',
       },
       {
         q: 'When should I call to get holiday lights hung in Lockland?',

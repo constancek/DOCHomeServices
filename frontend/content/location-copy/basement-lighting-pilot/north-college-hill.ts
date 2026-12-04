@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Off Galbraith Road, the usual basement lighting call is a paneled rec room finished decades ago and never relit. Census figures put the median house in North College Hill at 1952, with roughly half dating from the 1940s and 1950s, nearly every one a detached house over a full basement. Many of those rooms hide under acoustic tiles, fed by whatever circuit the builder ran. Over four in ten homes are rented. We lift a tile, trace that circuit and settle the price.',
+    'Off Galbraith Road, the usual basement lighting call is a paneled rec room finished decades ago and never relit. Census figures put the median house in North College Hill at 1952, with roughly half dating from the 1940s and 1950s, nearly every one a detached house over a full basement. Many of those rooms hide under acoustic tiles, fed by whatever circuit the builder ran. Over four in ten homes are rented, so the owner is often the one we quote. We lift a tile, trace that circuit and settle the price.',
   commonIntro:
     'Owners and landlords around North College Hill usually point to one of these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in North College Hill',
-        body: 'When a mid-century basement here gets a refresh, recessed trims are what we put in most. Tucked into the ceiling, they tidy up a paneled rec room and lay light evenly across it rather than in two pools under old globes. LED is the natural partner, holding constant brightness, drawing a fraction of what incandescent bulbs pulled and staying cool inside a shut basement. Our order of work goes from what the room hosts, to the floor plan and ceiling height, to where each trim lands and how cable reaches it, then mounting, testing and a code check. Try a new bulb first when one light quits.',
+        body: 'When a mid-century basement here gets a refresh, recessed trims are what we put in most. Tucked into the ceiling, they tidy up a paneled rec room and lay light evenly across it rather than in two pools under old globes. LED is the natural partner, holding constant brightness, drawing a fraction of what incandescent bulbs pulled and staying cool inside a shut basement. Our order of work goes from what the room hosts, to the floor plan and ceiling height, to where each trim lands and how cable reaches it, then mounting, testing and a code check. Once it’s in, try a new bulb first whenever one light quits, before assuming the wiring is at fault.',
       },
       {
         title: 'Basement Lighting Layouts in North College Hill',
@@ -48,11 +48,11 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'How much time does a basement lighting job take in North College Hill?',
-        a: 'Most installs are done within a day. A long fixture list or an oddly shaped room pushes the finish later. Bare joists move fastest, acoustic tiles lift out and go back quickly, and drywall that has to be opened is slowest.',
+        a: 'Most installs are done within a day, though a long fixture list or an oddly shaped room pushes the finish later. Bare joists move fastest, acoustic tiles lift out and go back quickly, and drywall that has to be opened is slowest, so a finished basement takes longer than an open one.',
       },
       {
         q: 'Can better basement lighting help when selling a house in North College Hill?',
-        a: 'An appraiser hardly adjusts for it. A buyer standing in a bright rec room, though, counts it as another living area, while a gloomy one gets filed as storage. If your basement is still unfinished, buy fixtures for how your family uses it now.',
+        a: 'An appraiser hardly adjusts for it, but buyers react differently than appraisers do. A buyer standing in a bright rec room counts it as another living area, while a gloomy one gets filed as storage. If your basement is still unfinished, buy fixtures for how your family uses it now, since that is the light you will live with until a buyer walks through.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const fairfield: LocationServiceCopy = {
   localParagraph:
     'Most water heater replacements in Fairfield happen in houses from the 1960s through the 1990s, which Census figures say make up 71.6% of the city’s homes. Those usually keep the tank in a garage, basement or laundry room with space around it, so the swap is plain. Apartments are the other big group: 26.0% of units sit in buildings of five or more, with tanks in closets. If your heater just wants a part, we’ll tell you. If not, you see one fixed figure before we begin.',
   emergencyParagraph:
-    'Wet floor under the tank: shut the cold inlet valve at its top, then the gas cock or breaker. Gas odor: everybody outside, no switches, no relighting, and Duke Energy called from the street. Carbon monoxide alarm: out first, questions later. Babies, older relatives and the sick need hot water back quickest; most tanks are swapped that day, weekends included.',
+    'If the floor under the tank is wet, shut the cold inlet valve at its top, then the gas cock or breaker. If you smell gas, get everybody outside, touch no switches, relight nothing, and call Duke Energy from the street. If a carbon monoxide alarm sounds, get out first and ask questions later. Babies, older relatives and the sick need hot water back quickest, and most tanks are swapped that day, weekends included.',
   commonIntro:
     'Replacements in Fairfield range from garage tanks in houses from the 1970s and 80s to closet heaters in apartment complexes. These are the signs:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Fairfield',
-        body: 'Gas service is common in Fairfield, yet plenty of houses here are all electric, so the new tank follows whatever fuel is already in place. For gas we test the line and look over the flue; for electric we check the breaker and wire size. Sizing goes by how many people live there, the bathroom count and the morning rush. Apartment closets get a tape measure before we choose a model. We pull the permit where one is needed and cart the old heater off. Tankless shows up in a quote only when it fits. A failed gas valve or relief valve is a repair, and we’ll say that.',
+        body: 'Gas service is common in Fairfield, yet plenty of houses here are all electric, so the new tank follows whatever fuel is already in place. For gas we test the line and look over the flue; for electric we check the breaker and wire size. Sizing goes by how many people live there, the bathroom count and the morning rush, and in apartments the closet gets a tape measure before we choose a model so the new heater actually fits the space. Tankless shows up in a quote only when it suits the house. We pull the permit where one is needed and cart the old heater off when we leave. If the trouble turns out to be a failed gas valve or relief valve, that’s a repair rather than a new tank, and we’ll say that.',
       },
       {
         title: 'Financing a New Water Heater in Fairfield',

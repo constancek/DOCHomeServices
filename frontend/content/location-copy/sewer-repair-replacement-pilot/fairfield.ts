@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Laterals in Fairfield are mostly middle-aged, laid when the city filled out with subdivisions in the sixties, seventies and eighties. Census figures put the median home at 1978. That age range brings fewer crumbling clay pipes and more sags and joints knocked off line by settling ground. Roughly a quarter of homes sit in apartment buildings of five or more units, draining through one shared pipe, so landlords and tenants read this too, and tenants report to management. Every job starts with video and a fixed written price you approve.',
+    'Laterals in Fairfield are mostly middle-aged, laid when the city filled out with subdivisions in the sixties, seventies and eighties, and Census figures put the median home at 1978. Pipe of that age brings fewer crumbling clay lines and more sags and joints knocked off line by settling ground. Roughly a quarter of homes sit in apartment buildings of five or more units, draining through one shared pipe, so landlords and tenants read this too; tenants should report trouble to management. Whoever books it, every job starts with video and a fixed written price you approve.',
   emergencyParagraph:
-    'Once wastewater is rising through a floor drain or into a ground-floor flat in Fairfield, shut the door on that room. Babies, young kids and anyone with lowered immunity face the worst of the germs. Hold the dishwasher and showers until the pipe drains. We usually have someone on site that day, and Saturdays and Sundays are no different.',
+    'Once wastewater is rising through a floor drain or into a ground-floor flat in Fairfield, shut the door on that room, because babies, young kids and anyone with lowered immunity face the worst of the germs. Hold the dishwasher and showers until the pipe drains so nothing adds to the backup. We usually have someone on site that day, and Saturdays and Sundays are no different.',
   commonIntro:
     'Across the subdivisions and apartment complexes of Fairfield, a tired lateral tends to tip its hand like this.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Fairfield',
-        body: 'Settling ground is behind more of the damage here than raw age. Soil beneath a lateral laid in the sixties or seventies has had decades to compress, and where it drops, the pipe drops with it, leaving a dip that holds sludge. A joint that shifts even slightly opens a gap for roots. Shared apartment lines collect grease and wipes from many kitchens and bathrooms. Low ground near Pleasant Run Creek and the Great Miami floods in wet seasons, and soaked soil settles faster. Video tells us which of these we face before any fix is chosen.',
+        body: 'Settling ground is behind more of the damage in Fairfield than raw age. Soil beneath a lateral laid in the sixties or seventies has had decades to compress, and where it drops, the pipe drops with it, leaving a dip that holds sludge. A joint that shifts even slightly opens a gap for roots. Water speeds this up, since low ground near Pleasant Run Creek and the Great Miami floods in wet seasons, and soaked soil settles faster. Shared apartment lines carry a different load, collecting grease and wipes from many kitchens and bathrooms. Video tells us which of these we face before any fix is chosen.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Fairfield',
@@ -42,7 +42,7 @@ export const fairfield: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Sewer Repair',
     whyParagraph:
-      'Licensed plumbers put a lens in the pipe before writing a single number, then show you the recording and point to where private pipe meets public sewer. Work is planned to code and proven with a closing video.',
+      'Licensed plumbers put a lens in the pipe before writing a single number, then show you the recording and point to where private pipe meets public sewer, so you know which part is yours. The work is planned to code from that footage and proven with a closing video.',
     sharedFaqs: [
       {
         q: 'How do I tell a main sewer problem from an ordinary clog in Fairfield?',

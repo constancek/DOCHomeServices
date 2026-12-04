@@ -29,24 +29,24 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Norwood',
-        body: 'Think of a GFCI as a scale with outgoing current in one pan and returning current in the other. Once the pans tip, part of the flow is slipping out of the circuit, possibly through you, and the device drops the power quickly. Water isn’t what it notices, though water triggers most of those tips. Kitchens, bathrooms, garages, basements and outdoor spots all need one under code. Plenty of houses in Norwood still keep their original bath and basement plugs from before that standard. A USB plug suits the nightstand or the counter where the family phones pile up.',
+        body: 'Think of a GFCI as a scale with outgoing current in one pan and returning current in the other. Once the pans tip, part of the flow is slipping out of the circuit, possibly through you, and the device drops the power quickly. It isn’t sensing water, though water causes most of those tips, which is why code calls for one in kitchens, bathrooms, garages, basements and outdoor spots. Plenty of houses in Norwood still keep their original bath and basement plugs from before that standard. While the outlets are open, a USB plug suits the nightstand or the counter where the family phones pile up.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Norwood',
-        body: 'We’d rather you solve it yourself than pay for a visit. A wall plug that goes dead is often hanging off a GFCI that tripped in a bath, the cellar, the garage or outdoors, so press each reset you can find. Then open the breaker box and look for a lever flipped against the others. Older rooms here sometimes tie a plug to the light switch, so flick that as well. USB plugs and smart switches are comforts rather than repairs. Anything warm, humming, blackened or sparking, or a breaker that drops again right after you reset it, is the point to call an electrician.',
+        body: 'We’d rather you solve it yourself than pay for a visit. A wall plug that goes dead is often hanging off a GFCI that tripped in a bath, the cellar, the garage or outdoors, so press each reset you can find. Then open the breaker box and look for a lever flipped against the others. Older rooms here sometimes tie a plug to the light switch, so flick that as well. If none of that brings it back, watch for warning signs: anything warm, humming, blackened or sparking, or a breaker that drops again right after you reset it, is the point to call an electrician. USB plugs and smart switches are a different kind of job, comforts rather than repairs, and we add those on request.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Norwood',
-        body: 'New plugs come only after we load-test the breaker box and the cable in your walls. When the box is out of room or that cable is past stretching, we spell it out and quote it as a separate line, through Electrical Panel Replacement or Home Rewiring. You decide what happens. It all goes in to code, and if a permit is required, we pull it and book the inspection.',
+        body: 'New plugs come only after we load-test the breaker box and the cable in your walls, since adding outlets puts more on both. When the box is out of room or that cable is past stretching, we spell it out and quote it as a separate line, through Electrical Panel Replacement or Home Rewiring, and you decide what happens. It all goes in to code, and if a permit is required, we pull it and book the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Switches and Outlets',
     whyParagraph:
-      'Licensed electricians meter the plug, its line and the breaker box before quoting. When a reset or one fresh device answers it, you hear exactly that. Grounding and code wiring come on every job, for a cost agreed first.',
+      'Licensed electricians meter the plug, its line and the breaker box before quoting, so the answer comes from readings. When a reset or one fresh device solves it, you hear exactly that. Every job gets proper grounding and code wiring, for a cost agreed first.',
     sharedFaqs: [
       {
         q: 'What does outlet or switch work cost in Norwood?',
-        a: 'Once testing is done, a single flat rate goes to you for approval before tools come out. It climbs with the device count, with GFCI or USB choices, and with any panel or cable repair the house requires to support the load. Financing is available.',
+        a: 'You get a single flat rate once testing is done, and it goes to you for approval before tools come out. The figure climbs with the number of devices, with GFCI or USB choices, and with any panel or cable repair the house needs to support the load. If the total is more than you want to pay at once, financing is available.',
       },
       {
         q: 'What makes a GFCI outlet trip?',

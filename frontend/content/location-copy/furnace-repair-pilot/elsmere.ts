@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'In Elsmere, about half the homes heat with electricity and slightly fewer with gas, so the first thing we ask is which kind of furnace you have. Census figures put the median home at 1970, which means the house’s age tells us little about the furnace’s. The 344 mobile homes in the city run compact furnaces of their own, with different parts again. Electric elements, gas burners or a heat pump, we test the system, tell you what failed and agree a price before work starts.',
+    'In Elsmere, about half the homes heat with electricity and slightly fewer with gas, so the first thing we ask is which kind of furnace you have. Census figures put the median home at 1970, which means the house’s age tells us little about the furnace’s. The 344 mobile homes in the city run compact furnaces of their own, with different parts again. Whether yours runs on electric elements, gas burners or a heat pump, we test the system, tell you what failed and agree a price before work starts.',
   emergencyParagraph:
-    'With about 100 freezing nights a year on NOAA’s records at CVG, a dead furnace in Elsmere is more than an annoyance for a baby, an older parent or anyone recovering from illness. Long cold spells can put water pipes at risk too. We repair electric furnaces, gas furnaces and heat pumps, most of them the same day, weekends included.',
+    'With about 100 freezing nights a year on NOAA’s records at CVG, a dead furnace in Elsmere is more than an annoyance for a baby, an older parent or anyone recovering from illness, and if the cold spell drags on, the water pipes are at risk too. We repair electric furnaces, gas furnaces and heat pumps, most of them the same day, weekends included.',
   commonIntro:
     'Elsmere splits almost evenly between electric and gas heat, with a real share of mobile homes. These furnace calls come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Start with the simple checks: thermostat set to heat with fresh batteries, the furnace switch on, the breaker reset once, a clean filter, and the access panel fully seated, because a loose panel keeps many furnaces from running. If heat comes back, there’s no need to book us. Electric furnaces draw heavy current, so a breaker that trips again points to a fault. On gas heat, a smell of gas means leave now, touch no switches and call the gas company once you’re outside. A carbon monoxide alarm means everyone out. Our technician finds the cause, explains it, prices it for your approval and tests the heat afterward.',
+        body: 'Start with the simple checks: thermostat set to heat with fresh batteries, the furnace switch on, the breaker reset once, a clean filter, and the access panel fully seated, because a loose panel keeps many furnaces from running. If heat comes back, there’s no need to book us. A breaker that trips a second time is different, because electric furnaces draw heavy current and a repeat trip points to a fault. Two signs on gas heat skip the checklist entirely: a smell of gas means leave now, touch no switches and call the gas company once you’re outside, and a carbon monoxide alarm means everyone gets out of the house. For anything the checks don’t fix, our technician finds the cause, explains it, prices it for your approval and tests the heat afterward.',
       },
       {
         title: 'Repair or Replace Your Furnace in Elsmere?',
-        body: 'Judge the furnace itself, since an Elsmere house from 1970 often holds equipment that’s far newer. Worn heating elements, a sequencer or a blower motor are normal repairs. On a gas furnace, a cracked heat exchanger is a carbon monoxide risk, and we won’t leave it running; that one points to replacement. Kentucky requires a permit for a new furnace, and we take care of it. Your electric bill tells you a lot here. An electric furnace or heat pump losing elements, or stuck on backup heat, pushes winter bills well past last year’s in similar weather.',
+        body: 'Judge the furnace itself, since a house in Elsmere from 1970 often holds equipment that’s far newer. Worn heating elements, a sequencer or a blower motor are normal repairs. A gas furnace with a cracked heat exchanger is different: it’s a carbon monoxide risk, we won’t leave it running, and it points to replacement, for which Kentucky requires a permit that we take care of. Your electric bill tells you a lot here, because an electric furnace or heat pump losing elements, or stuck on backup heat, pushes winter bills well past last year’s in similar weather.',
       },
     ],
     whyTitle: 'Why Elsmere Homeowners Call Us',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Kitchens are where College Hill runs short. Census figures show about a third of homes predate 1940 and another third went up between 1940 and 1969, long before air fryers, coffee makers and phone docks fought over one counter receptacle. Some of those houses still carry two-slot outlets, and about half of all homes here are rented. Our electricians test each outlet, the circuit behind it and the panel, own up when a reset is the entire fix, and lock the price before any wire moves.',
+    'Kitchens are where College Hill runs short. Census figures show about a third of homes predate 1940 and another third went up between 1940 and 1969, long before air fryers, coffee makers and phone docks fought over one counter receptacle. Some of those houses still carry two-slot outlets, and with about half of all homes here rented, the owner is often the one who books the fix. Our electricians test each outlet, the circuit behind it and the panel, own up when a reset is the entire fix, and lock the price before any wire moves.',
   emergencyParagraph:
-    'Never wait until morning on warmth coming through a cover, char or smoke at a receptacle, a plug softened into its slots, a sting off a toggle, or a breaker that refuses to latch. Turn that breaker off if you can stay dry. With smoke or fire, get out and dial 911. Most get a same-day visit, weekends included.',
+    'Never wait until morning on warmth coming through a cover, char or smoke at a receptacle, a plug softened into its slots, a sting off a toggle, or a breaker that refuses to latch. Turn that breaker off if you can stay dry, and if there is smoke or fire, get out and dial 911. Most of these calls get a same-day visit, weekends included.',
   commonIntro:
     'Along Hamilton Avenue and the side streets of College Hill, four jobs keep coming up:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in College Hill',
-        body: 'Imagine a GFCI as a tiny accountant. Electricity leaving on one conductor gets matched against electricity arriving home on the other, and when those books don’t balance, some current has slipped onto another path, possibly a person. The GFCI then trips quickly. Wet hands and puddles cause most of those slips, but the device responds to the imbalance, not the water. Code asks for this protection in kitchens, bathrooms, garages, basements and outdoors. In College Hill, older kitchens and basement laundries are the usual gaps. USB outlets suit a desk, a nightstand or a counter where phones charge.',
+        body: 'Imagine a GFCI as a tiny accountant. Electricity leaving on one conductor gets matched against electricity arriving home on the other, and when those books don’t balance, some current has slipped onto another path, possibly a person. The GFCI then trips quickly. Wet hands and puddles cause most of those slips, but the device responds to the imbalance, not the water. Code asks for this protection in kitchens, bathrooms, garages, basements and outdoors, and in College Hill, older kitchens and basement laundries are where it’s usually missing. While we’re adding GFCIs, USB outlets are worth a thought for a desk, a nightstand or a counter where phones charge.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in College Hill',
-        body: 'Do some free detective work first. A GFCI hiding by the bathtub, near the basement laundry, in the garage or behind a porch cover may feed the outlet you lost, so push its reset. Then check the breaker box for a handle out of line with its neighbors. Older living rooms also used a wall switch for one outlet, so try those. If power comes back, keep your money. A USB outlet or smart switch is an add-on, not a repair. Heat, buzzing, scorch marks or sparks at a device, or a breaker that trips again as soon as it’s reset, mean call us.',
+        body: 'Do some free detective work first. A GFCI hiding by the bathtub, near the basement laundry, in the garage or behind a porch cover may feed the outlet you lost, so push its reset. Then check the breaker box for a handle out of line with its neighbors. Older living rooms also used a wall switch for one outlet, so try those. If power comes back, keep your money, since a USB outlet or smart switch is an add-on for another day, not a repair. Heat, buzzing, scorch marks or sparks at a device, or a breaker that trips again as soon as it’s reset, mean it is time to call us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in College Hill',
-        body: 'In College Hill, an added receptacle is only as good as what feeds it, so the breaker box and branch runs get a meter first. A box without spare slots, or circuits on tired old wire, shows up on the estimate, with Electrical Panel Replacement or Home Rewiring listed apart. The choice is yours. Work goes in to code, and Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here; we take care of that.',
+        body: 'In College Hill, an added receptacle is only as good as what feeds it, so the breaker box and branch runs get a meter first. A box without spare slots, or circuits on tired old wire, shows up on the estimate, with Electrical Panel Replacement or Home Rewiring listed apart so you can decide whether to take them on. Work goes in to code, and since Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits here, we take care of that filing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Switches and Outlets',
@@ -46,11 +46,11 @@ export const collegeHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out the price for outlets in College Hill?',
-        a: 'Readings come first, then one fixed sum. Receptacle count, GFCI or USB picks, and any added circuit or breaker box repairs push that sum up or down. Work begins only once you approve, overtime fees aren’t charged, and financing is available.',
+        a: 'We take readings first and then give you one fixed sum. Receptacle count, GFCI or USB picks, and any added circuit or breaker box repairs push that sum up or down, so two rooms with the same number of outlets can price differently. Work begins only once you approve, overtime fees aren’t charged, and financing is available.',
       },
       {
         q: 'How can a GFCI tell that someone is getting shocked?',
-        a: 'It can’t see a person, but it notices current going missing. A GFCI compares what it sends out with what returns, and a shortfall means current is escaping through some other path, maybe a body. It switches off at that point. Water isn’t detected; it’s just the usual cause.',
+        a: 'It can’t see a person, but it notices current going missing. A GFCI compares what it sends out with what returns, and a shortfall means current is escaping through some other path, maybe a body, so it switches off at that point. It doesn’t detect water at all, though water is the usual reason current escapes.',
       },
       {
         q: 'What can go wrong if I wire an outlet myself in College Hill?',

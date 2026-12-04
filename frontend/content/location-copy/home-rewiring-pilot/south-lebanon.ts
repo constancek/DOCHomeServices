@@ -31,11 +31,11 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in South Lebanon',
-        body: 'In this town, partial jobs are the norm. Separate lines for a remodeled kitchen, repairs to two or three runs our meter rejects, power restored to one dead room, or grounded receptacles in place of the old two-slot kind belong there. Where an older house still has its first cable throughout, or aluminum branch wire, a second quote covers everything. It includes new breakers, an evenly shared load, and a larger panel if the current one is full. You compare the two and decide. Check your GFCI outlets first, since one tripped GFCI in a bath or garage can knock out several others.',
+        body: 'In this town, partial jobs are the norm, and the first quote carries each one as its own line: a remodeled kitchen, repairs to two or three runs our meter rejects, power restored to one dead room, or grounded receptacles in place of the old two-slot kind. Where an older house still has its first cable throughout, or aluminum branch wire, a second quote covers everything, including new breakers, a load shared evenly across them and a larger panel if the current one is full. You compare the two side by side and decide which fits the house. If outlets have gone dead before we get there, check your GFCI outlets first, since one tripped GFCI in a bath or garage can knock out several others.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in South Lebanon',
-        body: 'Moving out isn’t necessary. Our electricians tackle a single section, then the next, with a heads-up before any circuit goes dark, and the signed scope names every cut we’ll make in drywall. The permit is our job, and so is booking the final inspection. If floodwater ever reached your panel or basement outlets, tell us up front so we test those first.',
+        body: 'Moving out isn’t necessary. Our electricians tackle a single section, then the next, with a heads-up before any circuit goes dark, and the signed scope names every cut we’ll make in drywall. The permit is our job, and so is booking the final inspection. Before we plan those sections, tell us if floodwater ever reached your panel or basement outlets, so we test those first.',
       },
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Home Rewiring',

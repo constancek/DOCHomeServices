@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'Lockland was built up beside the first canal locks north of Cincinnati, and its houses show their age at the sink and the toilet tank. Census figures put the median year built at 1944, with nearly half up by 1939. Close to a quarter of homes sit in buildings of five units or more, and about two in five are rented, so a drip upstairs is often someone else’s ceiling. Landlords book the repair. Our plumber pins down the worn part and names a fixed figure first.',
+    'Lockland was built up beside the first canal locks north of Cincinnati, and its houses show their age at the sink and the toilet tank. Census figures put the median year built at 1944, with nearly half up by 1939. Close to a quarter of homes sit in buildings of five units or more, and about two in five are rented, so a drip upstairs is often someone else’s ceiling, and in those rentals the landlord books the repair. Our plumber pins down the worn part and names a fixed figure first.',
   emergencyParagraph:
-    'When a supply tube under a vanity lets go or a toilet keeps spilling, the water soaks into the floor and drops onto whoever lives below, a little worse each hour. Turn the main off, and keep an elderly parent off the wet floor. Most calls in Lockland get a plumber the same day, Saturday and Sunday included.',
+    'When a supply tube under a vanity lets go or a toilet keeps spilling, the water soaks into the floor and drops onto whoever lives below, a little worse each hour. Turning the main off stops that spread, and while you wait, keep an elderly parent off the wet floor. Most calls in Lockland get a plumber the same day, Saturday and Sunday included.',
   commonIntro:
     'From the older singles to the apartment buildings in Lockland, these are the complaints that start most visits:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Lockland',
-        body: 'A lone faucet with weak flow usually has a plugged aerator, and twisting off the tip to rinse it brings the stream back. Every tap running weak means the supply line into the house is narrowing. A sink that clogs every few weeks has either a grimy trap or trouble further down the drain. We test for the right one so the repair sticks, and a once-a-year check catches stiff shutoffs before they seize.',
+        body: 'A lone faucet with weak flow usually has a plugged aerator, and twisting off the tip to rinse it brings the stream back. When every tap runs weak, though, the supply line into the house is narrowing. Sinks that clog every few weeks have their own pattern, with either a grimy trap or trouble further down the drain. We test for the right cause so the repair sticks, and a once-a-year check catches stiff shutoffs before they seize.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Plumbing Repair',

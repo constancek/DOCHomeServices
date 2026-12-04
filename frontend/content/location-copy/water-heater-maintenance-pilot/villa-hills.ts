@@ -12,7 +12,7 @@ export const villaHills: LocationServiceCopy = {
     },
     {
       q: 'We moved into a 1970s house in Villa Hills. How can we tell if the water heater was ever serviced?',
-      a: 'Check the tank for a service tag or a date in marker, and ask the sellers. No sign of either? Assume nobody flushed it. The label shows when the heater was made, and one visit tells you whether it’s worth maintaining or worth saving toward a new one.',
+      a: 'Check the tank for a service tag or a date in marker, and ask the sellers. If there’s no sign of either, assume nobody flushed it. The label shows when the heater was made, and one visit tells you whether it’s worth maintaining or worth saving toward a new one.',
     },
   ],
   overrides: {
@@ -35,12 +35,12 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Villa Hills',
-        body: 'Gas and electric homes are both common in Villa Hills, and each gets its own checks. Tanks are flushed and their anode inspected. A tankless heater gets descaled, meaning a cleaning solution is circulated through its heat exchanger, and the inlet screen is cleaned. If you’ve wondered about tankless for later, we can answer questions on the visit, with no pressure to buy.',
+        body: 'Gas and electric homes are both common in Villa Hills, and each gets its own checks. Tanks of either kind are flushed and their anode inspected. A tankless heater gets descaled instead, meaning a cleaning solution is circulated through its heat exchanger, and its inlet screen is cleaned. If you’ve wondered about tankless for later, we can answer questions while we’re there, with no pressure to buy.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Villa Hills is mostly owner-occupied houses from the 1960s to the 1990s, and their basement and garage tanks are our usual work there. Licensed, insured, background-checked technicians, flat rates approved first, no overtime fees.',
+      'Villa Hills is mostly owner-occupied houses from the 1960s to the 1990s, and their basement and garage tanks are our usual work there. The technicians who service them are licensed, insured and background-checked, you approve a flat rate first, and there are no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does a water heater service cost in Villa Hills?',

@@ -31,15 +31,15 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Forest Park',
-        body: 'Lamps make bright puddles and dim corners, and swapping them for recessed lighting works only if the cans are spaced deliberately. Too wide a gap paints shadow lines across the carpet; too tight and the room looks bleached. We go over the room and what’s above its ceiling, plan each light over a seat, a counter or a walkway, choose housings, wire them in, mount them and test the result. You’ll hear how many fixtures we’d put in for even light. Before that, an existing light that flickers may only want a new bulb, a check of the breaker or an LED-rated dimmer.',
+        body: 'Lamps make bright puddles and dim corners, and swapping them for recessed lighting works only if the cans are spaced deliberately. Too wide a gap paints shadow lines across the carpet; too tight and the room looks bleached. We go over the room and what’s above its ceiling, plan each light over a seat, a counter or a walkway, choose housings, wire them in, mount them and test the result, and you’ll hear how many fixtures we’d put in for even light. If the complaint is an existing light that flickers, it may only want a new bulb, a check of the breaker or an LED-rated dimmer.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Forest Park',
-        body: 'Most ranches in Forest Park have an attic over the whole house, often with insulation resting on the drywall, so each housing that touches it must carry an insulation-contact rating. Some apartment buildings and rooms over garages have fire-rated ceilings that we won’t open without a plan. With electric heat in close to half of homes, panels can already be loaded, so we run a fresh circuit or test the load before wiring new lights, and we protect the original cable. An open ceiling in a remodel is quick; a finished one takes careful access and sometimes extra wiring.',
+        body: 'Most ranches in Forest Park have an attic over the whole house, often with insulation resting on the drywall, so each housing that touches it must carry an insulation-contact rating. Other ceilings bring their own limits: some apartment buildings and rooms over garages have fire-rated ceilings that we won’t open without a plan. The panel matters as much as the ceiling. With electric heat in close to half of homes, panels can already be loaded, so we run a fresh circuit or test the load before wiring new lights, and we protect the original cable along the way. How much access work all this takes depends on the stage of the room: an open ceiling in a remodel is quick, while a finished one takes careful access and sometimes extra wiring.',
       },
       {
         title: 'LED Recessed Lighting by Room in Forest Park',
-        body: 'In a ranch living room in Forest Park, LED downlights in place of the lamps spread light from wall to wall. Over the kitchen counters, the cans light the work surface, and the hall to the bedrooms is lit end to end. A tub area gets a damp-rated fixture. For landlords, LEDs mean fewer service calls for burned-out bulbs, since they last many years, and they draw less power than incandescents.',
+        body: 'In a ranch living room in Forest Park, LED downlights in place of the lamps spread light from wall to wall, so no corner is left to a single table lamp. The same cans carry into the kitchen, where they light the work surface over the counters, and down the hall to the bedrooms, which ends up lit end to end. A tub area gets a damp-rated fixture to handle the moisture. For landlords, LEDs mean fewer service calls for burned-out bulbs, since they last many years, and they draw less power than incandescents.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const forestPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of recessed lighting in Forest Park?',
-        a: 'Fixture count, access above the ceiling and the wiring work decide it. We plan the layout, then give you one flat rate before anything starts. An open attic or a ceiling already down for a remodel costs less to work in. Financing is available for qualifying homeowners.',
+        a: 'Fixture count, access above the ceiling and the wiring work decide it. We plan the layout first, then give you one flat rate before anything starts. Access makes a real difference, since an open attic or a ceiling already down for a remodel costs less to work in. Financing is available for qualifying homeowners.',
       },
       {
         q: 'Is it safe to put a recessed light over a tub in Forest Park?',

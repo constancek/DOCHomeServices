@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'Mount Carmel is built mostly of houses from the 1940s through the 1970s, a 1973 median by Census figures, plus apartment buildings. A furnace in one of those houses lives in the basement or a utility room and is often the second or third the house has had, so we pay close attention to how its vent joins the old flue and to the heat exchanger. About 38.7% of homes are rented. Gas heats close to half. We quote first and say if nothing is needed.',
+    'Mount Carmel is built mostly of houses from the 1940s through the 1970s, a 1973 median by Census figures, plus apartment buildings. A furnace in one of those houses lives in the basement or a utility room and is often the second or third the house has had, so we pay close attention to how its vent joins the old flue and to the heat exchanger. About 38.7% of homes are rented, so many visits are booked by owners, and gas heats close to half, which puts burners and flues at the center of most tune-ups. We quote first and say if nothing is needed.',
   commonIntro:
     'In the older houses and rental buildings of Mount Carmel, a fall visit usually follows one of these:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mount Carmel',
-        body: 'Filter first: if it’s clogged, a new one goes in. Next we pull the blower door, spin and clean the wheel, and listen for motor bearing noise. The thermostat gets put through a heat call while we watch the board respond. Wiring and safety devices follow, high limit, flame rod and pressure switch among them. Firing a gas unit, we judge the igniter and burner flame, check the heat exchanger for cracks and trace the vent, which, in older houses in Mount Carmel, can run sideways a good distance to the chimney. A complete heating cycle ends things. Fixes are priced before work and wait on your yes.',
+        body: 'The filter comes first, and if it’s clogged, a new one goes in. Next we pull the blower door, spin and clean the wheel, and listen for motor bearing noise. The thermostat gets put through a heat call while we watch the board respond, and then the wiring and safety devices follow, high limit, flame rod and pressure switch among them. Firing a gas unit, we judge the igniter and burner flame, check the heat exchanger for cracks and trace the vent, which, in older houses in Mount Carmel, can run sideways a good distance to the chimney. A complete heating cycle ends the visit, and any fixes are priced before work and wait on your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Landlords juggling several rentals get the most from a fall round, and so does anyone who just bought a house here or can’t find a single service receipt for the furnace. A squeal or rattle that’s new, burners that cut out early, or a scorched odor that refuses to clear after the opening days of heat also justify the visit. Skip it if a technician serviced the furnace this past year and it runs right. A dead furnace is Furnace Repair work. A cracked heat exchanger we’ve already found means saving the money for a replacement. Heat pump and boiler homes need those services. Yearly is enough.',
+        body: 'Landlords juggling several rentals get the most from a fall round, and so does anyone who just bought a house here or can’t find a single service receipt for the furnace. A squeal or rattle that’s new, burners that cut out early, or a scorched odor that refuses to clear after the opening days of heat also justify the visit. Skip it if a technician serviced the furnace this past year and it runs right, since yearly is enough. Some situations call for a different service altogether: a dead furnace is Furnace Repair work, a cracked heat exchanger we’ve already found means saving the money for a replacement, and heat pump and boiler homes need those services.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mount Carmel',
@@ -52,7 +52,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'What maintenance can I do on my own furnace?',
-        a: 'Slip in a new filter whenever the old one turns grey, keep the cold-air returns and floor registers free of furniture, and change thermostat batteries as they fade. Keep laundry baskets back from the furnace. Anything behind the burner panel, gas valve included, waits for a licensed technician.',
+        a: 'Slip in a new filter whenever the old one turns gray, keep the cold-air returns and floor registers free of furniture, keep laundry baskets back from the furnace, and change thermostat batteries as they fade. Anything behind the burner panel, gas valve included, waits for a licensed technician.',
       },
     ],
   },

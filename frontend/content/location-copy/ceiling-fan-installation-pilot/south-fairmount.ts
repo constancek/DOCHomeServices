@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'In South Fairmount, hanging a fan usually starts with a question about the ceiling box, since the median house here was built in 1938, by Census figures, and close to three in four predate 1940. Behind that plaster, the box is often sized for a globe light. A motor spinning below it for years works it loose. Roughly six in ten homes in the neighborhood are rented, too. Our electrician opens the box, says plainly when balancing the blades will do, and quotes before the old light comes off.',
+    'In South Fairmount, hanging a fan usually starts with a question about the ceiling box, since the median house here was built in 1938, by Census figures, and close to three in four predate 1940. Behind that plaster, the box is often sized for a globe light, and a motor spinning below it for years works it loose. Roughly six in ten homes in the neighborhood are rented, so many of these ceilings belong to landlords. Our electrician opens the box, says plainly when balancing the blades will do, and quotes before the old light comes off.',
   commonIntro:
     'In South Fairmount, the fan calls we get mostly involve plaster, original ceiling boxes and rooms that began with one bare bulb.',
   localFaqs: [
@@ -31,16 +31,16 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in South Fairmount',
-        body: 'Plenty of fan gripes in South Fairmount are fixable from a stepladder. Snug each blade screw into the motor, then tighten the bracket screws under the canopy. The balancing kit in the carton settles most mild wobbles. A remote that seems dead might just want a battery, and a pull chain left on off, or a wall switch flipped down, catches plenty of people. Reverse the direction switch with the seasons. Call us when the box isn’t rated for a fan, wiring or a switch has to be added, the ceiling’s beyond your ladder, or there’s humming, a hot smell or flickering lights. We also do recessed lighting.',
+        body: 'Plenty of fan gripes in South Fairmount are fixable from a stepladder. For a wobble, snug each blade screw into the motor, then tighten the bracket screws under the canopy, and if it still sways, the balancing kit in the carton settles most mild cases. A fan that won’t respond is often simpler still: a remote that seems dead might just want a battery, and a pull chain left on off, or a wall switch flipped down, catches plenty of people. Reverse the direction switch with the seasons. Call us when the box isn’t rated for a fan, wiring or a switch has to be added, the ceiling’s beyond your ladder, or there’s humming, a hot smell or flickering lights. We also do recessed lighting.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in South Fairmount',
-        body: 'Heat from a furnace in a 1930s house drifts up and parks under those tall plaster ceilings, leaving cold ankles below. A small slider on the motor housing reverses the blades. Run the fan backward on its slowest speed through the heating months and it nudges that warm layer down the walls without a draft. The furnace cycles less often, and the room feels evener. Mounted on a proper box, the fan is fine running either way.',
+        body: 'Heat from a furnace in a 1930s house drifts up and parks under those tall plaster ceilings, leaving cold ankles below. A small slider on the motor housing reverses the blades, and running the fan backward on its slowest speed through the heating months nudges that warm layer down the walls without a draft. The furnace cycles less often, and the room feels evener. Mounted on a proper box, the fan is fine running either way.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Ceiling Fans',
     whyParagraph:
-      'Old plaster ceilings hide old boxes, so our licensed electricians open each one and trace its wiring before mounting. A rebalance gets called a rebalance. New fans go up anchored, wired and balanced to code, at the figure you okayed.',
+      'Old plaster ceilings hide old boxes, so our licensed electricians open each one and trace its wiring before mounting. When a wobbly fan only needs rebalancing, we call it a rebalance and leave it at that. New fans go up anchored, wired and balanced to code, at the figure you okayed.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for a ceiling fan in South Fairmount?',

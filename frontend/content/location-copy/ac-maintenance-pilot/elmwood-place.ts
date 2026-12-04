@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'In Elmwood Place, about 946 homes are packed into a third of a square mile, and Census figures date 62.3% of them to before 1940. Cooling arrived as an afterthought, so ducts wind through old walls and the condenser tends to sit in a slim strip of side yard within reach of the neighbor’s siding. 62.9% of homes are rented, so landlords make most of our bookings. The figure is agreed before any tool comes out, and an AC that needs nothing gets reported as fine.',
+    'In Elmwood Place, about 946 homes are packed into a third of a square mile, and Census figures date 62.3% of them to before 1940. Cooling arrived as an afterthought, so ducts wind through old walls and the condenser tends to sit in a slim strip of side yard within reach of the neighbor’s siding. With 62.9% of homes rented, landlords make most of our bookings. Whoever books, the figure is agreed before any tool comes out, and an AC that needs nothing gets reported as fine.',
   commonIntro:
     'When landlords book a tune-up for a house in Elmwood Place, it is usually because of one of these:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A yearly visit pays for itself on a system with no history, a rental the owner just bought, a unit tenants report leaking or rattling, or upstairs rooms that stay warm into the evening. An AC we serviced less than a year ago that cools normally can wait. One that has quit, or shows frost on its lines, needs AC Repair. If we’ve already recommended replacement, AC Installation & Replacement is where the money does more. Window units fall outside this service. Between visits, landlords and tenants can change filters, keep the strip of side yard clear and leave vents open.',
+        body: 'A yearly visit pays for itself on a system with no history, a rental the owner just bought, a unit tenants report leaking or rattling, or upstairs rooms that stay warm into the evening. An AC we serviced less than a year ago that cools normally can wait. Some problems are past what a tune-up handles: one that has quit, or shows frost on its lines, needs AC Repair, and if we’ve already recommended replacement, AC Installation & Replacement is where the money does more. Window units fall outside this service. Between visits, landlords and tenants in Elmwood Place can keep the system breathing by changing filters, keeping the strip of side yard clear and leaving vents open.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Elmwood Place',
-        body: 'Gas heats 65.2% of homes in Elmwood Place, so most houses pair a gas furnace with a central air conditioner, and that only needs a visit before summer. A heat pump, where one is fitted, carries the heating too, so it’s serviced each spring and each fall, and the fall visit covers the reversing valve and defrost controls. A ductless head gets its filter rinsed.',
+        body: 'Gas heats 65.2% of homes in Elmwood Place, so most houses pair a gas furnace with a central air conditioner, and that pairing only needs a visit before summer. A heat pump, where one is fitted, carries the heating too, so it’s serviced each spring and each fall, and the fall visit covers the reversing valve and defrost controls. Where a ductless head is part of the setup, its filter gets rinsed during the visit.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Elmwood Place Book AC Maintenance With Us',
     whyParagraph:
-      'We know the tight lots, old two-families and basement air handlers here. Every technician is licensed and insured, and each employee passes a background check and drug test. The owner approves a flat price before we begin.',
+      'We know the tight lots, old two-families and basement air handlers here, and every technician who works on them is licensed and insured. Each employee passes a background check and drug test, and the owner approves a flat price before we begin.',
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost in Elmwood Place?',

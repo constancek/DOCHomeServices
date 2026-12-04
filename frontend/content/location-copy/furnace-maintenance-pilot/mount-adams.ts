@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Half the homes in Mount Adams were built in 1939 or earlier, by Census figures, and much of the rest went up in the 1960s and 1970s or as newer infill. In the old houses and doubles, the furnace lives in the basement, vents up an old chimney and is rarely the first one there, so its venting and heat exchanger take most of our time. Two in three homes are rented, so owners book many visits. Price first, always, and if nothing’s wrong, we say so.',
+    'Half the homes in Mount Adams were built in 1939 or earlier, by Census figures, and much of the rest went up in the 1960s and 1970s or as newer infill. In the old houses and doubles, the furnace lives in the basement, vents up an old chimney and is rarely the first one there, so its venting and heat exchanger take most of our time. Two in three homes are rented, so owners book many of the visits, and on every one the price comes first, and if nothing’s wrong, we say so.',
   commonIntro:
     'In the older houses, doubles and small apartment buildings of Mount Adams, these tend to prompt a fall visit:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mount Adams',
-        body: 'In Mount Adams, a tune-up takes about an hour per furnace. The filter comes out and a fresh one goes in if needed. We brush the blower wheel, check the motor, and run the thermostat to see the controls answer. Connections get tightened, and the safety controls, the flame sensor plus the limit and pressure switches, have to cut the burners when tested. Burners, igniter and flame are inspected. The heat exchanger is checked for cracks wherever we can see it, and in older houses we follow the flue up to the chimney. A whole heating cycle runs last. Any part needing replacement is priced, and you decide.',
+        body: 'In Mount Adams, a tune-up takes about an hour per furnace, and it starts at the filter, with a fresh one going in if needed. We brush the blower wheel, check the motor, and run the thermostat to see the controls answer. After connections get tightened, the safety controls, the flame sensor plus the limit and pressure switches, have to cut the burners when tested, and the burners, igniter and flame are inspected. The heat exchanger is checked for cracks wherever we can see it, and in older houses we follow the flue up to the chimney. A whole heating cycle runs last, and any part needing replacement is priced so you can decide.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Mount Adams, the visit earns its cost when there’s no record of the last service, when the house or double is newly yours, or when something has changed: a rattle, a squeal, a burner that lights and quits too often, a dusty smell outlasting the first chilly week. It doesn’t if the furnace was looked at last fall and nothing has changed since. No heat at all calls for Furnace Repair. And if we’ve already found the heat exchanger cracked, a tune-up is money better saved for the replacement. Between visits, change a dirty filter, keep registers open and swap thermostat batteries. Once a year works.',
+        body: 'In Mount Adams, the visit earns its cost when there’s no record of the last service, when the house or double is newly yours, or when something has changed: a rattle, a squeal, a burner that lights and quits too often, a dusty smell outlasting the first chilly week. It doesn’t if the furnace was looked at last fall and nothing has changed since. No heat at all calls for Furnace Repair. And if we’ve already found the heat exchanger cracked, a tune-up is money better saved for the replacement. Between visits, change a dirty filter, keep registers open and swap thermostat batteries, and a visit once a year covers the rest.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mount Adams',
-        body: 'Gas heats a majority of homes in Mount Adams, so most visits mean checking burners, igniter and flame sensor, then the gas connection, then the heat exchanger and the vent out of the house. Electricity heats a large minority, part of it through heat pumps and baseboard. For an electric furnace, the checks are the heating elements, the sequencers, the wiring and the airflow. Heat pumps and boilers have their own services.',
+        body: 'Gas heats a majority of homes in Mount Adams, so most visits mean checking burners, igniter and flame sensor, then the gas connection, then the heat exchanger and the vent out of the house. Electricity heats a large minority, part of it through heat pumps and baseboard. For an electric furnace, the checks are the heating elements, the sequencers, the wiring and the airflow. Heat pumps and boilers need a different set of checks, so each has its own service.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Adams Book Furnace Maintenance With Us',

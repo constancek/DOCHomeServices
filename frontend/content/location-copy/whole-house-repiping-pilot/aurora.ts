@@ -8,7 +8,7 @@ export const aurora: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can tenants stay put while you repipe a two- or three-unit building in Aurora?',
-      a: 'Yes. We work unit by unit, and the owner gets a schedule so tenants know when the brief shutoffs are coming. Water runs for most of the job. The owner books the work and approves our figure before we start.',
+      a: 'Yes. We work unit by unit and water runs for most of the job, so tenants only lose it during brief shutoffs. The owner gets a schedule to pass along, which lets tenants know when those shutoffs are coming. The owner also books the work and approves our figure before we start.',
     },
     {
       q: 'For an older house in Aurora, is PEX or copper the better choice?',
@@ -31,7 +31,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Aurora',
-        body: 'Our inspection covers the whole system plus whatever concerns you raise, and it decides which job fits. Replacing everything pays off when leaks are frequent, the galvanized steel is badly corroded or an outdated material runs throughout. When one run is bad, we repair that run alone. We also explain the choice between PEX and copper for an older frame. A planned remodel or addition in Aurora is the right moment to repipe, since walls will be open. You approve a firm figure first, and we pull the permit where code requires one.',
+        body: 'Our inspection covers the whole system plus whatever concerns you raise, and it decides which job fits. Replacing everything pays off when leaks are frequent, the galvanized steel is badly corroded or an outdated material runs throughout. When only one run is bad, we repair that run alone and leave the rest in place. For an older frame we also explain the choice between PEX and copper, so you know what each means for the house. If a remodel or addition in Aurora is already planned, that is the right moment to repipe, because the walls will be open anyway. You approve a firm figure first, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Aurora',
@@ -40,7 +40,7 @@ export const aurora: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in Aurora Choose Us for Repiping',
     whyParagraph:
-      'We go over the plumbing first and plan the work around your floor plan. Licensed plumbers install PEX or copper matched to the fixtures, test every line for leaks and leave a clean work area once you approve the figure.',
+      'We go over the plumbing first and plan the work around your floor plan. Once you approve the figure, licensed plumbers install PEX or copper matched to the fixtures, test every line for leaks and leave a clean work area behind them.',
     sharedFaqs: [
       {
         q: 'What signs tell you a house in Aurora is due for a repipe?',
@@ -52,7 +52,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         q: 'What goes into the cost of a repipe in Aurora?',
-        a: 'The size of the house or building, how many fixtures it has and whether you pick PEX or copper all go into it. We don’t quote by phone. You get a firm written figure after the inspection and approve it before work starts. Financing is available.',
+        a: 'The size of the house or building, how many fixtures it has and whether you pick PEX or copper all go into it. Since those only come clear on site, we don’t quote by phone; you get a firm written figure after the inspection and approve it before work starts. Financing is available if you’d rather spread the cost.',
       },
     ],
   },

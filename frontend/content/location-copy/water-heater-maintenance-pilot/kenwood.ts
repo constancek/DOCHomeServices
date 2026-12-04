@@ -27,15 +27,15 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Kenwood',
-        body: 'First the drain-down and a rinse. Minerals ride along in any supply and fall out once heated; that bed on the tank floor is what the burner or elements fight through, hence the pop. Next the anode rod is pulled: it corrodes so the lining is spared, and when there’s little left we quote one. The relief valve is lifted and its discharge pipe walked to its end. A gas heater gets burner, pilot, flue and fitting looked at; an electric one, its elements and thermostats metered. Condo closets add the pan, the shutoff and the supply hoses. Repairs only happen after you approve them.',
+        body: 'The visit starts with a drain-down and a rinse. Minerals ride along in any water supply and fall out once heated, settling into a bed on the tank floor that the burner or elements have to fight through, which is where the popping comes from. With the tank drained, we pull the anode rod, which corrodes so the lining is spared; when there’s little of it left, we quote a new one. The relief valve gets lifted and its discharge pipe walked to its end. On a gas heater we look over the burner, pilot, flue and fittings, and on an electric one we meter the elements and thermostats. Condo closets add the pan, the shutoff and the supply hoses to the list. Any repair we find waits for your approval.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Kenwood it’s worth booking when a 1960s basement tank has never met a drain hose, when a house or condo changed hands without paperwork on the heater, at the first pop, or when an owner wants several units sharing one date. It isn’t when the tank weeps through its shell; replacement is the only fix. Rust-tinted hot water, or a heater in its last stretch, gets a similar answer from us: the money is better spent on whatever replaces it. A handy owner can open the drain valve and fill a pail between our visits. One full service yearly is the plan we suggest.',
+        body: 'In Kenwood it’s worth booking when a 1960s basement tank has never met a drain hose, when a house or condo changed hands without paperwork on the heater, at the first pop, or when an owner wants several units sharing one date. It isn’t worth it when the tank weeps through its shell, because replacement is the only fix for that. Rust-tinted hot water, or a heater in its last stretch, gets a similar answer from us: the money is better spent on whatever replaces it. For heaters worth keeping, one full service yearly is the plan we suggest, and a handy owner can open the drain valve and fill a pail between our visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Kenwood',
-        body: 'Gas service is common in Kenwood. A gas tank’s visit adds burner, pilot and flue draft to the drain-down and the anode rod; an electric tank’s swaps those for element and thermostat readings. Tankless units are descaled, a small pump circulating cleaning solution through the heat exchanger before the inlet filter is cleaned. A tankless unit can free a condo closet, and we mention it once, only when a tank is due.',
+        body: 'Gas service is common in Kenwood, so many visits here cover a gas tank, which adds burner, pilot and flue draft checks to the drain-down and the anode rod. An electric tank swaps those for element and thermostat readings. Tankless units are descaled, with a small pump circulating cleaning solution through the heat exchanger before the inlet filter is cleaned. Because a tankless unit can free a condo closet, we mention it once, and only when a tank is due.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kenwood Book Water Heater Maintenance With Us',
@@ -48,11 +48,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'How often do you recommend servicing a water heater?',
-        a: 'Yearly. If popping or rumbling starts before then, get it checked sooner, since sediment is collecting on the bottom. Condo owners in Kenwood can tie the visit to the same month each year so it isn’t forgotten.',
+        a: 'Once a year. If popping or rumbling starts before then, get it checked sooner, since that noise means sediment is collecting on the bottom. Condo owners in Kenwood can tie the visit to the same month each year so it isn’t forgotten.',
       },
       {
         q: 'Should I try flushing the water heater on my own?',
-        a: 'Some of it. Bleeding a little water from the drain valve between visits is fine for a handy owner. What we’d keep: a decades-old drain valve that could drip after it’s opened, the gas burner, and lifting the relief valve. Those come with the yearly visit.',
+        a: 'Some of it. Bleeding a little water from the drain valve between visits is fine for a handy owner. We’d keep three things for ourselves: a decades-old drain valve that could drip after it’s opened, the gas burner, and lifting the relief valve, all of which come with the yearly visit.',
       },
     ],
   },

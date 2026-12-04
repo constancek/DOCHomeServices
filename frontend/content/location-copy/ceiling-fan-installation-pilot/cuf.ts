@@ -8,7 +8,7 @@ export const cuf: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'As a tenant in CUF, can I ask for a ceiling fan?',
-      a: 'You can ask, and the landlord decides. The owner or manager approves the fan and calls us to book it, since it becomes part of the property. Ohio’s ORC 5321.04 (A)(4) puts the upkeep of fixtures the landlord supplies, a fan included, on the landlord. We hang fans, not leases. Swapping a remote battery is still yours to do.',
+      a: 'You can ask, and the landlord decides. The owner or manager approves the fan and calls us to book it, since it becomes part of the property, and Ohio’s ORC 5321.04 (A)(4) puts the upkeep of fixtures the landlord supplies, a fan included, on the landlord. We hang the fan for whoever books it and stay out of the lease, though swapping a remote battery is still yours to do.',
     },
     {
       q: 'Will a fan hold on the old plaster ceilings in CUF?',
@@ -31,16 +31,16 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in CUF',
-        body: 'A tenant can do a little and an owner a little more. Anyone can change a remote battery, check that the wall switch and the chain under the light are on, and push the small direction toggle on the motor. An owner can tighten loose blade and bracket screws and work through the balancing kit. After that it’s electrician work, and in a rental the owner books it. That covers a light-only box, new cable or a new switch, a stairwell ceiling, and a fan that hums, smells hot or makes the lights blink. We do Recessed Lighting and Lighting Fixture Installation as well.',
+        body: 'A tenant can do a little and an owner a little more. Anyone can change a remote battery, check that the wall switch and the chain under the light are on, and push the small direction toggle on the motor. An owner can go further, tightening loose blade and bracket screws and working through the balancing kit. Past that point it becomes electrician work, and in a rental the owner books it. That covers a light-only box, new cable or a new switch, a fan over a stairwell ceiling, and a fan that hums, smells hot or makes the lights blink. The same visit can take in other ceiling work too, since we do Recessed Lighting and Lighting Fixture Installation as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in CUF',
-        body: 'Old houses in this part of town are drafty, and in a room with a high plaster ceiling the heat drifts up and stays there. Through the cold months, set the blades turning clockwise at the lowest speed. They push the warm layer down the walls without stirring up a chill, so the room evens out and the furnace or heat pump can ease off. Anchored to wood, the fan runs safely either way.',
+        body: 'Old houses in this part of town are drafty, and in a room with a high plaster ceiling the heat drifts up and stays there. Through the cold months, set the blades turning clockwise at the lowest speed. They push the warm layer down the walls without stirring up a chill, so the room evens out and the furnace or heat pump can ease off. As long as the fan is anchored to wood, it runs safely in either direction.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in CUF Choose Us for Ceiling Fans',
     whyParagraph:
-      'Most wobbly fans we find here hang from pancake boxes nailed to lath. Our licensed electricians look before mounting, tell the owner when balancing is enough, and wire every fan to code at an agreed price.',
+      'Most wobbly fans we find here hang from pancake boxes nailed to lath, so our licensed electricians look at the box before mounting anything. They tell the owner when balancing is enough, and wire every fan to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'How are ceiling fan jobs priced for rentals in CUF?',

@@ -12,7 +12,7 @@ export const northgate: LocationServiceCopy = {
     },
     {
       q: 'Who books a new light for an apartment in Northgate?',
-      a: 'Your management office does, after it approves the job. Ohio’s landlord statute, ORC 5321.04(A)(4), puts the upkeep of supplied electrical fixtures on the owner, who has to keep them in good and safe working order. Our trade is hanging lights rather than reading leases. Swapping a burnt-out bulb stays with you.',
+      a: 'Your management office does, after it approves the job. Ohio’s landlord statute, ORC 5321.04(A)(4), puts the upkeep of supplied electrical fixtures on the owner, who has to keep them in good and safe working order, so the request goes through them. Our trade is hanging lights rather than reading leases, and the one part that stays with you is swapping a burnt-out bulb.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Northgate',
-        body: 'Before booking, screw in a known-good bulb, flip the wall switch a couple of times, glance at the panel for a tripped breaker, and confirm any dimmer on that circuit is labelled for LED. Once we drop a tired fixture in Northgate, we tug on the box to see if it’s still fastened to a joist, inspect each splice for heat damage and meter for a working ground. Houses from that era usually carry one, though we test anyway. Splices or boxes that fall short of code get redone, then the new light is leveled, wired and switched on in front of you.',
+        body: 'Before booking, screw in a known-good bulb, flip the wall switch a couple of times, glance at the panel for a tripped breaker, and confirm any dimmer on that circuit is labeled for LED. When the fault turns out to be the fixture and we take the tired one down in Northgate, we tug on the box to see if it’s still fastened to a joist, inspect each splice for heat damage and meter for a working ground. Houses from that era usually carry one, though we test anyway. Splices or boxes that fall short of code get redone, then the new light is leveled, wired and switched on in front of you.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Northgate',
@@ -35,7 +35,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Northgate',
-        body: 'Nearly every fixture sold now is built around LED, which means even light, a smaller draw on the meter, cooler canopies and long stretches between ladder trips. A bedroom that has leaned on one lamp finally gets light from above. In kitchens, a ceiling fixture handles the room while island pendants handle the chopping. Dining lights should pool on the table, and family rooms feel better with a ceiling light working alongside lamps.',
+        body: 'Nearly every fixture sold now is built around LED, which means even light, a smaller draw on the meter, cooler canopies and long stretches between ladder trips. That changes rooms that never had good overhead light, so a bedroom that has leaned on one lamp finally gets light from above. Each room then gets the mix that suits it. In kitchens, a ceiling fixture handles the room while island pendants handle the chopping, dining lights should pool on the table, and family rooms feel better with a ceiling light working alongside lamps.',
       },
     ],
     whyTitle: 'Why Ranch and Split-Level Owners in Northgate Choose Us for Light Fixtures',
@@ -48,11 +48,11 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'Can several fixtures in Northgate be done in one trip?',
-        a: 'Usually. Most installs wrap up in a single visit, and the length follows the count of fixtures and splices. Running cable to a den that never had a ceiling light adds time compared with a straight swap, and we lay that out alongside the quote.',
+        a: 'Usually, yes. Most installs wrap up in a single visit, and how long it takes follows the count of fixtures and splices. A straight swap at an existing box goes quickly, while running cable to a den that never had a ceiling light adds time, and we lay that difference out alongside the quote so you know what the day looks like.',
       },
       {
         q: 'Are LED fixtures sensible in a 1960s house in Northgate?',
-        a: 'They are. Modern fixtures are mostly designed around LED, giving strong, steady light while pulling less power, staying cool to the touch and outlasting older bulbs by a long way. Fewer bulb changes and a smaller lighting bill follow over the years.',
+        a: 'They are. Modern fixtures are mostly designed around LED, giving strong, steady light while pulling less power, staying cool to the touch and outlasting older bulbs by a long way, so over the years you change fewer bulbs and pay a smaller lighting bill.',
       },
     ],
   },

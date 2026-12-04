@@ -27,15 +27,15 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Crescent Springs',
-        body: 'With this much electric heat in town, circuit capacity is the headline. Adding and balancing circuits means none of them run warm through a cold night, and there’s room left for a heat pump, a bigger range, chargers and fresh lighting. If a house has aluminum, trading it for copper ends the loosening and heat at every joint. Electrical faults are one of the leading reasons homes catch fire, and overloads and tired insulation raise that risk, so wiring to current code makes a real difference. The system behaves more steadily and efficiently, and buyers value updated wiring.',
+        body: 'With this much electric heat in town, circuit capacity is the headline. Adding and balancing circuits means none of them run warm through a cold night, and there’s room left for a heat pump, a bigger range, chargers and fresh lighting. If a house has aluminum, trading it for copper ends the loosening and heat at every joint. All of that bears on safety, because electrical faults are one of the leading reasons homes catch fire, and overloads and tired insulation raise that risk, so wiring to current code makes a real difference. Day to day, the system behaves more steadily and efficiently, and when you sell, buyers value updated wiring.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Crescent Springs',
-        body: 'Here the answer is usually partial, and readings are how we know. Typical jobs are a bedroom circuit that keeps failing, new countertop lines for a remodel, a few aluminum terminations made safe, or three-prong receptacles in place of two-prong ones. When aluminum runs through the whole house, you see a full-rewire quote beside the smaller one, with new breakers, an even load and a panel upgrade if the box is out of room. The decision is yours. Try the reset on any tripped GFCI in the kitchen, bath, garage or patio before calling.',
+        body: 'Here the answer is usually partial, and readings are how we know. Typical jobs are a bedroom circuit that keeps failing, new countertop lines for a remodel, a few aluminum terminations made safe, or three-prong receptacles in place of two-prong ones. When aluminum runs through the whole house, you see a full-rewire quote beside the smaller one, with new breakers, an even load and a panel upgrade if the box is out of room, and the choice between them is yours. One thing to try before calling: a dead outlet in the kitchen, bath, garage or patio may only need the reset on a tripped GFCI.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Crescent Springs',
-        body: 'You go on living at home while we work. Our electricians handle one room at a stretch and warn you before cutting power. Each wall or ceiling opening appears in the signed scope. For a condo or apartment, we coordinate access and shutoffs with the association or property manager. Filing the permit and bringing in the inspector are both on us.',
+        body: 'You go on living at home while we work, because our electricians handle one room at a stretch and warn you before cutting power. Nothing gets opened by surprise either, since each wall or ceiling opening appears in the signed scope. For a condo or apartment, we coordinate access and shutoffs with the association or property manager, and filing the permit and bringing in the inspector are both on us.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Crescent Springs Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const crescentSprings: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price rewiring in Crescent Springs?',
-        a: 'Testing first, then a fixed rate. Floor area, circuit count, how easily we can fish wire through finished walls and whether the panel changes all shape it. One new circuit is a small job next to a whole house, and you approve the figure first.',
+        a: 'We test first, then set a fixed rate. Floor area, circuit count, how easily we can fish wire through finished walls and whether the panel changes all shape it, so one new circuit is a small job next to a whole house. You approve the figure before we start.',
       },
       {
         q: 'Can we stay in our home while it’s rewired in Crescent Springs?',

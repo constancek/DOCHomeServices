@@ -29,11 +29,11 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Most Crescent Springs heating runs on electricity, so the breaker panel is your first stop: an electric furnace or air handler often has two breakers, and both need to be on. Then confirm the thermostat is set to heat and has live batteries, replace a dusty filter and press the closet unit’s cover panel firmly into place. Heat back? You can skip the visit. If a gas furnace is in the picture and you smell gas, get out without using switches and call the gas company from outside. A sounding carbon monoxide alarm means leaving first, calling second.',
+        body: 'Most Crescent Springs heating runs on electricity, so the breaker panel is your first stop: an electric furnace or air handler often has two breakers, and both need to be on. Then confirm the thermostat is set to heat and has live batteries, replace a dusty filter and press the closet unit’s cover panel firmly into place. If the heat comes back after that, you can skip the visit. If a gas furnace is in the picture and you smell gas, get out without using switches and call the gas company from outside. A sounding carbon monoxide alarm means leaving first, calling second.',
       },
       {
         title: 'Repair or Replace Your Furnace in Crescent Springs?',
-        body: 'Decide on the equipment in front of you. A condo built in 1995 may already be on its second heat pump, and if that one is fairly recent, a new defrost board, sequencer or blower motor makes sense. Heating elements that keep burning out, or a heat pump compressor that has quit, can tip the numbers toward replacing. On gas furnaces, a cracked heat exchanger is a carbon monoxide risk, so that furnace stays off. Replacement needs a permit from Planning and Development Services of Kenton County. A Duke Energy Kentucky bill that jumps in mild weather often means backup heat is doing the work.',
+        body: 'Decide on the equipment in front of you. A condo built in 1995 may already be on its second heat pump, and if that one is fairly recent, a new defrost board, sequencer or blower motor makes sense. Heating elements that keep burning out, or a heat pump compressor that has quit, can tip the numbers toward replacing. On gas furnaces, a cracked heat exchanger is a carbon monoxide risk, so that furnace stays off. If replacement is the answer, it needs a permit from Planning and Development Services of Kenton County. One clue to watch for along the way: a Duke Energy Kentucky bill that jumps in mild weather often means backup heat is doing the work.',
       },
     ],
     whyTitle: 'Why Crescent Springs Residents Call Us for Heating',
@@ -50,7 +50,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         q: 'Why is my Crescent Springs heat blowing cold air?',
-        a: 'On a heat pump, air feels cool during a defrost cycle, and that is normal for a few minutes. If it lasts, the reversing valve, refrigerant or backup strips may have failed. Electric furnaces blow cold when elements or sequencers burn out. Check the thermostat is on heat and the fan on auto first.',
+        a: 'On a heat pump, air feels cool during a defrost cycle, and that is normal for a few minutes. If it lasts, the reversing valve, refrigerant or backup strips may have failed, while electric furnaces blow cold when elements or sequencers burn out. Before suspecting any of those parts, check that the thermostat is on heat and the fan is on auto, since the wrong setting alone can send cool air through the vents.',
       },
     ],
   },

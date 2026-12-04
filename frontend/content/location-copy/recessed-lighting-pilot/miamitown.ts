@@ -8,7 +8,7 @@ export const miamitown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'May a tenant arrange recessed lights in an apartment in Miamitown?',
-      a: 'Opening a ceiling needs the owner’s blessing, so your landlord or the complex office books us directly. Replacing a burned-out bulb stays fine for you. Ohio’s ORC 5321.04 obliges landlords to keep supplied electrical fixtures in good and safe working order. Lease disputes aren’t ours; wiring is.',
+      a: 'Opening a ceiling needs the owner’s blessing, so your landlord or the complex office books us directly. Replacing a burned-out bulb stays fine for you to do yourself. The landlord’s side has a legal basis too, since Ohio’s ORC 5321.04 obliges landlords to keep supplied electrical fixtures in good and safe working order. Lease disputes aren’t ours to settle, but the wiring is.',
     },
     {
       q: 'Who inspects recessed lighting wiring in Miamitown?',
@@ -27,7 +27,7 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Miamitown',
-        body: 'Owners tend to phone after tenants grumble that a unit feels gloomy, usually because a single dome lights the middle and lamps cover the rest. Gap planning sorts that out. Downlights spread thin leave murky stripes, and too many crowded together bleach a room and its walls. With so many residents here living alone, many of them older, we put clear light along walkways, kitchen counters and seating. Our walkthrough looks at each ceiling, chooses a housing, then wires, mounts and powers every can to confirm it. Owners leave with a recommended fixture count room by room.',
+        body: 'Owners tend to phone after tenants grumble that a unit feels gloomy, usually because a single dome lights the middle and lamps cover the rest. Planning the gaps between fixtures sorts that out, since downlights spread thin leave murky stripes and too many crowded together bleach a room and its walls. With so many residents here living alone, many of them older, we put clear light along walkways, kitchen counters and seating. Our walkthrough looks at each ceiling and chooses a housing, then we wire, mount and power every can to confirm it, and owners leave with a recommended fixture count room by room.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Miamitown',
@@ -35,7 +35,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Miamitown',
-        body: 'LED downlights mean fewer maintenance tickets for burned-out bulbs across a property. Galley counters receive steady task light, and bathrooms get a housing listed for steam. Shared stairwells stay lit top to bottom, which matters for residents moving carefully at night. Living rooms open up with nothing hanging down, and the power draw drops well below what those old domes used to pull.',
+        body: 'LED downlights mean fewer maintenance tickets for burned-out bulbs across a property, and they suit each kind of room in it. Galley counters receive steady task light, and bathrooms get a housing listed for steam. Shared stairwells stay lit top to bottom, which matters for residents moving carefully at night. Living rooms open up with nothing hanging down, and across all of it the power draw drops well below what those old domes used to pull.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Miamitown Choose Us for Recessed Lighting',

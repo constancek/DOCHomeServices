@@ -31,7 +31,7 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Walnut Hills',
-        body: 'On an old house in Walnut Hills, porches and pocket yards want compact fixtures that look right. A flush ceiling lamp or wall lanterns suit a front porch, and since the porch roof sheds the rain, a damp rating is the correct one. In an open rear yard or courtyard, wet-rated fixtures are the rule. Across a narrow yard, café strings work well hung from a support cable with strain relief. Step lights help on a back stoop, and an accent can wash an old brick wall. If the porch lamp dies, check the wall switch and the breaker first.',
+        body: 'On an old house in Walnut Hills, porches and pocket yards want compact fixtures that look right. A flush ceiling lamp or wall lanterns suit a front porch, and since the porch roof sheds the rain, a damp rating is the correct one. In an open rear yard or courtyard, with nothing overhead, wet-rated fixtures are the rule. Across a narrow yard, café strings work well hung from a support cable with strain relief. Step lights help on a back stoop, and an accent can wash an old brick wall. Should the porch lamp ever die, check the wall switch and the breaker first.',
       },
       {
         title: 'Patio Lighting Layouts in Walnut Hills',
@@ -39,7 +39,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Walnut Hills',
-        body: 'Old houses here were wired before anyone wanted power out back, so an outdoor receptacle is rare in Walnut Hills. A new circuit usually drops through the basement, exits the rear foundation or climbs into the porch ceiling, and ends at a switch by the door. A GFCI heads it and splices live in gasketed boxes made for January lows near 23°F. Inspection Bureau, Inc. (IBI) reviews the permit we pull when required, and the price comes first.',
+        body: 'Old houses here were wired before anyone wanted power out back, so an outdoor receptacle is rare in Walnut Hills and most patio jobs begin with a new circuit. It usually drops through the basement, exits the rear foundation or climbs into the porch ceiling, and ends at a switch by the door. A GFCI heads it, and the splices live in gasketed boxes made for January lows near 23°F. Inspection Bureau, Inc. (IBI) reviews the permit we pull when required, and the price comes before any of it.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Walnut Hills Choose Us for Patio Lighting',

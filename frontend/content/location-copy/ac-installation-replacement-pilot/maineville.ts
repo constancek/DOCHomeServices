@@ -4,7 +4,7 @@ export const maineville: LocationServiceCopy = {
   localParagraph:
     'In Maineville, the house usually isn’t the obstacle; the equipment is. Census figures put the median home at 2004, with 54.5% built since 2000, so subdivision ducts, pads and wiring are already sized for cooling and most jobs are a direct changeout. Over half the homes heat with electricity, which makes a heat pump the likeliest system we’re replacing. Apartments account for some of the rest, and there the owner decides. Expect a fixed figure before we touch anything, and an honest word when a repair would be enough.',
   emergencyParagraph:
-    'Seniors, babies and anyone ill or prone to breathing trouble struggle first when a house turns hot, and the National Weather Service puts about 21 days a year at 90F or more around here. Say so if one of them is home in Maineville without cooling. Most such calls get a same-day replacement with the unit stocked, weekends included.',
+    'Seniors, babies and anyone ill or prone to breathing trouble struggle first when a house turns hot, and the National Weather Service puts about 21 days a year at 90F or more around here. If one of them is home in Maineville without cooling, say so when you call so we know who is waiting in the heat. Most such calls get a same-day replacement with the unit stocked, weekends included.',
   commonIntro:
     'Since most houses in Maineville were built after 1990, these signs usually mean the builder’s original system has had its run.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Maineville',
-        body: 'Even in a newer house, the builder’s original unit may not be the right size, so we run a heat-gain figure for a Cincinnati summer before choosing. Too big a system short-cycles and leaves the upstairs muggy. Ducts get checked for leaks and for runs that starve far rooms. Many homes here heat with electricity, so we’ll explain a heat pump replacement once and let you decide. The outdoor unit is matched to the coil and air handler, set level, and the old one is hauled off with its refrigerant recovered.',
+        body: 'Even in a newer house, the builder’s original unit may not be the right size, so we run a heat-gain figure for a Cincinnati summer before choosing, because too big a system short-cycles and leaves the upstairs muggy. The ducts matter as much as the unit, so they get checked for leaks and for runs that starve far rooms. Many homes here heat with electricity, so we’ll explain a heat pump replacement once and let you decide. Whatever you pick, the outdoor unit is matched to the coil and air handler and set level, and the old one is hauled off with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Maineville',
-        body: 'A replacement AC or heat pump can go on financing. Approval returns an instant credit decision, and paying off early never costs extra. Because the flat-rate price is signed before any work, a unit that gives out in the first heat wave in Maineville can be replaced right away rather than once the budget recovers. Owners with rental units here can finance theirs too.',
+        body: 'A replacement AC or heat pump can go on financing, with an instant credit decision on approval and no extra cost for paying off early. Because the flat-rate price is signed before any work, a unit that gives out in the first heat wave in Maineville can be replaced right away rather than once the budget recovers, and owners with rental units here can finance theirs the same way.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for AC Installation',

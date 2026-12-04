@@ -12,7 +12,7 @@ export const evanston: LocationServiceCopy = {
     },
     {
       q: 'Can you add a fan to an upstairs bathroom that has only a window in Evanston?',
-      a: 'Yes. Upstairs baths in older houses usually sit right under the attic, which keeps the duct short. We cut in a fan sized for the room, wire it to code, duct it to a roof cap and patch the plaster around the opening. A window can’t clear steam in winter, when nobody opens it.',
+      a: 'Yes. Upstairs baths in older houses usually sit right under the attic, which keeps the duct short. A window can’t clear steam in winter, when nobody opens it, so the fan does that work instead. We cut in a fan sized for the room, wire it to code, duct it to a roof cap and patch the plaster around the opening.',
     },
     {
       q: 'Who handles a broken fan in a rented two-family in Evanston?',
@@ -44,7 +44,7 @@ export const evanston: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before we recommend anything in Evanston, a licensed electrician has tested the fan’s pull and found where its air ends up. Keeping your fan comes first when it’s sound. New ones are wired and vented to code, price approved first.',
+      'Before we recommend anything in Evanston, a licensed electrician has tested the fan’s pull and found where its air ends up. When the fan is sound, keeping it comes first, and when it isn’t, the new one is wired and vented to code at a price you approve first.',
     sharedFaqs: [
       {
         q: 'How do you set the price for a bathroom fan job in Evanston?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
-    'Most homes in Lincoln Heights are rented, 73.6% by Census figures, so a furnace tune-up here is usually booked by a landlord or property manager, not the tenant. The housing is mainly from the 1960s and 1970s, split between houses and apartment buildings, and heating divides almost evenly, with gas at 52.6% and electricity making up the rest. Closet furnaces in apartments and basement units in older houses get the same check. Owners hear the flat price first, and we say so if a furnace needs nothing.',
+    'Most homes in Lincoln Heights are rented, 73.6% by Census figures, so a furnace tune-up here is usually booked by a landlord or property manager, not the tenant. The housing is mainly from the 1960s and 1970s, split between houses and apartment buildings, and heating divides almost evenly, with gas at 52.6% and electricity making up the rest. Whether the furnace sits in an apartment closet or the basement of an older house, it gets the same check, and the owner who books it hears the flat price first. If a furnace needs nothing, we say so.',
   commonIntro:
     'In Lincoln Heights, most tune-ups are booked by owners and managers of rental units. These are the usual triggers:',
   localFaqs: [
@@ -27,20 +27,20 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Lincoln Heights',
-        body: 'Closet unit or basement, a furnace in Lincoln Heights gets one routine. Filter checked and replaced. Blower: motor inspected, wheel cleaned. Thermostat and controls tested; wiring snugged up; safety controls, among them the limit switch, flame sensor and pressure switch, each proven to trip. Gas units then have their igniter and burners watched, the flame judged, the heat exchanger examined for cracks and the venting traced outdoors. Electric units get element tests in place of that. Every furnace finishes with a full heating cycle. The owner sees a price on any repair first, and nothing gets replaced without a yes.',
+        body: 'Closet unit or basement, a furnace in Lincoln Heights gets one routine. We check the filter and replace it, inspect the blower motor and clean its wheel, then test the thermostat and controls and snug up the wiring. The safety controls, among them the limit switch, flame sensor and pressure switch, are each proven to trip. On gas units we then watch the igniter and burners, judge the flame, examine the heat exchanger for cracks and trace the venting outdoors, while electric units get element tests in place of that. Every furnace finishes with a full heating cycle, and the owner sees a price on any repair first, with nothing replaced without a yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners in Lincoln Heights get value from a fall round when units change hands or tenants and nobody has a service record, when a tenant reports a new rattle, squeal or short cycling, or when a scorched-dust smell is still there days into the season. Booking several units together saves trips. A furnace with service inside the past year that runs right doesn’t need it. A unit making no heat is a Furnace Repair job, not a tune-up, and a furnace with a cracked heat exchanger we’ve already found should be replaced. Heat pumps and boilers have their own services. Each furnace, once a year.',
+        body: 'Owners in Lincoln Heights get value from a fall round when units change hands or tenants and nobody has a service record, when a tenant reports a new rattle, squeal or short cycling, or when a scorched-dust smell is still there days into the season. Booking several units together saves trips. A furnace with service inside the past year that runs right doesn’t need it. Some calls belong under other services: a unit making no heat is a Furnace Repair job, not a tune-up, a furnace with a cracked heat exchanger we’ve already found should be replaced, and heat pumps and boilers have their own services. For everything else, the rhythm is each furnace, once a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Lincoln Heights',
-        body: 'Lincoln Heights is split nearly evenly between gas and electric heat, so we arrive ready for either. On gas, the burners and igniter get watched, the flame sensor cleaned, the gas fitting checked, and the heat exchanger and vent examined. On electric, we meter the elements, test the sequencers, check the wiring and confirm air moves through the cabinet. Some electric heat here is a heat pump; name your unit types when booking.',
+        body: 'Lincoln Heights is split nearly evenly between gas and electric heat, so we arrive ready for either. On gas, the burners and igniter get watched, the flame sensor cleaned, the gas fitting checked, and the heat exchanger and vent examined. On electric, we meter the elements, test the sequencers, check the wiring and confirm air moves through the cabinet. Some of the electric heat here is a heat pump rather than a furnace, so name your unit types when booking and we bring what each one needs.',
       },
     ],
     whyTitle: 'Why Landlords in Lincoln Heights Book Furnace Maintenance With Us',
     whyParagraph:
-      'In Lincoln Heights, rental owners need furnaces done in batches, priced so each unit can be approved on its own. Our technicians are licensed and insured and have passed background checks and drug tests. Family owned since 1993.',
+      'In Lincoln Heights, rental owners need furnaces done in batches, priced so each unit can be approved on its own. Our technicians are licensed and insured and have passed background checks and drug tests, and the business has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How do you price furnace maintenance for rentals in Lincoln Heights?',

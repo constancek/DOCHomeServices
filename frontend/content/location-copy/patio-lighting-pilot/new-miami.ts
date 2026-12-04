@@ -12,7 +12,7 @@ export const newMiami: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in New Miami. Can I get the porch lit?',
-      a: 'Hardwired porch lights need your landlord’s okay first, and the landlord or a property manager sets up the visit. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep the electrical fixtures he or she supplies safe and working. We wire porches, not leases, so pass word of a dead fixture to the owner.',
+      a: 'Hardwired porch lights need your landlord’s okay first, and the landlord or a property manager sets up the visit. Under ORC 5321.04 (A)(4), an Ohio landlord has to keep the electrical fixtures he or she supplies safe and working, so a dead porch fixture is something to pass on to the owner. We wire porches and leave the lease to the two of you.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in New Miami',
-        body: 'Older houses in the village often never got an exterior receptacle, so we run a dedicated feed through a soffit to the porch or down a slim trench in the yard to the back slab, and add a switch inside. Ground-fault protection leads that feed, and every joint is sealed in a weatherproof box. About 100 nights a year reach freezing or colder, NOAA says, and tape gives up. We price that run first and handle the permit.',
+        body: 'Older houses in the village often never got an exterior receptacle, so we run a dedicated feed through a soffit to the porch or down a slim trench in the yard to the back slab, and add a switch inside. Ground-fault protection leads that feed, and every joint is sealed in a weatherproof box rather than taped, because about 100 nights a year reach freezing or colder, NOAA says, and tape gives up. We price that run first and handle the permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in New Miami Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'How disruptive is porch lighting work in New Miami?',
-        a: 'Hardly at all. Most patio installs are done in a single day. A new fixture on existing porch wiring goes up with almost no mess. Fresh wiring could open a soffit or need a slim trench across the yard, and we explain where before beginning.',
+        a: 'Hardly at all, and most patio installs are done in a single day. A new fixture on existing porch wiring goes up with almost no mess, while fresh wiring could open a soffit or need a slim trench across the yard, and we explain where before beginning.',
       },
       {
         q: 'How do you connect porch and patio lights safely in New Miami?',

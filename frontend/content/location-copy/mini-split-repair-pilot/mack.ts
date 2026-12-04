@@ -4,7 +4,7 @@ export const mack: LocationServiceCopy = {
   localParagraph:
     'Mack is a neighborhood of houses from the 1980s and 1990s, and that shapes our ductless calls. The Census puts the median build year at 1981 and owners in 94.4% of homes, so a mini-split here was usually added by an owner later, in a finished basement, a room over the garage or a porch closed in after the fact. Those systems are now old enough to start failing one part at a time. We test, show you which part, and settle a flat price with you up front.',
   emergencyParagraph:
-    'Around 21 afternoons a summer top 90F by National Weather Service records, and a closed-in porch with a dead head gets dangerous. Aging parents, newborns and anyone ill feel it first. Shut off the breaker if the head pours water or you catch a hot electrical smell. Expect us that day on most calls, weekends too.',
+    'Around 21 afternoons a summer top 90F by National Weather Service records, and on those days a closed-in porch with a dead head gets dangerous, with aging parents, newborns and anyone ill feeling it first. Shut off the breaker if the head pours water or you catch a hot electrical smell. Expect us that day on most calls, weekends too.',
   commonIntro:
     'Mini-split work in Mack is mostly in single-family houses where an owner added a head or two to rooms the furnace and central air never handled well. Here’s what fails most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Owners in Mack can often skip a visit by checking a few things. Batteries die in remotes all the time, and a remote stuck on fan only won’t cool or heat, so swap them and pick the right mode. Look for a tripped breaker in the panel and a pulled disconnect at the outdoor unit. The head’s front cover lifts off its hinge, and the filters behind it wash clean in the sink. Rake grass clippings and leaves off the condenser. Following a power cut, cycle the breaker off briefly and back on. Book us for a dripping head, a code that returns, or frost on the copper.',
+        body: 'Owners in Mack can often skip a visit by checking a few things first. Batteries die in remotes all the time, and a remote stuck on fan only won’t cool or heat, so swap the batteries and pick the right mode. If the unit is dead, look for a tripped breaker in the panel and a pulled disconnect at the outdoor unit. The head’s front cover lifts off its hinge, and the filters behind it wash clean in the sink. Outside, rake grass clippings and leaves off the condenser so it can move air. Following a power cut, cycle the breaker off briefly and back on to reset it. If none of that settles it, book us for a dripping head, a code that returns, or frost on the copper.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Mack',

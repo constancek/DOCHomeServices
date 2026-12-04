@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hamilton: LocationServiceCopy = {
   localParagraph:
-    'Hamilton has a deep stock of old houses, and Census figures put more than a quarter of them before 1940. Those may still hide ungrounded knob-and-tube behind the plaster. Streets built after the war usually have wiring that still works but was laid out for a fraction of what a family plugs in now. Close to half the homes are rentals. Every job begins with a circuit test, you hear it plainly if nothing needs replacing, and the flat price and scope are signed off before any plaster comes down.',
+    'Hamilton has a deep stock of old houses, and Census figures put more than a quarter of them before 1940, where ungrounded knob-and-tube may still hide behind the plaster. Streets built after the war usually have wiring that still works but was laid out for a fraction of what a family plugs in now. Close to half the homes are rentals. Whatever the age, every job begins with a circuit test, you hear it plainly if nothing needs replacing, and the flat price and scope are signed off before any plaster comes down.',
   commonIntro:
     'Among the 19th-century houses and postwar blocks of Hamilton, worn-out wiring tends to give these warnings:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const hamilton: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Hamilton',
-        body: 'How big the job gets depends on the readings, not on the address. Two bad rooms, a kitchen asking for its own appliance lines, or ungrounded receptacles that want replacing all count as smaller jobs. When knob-and-tube or first-generation wiring shows up floor after floor, you’ll see two quotes side by side, partial and full, and the full one includes new breakers, an evened-out load and a bigger panel if the present one has run out of space. Look for a tripped GFCI receptacle in a bath or basement first, since one can kill several others. A fuse box sitting over healthy wiring may only need a panel change.',
+        body: 'How big the job gets depends on the readings, not on the address. Two bad rooms, a kitchen asking for its own appliance lines, or ungrounded receptacles that want replacing all count as smaller jobs. When knob-and-tube or first-generation wiring shows up floor after floor, you’ll see two quotes side by side, partial and full, and the full one includes new breakers, an evened-out load and a bigger panel if the present one has run out of space. Before booking, look for a tripped GFCI receptacle in a bath or basement, since one can kill several others. And a fuse box sitting over healthy wiring may only need a panel change.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Hamilton',
-        body: 'Families rarely leave during the work. We agree the order of rooms with you, give warning before the power drops, and mark on paper which walls and ceilings we’ll open. Electrical permits come from the City of Hamilton itself, and the city only lets registered contractors apply. We hold that registration and book the city inspection. If the service changes, the city utility owns the meter.',
+        body: 'Families rarely leave during the work. We agree the order of rooms with you, give warning before the power drops, and mark on paper which walls and ceilings we’ll open, so you can plan each day around it. The permit side is settled before we start: electrical permits come from the City of Hamilton itself, and the city only lets registered contractors apply. We hold that registration and book the city inspection. If the service changes, the city utility is part of it too, because it owns the meter.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hamilton Choose Us for Home Rewiring',
@@ -44,7 +44,7 @@ export const hamilton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price rewiring for a house in Hamilton?',
-        a: 'With a flat rate set after testing. Square footage, the count of new circuits, how stubborn the plaster and lath are, and any panel work move the number up or down. A partial job is quoted on its own, so you can compare before you commit.',
+        a: 'We set a flat rate after testing the wiring. Square footage, the count of new circuits, how stubborn the plaster and lath are, and any panel work all move the number up or down. If you would rather do part of the house, that partial job is quoted on its own, so you can compare the two before you commit.',
       },
       {
         q: 'Can tenants or owners stay home during a rewire in Hamilton?',

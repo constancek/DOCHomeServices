@@ -4,7 +4,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
     'At the Villages of Roll Hill, heat pump problems go to the leasing office first, and management decides who repairs them. The neighborhood is one large complex of garden apartments and townhouse rows, and Census figures show 86.4% of homes in the surrounding area are rented. Electricity heats 37.7% of those homes, a figure that includes electric furnaces and baseboard as well as heat pumps. When management sends us, we test the unit and price the repair for them before work starts.',
   emergencyParagraph:
-    'Two in three people here are under 18, so a heat pump that stops in January means children in a cold apartment. NOAA puts the normal January low at CVG near 23F. Report it to management at once, and say so if a baby or someone ill is at home. Once we’re sent, most repairs happen that day, weekends included.',
+    'Two in three people here are under 18, so a heat pump that stops in January means children in a cold apartment, with the normal January low at CVG near 23F per NOAA. Report it to management at once, and say so if a baby or someone ill is at home. Once we’re sent, most repairs happen that day, weekends included.',
   commonIntro:
     'Homes here are 1960s townhouse rows and garden apartments, renovated between 2010 and 2012. Where a unit has a heat pump, these four faults are the likeliest:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does heat pump repair cost at the Villages of Roll Hill?',
-        a: 'Management gets the price once we’ve found the fault. A burned-out contactor or a stuck defrost board is a smaller job. A refrigerant leak takes longer to trace. Each unit gets one flat-rate price to approve before work, and there are no overtime fees for weekend calls.',
+        a: 'Management gets the price once we’ve found the fault, and the fault decides the size of it. A burned-out contactor or a stuck defrost board is a smaller job, while a refrigerant leak takes longer to trace. Each unit gets one flat-rate price to approve before work, and there are no overtime fees for weekend calls.',
       },
       {
         q: 'Should Roll Hill management repair or replace a failing heat pump?',

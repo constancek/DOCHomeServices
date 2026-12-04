@@ -136,7 +136,7 @@ export default function UniversityPage() {
       <section className="bg-cream py-14">
         <div className="container-page grid gap-10 lg:grid-cols-2 lg:items-center">
           <div
-            className="aspect-[4/3] rounded-2xl bg-brand-200 bg-cover bg-center shadow-card"
+            className="aspect-[4/3] rounded-2xl bg-brand-200 bg-cover bg-center shadow-card lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/orange-shirt.webp)' }}
             role="img"
             aria-label="Degree of Comfort University team"

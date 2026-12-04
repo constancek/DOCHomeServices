@@ -27,11 +27,11 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Pendleton',
-        body: 'Among the old tenements of Pendleton, the clearest case for LED is any lamp that hardly ever goes dark. A filament bulb turns most of its power into heat, whereas an LED gives off light straight from current crossing a semiconductor, so it draws less and needs replacing far less often. We survey each flat or shared hall, suggest fittings and positions, map the connections, install, check brightness and confirm code. Inside a flat that could mean a strip under the cupboards in a narrow kitchen or a warm lamp in an antique pendant. If one fitting stops, try a spare bulb and test the toggle and breaker.',
+        body: 'Among the old tenements of Pendleton, the clearest case for LED is any lamp that hardly ever goes dark. A filament bulb turns most of its power into heat, whereas an LED gives off light straight from current crossing a semiconductor, so it draws less and needs replacing far less often. We survey each flat or shared hall, suggest fittings and positions, map the connections, install, check brightness and confirm code. Inside a flat, that could mean a strip under the cupboards in a narrow kitchen or a warm lamp in an antique pendant. When an existing fitting stops, the first checks are simple: try a spare bulb and test the toggle and breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Pendleton',
-        body: 'Dimmers from the filament years were sized for bulbs drawing far more current, so in a pre-war flat they often crackle or make a new LED strobe. One designed for LED fixes that quickly. Older fittings, toggles and runs sometimes need bringing to current code before LED hangs, which comes up often in tenements this old. Cupboard strips and recessed housings call for new cable, and a corridor or flat gaining several fittings may want its own circuit. The owner sees and approves the wiring figure before any wall is opened, and Inspection Bureau, Inc. (IBI) inspects electrical permits for the city.',
+        body: 'Dimmers from the filament years were sized for bulbs drawing far more current, so in a pre-war flat they often crackle or make a new LED strobe, and one designed for LED fixes that quickly. The wiring behind them can be the bigger question: older fittings, toggles and runs sometimes need bringing to current code before LED hangs, which comes up often in tenements this old. Cupboard strips and recessed housings call for new cable, and a corridor or flat gaining several fittings may want its own circuit. The owner sees and approves the wiring figure before any wall is opened, and Inspection Bureau, Inc. (IBI) inspects electrical permits for the city.',
       },
       {
         title: 'LED Color Temperature by Room in Pendleton',
@@ -44,7 +44,7 @@ export const pendleton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting cost for a building in Pendleton?',
-        a: 'Fittings are inexpensive these days, so most of the spend is labour and cable, such as recessed housings, cupboard strips, a fresh circuit or old dimmers that must go. You get a flat figure up front, set by the fitting count, how awkward the install is and the lighting style. Qualifying homeowners can finance.',
+        a: 'Fittings are inexpensive these days, so most of the spend is labor and cable, such as recessed housings, cupboard strips, a fresh circuit or old dimmers that must go. You get a flat figure up front, set by the fitting count, how awkward the install is and the lighting style, and qualifying homeowners can finance it.',
       },
       {
         q: 'Why do LED bulbs strobe in an older flat?',
@@ -52,7 +52,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'What color temperature should I choose for each room?',
-        a: 'A soft 2700K for sitting rooms and bedrooms, near 3000K for kitchens and baths, plus a lamp of high color rendering above the worktop so food looks appetising. Light at 4000K or above suits a storeroom or workshop, not a flat. Dimming helps wherever you want less light at night.',
+        a: 'Choose a soft 2700K for sitting rooms and bedrooms and something near 3000K for kitchens and baths, plus a lamp with high color rendering above the worktop so food looks appetizing. Light at 4000K or above suits a storeroom or workshop rather than the rooms you live in, and dimming helps wherever you want less light at night.',
       },
     ],
   },

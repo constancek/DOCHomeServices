@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Terrace Park is a village of single houses, nearly all of them lived in by their owners, between Mariemont, Indian Hill and Milford. Census figures put the median house at 1954, with about one in four older than 1940, so most drain calls here are an original kitchen pipe furred with grease or an aging lateral that roots have reached. Some streets still drain to drywells or septic instead of public sewer, which changes where a main clog can hide. You approve a flat rate before the cable goes in.',
   emergencyParagraph:
-    'A main line pushing sewage onto the basement floor or into a tub puts the household’s health at risk, especially little ones and anyone with a fragile immune system. Drywall and flooring keep wicking it up while it sits. Pause the washer, dishwasher and toilets until we open the line, which on most calls happens that same day, weekends included.',
+    'A main line pushing sewage onto the basement floor or into a tub puts the household’s health at risk, especially little ones and anyone with a fragile immune system, and the damage grows because drywall and flooring keep wicking it up while it sits. Pause the washer, dishwasher and toilets until we open the line, which on most calls happens that same day, weekends included.',
   commonIntro:
     'In the pre-war and post-war houses of Terrace Park, homeowners usually reach us over one of these drain problems.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Terrace Park',
-        body: 'The kitchen is where we start in most houses in the village, since fat, scraps and disposal paste have been settling in the original pipe for decades. Bathroom traps fill with hair wrapped in soap scum, and toilets back up when the pipe past them gets tight. Several drains slowing at once, or the lowest one burbling, points at the main line, whether that line runs to public sewer, a septic tank or a drywell. Clearing the full blockage brings back real flow, gets rid of what smells and spaces out the next clog. On one slow shower, clean off the strainer and try a plunger.',
+        body: 'The kitchen is where we start in most houses in the village, since fat, scraps and disposal paste have been settling in the original pipe for decades. Bathroom traps fill with hair wrapped in soap scum, and toilets back up when the pipe past them gets tight. Several drains slowing at once, or the lowest one burbling, points at the main line, whether that line runs to public sewer, a septic tank or a drywell. Clearing the full blockage brings back real flow, gets rid of what smells and spaces out the next clog. A single slow shower is usually just its own trap, so clean off the strainer and try a plunger first.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Terrace Park',
-        body: 'We assess the line before clearing it, with a camera on any main line or clog that has returned. A snake opens a plug in one place. Hydro jetting sends high-pressure water along the pipe to scour grease and buildup off the walls, which suits original kitchen lines and mains from the fifties. On a repeat clog the camera can reveal roots or a broken, sagging section, which is a repair we talk through with the picture right there on the screen. We finish by proving each drain flows, then leave tips and offer a yearly cleaning.',
+        body: 'We assess the line before clearing it, with a camera on any main line or clog that has returned, because the picture tells us which tool fits. A snake opens a plug in one place. Hydro jetting goes further, sending high-pressure water along the pipe to scour grease and buildup off the walls, which suits original kitchen lines and mains from the fifties. On a repeat clog the camera can reveal roots or a broken, sagging section, which is a repair we talk through with the picture right there on the screen. We finish by proving each drain flows, then leave tips and offer a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Terrace Park',
@@ -54,7 +54,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         q: 'Why do my drains in Terrace Park keep clogging?',
-        a: 'Often grease, hair, soap and food buildup was never completely cleared. In older lines, roots or a broken, sagging section can be the culprit. A camera inspection shows which one you are dealing with, and the fix is picked to suit.',
+        a: 'Often it is grease, hair, soap and food buildup that was never completely cleared, so the clog keeps forming again on what was left behind. In older lines, roots or a broken, sagging section can be the culprit instead. A camera inspection shows which one you are dealing with, and the fix is picked to suit it.',
       },
     ],
   },

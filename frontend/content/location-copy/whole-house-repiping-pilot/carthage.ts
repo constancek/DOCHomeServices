@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'In Carthage, settlement reaches back to White’s Station in the 1790s, and Cincinnati took the old village in during 1911. Roughly two-thirds of the housing predates 1940 by Census count, so original galvanized steel may still be corroding behind the plaster. Detached single-family houses make up about three in five homes, renters occupy around two in five, and a gutted kitchen or bath is often where the rusted steel first shows up. Our plumber looks at everything, then the owner signs off on a figure on paper before any cutting.',
+    'In Carthage, settlement reaches back to White’s Station in the 1790s, and Cincinnati took the old village in during 1911. Roughly two-thirds of the housing predates 1940 by Census count, so original galvanized steel may still be corroding behind the plaster. Detached single-family houses make up about three in five homes and renters occupy around two in five, and in either kind of home a gutted kitchen or bath is often where the rusted steel first comes to light. Once it does, our plumber looks at the whole system, and the owner signs off on a figure on paper before any cutting.',
   commonIntro:
     'In the neighborhood that hosts the Hamilton County Fair, worn supply pipe usually shows itself in these ways.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Carthage',
-        body: 'The first difference owners in Carthage tend to notice is the water itself. Galvanized steel from before the war has had generations to scale shut, which colors what comes out of the tap and leaves upstairs fixtures gasping. PEX or copper matched to the fixtures fixes both problems at once. A repipe also stops the patch-after-patch repairs that old steel keeps demanding, so fewer leaks find their way into ceilings and floors. Landlords hear from tenants less often. Anyone thinking of selling gets supply plumbing that adds to the property’s value.',
+        body: 'The first difference owners in Carthage tend to notice is the water itself. Galvanized steel from before the war has had generations to scale shut, which colors what comes out of the tap and leaves upstairs fixtures gasping. PEX or copper matched to the fixtures fixes both problems at once. A repipe also stops the patch-after-patch repairs that old steel keeps demanding, so fewer leaks find their way into ceilings and floors. For landlords that means hearing from tenants less often, and anyone thinking of selling gets supply plumbing that adds to the property’s value.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Carthage',
@@ -35,7 +35,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Carthage',
-        body: 'Families and tenants stay where they are. We take the house one zone at a time, and faucets keep running except for short pauses when a fresh line is joined, announced beforehand. Expect a few days to a week depending on home size. Doubles and apartment buildings are sequenced so residents have water nearly throughout, and sawdust and pipe scraps are gone before the crew heads out each evening.',
+        body: 'Families and tenants stay where they are while we work. We take the house one zone at a time, and faucets keep running except for short pauses when a fresh line is joined, each one announced beforehand. Depending on home size, expect a few days to a week. Doubles and apartment buildings are sequenced so residents have water nearly throughout, and sawdust and pipe scraps are gone before the crew heads out each evening.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'How do you price a repipe for a house in Carthage?',
-        a: 'We base it on the size of the house, the number of fixtures and whether you pick PEX or copper. There are no phone quotes. After the inspection you get a written estimate, and nothing starts until you approve it. Financing is available.',
+        a: 'We base it on the size of the house, the number of fixtures and whether you pick PEX or copper, and because those have to be seen, there are no phone quotes. After the inspection you get a written estimate, nothing starts until you approve it, and financing is available if you want to spread the cost.',
       },
     ],
   },

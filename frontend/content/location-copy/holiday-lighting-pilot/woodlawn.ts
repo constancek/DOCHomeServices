@@ -31,11 +31,11 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Woodlawn',
-        body: 'Those tall fronts in Woodlawn are exactly where a homeowner should not be balancing on an extension ladder in December, so our crew takes the climb. First comes a walk-through and written estimate, next you sign off on the layout, and then we hang it, start to finish within one working day for most homes. Every clip is seated to ride out sleet and gusty winter nights. NOAA puts the January low near 23°F, and once frost glazes the shingles nobody belongs up there, which is why we tell people to get on the schedule early. Bookings pile up from November.',
+        body: 'Those tall fronts in Woodlawn are exactly where a homeowner should not be balancing on an extension ladder in December, so our crew takes the climb. First comes a walk-through and written estimate, next you sign off on the layout, and then we hang it, start to finish within one working day for most homes. Every clip is seated to ride out sleet and gusty winter nights. NOAA puts the January low near 23°F, and once frost glazes the shingles nobody belongs up there, which is why we tell people to get on the schedule early, before bookings pile up from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Woodlawn',
-        body: 'Peaks, saplings and a glowing drive together ask too much of one outdoor outlet, so each part gets its own circuit. Every outside run goes behind GFCI, with fittings rated for sleet and rain. Should a section go black, push the GFCI reset button and look at the breaker panel. Unplug any set with a cracked socket or a warm plug. We come back for mid-season fixes, and the January takedown date is fixed at booking.',
+        body: 'Peaks, saplings and a glowing drive together ask too much of one outdoor outlet, so each part gets its own circuit, and every outside run goes behind GFCI with fittings rated for sleet and rain. If a section goes black during the season, push the GFCI reset button and look at the breaker panel, and unplug any set with a cracked socket or a warm plug. Past that, we come back for mid-season fixes, and the January takedown date is fixed at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Woodlawn Choose Us for Holiday Lighting',

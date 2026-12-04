@@ -8,7 +8,7 @@ export const erlanger: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is repiping before a sale worthwhile in Erlanger?',
-      a: 'If the house still has steel supply lines or a leak history, replacing them before listing often heads off a tougher negotiation. Buyers notice weak flow and rusty water. We survey, give you a written figure, and schedule the work to finish before showings begin.',
+      a: 'If the house still has steel supply lines or a leak history, replacing them before listing often heads off a tougher negotiation, because buyers notice weak flow and rusty water. We survey, give you a written figure, and schedule the work to finish before showings begin.',
     },
     {
       q: 'How do you repipe an apartment building in Erlanger?',
@@ -27,11 +27,11 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Erlanger',
-        body: 'Even flow and an end to recurring drips are what most owners here want, and in older houses the water usually clears too. For sellers, value carries equal weight. Fresh PEX or copper sized for the house removes plumbing items from a buyer’s report and lifts what the property is worth. Landlords holding apartment buildings see fewer emergency calls and fewer units offline. Either material is made for long service. We also take every scrap of old steel off the property and label the new shutoff valves so you know which one controls which area.',
+        body: 'Even flow and an end to recurring drips are what most owners here want, and in older houses the water usually clears too. For sellers, value carries equal weight, because fresh PEX or copper sized for the house removes plumbing items from a buyer’s report and lifts what the property is worth. Landlords holding apartment buildings see fewer emergency calls and fewer units offline, and either material is made for long service. When we finish, we take every scrap of old steel off the property and label the new shutoff valves so you know which one controls which area.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Erlanger',
-        body: 'A walkthrough of the whole system comes first, then a plain answer on which option serves you better over time. Frequent leaks, heavy corrosion, or outdated steel point to full replacement. One failed branch with sound surroundings gets fixed by itself. Before a sale, many owners invite us early so they can decide with a written figure in hand. Buyers sometimes ask us for the same walkthrough before closing, and they get the same straight report. Remodels and additions are good moments too. Nothing begins until you approve the estimate.',
+        body: 'A walkthrough of the whole system comes first, then a plain answer on which option serves you better over time. Frequent leaks, heavy corrosion or outdated steel point to full replacement, while one failed branch with sound surroundings gets fixed by itself. Timing shapes the decision too. Before a sale, many owners invite us early so they can decide with a written figure in hand, and buyers sometimes ask us for the same walkthrough before closing and get the same straight report. Remodels and additions are good moments as well, since walls may already be open. Nothing begins until you approve the estimate.',
       },
       {
         title: 'Living at Home During a Repipe in Erlanger',
@@ -44,7 +44,7 @@ export const erlanger: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What signs mean a house in Erlanger needs new supply pipe?',
-        a: 'Drips in more than one spot, brownish or yellow water, weak flow at all fixtures, knocking lines and rusty visible pipe. Any single sign may only need a repair. Several together in a house from before 1980 usually mean the whole network is failing.',
+        a: 'The signs are drips in more than one spot, brownish or yellow water, weak flow at all fixtures, knocking lines and rusty visible pipe. Any single sign may only need a repair, but several together in a house from before 1980 usually mean the whole network is failing.',
       },
       {
         q: 'How long is water off during a repipe in Erlanger?',
@@ -52,7 +52,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         q: 'What will repiping cost in Erlanger?',
-        a: 'That depends on house or building size, how many fixtures draw water and PEX versus copper. We don’t quote blind over the phone. A written figure follows the survey for approval before work, and financing is available.',
+        a: 'It depends on house or building size, how many fixtures draw water and PEX versus copper, which is why we don’t quote blind over the phone. A written figure follows the survey for your approval before work, and financing is available.',
       },
     ],
   },

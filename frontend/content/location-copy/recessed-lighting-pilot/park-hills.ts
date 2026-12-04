@@ -27,7 +27,7 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Park Hills',
-        body: 'Calls usually start with an evening room that feels dim, one that leans on lamps, or a wish for a cleaner ceiling than the old fixture gives. On any light that stopped, try a fresh bulb, its switch, the breaker and an LED-rated dimmer. Real planning starts with the room and its framing. We put light where it gets used, above counters, seating and walkways, because cans spread too wide leave dim patches and cans bunched together bleach a room. You hear a suggested count, then we choose housings, wire, mount and test.',
+        body: 'Calls usually start with an evening room that feels dim, one that leans on lamps, or a wish for a cleaner ceiling than the old fixture gives. If the trouble is a light that stopped, try a fresh bulb, its switch, the breaker and an LED-rated dimmer before anything else. Adding cans is a different project, and real planning starts with the room and its framing. We put light where it gets used, above counters, seating and walkways, because cans spread too wide leave dim patches and cans bunched together bleach a room. You hear a suggested count, then we choose housings, wire, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Park Hills',
@@ -35,7 +35,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Park Hills',
-        body: 'LED cans lay even light over kitchen counters and pair nicely with strips tucked beneath the cabinets. A finished basement turns into a bright room with nothing dangling. Bathrooms get damp-listed trims. A condo corridor finally stops relying on one lonely fixture. LEDs draw much less power than older bulbs and last for years, cutting bulb changes way down on tall stairwells.',
+        body: 'LED cans lay even light over kitchen counters and pair nicely with strips tucked beneath the cabinets. In a finished basement they make a bright room with nothing dangling, bathrooms get damp-listed trims, and a condo corridor finally stops relying on one lonely fixture. Because LEDs draw much less power than older bulbs and last for years, bulb changes drop way down, which counts most on tall stairwells.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Recessed Lighting',

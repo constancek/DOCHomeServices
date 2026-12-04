@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'Kitchen counters crying out for under-cabinet light start most LED projects in Mount Lookout. Census figures show about half the houses near the Observatory and the Square date from 1939 or earlier, and roughly three in four are lived in by their owners. That mix means remodelled kitchens sitting beside original dimmers, switches and fixture boxes in every other room. We test those dimmers, open the boxes, trace the wiring and settle a price with you before any work begins.',
+    'Kitchen counters crying out for under-cabinet light start most LED projects in Mount Lookout. Census figures show about half the houses near the Observatory and the Square date from 1939 or earlier, and roughly three in four are lived in by their owners. That mix means remodeled kitchens sitting beside original dimmers, switches and fixture boxes in every other room, so we test those dimmers, open the boxes, trace the wiring and settle a price with you before any work begins.',
   commonIntro:
     'Older houses on the slopes around Delta and Linwood Avenues tend to show they’re ready for LED in these ways.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mount Lookout',
-        body: 'Most dimmers in these houses went in for incandescent bulbs. They expect a hefty draw, so LEDs on them hum or quiver, and an LED-rated replacement settles it with little fuss. Cabinet strips and recessed housings are the larger wiring jobs, and in a house built around 1938 the boxes, switches or older runs may need updating first. A kitchen loaded with new lighting may want a circuit of its own. All of it meets current code. City electrical permits go through Inspection Bureau, Inc., and we file where the job requires one. Wiring is priced for your approval first.',
+        body: 'Most dimmers in these houses went in for incandescent bulbs. They expect a hefty draw, so LEDs on them hum or quiver, and an LED-rated replacement settles it with little fuss. Cabinet strips and recessed housings are the larger wiring jobs, and in a house built around 1938 the boxes, switches or older runs may need updating first. A kitchen loaded with new lighting may want a circuit of its own, and all of it is done to current code. City electrical permits go through Inspection Bureau, Inc., and we file where the job requires one. Any wiring is priced for your approval first.',
       },
       {
         title: 'LED Color Temperature by Room in Mount Lookout',
@@ -44,7 +44,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does LED lighting installation cost in Mount Lookout?',
-        a: 'The lamps and fixtures cost little now, so labour and wire account for most of it. Recessed housings, cabinet feeds, a fresh kitchen circuit and dimmer swaps move it most. A flat figure arrives before we start, reflecting how many lights, how complicated the old house makes the work and the style picked. Qualifying homeowners can finance.',
+        a: 'The lamps and fixtures cost little now, so labor and wire account for most of it, and the items that move it most are recessed housings, cabinet feeds, a fresh kitchen circuit and dimmer swaps. A flat figure arrives before we start, reflecting how many lights, how complicated the old house makes the work and the style picked. Qualifying homeowners can finance.',
       },
       {
         q: 'Why do new LEDs flicker on the dimmer in an older house?',

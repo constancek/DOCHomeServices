@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const reading: LocationServiceCopy = {
   localParagraph:
-    'In Reading, the bulk of the houses went up in the 1940s and 1950s, Census figures show, and around a quarter are older still. Later owners usually filled every slot in the postwar panels. In prewar houses, the original service may be small enough that a 240-volt run means rethinking the panel. About four in ten homes are rented, so the owner decides. We check that panel and total your load before quoting, tell you whether the cord in your trunk will do, and lock the price before work starts.',
+    'In Reading, the bulk of the houses went up in the 1940s and 1950s, Census figures show, and around a quarter are older still. Later owners usually filled every slot in the postwar panels, while in prewar houses the original service may be small enough that a 240-volt run means rethinking the panel. About four in ten homes are rented, and for those the owner decides. We check that panel and total your load before quoting, tell you whether the cord in your trunk will do, and lock the price before work starts.',
   commonIntro:
     'Across the older streets and the postwar blocks alike, these are the reasons owners call us about charging.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Reading',
-        body: 'Speed is the obvious gain. Level 2 fills the battery far quicker than the 120-volt cord, which buys you more driving out of each session and less time stuck waiting. Plug in when you get home, and by the time you leave for work the car is topped off, with no search for a free public charger on the way. Electricity at home generally costs less than those public plugs, and many utilities charge less overnight. A properly sized breaker, the right gauge of wire and a solid ground keep the circuit from running warm. A charger on the wall is also turning into a selling point.',
+        body: 'Speed is the obvious gain. Level 2 fills the battery far quicker than the 120-volt cord, which buys you more driving out of each session and less time stuck waiting. Plug in when you get home, and by the time you leave for work the car is topped off, with no search for a free public charger on the way. Cost runs in your favor too, since electricity at home generally costs less than those public plugs and many utilities charge less overnight, which is when the car is charging. A properly sized breaker, the right gauge of wire and a solid ground keep the circuit from running warm. And when you sell, a charger on the wall is turning into a selling point.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Reading',
-        body: 'Some drivers here never need us. With a short commute and a healthy outlet nearby, the factory Level 1 cord is often enough, and we’ll say that first. Running on 120 volts, it wins back just a few miles of range per hour. Long daily drives, or two electric cars sharing the house, are where Level 2 earns its place, wired on a separate 240-volt circuit. Before booking, see whether the cord’s outlet also powers a freezer or a workbench, and keep extension cords and tired or warm outlets out of the chain. If the car sleeps at the curb, a home charger usually isn’t workable.',
+        body: 'Some drivers here never need us. With a short commute and a healthy outlet nearby, the factory Level 1 cord is often enough, and we’ll say that first, even though on 120 volts it wins back just a few miles of range per hour. Long daily drives, or two electric cars sharing the house, are where Level 2 earns its place, wired on a separate 240-volt circuit. Before booking, see whether the cord’s outlet also powers a freezer or a workbench, and keep extension cords and tired or warm outlets out of the chain, since the cord’s overnight draw finds any weak spot. If the car sleeps at the curb, a home charger usually isn’t workable.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Reading',

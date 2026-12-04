@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Back in the 1920s, the Cincinnati Enquirer handed out small wooded lots along the Little Miami with a newspaper subscription, and that’s how this community began. The houses still split into two groups. Census figures place more than a third before 1960 and over half from 1980 on. Older places often carry a roof-through mast with weathered flashing, while newer ones mostly call after a branch lands on the line from the pole. Our electrician reviews the entire service entrance and agrees a flat price with you before any work.',
+    'Back in the 1920s, the Cincinnati Enquirer handed out small wooded lots along the Little Miami with a newspaper subscription, and that’s how this community began. The houses still split into two groups, and Census figures show the divide, placing more than a third before 1960 and over half from 1980 on. Older places often carry a roof-through mast with weathered flashing, while newer ones mostly call after a branch lands on the line from the pole. In either group, our electrician reviews the entire service entrance and agrees a flat price with you before any work.',
   emergencyParagraph:
     'Some mast problems can’t wait, such as a branch ripping the pipe off the house, sparks at the weatherhead or rooms without power. Stay far from any wire on the ground, which may still be live, and let Duke Energy Ohio know. For the homeowner’s equipment, we’re usually out the same day, weekend calls included.',
   commonIntro:

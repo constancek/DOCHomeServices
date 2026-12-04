@@ -16,7 +16,7 @@ export const dayHeights: LocationServiceCopy = {
     },
     {
       q: 'I rent in Day Heights. Who arranges a new light fixture?',
-      a: 'Your landlord, after you ask in writing. Under Ohio’s ORC 5321.04 (A)(4), fixtures a landlord provides have to be kept safe and working, which makes any replacement the landlord’s to schedule. You are free to change a bulb. We hang lights, not leases.',
+      a: 'Your landlord, after you ask in writing. Under Ohio’s ORC 5321.04 (A)(4), fixtures a landlord provides have to be kept safe and working, which makes any replacement the landlord’s to schedule. You are free to change a bulb yourself, but anything past that waits for the owner, and we hang lights, not leases.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Day Heights',
-        body: 'Plenty of ceilings in Day Heights still wear the frosted domes they came with, and a new fixture is the fastest way to make one of those rooms look current. If a light has gone dark, test a bulb you trust, work the switch, check the breaker and confirm any dimmer says LED on it. With the dome down, we see how the box is fixed, whether the wiring is sound and whether a ground is there. We correct whatever falls short of code, then mount the new fixture, connect it and run it from the switch while you watch.',
+        body: 'Plenty of ceilings in Day Heights still wear the frosted domes they came with, and a new fixture is the fastest way to make one of those rooms look current. If you’re replacing a light because it has gone dark, first test a bulb you trust, work the switch, check the breaker and confirm any dimmer says LED on it, since the old dome may not be the problem. With the dome down, we see how the box is fixed, whether the wiring is sound and whether a ground is there. We correct whatever falls short of code, then mount the new fixture, connect it and run it from the switch while you watch.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Day Heights',
@@ -39,7 +39,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Day Heights',
-        body: 'Nearly all fixtures made now are built for LED bulbs, which hold steady, sip electricity and go years without changing. In a split-level kitchen in Day Heights, a brighter ceiling light paired with a pendant over the sink makes the counters usable. A dining light sized to the table, and a living room that mixes ambient and accent light, finish the job.',
+        body: 'Nearly all fixtures made now are built for LED bulbs, which hold steady, sip electricity and go years without changing, so the real choice is where each light goes. In a split-level kitchen in Day Heights, a brighter ceiling light paired with a pendant over the sink makes the counters usable. In the dining room a light sized to the table does the work, and a living room that mixes ambient and accent light finishes the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for Light Fixtures',

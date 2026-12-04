@@ -27,7 +27,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Mount Healthy',
-        body: 'Most finished basements we work in around Mount Healthy get recessed fixtures. Sitting up inside the ceiling, they keep a modest room uncluttered, throw light evenly across the floor and remove the hanging shade people bump on the way to the dryer. Each one gets an LED insert, which keeps the same brightness over the years, uses less electricity than the bulbs it replaces and gives off almost no heat in a shut-in space. Our order never changes. We ask how the room is used, measure height and layout, choose positions, plan cable runs, then mount, test the light and confirm code.',
+        body: 'Most finished basements we work in around Mount Healthy get recessed fixtures. Sitting up inside the ceiling, they keep a modest room uncluttered, throw light evenly across the floor and remove the hanging shade people bump on the way to the dryer. Each one gets an LED insert, which keeps the same brightness over the years, uses less electricity than the bulbs it replaces and gives off almost no heat in a shut-in space. The work follows the same order every time: we ask how the room is used, measure height and layout, choose positions and plan cable runs, then mount, test the light and confirm code.',
       },
       {
         title: 'Basement Lighting Layouts in Mount Healthy',
@@ -44,11 +44,11 @@ export const mountHealthy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of basement lighting in Mount Healthy?',
-        a: 'Fixture count, layout, open joists or a covered ceiling, and whether a fresh circuit is required, which older houses in town often need. One flat figure comes before we start, Saturday work costs no extra, and qualifying homeowners can finance it.',
+        a: 'Fixture count, layout, whether the joists are open or the ceiling is covered, and whether a fresh circuit is required, which older houses in town often need. Once we’ve seen those, you get one flat figure before we start. Saturday work costs no extra, and qualifying homeowners can finance it.',
       },
       {
         q: 'How long will electricians spend on a basement lighting install in Mount Healthy?',
-        a: 'Most installs are done within a day, depending on the number of fixtures and the layout. Bare joists go quickly. A plaster or drywall ceiling we work over or open stretches things, and running a fresh circuit from the panel adds a little.',
+        a: 'Most installs are done within a day, depending on the number of fixtures and the layout. The ceiling makes the biggest difference: bare joists go quickly, a plaster or drywall ceiling we work over or open stretches things, and running a fresh circuit from the panel adds a little.',
       },
       {
         q: 'Can better basement lighting help sell a house in Mount Healthy?',

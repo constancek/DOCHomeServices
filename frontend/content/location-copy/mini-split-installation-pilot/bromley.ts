@@ -40,11 +40,11 @@ export const bromley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Plaster walls, steep stairs and small lots are everyday work for our crews in the river towns. Each tech is licensed, insured, and cleared by background and drug screening. The same family has owned us since 1993.',
+      'Plaster walls, steep stairs and small lots are everyday work for our crews in the river towns, and the same family has owned the company since 1993, so those crews have had years to learn them. Each tech is licensed, insured, and cleared by background and drug screening.',
     sharedFaqs: [
       {
         q: 'What does a mini-split cost to install in Bromley?',
-        a: 'After we see the house, you get a single fixed price, and it’s yours to accept before anyone drills. More heads cost more, multi-zone differs from single-zone, and a longer line set, a new circuit, panel changes or a wall bracket each move it. Financing can help.',
+        a: 'After we see the house, you get a single fixed price, and it’s yours to accept before anyone drills. The setup decides the figure, since more heads cost more, multi-zone differs from single-zone, and a longer line set, a new circuit, panel changes or a wall bracket each move it. If the total is a stretch, financing can help.',
       },
       {
         q: 'How many days does a mini-split install take in Bromley?',

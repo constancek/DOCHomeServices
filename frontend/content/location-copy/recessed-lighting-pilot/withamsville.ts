@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'Around Withamsville, the cheapest recessed lighting job is a kitchen or basement someone has already gutted for a remodel. Off Ohio Pike the housing comes in two batches, Census figures say. Postwar houses from the 1940s and 1950s, many with an attic over the main floor, sit beside a bigger batch from the 1980s and 1990s, and apartment buildings hold a large slice of the homes. Renters run slightly more than half the households. In any of them, we pencil each light onto the ceiling and settle the cost first.',
+    'Around Withamsville, the cheapest recessed lighting job is a kitchen or basement someone has already gutted for a remodel. Off Ohio Pike the housing comes in two batches, Census figures say. Postwar houses from the 1940s and 1950s, many with an attic over the main floor, sit beside a bigger batch from the 1980s and 1990s, and with apartment buildings holding a large slice of the homes, renters run slightly more than half the households. In a house or a unit alike, we pencil each light onto the ceiling and settle the cost first.',
   commonIntro:
     'Postwar houses, homes from the 1980s and 1990s and the apartment buildings each send us different requests.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Withamsville',
-        body: 'Most callers describe a room with one bright patch under the old fixture and murk at the edges. Good spacing cures that. Spread the cans too wide and stripes of shadow run between them, and crowd them and every surface glares. Aim the light at the counters, the couch and the walkway instead. On the visit we size up the room and the joists overhead, sketch where each can goes, match a housing to that ceiling, run the wire, mount the lights and test each one. We also suggest a fixture count for that room, and you okay the marks first.',
+        body: 'Most callers describe a room with one bright patch under the old fixture and murk at the edges, and good spacing cures that. Spread the cans too wide and stripes of shadow run between them; crowd them and every surface glares. The better plan aims the light at the counters, the couch and the walkway. On the visit we size up the room and the joists overhead, sketch where each can goes, match a housing to that ceiling, run the wire, mount the lights and test each one. Along with the sketch we suggest a fixture count for that room, and you okay the marks first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Withamsville',
-        body: 'Whatever sits over the drywall settles the method. Beneath attic insulation, we only fit housings built to be buried in it. Ceilings that slow fire, between stacked apartments or under a bonus room above the garage, are mapped out carefully before any saw touches them. Each batch of new cans gets a circuit of its own, unless adding up the old circuit’s load shows room to spare, and nobody nicks the original cable along the way. Bare joists in a remodel make all this quick; finished drywall means slower access. Clermont County Building Inspection issues the electrical permit in Union Township, and we apply.',
+        body: 'Whatever sits over the drywall settles the method. Beneath attic insulation, we only fit housings built to be buried in it. Ceilings that slow fire, such as those between stacked apartments or under a bonus room above the garage, are mapped out carefully before any saw touches them. Each batch of new cans gets a circuit of its own, unless adding up the old circuit’s load shows room to spare, and nobody nicks the original cable along the way. Access sets the pace, since bare joists in a remodel make all this quick while finished drywall means slower work. Clermont County Building Inspection issues the electrical permit in Union Township, and we apply for it.',
       },
       {
         title: 'LED Recessed Lighting by Room in Withamsville',
-        body: 'Over a remodeled kitchen’s counters, LED cans give you clear light to chop by. A finished lower level stops feeling like a cellar. In the bathroom we fit a damp-listed trim near the tub. Small accent cans can wash a fireplace or a row of cabinets. Landlords like that LED fixtures go years between changes, and they draw less power than incandescent bulbs did.',
+        body: 'Over a remodeled kitchen’s counters, LED cans give you clear light to chop by, and in a finished lower level the same cans stop it feeling like a cellar. In the bathroom we fit a damp-listed trim near the tub, where steam would wear out an ordinary one. Smaller accent cans can wash a fireplace or a row of cabinets. For landlords, the appeal is upkeep and cost: LED fixtures go years between changes, and they draw less power than incandescent bulbs did.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const withamsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will recessed lights cost me in Withamsville?',
-        a: 'You see one fixed figure once the layout is drawn. Fixture count, how hard the ceiling is to get into and the amount of new wire drive it. Joists already exposed by a remodel make it cheapest. Homeowners who qualify can spread the payment out with financing.',
+        a: 'You see one fixed figure once the layout is drawn, driven by fixture count, how hard the ceiling is to get into and the amount of new wire. Joists already exposed by a remodel make it cheapest, since no finished ceiling has to be opened. Homeowners who qualify can spread the payment out with financing.',
       },
       {
         q: 'Do recessed lights work over a bathtub or shower?',

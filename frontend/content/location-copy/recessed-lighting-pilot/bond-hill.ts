@@ -31,15 +31,15 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Bond Hill',
-        body: 'A dark kitchen, a stair hall you cross by memory and a front room lit only by lamps are the usual reasons people here call. In a plaster ceiling the layout matters even more, because every opening is real work. Spread the lights too wide and you get dim bands between them. Crowd them and the room looks harsh and flat. We put light over the counters, the chairs and the walkways. We read the room and the ceiling, place each light, choose a remodel housing, wire it, set it and test the whole run.',
+        body: 'A dark kitchen, a stair hall you cross by memory and a front room lit only by lamps are the usual reasons people here call. In a plaster ceiling the layout matters even more, because every opening is real work. Spread the lights too wide and you get dim bands between them; crowd them and the room looks harsh and flat. The aim is light where you use it, over the counters, the chairs and the walkways. To get there, we read the room and the ceiling, place each light, choose a remodel housing, wire it, set it and test the whole run.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Bond Hill',
-        body: 'A prewar ceiling in Bond Hill can hide old cloth-covered wire, loose insulation or a shallow attic tucked under a steep roof. Where insulation touches the housing, the housing must be rated for that contact. The ceiling dividing the two units of an up-and-down double may be fire-rated, and it stays that way, so we plan before opening it. Most new lights need their own circuit, or a load check on an existing one, and the original wiring stays protected. Gutted rooms take the least work. Where the plaster stays up, we cut small and support the lath around every opening.',
+        body: 'A prewar ceiling in Bond Hill can hide old cloth-covered wire, loose insulation or a shallow attic tucked under a steep roof, and each of those changes how the lights go in. Where insulation touches the housing, the housing must be rated for that contact. The ceiling dividing the two units of an up-and-down double may be fire-rated, and it has to stay that way, so we plan every opening before we cut it. Most new lights need their own circuit, or at least a load check on an existing one, and the original wiring stays protected throughout. How much plaster work it takes depends on the room: gutted rooms take the least, and where the plaster stays up, we cut small and support the lath around every opening.',
       },
       {
         title: 'LED Recessed Lighting by Room in Bond Hill',
-        body: 'LED recessed lights give an old kitchen clear light across the counters. In a bathroom, a fixture made for damp spaces sits flush and stays dry. Hallways and stairs get even light from end to end. Over a built-in or a china cabinet, a small accent light shows it off. LED fixtures last many years, use less power than the old bulbs and spare you climbing a ladder so often.',
+        body: 'LED recessed lights suit nearly every room. In an old kitchen they give clear light across the counters, and in a bathroom a fixture made for damp spaces sits flush and stays dry. Hallways and stairs get even light from end to end, and over a built-in or a china cabinet, a small accent light shows it off. Wherever they go, LED fixtures last many years, use less power than the old bulbs and spare you climbing a ladder so often.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for Recessed Lighting',

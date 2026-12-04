@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const melbourne: LocationServiceCopy = {
   localParagraph:
-    'Houses in Melbourne are old and nearly all owner-occupied, and that sets up the surge question. Census figures put the median home at 1958, with close to a third built in 1939 or earlier, and electricity heats more than half of them. An older panel may be undersized or out of open slots, so where a surge device can go, if anywhere yet, comes out of the panel check. Electric heat is usually the first thing worth guarding. Strips may cover you, and we’ll say so before pricing anything.',
+    'Houses in Melbourne are old and nearly all owner-occupied, and that sets up the surge question. Census figures put the median home at 1958, with close to a third built in 1939 or earlier, and electricity heats more than half of them. An older panel may be undersized or out of open slots, so where a surge device can go, if anywhere yet, comes out of the panel check. With so many homes on electric heat, that equipment is usually the first thing worth guarding. Strips may cover you, and we’ll say so before pricing anything.',
   commonIntro:
     'Between KY 8 and the hillside streets above the river, older houses show the need for surge protection like this.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Melbourne',
-        body: 'Where the only things worth guarding are a TV and a computer, good plug-in strips may be all you need, and we’ll tell you that up front. Panel protection pays off in a house with central air, a heat pump or furnace, a newer fridge or washer that runs on a control board, and a handful of gadgets on the network. Leave the strips on the TV and computer anyway. Two things are worth ruling out first. Breakers that trip often or lights that flicker can mean worn wiring or a tired panel, not surges, and we check for it. A strip that took a big hit may be done.',
+        body: 'Where the only things worth guarding are a TV and a computer, good plug-in strips may be all you need, and we’ll tell you that up front. Panel protection pays off in a house with central air, a heat pump or furnace, a newer fridge or washer that runs on a control board, and a handful of gadgets on the network, and even then the strips stay on the TV and computer as a second layer. Two things are worth ruling out first. Breakers that trip often or lights that flicker can mean worn wiring or a tired panel, not surges, and we check for that. And a strip that already took a big hit may be done protecting anything.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Melbourne',
-        body: 'Every surge device needs open room on the panel and a spot near the main. In an older house that may not exist, and then the panel itself comes first, with Electrical Panel Replacement as one route and you deciding. We install it to code and per the manufacturer’s guidelines and prove it works before leaving. We pull the permit and arrange the inspection.',
+        body: 'Every surge device needs open room on the panel and a spot near the main. In an older house that space may not exist, and then the panel itself comes first, with Electrical Panel Replacement as one route and you deciding. Once there’s a place for it, we install the device to code and per the manufacturer’s guidelines, pull the permit, arrange the inspection and prove it works before leaving.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Surge Protection',

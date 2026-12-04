@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'In Hebron, which grew up fast beside the airport, nearly all the housing is subdivisions with young drain lines. So a stopped drain here is buildup of kitchen grease, disposal slurry or bathroom hair. Census figures put the median home at 2002, with close to half built during that decade alone, more than nine in ten detached and almost nine in ten lived in by owners. A main line that plugs twice still gets a camera, because roots do turn up. Your price is fixed and okayed in advance.',
+    'In Hebron, which grew up fast beside the airport, nearly all the housing is subdivisions with young drain lines. Census figures put the median home at 2002, with close to half built during that decade alone, more than nine in ten detached and almost nine in ten lived in by owners. With pipe that new, a stopped drain here is buildup of kitchen grease, disposal slurry or bathroom hair rather than a failing line. A main line that plugs twice still gets a camera, because roots do turn up. Your price is fixed and okayed in advance.',
   emergencyParagraph:
-    'When a toilet or tub begins pushing sewage back out, get babies, toddlers and anyone who is already ill to another floor. Stop running the dishwasher and washing machine, and don’t flush. Carpet and drywall pull it in steadily. On most of these calls we have the line open the same day, Saturday or Sunday included.',
+    'When a toilet or tub begins pushing sewage back out, get babies, toddlers and anyone who is already ill to another floor. Stop running the dishwasher and washing machine, and don’t flush, because whatever you send down can come back up. Carpet and drywall pull it in steadily, so the sooner it stops, the less you lose. On most of these calls we have the line open the same day, Saturday or Sunday included.',
   commonIntro:
     'Out along KY 20 and North Bend Road, the newer houses tend to call us for one of these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Hebron',
-        body: 'Most homes around Hebron are from the last few decades, so pipes seldom fail and stoppages are residue. The kitchen branch needs us more than any other, thanks to grease, scraps and heavy disposal use. Bathrooms gather hair and soap, and with several of them in a family house, more than one can drag at a time. Lift the shower grate, pull the hair free and plunge a single sluggish sink. When tub, toilet and kitchen lag together, the building drain is blocked, and opening it fully restores flow and means fewer stoppages ahead.',
+        body: 'Most homes around Hebron are from the last few decades, so pipes seldom fail and stoppages come from residue. The kitchen branch needs us more than any other, thanks to grease, scraps and heavy disposal use. Bathrooms gather hair and soap, and with several of them in a family house, more than one can drag at a time. A single sluggish fixture is often yours to clear: lift the shower grate, pull the hair free and plunge a slow sink. When tub, toilet and kitchen lag together, the building drain is blocked, and opening it fully restores flow and means fewer stoppages ahead.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Hebron',

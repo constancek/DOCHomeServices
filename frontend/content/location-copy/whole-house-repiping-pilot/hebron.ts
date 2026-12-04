@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Out near the airport in Boone County, most houses in Hebron are too young for rusted steel pipe, so new supply lines throughout usually follow a run of drips or polybutylene failing at its fittings. Census numbers for ZIP 41048 give a median construction date of 2002, with better than four in five homes completed in 1990 or later. Nearly all are owner-occupied. The scattered older places nearby are where galvanized still shows up. Our plumber checks each run and gives you a price on paper before work begins.',
+    'Out near the airport in Boone County, most houses in Hebron are too young for rusted steel pipe, so new supply lines throughout usually follow a run of drips or polybutylene failing at its fittings. Census numbers for ZIP 41048 give a median construction date of 2002, with better than four in five homes completed in 1990 or later, and nearly all are owner-occupied. The scattered older places nearby are where galvanized still shows up. Whatever the age, our plumber checks each run and gives you a price on paper before work begins.',
   commonIntro:
     'Even in the newer subdivisions around Hebron, a few warning signs mean the supply lines deserve a closer look.',
   localFaqs: [
@@ -52,7 +52,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         q: 'What does a whole-house repipe cost in Hebron?',
-        a: 'House size, how many sinks, tubs and toilets need water and the choice of PEX or copper determine it. Phone quotes are not something we give. After our visit you get the figure on paper to approve, and financing is available.',
+        a: 'House size, how many sinks, tubs and toilets need water, and the choice of PEX or copper determine it, and none of that can be judged over the phone, so phone quotes are not something we give. After our visit you get the figure on paper to approve, and financing is available.',
       },
     ],
   },

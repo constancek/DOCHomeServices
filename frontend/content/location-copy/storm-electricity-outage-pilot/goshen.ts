@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'If the generator is humming and the road already has power back, the storm damaged equipment you own in Goshen, and Duke Energy Ohio won’t reconnect it until a licensed electrician fixes it. In the old core along State Route 28, over half the houses predate 1960, so damage more often reaches original entrance cable and an older panel. Census figures put the township’s median house at 1983, with plenty of mobile homes, where limbs on the drop are the usual cause. You get photos and a set price first.',
   emergencyParagraph:
-    'With the power gone, an electric furnace or heat pump sits idle and the sump pump stops, sometimes mid-storm. For a wire lying across the drive, 911 and Duke Energy Ohio get the first calls. Our phones ring hard the next morning, yet we still send an electrician to most calls before the day is out, weekends included.',
+    'With the power gone, an electric furnace or heat pump sits idle and the sump pump stops, sometimes mid-storm. If a wire is lying across the drive, 911 and Duke Energy Ohio get the first calls, before any electrician. Our phones ring hard the next morning, yet we still send an electrician to most calls before the day is out, weekends included.',
   commonIntro:
     'In Goshen an older village core sits inside a newer township of houses and mobile homes, and storms leave this kind of damage on them:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Goshen',
-        body: 'Down the road the neighbours’ windows are glowing, and your place sits black. Damage to something the homeowner owns is behind that almost every time. Duke Energy Ohio holds title to the poles, the overhead or buried service run and the meter, and once its own gear is restored its job is over. Ownership of the weatherhead, riser, attachment hardware, meter enclosure and panel rests with you, and Duke refuses to energise an enclosure wrenched off its wall. We photograph, repair, file the permit, schedule the inspection, then send Duke what it needs to bring the meter back.',
+        body: 'Down the road the neighbors’ windows are glowing, and your place sits black. Damage to something the homeowner owns is behind that almost every time. Duke Energy Ohio holds title to the poles, the overhead or buried service run and the meter, and once its own gear is restored its job is over. Ownership of the weatherhead, riser, attachment hardware, meter enclosure and panel rests with you, and Duke refuses to energize an enclosure wrenched off its wall. Getting your side fixed is where we come in: we photograph, repair, file the permit, schedule the inspection, then send Duke what it needs to bring the meter back.',
       },
       {
         title: 'Storm Safety Before the Repair in Goshen',
-        body: 'A fallen wire can hide in long grass, so walk the yard with care and treat any line you find as live. Hold children and animals indoors, and never tug a limb off a wire. 911 and Duke Energy Ohio hear about it before an electrician does. Park a portable generator out in the open, a good way from every window and door, and cord appliances to it. If the main breaker kicks off a second time, stop resetting it, since each try pushes fault current through parts that may already be hurt. Report meter or mast damage, then clear brush.',
+        body: 'A fallen wire can hide in long grass, so walk the yard with care and treat any line you find as live. Hold children and animals indoors, and never tug a limb off a wire. Call 911 and Duke Energy Ohio about it before you call an electrician. If you run a portable generator, park it out in the open, a good way from every window and door, and cord appliances to it. If the main breaker kicks off a second time, stop resetting it, since each try pushes fault current through parts that may already be hurt. Report meter or mast damage before you start clearing brush.',
       },
       {
         title: 'Surge Damage After a Storm in Goshen',
@@ -50,11 +50,11 @@ export const goshen: LocationServiceCopy = {
       },
       {
         q: 'What does the insurance company need after storm damage in Goshen?',
-        a: 'Adjusters usually ask for two things, clear pictures and a bill itemised part by part. A storm-bent mast or a ruined meter box or panel goes through your homeowner’s policy, and the utility has no role in that claim. Our camera comes out before our tools do. Financing is offered to qualifying homeowners.',
+        a: 'Adjusters usually ask for two things: clear pictures and a bill itemized part by part. A storm-bent mast or a ruined meter box or panel goes through your homeowner’s policy, and the utility has no role in that claim, so our camera comes out before our tools do and the bill is written line by line. If the repair is more than you want to pay at once, financing is offered to qualifying homeowners.',
       },
       {
         q: 'How quickly can an electrician get to Goshen after a storm?',
-        a: 'Calling early matters more than anything. Storm mornings bring everybody to the phone together, and electricians and inspectors fill up in the order people call. Most calls still get a visit that same day, and the repair is usually a single day. It’s the wait for a slot that grows.',
+        a: 'Calling early matters more than anything, because storm mornings bring everybody to the phone together, and electricians and inspectors fill up in the order people call. Even so, most calls still get a visit that same day, and the repair itself is usually a single day. What grows after a storm in Goshen is the wait for a slot, not the job.',
       },
     ],
   },

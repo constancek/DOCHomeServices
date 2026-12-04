@@ -4,7 +4,7 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'Mariemont was planned for Mary Emery in the 1920s, and many houses still carry fixtures from the decades that followed. Census figures put the median year built at 1945, and close to two in three homes went up before 1950, so faucets, tank toilets and shower valves have been rebuilt more than once. About three in five homes are detached, the rest attached homes and apartments where a leak can reach next door. The plumber explains the cause and fixes a price with you first.',
   emergencyParagraph:
-    'Upstairs water rarely stays upstairs. When a supply line splits or a toilet floods its bowl, the ceiling under it soaks it up, worse with every hour. Close the main valve and walk older relatives around any puddle. In a deep freeze, outside-wall pipes can burst. In Mariemont, same-day help covers most calls, weekends included.',
+    'Upstairs water rarely stays upstairs, and when a supply line splits or a toilet floods its bowl, the ceiling under it soaks it up, with the damage getting worse every hour. Close the main valve and walk older relatives around any puddle. Cold snaps bring a separate danger, since in a deep freeze outside-wall pipes can burst. In Mariemont, same-day help covers most calls, weekends included.',
   commonIntro:
     'In the houses, attached homes and apartments of Mariemont, owners and residents usually call about one of these:',
   localFaqs: [
@@ -50,7 +50,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'How is the price of a plumbing repair set in Mariemont?',
-        a: 'We find the cause, then give you one set figure to approve before starting. The house and the work decide it, so a new cartridge costs less than replacing a valve behind tile. Weekend visits carry no overtime.',
+        a: 'We find the cause, then give you one set figure to approve before starting. The house and the work decide that figure, so a new cartridge costs less than replacing a valve behind tile. The day of the week doesn’t change it, since weekend visits carry no overtime.',
       },
       {
         q: 'Should I repair an old toilet in Mariemont or buy a new one?',

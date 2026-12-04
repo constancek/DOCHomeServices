@@ -4,7 +4,7 @@ export const sedamsville: LocationServiceCopy = {
   localParagraph:
     'Sedamsville’s worker cottages and divided houses crowd the narrow ground along River Road, and close to three in four homes went up in 1939 or earlier. In homes that old, an emergency call often means supply pipe rusted closed until the taps barely run, or a joint that finally lets go. About two in three households rent, so a leak upstairs becomes the downstairs tenant’s problem. Tenants should alert the owner and shut the fixture valve, and for owners we stop the water first and fix the price before repairs.',
   emergencyParagraph:
-    'Water from an upper flat dropping through a lower ceiling, or sewage welling into a tub in a house with children, keeps getting worse until someone shuts it off. NOAA normals count about 100 freezing nights locally, and old pipe against an outside wall can burst on one. Most addresses in Sedamsville see a plumber that day, Sundays too.',
+    'Water from an upper flat dropping through a lower ceiling, or sewage welling into a tub in a house with children, keeps getting worse until someone shuts it off. Winter adds burst pipes to that list: NOAA normals count about 100 freezing nights locally, and old pipe against an outside wall can burst on any one of them. Most addresses in Sedamsville see a plumber that day, Sundays too.',
   commonIntro:
     'Old worker cottages, divided houses and a few larger apartment buildings along River Road shape the plumbing emergencies we answer in Sedamsville.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const sedamsville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Sedamsville',
-        body: 'Behind the pipe breaks come the drain failures. Sewage can surge up a tub or floor drain when an old line under the house cracks or plugs, and if every fixture slows together, the main is to blame. We open it up, and a camera tells us why if it happens again. A leaking water heater tank, or showers gone cold, means a repair or a new tank or tankless heater put in while we are there. A toilet that won’t shut off and pressure collapsing across the house are on the list too. Stopping the hazard comes before the lasting fix.',
+        body: 'Behind the pipe breaks come the drain failures. Sewage can surge up a tub or floor drain when an old line cracks or plugs under a house in Sedamsville, and if every fixture slows together, the main is to blame. We open it up, and if it happens again, a camera tells us why. Water heaters belong on the emergency list as well, and a leaking tank, or showers gone cold, means a repair or a new tank or tankless heater put in while we are there. A toilet that won’t shut off and pressure collapsing across the house are on the list too, and in every case stopping the hazard comes before the lasting fix.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Sedamsville',

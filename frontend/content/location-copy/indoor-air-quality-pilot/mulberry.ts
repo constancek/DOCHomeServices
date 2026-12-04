@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Most homes in Mulberry were built in 1980 or later, by Census figures, and well over half are townhouses or apartments rather than detached houses. That tight, newer construction bottles up stale air, cooking smells and cleaning fumes, so ventilation is usually the first thing we examine. In rented units the owner or manager picks the equipment. Electricity heats most homes here, and indoor air turns parched by midwinter. We meter before proposing anything, give a flat price up front, and tell you when a fresh filter is enough.',
+    'Most homes in Mulberry were built in 1980 or later, by Census figures, and well over half are townhouses or apartments rather than detached houses. That tight, newer construction bottles up stale air, cooking smells and cleaning fumes, so ventilation is usually the first thing we examine. Electricity heats most homes here, which adds a winter problem, because indoor air turns parched by midwinter. In rented units the owner or manager picks the equipment. We meter before proposing anything, give a flat price up front, and tell you when a fresh filter is enough.',
   commonIntro:
     'These come up most from owners, landlords and renters in Mulberry.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Mulberry',
-        body: 'Mulberry sits in Clermont County, in the Ohio Valley, so summer air runs heavy and winter heat leaves it parched. A dehumidifier at the air handler covers the sticky months, and a humidifier helps electrically heated homes through a dry winter. A ducted purifier or thick media filter treats air everywhere the ducts reach and removes pet dander and lingering odors.',
+        body: 'Mulberry sits in Clermont County, in the Ohio Valley, so summer air runs heavy and winter heat leaves it parched. Each season gets its own answer. A dehumidifier at the air handler covers the sticky months, and a humidifier helps electrically heated homes through a dry winter. Year round, a ducted purifier or thick media filter treats air everywhere the ducts reach and removes pet dander and lingering odors.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Mulberry Choose Us for Indoor Air Quality',
@@ -48,7 +48,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'In a newer townhouse or condo, what hints at poor air?',
-        a: 'Smells that hang around, stale air, sneezing indoors and dust returning quickly are the usual hints. In a tight home, lingering odors usually mean weak ventilation. Fogged glass means too much moisture, and winter static means too little.',
+        a: 'Smells that hang around, stale air, sneezing indoors and dust returning quickly are the usual hints. A newer home is built tight, so lingering odors usually mean weak ventilation. Windows and static tell you about moisture: fogged glass means too much, and winter static means too little.',
       },
       {
         q: 'How often should an air handler filter be changed?',

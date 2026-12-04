@@ -27,15 +27,15 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Westwood',
-        body: 'A closet tank off Harrison Avenue gathers minerals out of the water over the months. They pile up on its floor as sludge the burner or elements must heat through, and tenants hear knocking and lose shower time. Each tank is drained and flushed clear. Next the anode rod, a sacrificial rod that keeps the tank lining from rusting, comes out; an eaten-away rod gets a price for a new one. We trip the relief valve and trace its pipe to where it ends. Gas heaters: burner, pilot, vent, gas line. Electric: elements, thermostats. Each apartment’s pan and supply lines get checked. Nothing changes without a yes.',
+        body: 'A closet tank off Harrison Avenue gathers minerals from the water month after month, and they pile up on its floor as sludge the burner or elements must heat through, which is why tenants hear knocking and lose shower time. We drain each tank and flush it clear. Then the anode rod comes out, a sacrificial rod that keeps the tank lining from rusting, and an eaten-away one gets priced for replacement. We trip the relief valve and trace its pipe to where it ends. Gas heaters get the burner, pilot, vent and gas line checked; electric ones get the elements and thermostats. Every apartment’s pan and supply lines are checked as well, and nothing changes without a yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owning a multi-unit building is the strongest reason to book: one yearly round covers every closet tank. Mid-century houses in Westwood with a heater nobody has drained qualify too, along with any home bought without a service record and any tank that just started knocking. Seepage from the body of a tank rules it out; that tank is due for replacement, and flushing won’t stop it. Brown hot water, or a heater close to worn out, gets the same advice: the money belongs toward a new one. Handy owners can bleed a bucket off between rounds. We advise once a year.',
+        body: 'Owning a multi-unit building is the strongest reason to book, because one yearly round covers every closet tank. Mid-century houses in Westwood with a heater nobody has drained qualify too, as does any home bought without a service record and any tank that just started knocking. Seepage from the body of a tank rules a service out, since that tank is due for replacement and flushing won’t stop it. For brown hot water, or a heater close to worn out, our advice is the same, and the money belongs toward a new one. Between rounds, handy owners can bleed a bucket off, and we advise a round once a year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Westwood',
-        body: 'Gas and electric are both common in Westwood, so the first look tells us which checklist applies. Electric: elements and thermostats tested. Gas: burner, pilot and vent. Every tank still gets drained and its anode checked. A tankless model is descaled instead, with a cleaning solution circulated through the heat exchanger, and its inlet filter cleaned. We’ll talk about tankless if you ask, and not otherwise.',
+        body: 'Gas and electric are both common in Westwood, so the first look tells us which checklist applies. Electric heaters have their elements and thermostats tested, and gas heaters get the burner, pilot and vent checked. Every tank, either fuel, still gets drained and its anode checked. A tankless model is descaled instead, with cleaning solution circulated through the heat exchanger, and its inlet filter is cleaned. Tankless comes up only if you ask.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Westwood Book Water Heater Maintenance With Us',
@@ -44,7 +44,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is water heater maintenance priced in Westwood?',
-        a: 'Each heater is priced flat, up front, before a tool comes out. The number moves with tank or tankless, fuel, and how cramped the closet is. For a ten-unit building, the quote lists every apartment separately. A spent anode rod or other worn part has its own price, and you choose which to fix.',
+        a: 'Each heater is priced flat, up front, before a tool comes out. Tank or tankless, the fuel and how cramped the closet is all move the number. On a ten-unit building the quote lists every apartment separately, and a spent anode rod or other worn part carries its own price, so you choose which to fix.',
       },
       {
         q: 'How often should water heaters be serviced?',
@@ -52,7 +52,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'Can I flush the water heater without a technician?',
-        a: 'A handy owner can crack the drain valve and fill a bucket between visits. Older valves deserve caution, because some never reseal, and the gas burner and relief valve check are technician jobs. Tenants: the tank belongs to your landlord, so leave it to them.',
+        a: 'A handy owner can crack the drain valve and fill a bucket between visits. Go carefully with older valves, because some never reseal, and leave the gas burner and the relief valve check to a technician. Tenants should leave the tank alone, since it belongs to the landlord.',
       },
     ],
   },

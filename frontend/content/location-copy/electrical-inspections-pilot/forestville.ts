@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'Most people in Forestville book us ahead of a closing, after buying, or before a big new appliance goes in, not because the wiring is old. The median house dates to 1981 in Census figures, and wiring from that era usually holds up. Load needs the closer look. Electricity heats 38.2% of homes here, and an electric furnace or heat pump eats into panel capacity long before an EV charger shows up. You get the whole system checked, a written report, and a price on any repair before it starts.',
+    'Most people in Forestville book us ahead of a closing, after buying, or before a big new appliance goes in, not because the wiring is old. The median house dates to 1981 in Census figures, and wiring from that era usually holds up, so load is what needs the closer look. Electricity heats 38.2% of homes here, and an electric furnace or heat pump eats into panel capacity long before an EV charger shows up. You get the whole system checked, a written report, and a price on any repair before it starts.',
   commonIntro:
     'Forestville has 1980s and 1990s houses on some streets and large apartment complexes on others. What we find in both:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Several Forestville calls get settled over the phone. Bathrooms, kitchens, garages and patios are wired through GFCI outlets, and when one trips it can silence others in a different room, so hunt down each one and press its button. A breaker that flipped once, then held after you pushed it back, is working as designed. Burned-out bulbs and switches tied to a lamp outlet fool plenty of people too. If the buyer’s home inspector signed off on your 1990s place without comment, save your money. Bring us in for flicker spread across circuits, cords standing in for wiring, or ahead of a heat pump install.',
+        body: 'Several Forestville calls get settled over the phone. Bathrooms, kitchens, garages and patios are wired through GFCI outlets, and when one trips it can silence others in a different room, so hunt down each one and press its button before assuming the wiring has failed. A breaker that flipped once, then held after you pushed it back, is working as designed. Burned-out bulbs and switches tied to a lamp outlet fool plenty of people too. If the buyer’s home inspector signed off on your 1990s place without comment, save your money. The calls worth bringing us in for are flicker spread across circuits, cords standing in for wiring, or a check ahead of a heat pump install.',
       },
       {
         title: 'Inspection, Repair or Rewire in Forestville?',
-        body: 'What we find sets the next step, not the year the house went up. In Forestville the answer is usually a repair, such as a lug that’s worked loose, a breaker on its way out, or a receptacle by a sink without GFCI protection. When the panel can’t keep up with today’s load, electric heat especially, a panel replacement is the honest fix, and we tell you that. Houses built in the 1980s and 1990s almost never need rewiring. You keep the report and make the call, and any licensed electrician can do the repairs. If one needs a permit, we file it and book the inspection.',
+        body: 'What we find sets the next step, not the year the house went up. In Forestville the answer is usually a repair, such as a lug that’s worked loose, a breaker on its way out, or a receptacle by a sink without GFCI protection. Rewiring is rarely on the table, since houses built in the 1980s and 1990s almost never need it. The bigger fix we do see is the panel: when it can’t keep up with today’s load, electric heat especially, a panel replacement is the honest answer, and we tell you that. You keep the report and make the call, and any licensed electrician can do the repairs. If one needs a permit, we file it and book the inspection.',
       },
     ],
     whyTitle: 'Why Forestville Homeowners and Landlords Call Us',

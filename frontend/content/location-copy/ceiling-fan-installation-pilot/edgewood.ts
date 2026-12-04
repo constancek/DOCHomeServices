@@ -35,7 +35,7 @@ export const edgewood: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Edgewood',
-        body: 'Heat climbs. In a split-level or a two-story house, the upstairs bedrooms get stuffy while the lower rooms stay chilly. Slide the fan to reverse and run it slow, so the blades lift air up and roll the warm layer down the walls. Nobody feels a breeze, the rooms even out, and the furnace or heat pump runs a bit less. A fan hung on a proper box is safe left on like that until spring.',
+        body: 'Heat climbs, so in a split-level or a two-story house the upstairs bedrooms get stuffy while the lower rooms stay chilly. Slide the fan to reverse and run it slow, and the blades lift air up and roll the warm layer down the walls. Nobody feels a breeze, the rooms even out, and the furnace or heat pump runs a bit less. A fan hung on a proper box is safe left on like that until spring.',
       },
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Ceiling Fans',

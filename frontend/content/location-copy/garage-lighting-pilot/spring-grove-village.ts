@@ -27,15 +27,15 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Spring Grove Village',
-        body: 'We usually trade bare porcelain sockets for shop-style LED strips or low-profile ceiling units, adding a utility lamp over any workspace. These pull far less current, stay cool beside cardboard boxes and rarely need swapping. Freestanding garages here go unheated, and NOAA normals count about 100 nights each year at or below freezing around Cincinnati, which rules out fixtures lacking a cold rating. Storage garages also gather grit fast, so we favor smooth, sealed lenses. Every job runs through your uses, that old wiring, placement, mounting and a final test.',
+        body: 'We usually trade bare porcelain sockets for shop-style LED strips or low-profile ceiling units, adding a utility lamp over any workspace. These pull far less current, stay cool beside cardboard boxes and rarely need swapping. Freestanding garages here go unheated, and NOAA normals count about 100 nights each year at or below freezing around Cincinnati, which rules out fixtures lacking a cold rating. Storage garages also gather grit fast, so we favor smooth, sealed lenses. Every job follows the same path, starting with how you use the garage and the state of that old wiring, then moving through placement, mounting and a final test.',
       },
       {
         title: 'Garage Lighting Layouts in Spring Grove Village',
-        body: 'Cranking up brightness in a single old socket simply makes shadows darker and crisper. Spreading fixtures out works better, with one above your bench, one toward those back shelves and more covering corners. Garages in Spring Grove Village tend to hold generations of tools, bikes, holiday decorations and maybe a sedan, so aisles guide where each light lands. Lit corners keep people from tripping over rakes or a threshold while hauling boxes. A few hours covers most installs, though long wire runs out to a back alley stretch that.',
+        body: 'Cranking up brightness in a single old socket simply makes shadows darker and crisper, so spreading fixtures out works better, with one above your bench, one toward those back shelves and more covering corners. Garages in Spring Grove Village tend to hold generations of tools, bikes, holiday decorations and maybe a sedan, so the aisles between them guide where each light lands, and lit corners keep people from tripping over rakes or a threshold while hauling boxes. A few hours covers most installs, though long wire runs out to a back alley stretch that.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Spring Grove Village',
-        body: 'A weatherproof lamp above your garage door, with a motion sensor near that side path, keeps narrow drives usable after sunset. Garages sharing one tired household circuit usually earn their own, priced before work. Workbench receptacles installed during that same trip avoid another permit later. Inspection Bureau, Inc. (IBI) reviews Cincinnati electrical permits, and we file one wherever a job requires it.',
+        body: 'A weatherproof lamp above your garage door, with a motion sensor near the side path, keeps narrow drives usable after sunset. A garage sharing one tired household circuit usually earns its own, priced before work, and putting in workbench receptacles during that same trip avoids another permit later. Inspection Bureau, Inc. (IBI) reviews Cincinnati electrical permits, and we file one wherever a job requires it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const springGroveVillage: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides garage lighting prices in Spring Grove Village?',
-        a: 'Fixture quantity, layout, wire length and any dedicated circuit decide it. You get one flat figure before work, and it holds. Freestanding garages on aging feeds usually need more wire than attached ones. Qualifying homeowners may use financing.',
+        a: 'Fixture quantity, layout, wire length and any dedicated circuit decide it, and freestanding garages on aging feeds usually need more wire than attached ones. You get one flat figure before work, and it holds. Qualifying homeowners may use financing.',
       },
       {
         q: 'How long will garage light installation last at my home in Spring Grove Village?',

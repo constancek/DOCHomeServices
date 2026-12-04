@@ -4,7 +4,7 @@ export const williamsburg: LocationServiceCopy = {
   localParagraph:
     'Plenty of houses in Williamsburg got one outlet per room, maybe two. The village dates to 1796, nearly three in ten homes were built in 1939 or earlier, and the Census median is 1961, so extension cords are a familiar sight and some older outlets have no ground. The newer houses more often want GFCI protection, USB outlets or an extra circuit. We start by testing the outlet, circuit and panel, we’re upfront when a breaker reset is all it takes, and the price is agreed before work.',
   emergencyParagraph:
-    'Phone us now in Williamsburg if a receptacle or switch is hot, sparking, smoking or smelling scorched, if a plate shocks someone, or if a breaker won’t stay on. Turn that circuit off only when the panel is dry and reachable. With smoke or flames, get out and call 911. Most calls are seen the same day, weekends included.',
+    'Phone us now in Williamsburg if a receptacle or switch is hot, sparking, smoking or smelling scorched, if a plate shocks someone, or if a breaker won’t stay on. While you wait, turn that circuit off, but only when the panel is dry and reachable. With smoke or flames, get out and call 911 before anything else. Most of these calls are seen the same day, weekends included.',
   commonIntro: 'Houses in Williamsburg, old and newer, tend to bring us these four.',
   localFaqs: [
     {
@@ -13,7 +13,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Williamsburg. Who should fix a dead outlet?',
-      a: 'Tell your landlord, in writing if you can. Ohio’s ORC 5321.04 (A)(4) puts the upkeep of supplied electrical fixtures on the landlord, so the owner or manager books the repair. Resetting a GFCI or a tripped breaker is still fine to do yourself. We fix outlets, not leases.',
+      a: 'Tell your landlord, in writing if you can. Ohio’s ORC 5321.04 (A)(4) puts the upkeep of supplied electrical fixtures on the landlord, so the owner or manager books the repair and we work with them on it. Resetting a GFCI or a tripped breaker is still fine to do yourself before you report the outlet.',
     },
   ],
   overrides: {
@@ -28,11 +28,11 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Williamsburg',
-        body: 'In older houses around Williamsburg, a GFCI is often the first upgrade we suggest. It compares the current flowing out to a lamp or appliance with the current flowing back, and any shortfall means current has slipped away to ground. If it’s slipping through you, the device cuts the power quickly. Water doesn’t register with it; water is just the usual route for the leak. Code now wants them by kitchen counters and in bathrooms, garages, basements and outdoor spots, which in a pre-war house tends to mean the cellar, the porch and a kitchen redone decades ago. USB outlets suit bedside tables where phones charge overnight.',
+        body: 'In older houses around Williamsburg, a GFCI is often the first upgrade we suggest. It compares the current flowing out to a lamp or appliance with the current flowing back, and any shortfall means current has slipped away to ground. If it’s slipping through you, the device cuts the power quickly. Water doesn’t register with it; water is just the usual route for the leak. Code now wants them by kitchen counters and in bathrooms, garages, basements and outdoor spots, which in a pre-war house tends to mean the cellar, the porch and a kitchen redone decades ago. Not every outlet upgrade is about shock, though, and USB outlets suit bedside tables where phones charge overnight.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Williamsburg',
-        body: 'Try a few checks first. When several outlets in a bath or kitchen die together, the GFCI that guards them may be in another room, out in the garage, down in the cellar or on an outside wall, so find it and push reset. Look over the breaker panel for one that has tripped. Older houses in the village sometimes put a single outlet on the wall switch by the door, so flip that too. A USB outlet or smart switch is a pleasant upgrade that cures no fault. Warmth, buzzing, scorching or sparks at a device, or a breaker that trips again once reset, calls for an electrician.',
+        body: 'Try a few checks first. When several outlets in a bath or kitchen die together, the GFCI that guards them may be in another room, out in the garage, down in the cellar or on an outside wall, so find it and push reset. Then look over the breaker panel for one that has tripped. Older houses in the village sometimes put a single outlet on the wall switch by the door, so flip that too. If you are weighing a USB outlet or smart switch, treat it as a pleasant upgrade, since it cures no fault. Warmth, buzzing, scorching or sparks at a device, or a breaker that trips again once reset, calls for an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Williamsburg',

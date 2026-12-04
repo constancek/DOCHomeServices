@@ -31,16 +31,16 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in East Walnut Hills',
-        body: 'Single-zone is one head on one condenser. Multi-zone shares a condenser among several heads, the usual answer for an old house’s whole top floor. Each room gets its own heat-gain figure for a Cincinnati summer, and a head sized too big runs in bursts, never wringing the moisture out. Heads hang high, out of the furniture’s way, and the lines exit through a small hole behind a cover. In a condo tower, a balcony or shared wall is the association’s decision, so we ask before planning. Each system needs a dedicated circuit, and the city mechanical permit is ours to pull.',
+        body: 'Single-zone is one head on one condenser. Multi-zone shares a condenser among several heads, the usual answer for an old house’s whole top floor. Either way, each room gets its own heat-gain figure for a Cincinnati summer, because a head sized too big runs in bursts and never wrings the moisture out. Heads hang high, out of the furniture’s way, and the lines exit through a small hole behind a cover. In a condo tower, where those lines would cross a balcony or shared wall, the placement is the association’s decision, so we ask before planning. Each system needs a dedicated circuit, and the city mechanical permit is ours to pull.',
       },
       {
         title: 'Financing a Mini-Split in East Walnut Hills',
-        body: 'Ductless work in East Walnut Hills can be financed. The credit decision comes instantly once approved, and nothing extra is charged for an early payoff. Because the flat rate is approved before drilling, the financed amount and the quote are one figure. An owner with several apartments or condos in the neighborhood can bundle them into a single financed job instead of buying one at a time.',
+        body: 'Ductless work in East Walnut Hills can be financed, with an instant credit decision once approved and nothing extra charged for an early payoff. Because the flat rate is approved before any drilling, the financed amount and the quote are the same figure, so there is no second number to keep track of. An owner with several apartments or condos in the neighborhood can also bundle them into a single financed job instead of buying one at a time.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in East Walnut Hills Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Plaster walls, historic fronts and condo boards are part of the job in East Walnut Hills, and we plan for them. Our technicians are licensed, insured, background-checked and drug-tested, and we make it right or you don’t pay.',
+      'Plaster walls, historic fronts and condo boards are part of the job in East Walnut Hills, and we plan around them before the first hole is drilled. The technicians doing that work are licensed, insured, background-checked and drug-tested, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What sets the price of a mini-split in East Walnut Hills?',

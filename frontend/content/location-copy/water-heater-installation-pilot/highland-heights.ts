@@ -4,7 +4,7 @@ export const highlandHeights: LocationServiceCopy = {
   localParagraph:
     'Two very different installs make up most of our work in Highland Heights. Nearly half the housing, 48.8% by Census figures, is in apartment blocks of five units and up, where each unit hides its tank in a closet barely wider than the heater. The rest are houses, largely from the 1980s and 1990s, and there the tank leaves a garage or basement and the new one takes its place. Sometimes a repair is all it needs, and we’ll tell you that first.',
   emergencyParagraph:
-    'Water spilling from the tank: twist the cold inlet shut at the top, then cut the gas or breaker. Gas odor: walk out, hands off switches and pilot, and phone the gas company from the sidewalk. Carbon monoxide alarm: clear the apartment first. Infants, grandparents and sick roommates suffer soonest; we swap most tanks same day, weekends too.',
+    'If water is spilling from the tank, twist the cold inlet shut at the top, then cut the gas or the breaker. If you smell gas, walk out without touching switches or the pilot, and phone the gas company from the sidewalk. If the carbon monoxide alarm sounds, clear the apartment first. Infants, grandparents and sick roommates suffer soonest from any of these, which is why we swap most tanks the same day, weekends too.',
   commonIntro:
     'In Highland Heights, a tank that needs replacing usually shows it in one of these ways:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Highland Heights',
-        body: 'Two questions settle the size: how many people need hot water in the same hour, and how many bathrooms they use. The old label isn’t a guide, since the household that chose it may be long gone. Electric stays electric and gas stays gas, so nothing gets rerouted, and gas units get a vent and gas line check before lighting. Tankless fits a few of the houses and almost none of the apartment closets. The permit is pulled where one is needed, and we cart the old tank off.',
+        body: 'Two questions settle the size: how many people need hot water in the same hour, and how many bathrooms they use. The old label isn’t a guide, since the household that chose it may be long gone. Fuel stays the same, electric for electric and gas for gas, so nothing gets rerouted, though gas units get a vent and gas line check before lighting. Tankless fits a few of the houses in Highland Heights and almost none of the apartment closets. On install day, the permit is pulled where one is needed, and we cart the old tank off.',
       },
       {
         title: 'Financing a New Water Heater in Highland Heights',
-        body: 'Nobody should shower at a friend’s place for a week while saving for a tank. Financing is offered on every installation, the credit answer comes back instantly once you apply, and early payoff carries no penalty. Your flat-rate price is fixed and signed off before tools come out. Owners of rental buildings near NKU who need tanks in several units can spread those through the same financing.',
+        body: 'Nobody should shower at a friend’s place for a week while saving for a tank, so financing is offered on every installation. The credit answer comes back instantly once you apply, and early payoff carries no penalty. Your flat-rate price is fixed and signed off before tools come out, so the amount you finance doesn’t move. Owners of rental buildings near NKU who need tanks in several units can spread those through the same financing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Highland Heights Choose Us for Water Heater Installation',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Two eras of building shape wiring work in East Price Hill. Census figures date about four in ten homes to before 1940, old enough for cloth-wrapped wire, no ground and a cellar fuse block. Apartment blocks followed in the 1960s with too few kitchen circuits, and a few from then may carry aluminum branch wire. Most households rent. We test before pricing and say so when the wiring checks out. Nothing gets opened until the scope and flat figure are signed.',
+    'Two eras of building shape wiring work in East Price Hill. Census figures date about four in ten homes to before 1940, old enough for cloth-wrapped wire, no ground and a cellar fuse block. Apartment blocks followed in the 1960s with too few kitchen circuits, and a few from then may carry aluminum branch wire. Most households rent, so the owner is usually the one we price for. We test before pricing and say so when the wiring checks out, and nothing gets opened until the scope and flat figure are signed.',
   commonIntro:
     'From the brick houses off Warsaw Avenue to the 1960s blocks higher up, rewiring calls tend to start here.',
   localFaqs: [
@@ -31,16 +31,16 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in East Price Hill',
-        body: 'Readings at the panel and the receptacles tell us how far to go; the building’s age only tells us where to look first. Grounding the two-slot outlets in a few units, a new run to a back bedroom or dedicated lines for a cramped kitchen get priced as limited work. If original cable runs floor to floor, or aluminum or knob-and-tube keeps appearing, the owner also sees a whole-building figure with new breakers, evened-out loads and a larger panel where the old one is full. A tripped GFCI often explains a dead outlet, so press its reset first.',
+        body: 'Readings at the panel and the receptacles tell us how far to go; the building’s age only tells us where to look first. Grounding the two-slot outlets in a few units, a new run to a back bedroom or dedicated lines for a cramped kitchen get priced as limited work. If original cable runs floor to floor, or aluminum or knob-and-tube keeps appearing, the owner also sees a whole-building figure with new breakers, evened-out loads and a larger panel where the old one is full. Before any of that, press reset on the nearest GFCI, since a tripped one often explains a dead outlet.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in East Price Hill',
-        body: 'Tenants stay in their apartments. We take one unit, or a few rooms, at a time and give the owner notice to post before anyone loses power, so nobody comes home to a dark kitchen. Wall and ceiling openings are listed in the signed scope. Inspection Bureau, Inc. (IBI) handles electrical permits and inspections for the city, and we take care of the filing and the final visit.',
+        body: 'Tenants stay in their apartments while the work goes on. We take one unit, or a few rooms, at a time and give the owner notice to post before anyone loses power, so nobody comes home to a dark kitchen. Because walls and ceilings in lived-in units get opened, every opening is listed in the signed scope ahead of time. On the paperwork side, Inspection Bureau, Inc. (IBI) handles electrical permits and inspections for the city, and we take care of the filing and the final visit.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in East Price Hill Choose Us for Home Rewiring',
     whyParagraph:
-      'Our licensed electricians are at home in cramped two-family cellars and 1960s stairwells, and they balance loads and ground circuits properly. The code is met, and owners approve a fixed price first.',
+      'Our licensed electricians are at home in cramped two-family cellars and 1960s stairwells, where they balance loads and ground circuits properly so the work meets code. Owners approve a fixed price before any of it starts.',
     sharedFaqs: [
       {
         q: 'What does rewiring a rental building cost in East Price Hill?',

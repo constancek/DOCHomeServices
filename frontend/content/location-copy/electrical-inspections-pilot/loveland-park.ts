@@ -40,7 +40,7 @@ export const lovelandPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Loveland Park Homeowners Call Us',
     whyParagraph:
-      'Most Loveland Park homes are owner-occupied, and many owners call us when buying or selling a house that’s had decades of additions. A licensed, insured electrician inspects it, and the flat rate is agreed before we start.',
+      'Most homes in Loveland Park are owner-occupied, and many owners call us when buying or selling a house that’s had decades of additions, to learn what those years of changes left behind in the wiring. A licensed, insured electrician inspects it, and the flat rate is agreed before we start.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Loveland Park?',

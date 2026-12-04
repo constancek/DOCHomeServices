@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Maineville is mostly new construction. Census figures give a median year built of 2004, with 54.5% of houses from 2000 or later, so a mini-split here nearly always serves one room rather than the house. Typical jobs are the bonus room above the garage, a finished basement, a sunroom, or a home office that never matches the downstairs thermostat. Owners decide for the 23% of homes that are rented. Your price is settled before work begins, and we’ll say so if ductless isn’t right.',
+    'Maineville is mostly new construction. Census figures give a median year built of 2004, with 54.5% of houses from 2000 or later, so a mini-split here nearly always serves one room rather than the house. Typical jobs are the bonus room above the garage, a finished basement, a sunroom, or a home office that never matches the downstairs thermostat. In the 23% of homes that are rented, the owner makes that call. Either way, your price is settled before work begins, and we’ll say so if ductless isn’t right.',
   commonIntro:
     'In the subdivisions that have grown up around the village since the 1980s, four complaints lead most homeowners to ask us about ductless:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Maineville',
-        body: 'The job is either single-zone, one head matched to one condenser, or multi-zone, where a bonus room and a basement draw from the same condenser. We calculate each room by itself for summer heat, because a head that’s too big cools in spurts and leaves the room clammy. Heads hang high on the wall. The condenser rests on a pad or bracket, and piping reaches the outside through a single small hole, sealed and covered. Every system gets its own circuit. Homeowners’ associations often regulate condenser placement, so check yours. With 52.6% of homes here on electric heat, the heating side of a mini-split fits right in.',
+        body: 'The job is either single-zone, one head matched to one condenser, or multi-zone, where a bonus room and a basement draw from the same condenser. We calculate each room by itself for summer heat, because a head that’s too big cools in spurts and leaves the room clammy. Inside, the heads hang high on the wall; outside, the condenser rests on a pad or bracket, and the piping between them passes through a single small hole that is sealed and covered. Every system gets its own circuit. Homeowners’ associations often regulate where a condenser can sit, so check yours before the layout is settled. With 52.6% of homes here on electric heat, the heating side of a mini-split fits right in.',
       },
       {
         title: 'Financing a Mini-Split in Maineville',

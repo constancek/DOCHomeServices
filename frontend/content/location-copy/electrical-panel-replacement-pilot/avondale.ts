@@ -4,13 +4,13 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'Most panel work in Avondale is for rental buildings; Census figures show about three in four homes are rented. A little over four in ten went up before 1940, and those may still have fuses or a small first panel per unit. Later buildings often have unit panels too small for electric heat and today’s kitchens. We check meter bases, panels, breakers and feed wiring. If one breaker is the fault, that’s the fix; if not, a new panel is priced before the old one comes out.',
   emergencyParagraph:
-    'Call for same-day help, weekends included, if a unit panel smells burnt, feels hot, hums, sparks or looks scorched, or a breaker keeps dropping. Water coming through from upstairs means nobody touches the panel. Switch a breaker off only from dry floor, never a hot one. For smoke or fire, get every unit out and call 911.',
+    'Call for same-day help, weekends included, if a unit panel smells burnt, feels hot, hums, sparks or looks scorched, or a breaker keeps dropping. If water is coming through from upstairs, nobody touches the panel at all. Switch a breaker off only while standing on a dry floor, and never one that is hot. For smoke or fire, get every unit out and call 911.',
   commonIntro:
     'In two-families and older apartment buildings in Avondale, owners and tenants usually notice these first:',
   localFaqs: [
     {
       q: 'I rent an apartment in Avondale and my breaker keeps tripping. Can I hire you?',
-      a: 'Send your landlord or the management office a written note saying what trips and when. In Ohio, ORC 5321.04 (A)(4) puts the landlord in charge of keeping supplied electrical fixtures safe and working. In a managed building, management books us; we replace panels, not leases, and the owner approves the price.',
+      a: 'The booking usually goes through your landlord. Send your landlord or the management office a written note saying what trips and when, since in Ohio, ORC 5321.04 (A)(4) puts the landlord in charge of keeping supplied electrical fixtures safe and working. In a managed building, management books us; we replace panels, not leases, and the owner approves the price.',
     },
     {
       q: 'Who handles the permit for panel work in a building in Avondale?',
@@ -33,11 +33,11 @@ export const avondale: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Avondale',
-        body: 'Each unit gets judged on what we find in its panel. A breaker that’s worn, a lug that overheated or a circuit with a fault gets fixed alone, and no owner should buy a panel for that. A unit still on fuses, a panel short of spaces for the circuits the unit needs, scorching or heat damage, or a discontinued model calls for a new one. Owners get both prices per unit. Tenants can try two things before reporting it, resetting the tripped breaker to see if it holds and pressing reset on GFCI outlets in the kitchen, bathroom and outside, since one GFCI can kill others.',
+        body: 'Each unit gets judged on what we find in its own panel. A worn breaker, a lug that overheated or a circuit with a fault gets fixed by itself, and no owner should buy a panel for that. A new one is called for when the unit is still on fuses, the panel is short of spaces for the circuits the unit needs, there is scorching or heat damage, or the model is discontinued. Owners get both prices for each unit so they can decide unit by unit. Before reporting a dead circuit, tenants can try two things: reset the tripped breaker to see if it holds, and press reset on the GFCI outlets in the kitchen, bathroom and outside, since one GFCI can kill others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Avondale',
-        body: 'Every unit is sized separately. We start with electric heat, which is the biggest draw in many of these apartments, then add whatever the owner has planned, rather than copying the old label. Older buildings sometimes need new meter bases or service lines, which changes the scope and the quote. Duke Energy Ohio owns the meters and cuts power for the swap; we work from the meter base in. Permit and inspection are on us.',
+        body: 'Every unit is sized separately, because no two apartments carry the same load. We start with electric heat, which is the biggest draw in many of these apartments, then add whatever the owner has planned, rather than copying the old label. Older buildings sometimes need new meter bases or service lines, which changes the scope and the quote. On the day of the swap, Duke Energy Ohio, which owns the meters, cuts power, and we work from the meter base in, with the permit and inspection on us.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for Electrical Panel Replacement',

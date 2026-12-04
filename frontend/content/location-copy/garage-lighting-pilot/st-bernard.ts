@@ -27,15 +27,15 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in St. Bernard',
-        body: 'Linkable LED shop strips over gym and workbench areas, with a low ceiling-mounted unit near that door, suit most garages here. LEDs give strong output on little current, stay cool under low rafters and go ages between replacements. Almost nobody heats these freestanding garages, and NOAA normals show Cincinnati averaging about 100 nights yearly at or below freezing, so each fixture we choose carries a cold rating. Tools and tires track in grit, which makes sealed lenses worthwhile. We study your uses and that wiring, then plan, mount and test everything against electrical safety standards.',
+        body: 'Linkable LED shop strips over gym and workbench areas, with a low ceiling-mounted unit near that door, suit most garages here. LEDs give strong output on little current, stay cool under low rafters and go ages between replacements. Almost nobody heats these freestanding garages, and NOAA normals show Cincinnati averaging about 100 nights yearly at or below freezing, so each fixture we choose carries a cold rating as well. Tools and tires track in grit too, which makes sealed lenses worthwhile. We study your uses and the wiring, then plan, mount and test everything against electrical safety standards.',
       },
       {
         title: 'Garage Lighting Layouts in St. Bernard',
-        body: 'Tight garages expose single-bulb trouble quickest, because no spot keeps your body from blocking it. We separate fixtures across rafters, one zone above benches or weights and another near storage, until that whole floor glows evenly. Garages in St. Bernard often pull double duty as parking plus hobby space, leaving cords, bikes and bins underfoot. Seeing them clearly stops trips and makes that walk back toward your house safer. Most installs need a few hours, depending on fixture numbers and how much wiring has to reach that freestanding garage.',
+        body: 'Tight garages expose single-bulb trouble quickest, because no spot keeps your body from blocking it. We separate fixtures across rafters, one zone above benches or weights and another near storage, until that whole floor glows evenly. Even light matters in St. Bernard, where garages often pull double duty as parking plus hobby space, leaving cords, bikes and bins underfoot; seeing them clearly stops trips and makes the walk back toward your house safer. Most installs need a few hours, depending on fixture numbers and how much wiring has to reach a freestanding garage.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in St. Bernard',
-        body: 'A sealed lamp above your overhead door and a motion sensor by that walk make late arrivals easier. Low ground along Mill Creek has flooded before, so lamps or wiring that sat underwater get inspected before power returns. Garages sharing one worn circuit get a dedicated run, priced in advance. Adding tool receptacles during that same trip saves another visit and permit.',
+        body: 'A sealed lamp above your overhead door and a motion sensor by that walk make late arrivals easier. Because low ground along Mill Creek has flooded before, any lamps or wiring that sat underwater get inspected before power returns. Where garages share one worn circuit, we add a dedicated run, priced in advance, and adding tool receptacles during that same trip saves another visit and permit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Garage Lighting',
@@ -48,11 +48,11 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'How long does garage lighting take behind a house in St. Bernard?',
-        a: 'Most installs fit into a few hours. A freestanding garage far from that house, or one needing a dedicated circuit, takes longer than swapping fixtures on sound wire. We explain timing while you review that price.',
+        a: 'Most installs fit into a few hours. A freestanding garage far from the house, or one needing a dedicated circuit, takes longer than swapping fixtures on sound wire, and we explain that timing while you review the price.',
       },
       {
         q: 'Which lighting suits a small garage in St. Bernard?',
-        a: 'Shop-style LEDs spread across those rafters work best. Unheated garages want cold-rated models so they fire up in winter. Around 4000K gives crisp light for tools and workouts, minus that blue cast stronger color numbers bring.',
+        a: 'Shop-style LEDs spread across those rafters work best, giving even light from wall to wall. If the garage is unheated, pick cold-rated models so they fire up in winter. A color temperature around 4000K gives crisp light for tools and workouts, minus the blue cast that higher color numbers bring.',
       },
     ],
   },

@@ -31,11 +31,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Harrison',
-        body: 'Some households here have no use for us. A tenant in one of the apartment buildings, or an owner who mainly frets over the living-room TV and a game console, will be fine with two solid strip protectors, and we say so. A breaker-box device suits a house running a heat pump or central air with its air handler, a fridge and washer driven by electronic controls, and a router, cameras and speakers everywhere, with strips kept on the TVs. Tripping or flicker might also be a slack connection or a tired box, which gets checked before anything else. An old strip that absorbed a big hit may be finished.',
+        body: 'Some households here have no use for us. A tenant in one of the apartment buildings, or an owner who mainly frets over the living-room TV and a game console, will be fine with two solid strip protectors, and we say so. A breaker-box device suits a different kind of house: one running a heat pump or central air with its air handler, a fridge and washer driven by electronic controls, and a router, cameras and speakers everywhere, with strips kept on the TVs. The symptoms that sent you looking matter as well. Tripping or flicker might be a slack connection or a tired box, which gets checked before anything else, and an old strip that absorbed a big hit may be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Harrison',
-        body: 'Breaker boxes in newer houses often have a spare slot, but the device still has to sit on a short run from the incoming service. A box that is crowded or worn gets pointed out, and replacing it first is your choice. Everything is wired to code and to the instructions printed by the manufacturer. The city has Inspection Bureau, Inc. (IBI) handle electrical permits and inspections in Harrison, so we file there and book the inspector.',
+        body: 'Breaker boxes in newer houses often have a spare slot, but the device still has to sit on a short run from the incoming service. If the box is crowded or worn, we point it out, and replacing it first is your choice. Either way, everything is wired to code and to the instructions printed by the manufacturer. The city has Inspection Bureau, Inc. (IBI) handle electrical permits and inspections in Harrison, so we file there and book the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Surge Protection',
@@ -44,7 +44,7 @@ export const harrison: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a whole-home surge protector installation cost in Harrison?',
-        a: 'The breaker box decides it. Once we’ve looked at how it’s laid out and where the device would mount, you get a single price to approve before work starts, with financing for homeowners who qualify.',
+        a: 'The breaker box decides it, because its layout sets how much work the install takes. Once we’ve looked at how it’s arranged and where the device would mount, you get a single price to approve before work starts, with financing for homeowners who qualify.',
       },
       {
         q: 'Does a surge protector at the panel protect my TV and computer too?',

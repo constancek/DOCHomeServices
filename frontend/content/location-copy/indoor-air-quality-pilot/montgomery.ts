@@ -35,12 +35,12 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Montgomery',
-        body: 'July in the Ohio Valley is sticky, and months of gas heat leave a 1970s house parched by February. A dehumidifier wired into the system holds a finished basement at a comfortable level and helps stop mold and mildew; a humidifier on the furnace returns moisture in winter. Put a whole-home purifier or media filter at the air handler and each ducted room benefits, with pet dander and cooking odors pulled out.',
+        body: 'July in the Ohio Valley is sticky, and months of gas heat leave a 1970s house parched by February, so the system needs help in both directions. A dehumidifier wired into it holds a finished basement at a comfortable level and helps stop mold and mildew, while a humidifier on the furnace returns moisture in winter. Cleaner air rides the same ducts: put a whole-home purifier or media filter at the air handler and each ducted room benefits, with pet dander and cooking odors pulled out.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Sometimes a house in Montgomery needs nothing beyond a filter, and our test will say so. Every technician holds a license and insurance and has cleared a background check and drug test.',
+      'Sometimes a house in Montgomery needs nothing beyond a filter, and our test will say so. Whatever it shows, the technician running it holds a license and insurance and has cleared a background check and drug test.',
     sharedFaqs: [
       {
         q: 'What should homeowners expect to pay for air quality work in Montgomery?',
@@ -52,7 +52,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'When is it time for a new furnace filter?',
-        a: 'Slide it out and look; if the pleats are grey, it’s time, whatever the calendar says. Pets, a full house and long heating or cooling stretches all speed that up. A filter that suddenly fills much faster is worth raising at the test, because old ductwork may be pulling dust in.',
+        a: 'Slide it out and look; if the pleats are gray, it’s time, whatever the calendar says. Pets, a full house and long heating or cooling stretches all make it load up sooner. If a filter suddenly fills much faster than it used to, raise it at the test, because old ductwork may be pulling dust in.',
       },
     ],
   },

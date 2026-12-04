@@ -4,13 +4,13 @@ export const westChester: LocationServiceCopy = {
   localParagraph:
     'In West Chester Township, a pipe repair usually lands in a subdivision house from the 1970s through the 1990s, where copper is wearing out at its sweated joints and stops before the tubing does. Census figures put the median home at 1988, around seven in ten are single detached houses and close to four in five are owner-occupied. The remainder are townhomes and apartments, where a drip upstairs can surface in the unit underneath. We find the source and get your okay on a written flat figure first.',
   emergencyParagraph:
-    'A ruptured line keeps soaking ceilings, carpet pad and drywall until the main stop is closed. Unless everything dries fast, mold moves in, and people with asthma feel it hardest. Copper running through an exterior wall can crack during a deep freeze. Across West Chester, our plumbers reach most ruptures the same day, Saturdays and Sundays too.',
+    'A ruptured line keeps soaking ceilings, carpet pad and drywall until the main stop is closed, and unless everything dries fast, mold moves in, which people with asthma feel hardest. Cold weather raises the odds of a rupture, since copper running through an exterior wall can crack during a deep freeze. Across West Chester, our plumbers reach most ruptures the same day, Saturdays and Sundays too.',
   commonIntro:
     'For subdivision houses and townhomes in West Chester, these four clues cover the bulk of pipe calls.',
   localFaqs: [
     {
       q: 'Why do pipes freeze in some houses in West Chester and not others?',
-      a: 'Routing decides it. Copper run along an exterior wall or across the ceiling of an unheated garage meets the cold first, and a hose left threaded onto the spigot over winter traps water that bursts the line. January lows at CVG average about 23°F. We splice the split and, where it helps, move the line into warmer framing.',
+      a: 'Routing decides it. With January lows at CVG averaging about 23°F, copper run along an exterior wall or across the ceiling of an unheated garage meets the cold first, and a hose left threaded onto the spigot over winter traps water that bursts the line. We splice the split and, where it helps, move the line into warmer framing so the same spot isn’t exposed next winter.',
     },
     {
       q: 'Who handles a leak between attached units in West Chester?',

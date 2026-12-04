@@ -31,7 +31,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Fairfax',
-        body: 'Our walk-through decides it. Starting at the meter, a plumber follows the supply across your basement and up toward each fixture, checking flow and poking at every threaded joint within reach. Wet spots that keep moving, steel corroded through, or any polybutylene still in service make replacing everything the smarter money over time. When only a single branch has given out and the remainder looks healthy, fixing that branch is what we recommend, plainly. Opening walls for an addition anyway makes it a convenient point to redo everything. Your price arrives on paper before tools come out, and we pull the permit where code requires one.',
+        body: 'Our walk-through decides it. Starting at the meter, a plumber follows the supply across your basement and up toward each fixture, checking flow and poking at every threaded joint within reach. Wet spots that keep moving, steel corroded through, or any polybutylene still in service make replacing everything the smarter money over time. When only a single branch has given out and the remainder looks healthy, fixing that branch is what we recommend, plainly. Remodel plans can tip the balance, though: if you are opening walls for an addition anyway, the pipe is already exposed, which makes it a convenient point to redo everything. Either way, your price arrives on paper before tools come out, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Fairfax',
@@ -52,7 +52,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         q: 'How much does whole-house repiping cost in Fairfax?',
-        a: 'Three things move it, namely how big the house is, how many fixtures need supply and your pick between PEX and copper. Once we have looked everything over, a written figure follows, and work waits for your signature. Phone quotes for repiping aren’t something we offer. Financing exists if that helps.',
+        a: 'How big the house is, how many fixtures need supply and your pick between PEX and copper are the three things that move it. Judging those takes a look, so we don’t offer phone quotes for repiping. Once we have looked everything over, a written figure follows, work waits for your signature, and financing exists if that helps.',
       },
     ],
   },

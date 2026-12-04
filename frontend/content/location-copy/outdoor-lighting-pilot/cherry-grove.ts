@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cherryGrove: LocationServiceCopy = {
   localParagraph:
-    'In Cherry Grove, a small Anderson Township community off Beechmont Avenue, most homes went up between 1960 and 1979, per Census figures, and nearly all are detached houses lived in by their owners. A house from those years tends to keep its original stoop light and side-door lamp, with a driveway that has nothing along it and a patio or deck added later. Trees planted back then are big now and vanish after dark. We walk the yard with you, meter the circuit and settle the price before any digging.',
+    'In Cherry Grove, a small Anderson Township community off Beechmont Avenue, most homes went up between 1960 and 1979, per Census figures, and nearly all are detached houses lived in by their owners. A house from those years tends to keep its original stoop light and side-door lamp, with a driveway that has nothing along it and a patio or deck added later. Trees planted back then are big now and vanish after dark. We walk the yard with you to see which of those spots go dark, meter the circuit and settle the price before any digging.',
   commonIntro:
     'Owners of these houses usually want the front and the back lit properly, and these signs start most of our calls.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Cherry Grove',
-        body: 'A house from this era usually gets work in both places. On the building, line-voltage fixtures replace the tired stoop and side-door lamps and add motion-activated security lights over the back lawn. Out in the yard, path markers, tree uplights and well lights tucked into beds share a 12-volt transformer. Each fixture we put outdoors is wet-location rated, since indoor hardware gives out quickly under rain and frost. LED heads use less power than the bulbs they replace. For a light that won’t come on, try the bulb, the switch, the breaker, any tripped GFCI and the timer or photocell.',
+        body: 'A house from this era usually gets work in both places. On the building itself, line-voltage fixtures replace the tired stoop and side-door lamps, and motion-activated security lights go up over the back lawn. Out in the yard, path markers, tree uplights and well lights tucked into beds all share a 12-volt transformer. Every fixture we put outdoors is wet-location rated, since indoor hardware gives out quickly under rain and frost, and the LED heads in them use less power than the bulbs they replace, so the new layout costs less to run than the old lamps did. If a light won’t come on later, work through the bulb, the switch, the breaker, any tripped GFCI and the timer or photocell.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Cherry Grove',
@@ -35,7 +35,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Cherry Grove',
-        body: 'Cable buried in a yard here goes through freeze and thaw all winter, with January lows near 23°F, per NOAA. We use direct-burial outdoor cable, seal each splice, protect the circuit with GFCI and add a dedicated circuit when the load needs one. Any trench or inside switch is priced first. In Anderson Township, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file a permit for any job that needs one.',
+        body: 'Cable buried in a yard here goes through freeze and thaw all winter, with January lows near 23°F, per NOAA, so we use direct-burial outdoor cable, seal each splice, protect the circuit with GFCI and add a dedicated circuit when the load needs one. Any trench or inside switch the design calls for is priced first. On the permit side, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Anderson Township, and we file a permit for any job that needs one.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Outdoor Lighting',
@@ -44,7 +44,7 @@ export const cherryGrove: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of outdoor lighting in Cherry Grove?',
-        a: 'The fixtures you pick and how many, whether each mounts on the house or sits in the yard, how far current has to travel and whether there’s a trench or a new circuit. Lighting the big trees out back adds cable. You get a flat rate before we start, and financing for qualifying homeowners.',
+        a: 'The cost comes from the fixtures you pick and how many, whether each mounts on the house or sits in the yard, how far current has to travel and whether there’s a trench or a new circuit. Lighting the big trees out back adds cable, and the cable adds to the figure. You get a flat rate before we start, and financing for qualifying homeowners.',
       },
       {
         q: 'How long does an outdoor lighting project take in Cherry Grove?',

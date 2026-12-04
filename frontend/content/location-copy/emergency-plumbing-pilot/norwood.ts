@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'The city of Norwood is ringed entirely by Cincinnati, and much of it grew up as a railroad and factory town. Two-thirds of its homes date from 1939 or earlier by Census figures, and plenty of units share a building with their neighbors, so a single failed pipe often becomes two households’ problem. Renters slightly outnumber owners. We cap the leak, find the worn part and settle a flat price with you or the landlord before any permanent repair.',
+    'The city of Norwood is ringed entirely by Cincinnati, and much of it grew up as a railroad and factory town. Two-thirds of its homes date from 1939 or earlier by Census figures, and plenty of units share a building with their neighbors, so a single failed pipe often becomes two households’ problem. Renters slightly outnumber owners, so a landlord is often part of the call. We cap the leak, find the worn part and settle a flat price with you or the landlord before any permanent repair.',
   emergencyParagraph:
-    'A cracked line pouring into the flat downstairs, or sewage seeping from a floor drain near where children play, multiplies the damage hour by hour. NOAA normals put Cincinnati at about 100 freezing nights per year, and the oldest exterior walls let that cold in. Our plumbers get across town the same day on most calls, weekends included.',
+    'A cracked line pouring into the flat downstairs, or sewage seeping from a floor drain near where children play, multiplies the damage hour by hour. Breaks get likelier as it gets colder: NOAA normals put Cincinnati at about 100 freezing nights per year, and the oldest exterior walls let that cold in. Our plumbers get across town the same day on most calls, weekends included.',
   commonIntro:
     'In a city of doubles and pre-war houses, these four calls come up again and again:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Norwood',
-        body: 'Shared drains are the weak point in a double. A clog forms in the line both units use, and sewage rises first in the downstairs tub or toilet while the upstairs sink still empties. Cast iron from that era cracks and collects roots, so repeated backups call for a camera. We clear the line and repair the failing section. Heaters crammed into closets usually fail by leaking from the tank, and we fix or replace them that day when stock allows. A pressure collapse at every tap suggests a bad main or valve, and it gets the same treatment, safety first and a lasting fix after.',
+        body: 'Shared drains are the weak point in a double. A clog forms in the line both units use, and sewage rises first in the downstairs tub or toilet while the upstairs sink still empties. Cast iron from that era cracks and collects roots, so repeated backups call for a camera, and we clear the line and repair the failing section. Water heaters are the other common failure in these doubles: crammed into closets, they usually fail by leaking from the tank, and we fix or replace them that day when stock allows. A pressure collapse at every tap suggests a bad main or valve, and it gets the same treatment, safety first and a lasting fix after.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Norwood',
-        body: 'Turn the main valve off. In most older homes here it sits by the meter near the front wall. Leave the affected fixtures unused and roll up rugs before the water reaches them. Children and dogs should steer well clear of sewage. Catch a smell of gas, and everybody walks out to the curb before dialing 911 or the gas utility. Our dispatcher can guide you through each move by phone.',
+        body: 'Turn the main valve off; in most older homes here it sits by the meter near the front wall. Leave the affected fixtures unused so nothing more goes down them, and roll up rugs before the water reaches them. Children and dogs should steer well clear of sewage. If you catch a smell of gas, everybody walks out to the curb before dialing 911 or the gas utility. Our dispatcher can guide you through each move by phone.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Call Us for Emergency Plumbing',

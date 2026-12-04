@@ -4,7 +4,7 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'Furnace repair in Dry Run nearly always means a gas furnace in a detached house the owner lives in. Census figures show 74.7% of homes on gas and 96.1% owner-occupied, so the call and the decision rest with you. Most houses here date from the 1970s to the 2000s, and a late-1980s house may still run its first furnace, which shifts what’s worth fixing. Electric heat covers most of the rest. You’ll hear what broke, and the price, before we replace anything.',
   emergencyParagraph:
-    'Without heat, the ones at risk are babies, grandparents and anyone sick. NOAA normals count roughly 100 nights a year at CVG that drop to 32F or lower, and a cold house can end up with burst pipes. In Dry Run we reach most furnace and heat pump calls the same day, Saturdays and Sundays included.',
+    'Without heat, the ones at risk are babies, grandparents and anyone sick, and freezing weather is common here. NOAA normals count roughly 100 nights a year at CVG that drop to 32F or lower, and a house left cold through them can end up with burst pipes. In Dry Run we reach most furnace and heat pump calls the same day, Saturdays and Sundays included.',
   commonIntro:
     'Dry Run is almost all owner-occupied single-family houses on gas heat, built from the 1970s onward. These are the furnace calls we get most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Dry Run no-heat calls end with the homeowner fixing it. Check the thermostat mode and batteries, the light-style service switch near the furnace and the panel breaker. Swap a gray, matted filter. The lower door on many furnaces presses a safety switch, so a door left ajar keeps the burner off. Still cold? Then it’s our turn, especially with short-cycling, dripping water or a burner that won’t catch. If you smell gas, get everyone out, leave every switch as it is, and phone the gas company from a neighbor’s driveway. When the carbon monoxide detector sounds, head outside before doing anything else.',
+        body: 'Plenty of Dry Run no-heat calls end with the homeowner fixing it. Check the thermostat mode and batteries, the light-style service switch near the furnace and the panel breaker, and swap a gray, matted filter. The lower door on many furnaces presses a safety switch, so a door left ajar keeps the burner off. If the house stays cold after all that, it’s our turn, especially with short-cycling, dripping water or a burner that won’t catch. If you smell gas, get everyone out, leave every switch as it is, and phone the gas company from a neighbor’s driveway, and when the carbon monoxide detector sounds, head outside before doing anything else.',
       },
       {
         title: 'Repair or Replace Your Furnace in Dry Run?',
@@ -42,7 +42,7 @@ export const dryRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Dry Run?',
-        a: 'The diagnosis sets the price. Cleaning a flame sensor or replacing a cracked condensate hose is quick, and an inducer or blower motor takes more. You approve one flat-rate figure first. For the few Dry Run rentals, Ohio’s ORC 5321.04 makes heating repairs the landlord’s job; we fix furnaces, not leases.',
+        a: 'The diagnosis sets the price. Cleaning a flame sensor or replacing a cracked condensate hose is quick, and an inducer or blower motor takes more, but either way you approve one flat-rate figure first. If you live in one of the few rentals in Dry Run, Ohio’s ORC 5321.04 makes heating repairs the landlord’s job; we fix furnaces, not leases.',
       },
       {
         q: 'Should I repair or replace my Dry Run furnace?',

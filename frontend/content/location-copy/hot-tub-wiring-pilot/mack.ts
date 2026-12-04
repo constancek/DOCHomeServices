@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'Most of Mack was built in the 1980s and 1990s, and by Census figures the median house dates to 1981. Almost all are owner-occupied. Breaker boxes from those years usually have a spare seat for a 240-volt GFCI spa breaker, so the real variable is the yard and how far the conduit must travel. Roughly one house in five predates 1960 and is likelier to need panel work. We match the box to the spa’s install manual and quote before the shovel comes out.',
+    'Most of Mack was built in the 1980s and 1990s, and by Census figures the median house dates to 1981, almost all of them owner-occupied. Breaker boxes from those years usually have a spare seat for a 240-volt GFCI spa breaker, so the real variable is the yard and how far the conduit must travel. The exception is the roughly one house in five that predates 1960, which is likelier to need panel work. We match the box to the spa’s install manual and quote before the shovel comes out.',
   commonIntro:
     'In Mack, spa calls from homeowners mostly fall into these four.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Mack',
-        body: 'Even a fairly young house in Mack gets its breaker box checked properly. More than a quarter of homes here heat with electricity, and that draw counts. We note the box’s rating, total what the house already uses, add the spa’s pull and size its breaker from the install manual. Then we look for an empty seat. Most 1980s boxes pass without trouble. Houses older than 1960 are likeliest to fall short, and when one does, Electrical Panel Replacement gets priced on the same quote, with the trade-offs explained before work starts.',
+        body: 'Even a fairly young house in Mack gets its breaker box checked properly, because more than a quarter of homes here heat with electricity, and that draw counts. We note the box’s rating, total what the house already uses, add the spa’s pull and size its breaker from the install manual, then look for an empty seat. Most 1980s boxes pass without trouble. Houses older than 1960 are likeliest to fall short, and when one does, Electrical Panel Replacement gets priced on the same quote, with the trade-offs explained before work starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Mack',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'In Owensville, most basement lighting jobs start above the ceiling tiles. Census numbers put the median home in this Stonelick Township village at 1974, and half went up between 1960 and 1979, so many lower levels were finished years later and still feed their lights from the builder’s original circuit. Others stay unfinished, joists bare and ready for cable. The same Census figures show most homes here are rented. We lift a tile, trace the circuit and give you a price before work begins.',
+    'In Owensville, most basement lighting jobs start above the ceiling tiles. Census numbers put the median home in this Stonelick Township village at 1974, and half went up between 1960 and 1979, so many lower levels were finished years later and still feed their lights from the builder’s original circuit. Others stay unfinished, joists bare and ready for cable. The same Census figures show most homes here are rented, so the owner usually signs off on the work. Either way, we lift a tile, trace the circuit and give you a price before work begins.',
   commonIntro:
     'Owners and landlords around Owensville tend to call about one of these four.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Owensville',
-        body: 'In Owensville, finished basements most often get recessed lights, and those drop neatly into a tile grid. The trims sit flush, look tidy and throw even light with nothing bulky hanging. Inside them we use LED, which keeps a steady output, sips less power than incandescents, runs far longer and stays cool in an enclosed room. Every job starts with what you want the basement for, then clearance and the floor plan, where each light lands and how the cable runs. We install, test brightness and confirm code. When a light quits, a fresh bulb and a glance at the breaker come first.',
+        body: 'In Owensville, finished basements most often get recessed lights, because they drop neatly into a tile grid. The trims sit flush, look tidy and throw even light with nothing bulky hanging below a low ceiling. Inside them we use LED, which keeps a steady output, sips less power than incandescents, runs far longer and stays cool in an enclosed room. Every job starts with what you want the basement for, then the clearance and floor plan, which decide where each light lands and how the cable runs. We install, test brightness and confirm the work meets code. Later on, when a light quits, a fresh bulb and a glance at the breaker come first.',
       },
       {
         title: 'Basement Lighting Layouts in Owensville',
-        body: 'In Owensville, a typical basement splits into a family room at one end and laundry or storage at the other, and the lighting should follow that split. Downlights give the family room an even wash, an accent highlights the TV wall, and a task light hangs over the folding table or bench. LED tape along shelves helps at the storage end. Bare joists are quickest to wire, a tile ceiling means working above the grid, and drywall may need opening. Most of these finish within a day.',
+        body: 'In Owensville, a typical basement splits into a family room at one end and laundry or storage at the other, and the lighting should follow that split. At the family room end, downlights give an even wash and an accent highlights the TV wall, while a task light hangs over the folding table or bench and LED tape along the shelves helps at the storage end. The ceiling sets how much work is involved: bare joists are quickest to wire, a tile ceiling means working above the grid, and drywall may need opening. Most of these finish within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Owensville',
-        body: 'Where a basement in the village runs damp, fixtures must carry a damp-location rating, and the circuit may want GFCI protection. Builders in the 1960s and 1970s rarely left spare capacity on the basement lighting circuit, and stacking new fixtures on it can tip it over. We open the panel, add capacity where the load calls for it and name that cost first. Clermont County Building Inspection issues permits in the village, and we file whenever a job needs one.',
+        body: 'Where a basement in the village runs damp, fixtures must carry a damp-location rating, and the circuit may want GFCI protection. Capacity is the other concern, because builders in the 1960s and 1970s rarely left spare room on the basement lighting circuit, and stacking new fixtures on it can tip it over. We open the panel, add capacity where the load calls for it and name that cost first. Clermont County Building Inspection issues permits in the village, and we file whenever a job needs one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Basement Lighting',

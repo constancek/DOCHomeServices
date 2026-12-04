@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kennedyHeights: LocationServiceCopy = {
   localParagraph:
-    'Kennedy Heights was laid out in the 1880s, and Census figures show 46.4% of its homes still date to 1939 or earlier. Nobody planned for air conditioning then. When it arrived, installers ran ducts up through closets and old chases, hung the coil on a basement furnace, and set the condenser on whatever patch of yard was flat. Doubles and small apartment buildings add plenty of landlord-booked work. You hear a flat price before we start, and an AC with nothing wrong gets a clean bill.',
+    'Kennedy Heights was laid out in the 1880s, and Census figures show 46.4% of its homes still date to 1939 or earlier. Nobody planned for air conditioning then. When it arrived, installers ran ducts up through closets and old chases, hung the coil on a basement furnace, and set the condenser on whatever patch of yard was flat. Doubles and small apartment buildings add plenty of work booked by landlords. Whoever books it hears a flat price before we start, and an AC with nothing wrong gets a clean bill.',
   commonIntro:
     'The houses and two-family buildings of Kennedy Heights tend to show they’re due in these ways:',
   localFaqs: [
@@ -35,12 +35,12 @@ export const kennedyHeights: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Kennedy Heights',
-        body: 'Gas is the usual heat for houses in Kennedy Heights, and a central AC paired with a furnace like that is seen once, each spring. Electric heat shows up in 32.0% of homes, and heat pumps turn up among those. A heat pump heats in winter and cools in summer, so it gets two visits a year, and the fall one includes the reversing valve and the defrost board. For a mini-split, we wash the head filters.',
+        body: 'Gas is the usual heat for houses in Kennedy Heights, and a central AC paired with a furnace like that is seen once, each spring. Electric heat shows up in 32.0% of homes, and heat pumps turn up among those. Because a heat pump heats in winter and cools in summer, it gets two visits a year, and the fall one includes the reversing valve and the defrost board. If a mini-split does the cooling, we wash the head filters as part of the visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Kennedy Heights Book AC Maintenance With Us',
     whyParagraph:
-      'We know old houses with cooling added later and two-family buildings with a system for each side. Technicians are licensed, insured, background-checked and drug-tested, with no overtime fees and the price approved first.',
+      'We know old houses with cooling added later and two-family buildings with a system for each side, and the technicians who work on them are licensed, insured, background-checked and drug-tested. There are no overtime fees, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'What will AC maintenance cost in Kennedy Heights?',

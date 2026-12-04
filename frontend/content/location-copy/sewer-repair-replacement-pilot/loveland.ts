@@ -4,7 +4,7 @@ export const loveland: LocationServiceCopy = {
   localParagraph:
     'Loveland sits in three counties, with downtown in the Little Miami valley and most homes up on the hills around it. Census figures put the median house at 1985, and well over half went up after 1980, so the lateral under most yards is more likely plastic. When it fails, it is usually a dip where the trench settled or a joint that has crept apart, more than roots in clay. We look at the line on camera, then you approve a written price before digging.',
   emergencyParagraph:
-    'When a lateral gives way, raw sewage can rise over the basement slab. Small kids and anyone whose immune system is compromised should stay well clear of it. Turn off the washer and dishwasher and skip showers until the line is open. In Loveland a plumber is usually out the same day on sewer calls, and weekends don’t change that.',
+    'When a lateral gives way, raw sewage can rise over the basement slab, and small kids and anyone whose immune system is compromised should stay well clear of it. Turn off the washer and dishwasher and skip showers until the line is open, so nothing more drains toward the basement. In Loveland a plumber is usually out the same day on sewer calls, and weekends don’t change that.',
   commonIntro:
     'Wherever the house sits in Loveland, a main line that’s failing tends to announce itself in these ways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const loveland: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Loveland',
-        body: 'Buyers in Loveland should have the lateral filmed before closing, and owners of older homes are wise to repeat it every couple of years or whenever a backup returns. In the newer houses, the camera is mostly hunting for sags and loose couplings. A periodic cleanout clears out fat, soap and grit so a slight dip doesn’t harden into a blockage.',
+        body: 'Buyers in Loveland should have the lateral filmed before closing, and owners of older homes are wise to repeat it every couple of years or whenever a backup returns. In the newer houses the pipe itself is in better shape, so the camera is mostly hunting for sags and loose couplings. Those low spots are where a periodic cleanout earns its keep, clearing out fat, soap and grit so a slight dip doesn’t harden into a blockage.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Choose Us for Sewer Repair',

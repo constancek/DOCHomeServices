@@ -4,7 +4,7 @@ export const westEnd: LocationServiceCopy = {
   localParagraph:
     'In the West End most new water heaters go into rentals, so the owner decides. Census figures show 87.1% of homes are rented and 38.4% were built in 1939 or earlier. Housing ranges from 19th-century rowhouses in Betts-Longworth to apartments and townhouses from the 1960s onward, so one job is a basement tank on an old flue and the next is a closet heater in a newer unit. If a thermocouple or element would do the trick, the owner hears that first.',
   emergencyParagraph:
-    'Stop the water first: shut the cold valve on top of the tank, then turn off its gas or breaker. Smell gas and you go outside, switches and pilot untouched, then call Duke Energy. A carbon monoxide alarm means everyone out. Infants, older family and the sick need hot water back first. Same-day replacement on most calls, weekends included.',
+    'Stop the water first by shutting the cold valve on top of the tank, then turn off its gas or breaker. If you smell gas, go outside with switches and pilot untouched, then call Duke Energy. A carbon monoxide alarm means everyone out. Households with infants, older family or someone sick need hot water back first, and we handle most replacements the same day, weekends included.',
   commonIntro:
     'In the West End we swap tanks in old rowhouse basements and in apartment closets. These are the usual warning signs:',
   localFaqs: [
@@ -46,7 +46,7 @@ export const westEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a replacement water heater cost in the West End?',
-        a: 'One flat rate, given before work and approved by the owner. Tank type, fuel, venting and access drive it. A basement swap in a rowhouse with a sound vent is simpler than an upstairs closet heater behind a narrow door, and the quote reflects which one you’ve got.',
+        a: 'It’s one flat rate, given before work and approved by the owner. Tank type, fuel, venting and access drive it, so a basement swap in a rowhouse with a sound vent comes in simpler than an upstairs closet heater behind a narrow door, and the quote reflects which one you’ve got.',
       },
       {
         q: 'When should a landlord replace a heater rather than repair it?',

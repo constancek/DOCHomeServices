@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Most clogs we clear in Sedamsville are in worker cottages and small rentals from the 1800s and early 1900s, where a kitchen line full of grease or a main line under the cellar floor backs up. By Census figures, roughly seven in ten homes predate 1940 and about two in three are rented, so old cast-iron drains and shared lines in two-family houses are common. The page serves owners, landlords and the tenants who report clogs to them. Nothing gets cleared until the owner has agreed to a flat rate.',
+    'Most clogs we clear in Sedamsville are in worker cottages and small rentals from the 1800s and early 1900s, where a kitchen line full of grease or a main line under the cellar floor backs up. By Census figures, roughly seven in ten homes predate 1940 and about two in three are rented, so old cast-iron drains and shared lines in two-family houses are common. With that many rentals, this page serves owners, landlords and the tenants who report clogs to them, and nothing gets cleared until the owner has agreed to a flat rate.',
   emergencyParagraph:
-    'Once a choked main sends raw sewage across a cellar floor in Sedamsville, babies, small kids and anyone with a fragile immune system are in danger. Old plaster wicks it higher by the hour. MSD wants backups reported within 48 hours. Have everyone upstairs quit running taps. Most are cleared the day we are called, weekends too.',
+    'Once a choked main sends raw sewage across a cellar floor in Sedamsville, babies, small kids and anyone with a fragile immune system are in danger, and old plaster wicks it higher by the hour. Have everyone upstairs quit running taps so nothing more feeds the backup, and remember that MSD wants backups reported within 48 hours. Most are cleared the day we are called, weekends too.',
   commonIntro:
     'Sedamsville is old housing on narrow river flats and a steep hillside, and most of it is rented. Here are the drain signs that come up most often:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const sedamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Sedamsville',
-        body: 'Grease is the main enemy of a kitchen drain. It hardens on the pipe and holds food scraps, and the kitchen line clogs more often than anything else in the house. Bathrooms fill with hair and soap scum, and a shower strainer pulled clean plus a plunger often gets a shower moving again. If the toilet, tub and kitchen all slow at once, the blockage sits in the main line all of them drain into. Clearing the whole clog restores full flow, gets rid of the smell from trapped debris and leaves less buildup to start the next one.',
+        body: 'Grease is the main enemy of a kitchen drain. It hardens on the pipe and holds food scraps, which is why the kitchen line clogs more often than anything else in the house. Bathrooms have their own culprits in hair and soap scum, and a shower strainer pulled clean plus a plunger often gets a shower moving again. If the toilet, tub and kitchen all slow at once, the trouble is further down, because the blockage sits in the main line all of them drain into. Clearing the whole clog restores full flow, gets rid of the smell from trapped debris and leaves less buildup to start the next one.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Sedamsville',

@@ -35,7 +35,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Highland Heights',
-        body: 'In Highland Heights, 65.2% of homes run on electric heat. Some of that is baseboard or an electric furnace, and some will be heat pumps, which cool and heat from one outdoor unit. Those earn two visits a year, a spring one for cooling and an autumn one for the reversing valve and defrost board. Plain central air on gas stops at spring, and ductless mini-split heads get their washable filters rinsed.',
+        body: 'In Highland Heights, 65.2% of homes run on electric heat, and the kind of electric heat decides the maintenance schedule. Some of it is baseboard or an electric furnace, and some will be heat pumps, which cool and heat from one outdoor unit. Because a heat pump works all year, it earns two visits: a spring one for cooling and an autumn one for the reversing valve and defrost board. Plain central air on gas stops at the spring visit, and ductless mini-split heads get their washable filters rinsed.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Highland Heights Book AC Maintenance With Us',

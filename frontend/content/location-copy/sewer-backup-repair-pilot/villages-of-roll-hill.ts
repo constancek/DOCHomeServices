@@ -46,7 +46,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should a resident do the moment sewage appears at the Villages of Roll Hill?',
-        a: 'Get children out of the room, keep pets away and stop using sinks, toilets and the tub. Phone the management office straight away so they can report it and dispatch a plumber. Carpet or drywall that sewage soaked into is contaminated and must be pulled out, not wiped down.',
+        a: 'Get children out of the room, keep pets away and stop using sinks, toilets and the tub, since any water you run can push more sewage up. Phone the management office straight away so they can report it and dispatch a plumber. Once the line is cleared, remember that carpet or drywall that sewage soaked into is contaminated and must be pulled out, not wiped down.',
       },
       {
         q: 'How does management get a price for sewer work at the Villages of Roll Hill?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'In Lockland, the job usually hinges on the dimmers. The village grew from the first canal locks north of Cincinnati, and plenty of houses still have switches and dimmers chosen for incandescent lamps. Census figures date the median house to 1944, with close to half older than 1940, so glass ceiling globes, pre-LED wall dimmers and tired wiring turn up often. Nearly a quarter of homes sit in buildings of five units or more. Our electrician opens the boxes, reads the wiring and quotes before a fixture comes down.',
+    'In Lockland, the job usually hinges on the dimmers. The village grew from the first canal locks north of Cincinnati, and plenty of houses still have switches and dimmers chosen for incandescent lamps. Census figures date the median house to 1944, with close to half older than 1940, so glass ceiling globes, pre-LED wall dimmers and tired wiring turn up often. Nearly a quarter of homes sit in buildings of five units or more, where an owner may be weighing the same change across several apartments. Our electrician opens the boxes, reads the wiring and quotes before a fixture comes down.',
   commonIntro:
     'Between the canal-era streets and the bigger apartment buildings, these four come up most when people ask us about LED in Lockland.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const lockland: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Lockland',
-        body: 'People here tend to give up on the old lighting for plain reasons. A hall globe eats bulbs, the front room has one bright spot and dark corners, or the bill creeps up because lamps burn all evening. An LED skips the glowing filament. Current crosses a semiconductor and that chip gives off light directly, so very little turns to heat and the lamp outlives several of the old ones. We walk the room, pick fixtures and spots for them, plan the wiring, fit everything, then check the light level and the code. A fresh bulb and a glance at the breaker are fair first steps.',
+        body: 'People here tend to give up on the old lighting for plain reasons: a hall globe eats bulbs, the front room has one bright spot and dark corners, or the bill creeps up because lamps burn all evening. A fresh bulb and a glance at the breaker are fair first steps. When the fixture itself is the problem, LED helps because it skips the glowing filament. Current crosses a semiconductor and that chip gives off light directly, so very little turns to heat and the lamp outlives several of the old ones. Our part is to walk the room, pick fixtures and spots for them, plan the wiring and fit everything, then check the light level and the code before we leave.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Lockland',

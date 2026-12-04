@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dryRun: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median house in Dry Run at 1986, and almost every one stands on its own lot with the owner living in it. Builders then liked great rooms with sloped ceilings, open foyers that climb two floors and decks or screened porches out back. That means long down rods, careful anchoring up high and weather-rated fans. Secondary bedrooms sometimes got a plain lighting box. We look at the box first, admit it when a snug-up or rebalance fixes things, and quote before anything comes down.',
+    'Census figures put the median house in Dry Run at 1986, and almost every one stands on its own lot with the owner living in it. Builders then liked great rooms with sloped ceilings, open foyers that climb two floors and decks or screened porches out back. That means long down rods, careful anchoring up high and weather-rated fans outside. The smaller rooms are a different story, since secondary bedrooms sometimes got a plain lighting box. Either way, we look at the box first, admit it when a snug-up or rebalance fixes things, and quote before anything comes down.',
   commonIntro:
     'Most calls from owners in Dry Run are about fans hung high in great rooms or out on decks and screened porches.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Dry Run',
-        body: 'A homeowner in Dry Run has a handful of things worth trying. A wobble often settles once the blade-arm screws and the hanger are snug and a clip weight from the fan’s balance pack goes on the drooping blade. A dead remote usually wants a battery. Someone may have left the chain pulled to off, or the wall switch down. Summer and winter direction is a slider on the motor. We take over for a light-only box, new circuits or switches, anything up a cathedral ceiling, and a fan that hums, runs hot or dims the room. Recessed Lighting and Lighting Fixture Installation are on our list too.',
+        body: 'A homeowner in Dry Run has a handful of things worth trying. A wobble often settles once the blade-arm screws and the hanger are snug and a clip weight from the fan’s balance pack goes on the drooping blade. When the fan won’t answer, a dead remote usually wants a battery, or someone may have left the chain pulled to off or the wall switch down. Summer and winter direction is a slider on the motor you can set yourself. We take over for a light-only box, new circuits or switches, anything up a cathedral ceiling, and a fan that hums, runs hot or dims the room, and Recessed Lighting and Lighting Fixture Installation are on our list too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Dry Run',
@@ -40,7 +40,7 @@ export const dryRun: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Ceiling Fans',
     whyParagraph:
-      'A fan high over a great room needs the right ladder and anchor. Our licensed electricians check box and wiring first, say when a rebalance is enough, and wire to code at an agreed price.',
+      'A fan high over a great room needs the right ladder and anchor, and our licensed electricians bring both. They check the box and wiring first, say when a rebalance is enough, and wire to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'What will a new ceiling fan cost for a house in Dry Run?',

@@ -16,7 +16,7 @@ export const harrison: LocationServiceCopy = {
     },
     {
       q: 'I lease a house in Harrison to a tenant. Is the basement lighting my job?',
-      a: 'For anything you supplied, it is. Under Ohio’s ORC 5321.04 (A)(4), a landlord keeps supplied electrical fixtures in good and safe working order. Leases are your business and wiring is ours. The tenant may screw in a fresh bulb, while new fixtures, a circuit or ceiling work wait on your say-so and your call.',
+      a: 'For anything you supplied, it is. Under Ohio’s ORC 5321.04 (A)(4), a landlord keeps supplied electrical fixtures in good and safe working order. We stay out of the lease itself and handle the wiring side. The tenant may screw in a fresh bulb, while new fixtures, a circuit or ceiling work wait on your say-so, and you are the one who books us.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Harrison',
-        body: 'In a basement in Harrison being finished now, recessed fixtures come first, since open joists let us place each one where it pays off. They tuck into the ceiling, so nothing dangles over a pool table, and light falls evenly instead of in puddles. Paired with LED, the room holds a steady brightness, sips power next to old incandescent bulbs and stays cool with the door shut. We ask what each corner is for, measure the headroom, sketch the spots, run cable, mount, then judge the brightness and check it against code. A dead light deserves a new bulb and a glance at the breaker.',
+        body: 'In a basement in Harrison being finished now, recessed fixtures come first, since open joists let us place each one where it pays off. Because they tuck into the ceiling, nothing dangles over a pool table, and light falls evenly instead of in puddles. Paired with LED, the room holds a steady brightness, sips power next to old incandescent bulbs and stays cool with the door shut. We start by asking what each corner is for, then measure the headroom, sketch the spots, run cable, mount the fixtures, judge the brightness and check it against code. Once the room is finished, a light that goes dark usually deserves a new bulb and a glance at the breaker before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Harrison',
-        body: 'Finished space under a house in Harrison tends to pack several rooms into one footprint, with a theater end, a gym corner, a desk and the storage wall by the water heater. So we build the light in layers. Cans on a grid give the whole floor an even base, a soft wash frames the screen, a focused fixture hangs over the desk or bench, and LED tape along the shelves ends the hunt for holiday boxes. Doing this with the joists bare is the fast route, and a closed ceiling means working above it. Most installs are done within a day.',
+        body: 'Finished space under a house in Harrison tends to pack several rooms into one footprint, with a theater end, a gym corner, a desk and the storage wall by the water heater. So we build the light in layers. Cans on a grid give the whole floor an even base, a soft wash frames the screen, a focused fixture hangs over the desk or bench, and LED tape along the shelves ends the hunt for holiday boxes. Doing this while the joists are still bare is the fast route, and a closed ceiling means working above it, though most installs are done within a day either way.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Harrison',
@@ -48,7 +48,7 @@ export const harrison: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of basement lighting in Harrison?',
-        a: 'Four things, really. How many fixtures, how they’re laid out, whether we’re working on bare joists or above finished drywall, and whether the basement needs its own new circuit. You get one flat figure before work starts and nothing creeps onto it later. Qualifying homeowners can use financing.',
+        a: 'It comes down to four things, which are how many fixtures, how they’re laid out, whether we’re working on bare joists or above finished drywall, and whether the basement needs its own new circuit. Those become one flat figure before work starts, and nothing creeps onto it later. Qualifying homeowners can use financing.',
       },
       {
         q: 'How quickly can a basement in Harrison be lit?',

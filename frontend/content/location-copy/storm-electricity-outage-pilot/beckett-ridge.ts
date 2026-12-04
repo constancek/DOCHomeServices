@@ -37,7 +37,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in Beckett Ridge',
-        body: 'Houses built in the last few decades are packed with electronics, and lightning near the line can ruin several at once. Furnace circuit boards, heat pump inverters, ranges and TVs top the list. A protector fitted at the panel covers the whole house for less than any other protection we sell, and the storm rebuild, with the service already apart, is when to add it.',
+        body: 'Houses built in the last few decades are packed with electronics, and lightning near the line can ruin several at once, with furnace circuit boards, heat pump inverters, ranges and TVs at the top of the list. A protector fitted at the panel covers the whole house for less than any other protection we sell. The storm rebuild is the moment to add it, while the service is already apart.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Call Us After a Storm',
@@ -46,7 +46,7 @@ export const beckettRidge: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is our home in Beckett Ridge still without power when the neighbours have it?',
-        a: 'Duke repairs up to and including the meter and then refuses to energise anything on your side that the storm broke. A loose enclosure or a split weatherhead needs a licensed electrician and a passed inspection first. Once those are done, Duke switches the service back on.',
+        a: 'Duke repairs up to and including the meter, then refuses to energize anything on your side that the storm broke. A loose enclosure or a split weatherhead therefore needs a licensed electrician and a passed inspection first, and once those are done, Duke switches the service back on.',
       },
       {
         q: 'What paperwork will our insurer want after storm damage in Beckett Ridge?',

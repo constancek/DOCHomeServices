@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'Census figures show 50.4% of homes in Golf Manor are rented, and many sit in two-family or small four-unit buildings, so a new water heater here is often one tank per unit in a basement row or a tight closet. The rest are detached houses, most built in the 1940s and 1950s, where the old tank shares a basement corner with aging vent pipe and shutoffs. We tell owners plainly when a repair beats a replacement, and the price is set before work.',
+    'Census figures show 50.4% of homes in Golf Manor are rented, and many sit in two-family or small four-unit buildings, so a new water heater here is often one tank per unit in a basement row or a tight closet. The rest are detached houses, most built in the 1940s and 1950s, where the old tank shares a basement corner with aging vent pipe and shutoffs. In either setting we tell owners plainly when a repair beats a replacement, and the price is set before any work starts.',
   emergencyParagraph:
-    'In a four-unit building a leaking tank soaks the neighbors fast, so twist the cold inlet shut and close the gas cock or trip the breaker. Gas odor: everyone onto the sidewalk, lights left alone, gas utility phoned. Carbon monoxide alarm: clear the building. Children and elderly tenants feel it hardest; most swaps happen that day, weekends too.',
+    'In a four-unit building a leaking tank soaks the neighbors fast, so twist the cold inlet shut and close the gas cock or trip the breaker. If you smell gas, get everyone onto the sidewalk, leave the lights alone and phone the gas utility. If a carbon monoxide alarm sounds, clear the building. Children and elderly tenants feel the loss of hot water hardest, and most swaps happen that day, weekends too.',
   commonIntro:
     'Across Golf Manor, from four-unit buildings to 1950s houses, these signs point to replacement:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const golfManor: LocationServiceCopy = {
     },
     {
       q: 'Does a water heater swap in Golf Manor need village paperwork?',
-      a: 'The village contracts with Hamilton County, and Hamilton County Public Health carries out the plumbing inspections. We pull the permit and line up that inspection. Golf Manor also wants a zoning certificate on building projects, and we check whether yours counts before starting.',
+      a: 'Yes. The village contracts with Hamilton County, and Hamilton County Public Health carries out the plumbing inspections, so we pull the permit and line up that inspection for you. Golf Manor also wants a zoning certificate on building projects, and we check whether your swap counts as one before starting.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Golf Manor',
-        body: 'Size each tank to the people in that unit, not to whatever sat there before. A one-bedroom apartment and a family house call for different heaters. Gas service is common in Golf Manor, and most of the time we keep the fuel already in the basement after checking the flue and supply line. Hamilton County Public Health inspects the plumbing. The old tank rides away in our truck. If a thermocouple or element turns out to be the real fault, we fix that and skip the new tank.',
+        body: 'Size each tank to the people in that unit, not to whatever sat there before, since a one-bedroom apartment and a family house call for different heaters. Gas service is common in Golf Manor, and most of the time we keep the fuel already in the basement after checking the flue and supply line. Once the new heater is in, Hamilton County Public Health inspects the plumbing, and the old tank rides away in our truck. Not every call ends in a new tank, though: if a thermocouple or element turns out to be the real fault, we fix that and skip the replacement.',
       },
       {
         title: 'Financing a New Water Heater in Golf Manor',
-        body: 'Owners can spread the cost of one tank or of every unit in a building. Lenders return an instant credit decision on approval, and paying early adds nothing. We agree the flat-rate figure before work, so a tenant with a cold tap isn’t stuck waiting on a budget meeting. The haul-away and any vent or valve work in the quote ride along in the same number.',
+        body: 'Owners can spread the cost of one tank or of every unit in a building. Lenders return an instant credit decision on approval, and paying early adds nothing. Because we agree the flat-rate figure before work, a tenant with a cold tap isn’t stuck waiting on a budget meeting, and that same number already covers the haul-away and any vent or valve work in the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Golf Manor Choose Us for Water Heater Installation',
@@ -46,7 +46,7 @@ export const golfManor: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Golf Manor?',
-        a: 'Tank type, fuel, venting and access set the figure. A closet unit in a small apartment building is a different job from a gas tank in a house basement. The owner gets one flat rate after we look, and nothing starts until it’s approved. Weekend installs carry no overtime.',
+        a: 'Tank type, fuel, venting and access set the figure, so two installs in Golf Manor can price quite differently. A closet unit in a small apartment building is a different job from a gas tank in a house basement. After we look, the owner gets one flat rate, and nothing starts until it’s approved. Weekend installs carry no overtime.',
       },
       {
         q: 'Repair or replace a water heater in a rental in Golf Manor?',

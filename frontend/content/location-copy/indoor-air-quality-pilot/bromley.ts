@@ -8,11 +8,11 @@ export const bromley: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Water got into our basement in Bromley. Is the air upstairs safe to breathe?',
-      a: 'Not until the basement is dried out and checked. Wet walls and floors grow mold, and the furnace blower carries the spores into every room. Don’t run any equipment that sat in the water. We test the air, and mold growing on surfaces goes to our Mold Prevention & Remediation service.',
+      a: 'Not until the basement is dried out and checked. Wet walls and floors grow mold, and once it takes hold the furnace blower carries the spores into every room upstairs. Don’t run any equipment that sat in the water, the furnace included if the water reached it. We test the air to see what has spread, and mold growing on surfaces goes to our Mold Prevention & Remediation service.',
     },
     {
       q: 'Is a whole-home dehumidifier worth it for an old house in Bromley?',
-      a: 'In most older houses here, yes. Cellars under houses built before 1940 soak up moisture, and this close to the river the damp can hang on for weeks. A dehumidifier tied into the system keeps the cellar and the floors above drier, which helps stop mold and mildew.',
+      a: 'In most older houses here, yes. Cellars under houses built before 1940 soak up moisture, and this close to the river the damp can hang on for weeks at a time. A dehumidifier tied into the system pulls that moisture out of the air, keeping the cellar and the floors above drier, which helps stop mold and mildew.',
     },
   ],
   overrides: {
@@ -48,7 +48,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'What are the signs of poor air inside my house?',
-        a: 'Allergies that are worse at home, air with a cellar smell to it, dust on tables days after cleaning, fog on cold windows, and dry winter air with static and cracked skin. Here, a musty smell after a wet spell usually sends us straight to the cellar.',
+        a: 'Allergies that are worse at home, air with a cellar smell to it, dust on tables days after cleaning, fog on cold windows, and dry winter air with static and cracked skin all point to it. Of those, a musty smell after a wet spell is the clue that usually sends us straight to the cellar here.',
       },
       {
         q: 'How often should I change the air filter?',

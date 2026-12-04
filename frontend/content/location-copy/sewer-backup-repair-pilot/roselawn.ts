@@ -4,7 +4,7 @@ export const roselawn: LocationServiceCopy = {
   localParagraph:
     'Roselawn runs along Reading Road, and its sewer calls split between small apartment buildings and single houses. By Census figures close to a third of homes sit in three- and four-unit buildings, where one blocked outlet reaches every flat at once, and nearly two households in three rent. Housing here has a median year of 1961, old enough that roots have had decades at the lateral joints. Tenants should report to the owner or manager. Before any cutting, the owner sees and approves a fixed written price.',
   emergencyParagraph:
-    'Treat anything coming up from the floor drain as sewage, and keep children and pets away. In a small apartment building, ask neighbours to stop flushing and draining. Shut the main valve if the level climbs and it’s safe to reach. Report the backup to MSD within 48 hours. Most calls see a plumber the same day, weekends too.',
+    'Treat anything coming up from the floor drain as sewage, and keep children and pets away. In a small apartment building, ask neighbors to stop flushing and draining so the level stops rising, and shut the main valve if it climbs anyway and it’s safe to reach. Report the backup to MSD within 48 hours. Most calls see a plumber the same day, weekends too.',
   commonIntro:
     'A blocked outlet doesn’t pick one fixture, and these are the symptoms owners and tenants describe to us in Roselawn.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Roselawn',
-        body: 'Snaking a clogged outlet opens a slot through the middle and leaves the walls coated. Grease rebuilds on what’s left, roots fill the slot again and a dip still traps waste, so the backup recurs right on cue. Owners in Roselawn who have hired snaking for the same building more than once have been paying to postpone the problem. A camera inspection names it.',
+        body: 'Snaking a clogged outlet opens a slot through the middle and leaves the walls coated. Grease rebuilds on what’s left, roots fill the slot again and a dip still traps waste, so the backup recurs right on cue. Owners in Roselawn who have hired snaking for the same building more than once have been paying to postpone the problem, and a camera inspection is what finally names it.',
       },
     ],
     whyTitle: 'Why Owners and Renters in Roselawn Choose Us for Sewer Backup Repair',
@@ -50,7 +50,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Can you give me a price for sewer work in Roselawn before you come?',
-        a: 'No honest plumber can. Clearing a greasy building outlet and replacing a cracked length beneath a driveway are worlds apart in labour. After the camera run you’ll have a single flat price in writing, and work begins only once it’s approved. Financing is offered to homeowners who qualify.',
+        a: 'No honest plumber can, because clearing a greasy building outlet and replacing a cracked length beneath a driveway are worlds apart in labor. After the camera run you’ll have a single flat price in writing, and work begins only once it’s approved. Financing is offered to homeowners who qualify.',
       },
       {
         q: 'Does every sewer pipe repair mean a trench in Roselawn?',

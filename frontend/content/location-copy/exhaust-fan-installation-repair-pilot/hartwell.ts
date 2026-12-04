@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hartwell: LocationServiceCopy = {
   localParagraph:
-    'Hartwell is a Cincinnati neighborhood of older houses and apartment buildings. Census figures put the median home at 1949, and most households rent. In the prewar houses, a bathroom fan was usually added long after the bathroom, often run into a wall cavity or the attic. In the apartment buildings, many fans have run for decades. Since so many units are rented, landlords make most of these calls. We trace the duct and set the price before cutting a ceiling.',
+    'Hartwell is a Cincinnati neighborhood of older houses and apartment buildings, with a Census median home of 1949 and most households renting. In the prewar houses, a bathroom fan was usually added long after the bathroom, often run into a wall cavity or the attic, while in the apartment buildings many fans have run for decades. Since so many units are rented, landlords make most of these calls. We trace the duct and set the price before cutting a ceiling.',
   commonIntro:
     'Between the prewar houses and the apartment blocks of Hartwell, four fan complaints come up over and over.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const hartwell: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Hartwell',
-        body: 'The fan matters more than the house around it. A fairly new one with a firm housing and a duct that already exits the building can usually be fixed, whether that means a motor, a switch or a loose wire. In Hartwell, plenty of fans in rentals and older houses are past that point, worn out, too weak for the bathroom or blowing into a wall cavity. Those should be swapped for a fan matched to the room, which pulls out the damp before mildew settles in. Landlords can have each unit quoted on one visit. We weigh the air movement, duct route, wiring safety and price first.',
+        body: 'The fan matters more than the house around it. A fairly new one with a firm housing and a duct that already exits the building can usually be fixed, whether that means a motor, a switch or a loose wire. In Hartwell, plenty of fans in rentals and older houses are past that point, worn out, too weak for the bathroom or blowing into a wall cavity. Those should be swapped for a fan matched to the room, which pulls out the damp before mildew settles in. Before pricing either route, we weigh the air movement, duct route and wiring safety, and landlords can have each unit quoted that way on one visit.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Hartwell',
-        body: 'Moisture that a fan pushes into the attic or a wall cavity stays in the building, soaking the insulation and framing and growing mold. We run the duct to a sealed cap outdoors. In a two-story prewar house in Hartwell, the bathroom is usually upstairs, so the duct crosses the attic to a roof cap. A first-floor bathroom goes out the nearest exterior wall. In an apartment building, the route depends on where each unit sits, and the owner approves any new cap on the outside wall. Basement bathrooms usually exit at the rim joist.',
+        body: 'Moisture that a fan pushes into the attic or a wall cavity stays in the building, soaking the insulation and framing and growing mold, so we run the duct to a sealed cap outdoors. Where the duct goes follows the bathroom’s location. In a two-story prewar house in Hartwell, the bathroom is usually upstairs, so the duct crosses the attic to a roof cap, while a first-floor bathroom goes out the nearest exterior wall and a basement bathroom usually exits at the rim joist. In an apartment building, the route depends on where each unit sits, and the owner approves any new cap on the outside wall.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Hartwell',
@@ -40,7 +40,7 @@ export const hartwell: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Hartwell Choose Us for Exhaust Fans',
     whyParagraph:
-      'Each quote follows a licensed electrician checking the fan’s draw and walking its duct. An existing fan worth fixing gets fixed. New fans are wired and vented to code for a price the owner approves first.',
+      'Each quote follows a licensed electrician checking the fan’s draw and walking its duct, so we know whether the fan you have is worth fixing. If it is, it gets fixed, and new fans are wired and vented to code for a price the owner approves first.',
     sharedFaqs: [
       {
         q: 'How much do you charge for exhaust fan work in Hartwell?',

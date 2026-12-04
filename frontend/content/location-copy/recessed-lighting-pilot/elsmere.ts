@@ -12,7 +12,7 @@ export const elsmere: LocationServiceCopy = {
     },
     {
       q: 'Can I get cans added to a house I rent off Garvey Avenue?',
-      a: 'Only once the landlord agrees, since a ceiling has to be opened, and the landlord or manager arranges the visit with us. Changing a bulb in the lights already there is still fine. We can show the owner a layout and a quote before they choose.',
+      a: 'Only once the landlord agrees, since a ceiling has to be opened to fit them, and the landlord or manager is the one who arranges the visit with us. Changing a bulb in the lights already there is still fine on your own. To help the owner decide, we can show them a layout and a quote before they choose.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Elsmere',
-        body: 'Dim gaps show up when nobody planned the spacing, and cans jammed together turn a room glaring and lifeless. We dodge both by starting from habits, meaning where vegetables get chopped, which chair gets read in and the line people walk through the house. After that we review joists and ceiling material, lay out positions, decide on housings, run cable, set each can and test its output. You hear how many fixtures we would use for balanced light, plus where they go. An existing light that flickers may just need a dimmer rated for LED.',
+        body: 'Dim gaps show up when nobody planned the spacing, and cans jammed together turn a room glaring and lifeless. We dodge both by starting from habits, meaning where vegetables get chopped, which chair gets read in and the line people walk through the house. After that we review joists and ceiling material, lay out positions, decide on housings, run cable, set each can and test its output. Along the way you hear how many fixtures we would use for balanced light and where each one goes. And if an existing light only flickers, it may just need a dimmer rated for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Elsmere',
@@ -35,12 +35,12 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Elsmere',
-        body: 'Along countertops and above an island, LED cans throw brightness onto the work rather than behind your shoulders. A bathroom takes a fixture rated for moisture close to the shower. In a finished lower level, lines of LEDs keep the whole room evenly lit with nothing dangling. Swivel trims can pick out cabinets or a feature wall. LEDs outlast older bulbs by years and use less electricity.',
+        body: 'Along countertops and above an island, LED cans throw brightness onto the work rather than behind your shoulders. Other rooms ask different things of them: a bathroom takes a fixture rated for moisture close to the shower, and in a finished lower level, lines of LEDs keep the whole room evenly lit with nothing dangling. Swivel trims can pick out cabinets or a feature wall. Wherever they go, LEDs outlast older bulbs by years and use less electricity.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for Recessed Lighting',
     whyParagraph:
-      'Licensed electricians who look at the attic, its insulation and the circuit before any opening is made. They arrange the cans for an evenly lit room, connect them to code and fix the cost up front.',
+      'Our licensed electricians look at the attic, its insulation and the circuit before any opening is made. Then they arrange the cans for an evenly lit room, connect them to code and fix the cost up front.',
     sharedFaqs: [
       {
         q: 'What does a recessed lighting job cost in a house near Dixie Highway?',

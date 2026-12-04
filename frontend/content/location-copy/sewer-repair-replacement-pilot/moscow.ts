@@ -4,7 +4,7 @@ export const moscow: LocationServiceCopy = {
   localParagraph:
     'In Moscow, sewer work nearly always involves a very old lateral. Census figures show most homes in this Ohio River village predate 1940, and almost all are detached houses, so many pipes are clay or cast iron that roots and rust have been at for generations. When the river climbs far enough to flood the village, waterlogged ground can shove those pipes around and leave silt inside. You watch the camera recording and approve a written flat rate before anyone digs.',
   emergencyParagraph:
-    'Sewage on the floor of an older house in Moscow calls for quick action, since its bacteria hit small children and anyone with weak immunity hardest. Keep them out of that room, and hold off on baths, laundry and flushing. Most sewer calls get a licensed plumber the same day, weekends included, even this far up the river.',
+    'Sewage on the floor of an older house in Moscow calls for quick action, since its bacteria hit small children and anyone with weak immunity hardest. Keep them out of that room, and hold off on baths, laundry and flushing, because every drain you use adds to what is already on the floor. Most sewer calls get a licensed plumber the same day, weekends included, even this far up the river.',
   commonIntro:
     'In a riverside village of mostly pre-war houses like Moscow, a failing sewer line tends to reveal itself like this.',
   localFaqs: [

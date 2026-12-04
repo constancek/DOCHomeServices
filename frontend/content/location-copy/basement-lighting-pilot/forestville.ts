@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const forestville: LocationServiceCopy = {
   localParagraph:
-    'A lot of basements in Forestville are still bare poured concrete with open joists overhead, which makes them about the easiest kind in Anderson Township to light properly. Census figures put the median home at 1981, with the biggest building run in the 1980s and 1990s, so ceilings tend to sit higher than in older suburbs. The finished ones often got a few cans and no plan. Townhouses and apartments make up a good share of the housing too. We look up, check the circuit and quote.',
+    'A lot of basements in Forestville are still bare poured concrete with open joists overhead, which makes them about the easiest kind in Anderson Township to light properly. Census figures put the median home at 1981, with the biggest building run in the 1980s and 1990s, so ceilings tend to sit higher than in older suburbs. The basements that did get finished often got a few cans and no plan. Townhouses and apartments make up a good share of the housing too, and whichever you have, we look up, check the circuit and quote.',
   commonIntro:
     'Off Beechmont Avenue and Five Mile Road, calls about lower levels in Forestville tend to start with one of these four.',
   localFaqs: [

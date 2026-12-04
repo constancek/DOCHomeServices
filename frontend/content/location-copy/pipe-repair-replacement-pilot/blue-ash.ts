@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Leaks in Blue Ash tend to start at a fitting, a valve or a frozen spigot rather than at pipe that has rusted out. The 1980s were the city’s busiest building decade, and Census figures put the median home at 1981, so most supply here is copper or early plastic. About two in three households own. In the larger apartment complexes, the manager books repairs. Before any drywall is cut, you see the problem and approve a written flat rate.',
+    'Leaks in Blue Ash tend to start at a fitting, a valve or a frozen spigot rather than at pipe that has rusted out. The 1980s were the city’s busiest building decade, and Census figures put the median home at 1981, so most supply here is copper or early plastic. About two in three households own their homes, and in the larger apartment complexes the manager books repairs instead. Before any drywall is cut, you see the problem and approve a written flat rate.',
   emergencyParagraph:
-    'If copper or plastic splits in Blue Ash, water keeps coming through ceilings and carpet until somebody closes the main. Know where it sits. Spigots and lines on exterior walls are first to freeze when a January night slides toward 23°F. We usually have a plumber at a burst pipe the same day, weekends included.',
+    'If copper or plastic splits in Blue Ash, water keeps coming through ceilings and carpet until somebody closes the main, so know where that valve sits before you need it. Spigots and lines on exterior walls are first to freeze when a January night slides toward 23°F. We usually have a plumber at a burst pipe the same day, weekends included.',
   commonIntro:
     'In Blue Ash, most pipe calls begin with one of these.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Blue Ash',
-        body: 'A hidden leak rarely announces itself where it starts. Water follows a joist or the outside of a pipe and drips somewhere else. With listening gear and a moisture meter, our plumber tracks it back to a worn vanity shutoff, a sweated joint in the wall cavity or a corroded fitting by the water heater. Then we open one small hatch and leave the rest of the room as it was.',
+        body: 'A hidden leak rarely announces itself where it starts, because water follows a joist or the outside of a pipe and drips somewhere else. With listening gear and a moisture meter, our plumber tracks it back to the real source, whether that is a worn vanity shutoff, a sweated joint in the wall cavity or a corroded fitting by the water heater. Knowing the exact spot lets us open one small hatch and leave the rest of the room as it was.',
       },
     ],
     whyTitle: 'Why Owners and Property Managers in Blue Ash Choose Us for Pipe Repair',

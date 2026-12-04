@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Sayler Park is hemmed in by steep hills on one side and Route 50 on the other, and Census figures put about half its homes at 1939 or earlier. Those houses went decades without central air. When it came, installers ran ducts through closets and attics and set the condenser wherever the sloping lot left a flat spot. Owners live in most of them, and two-family houses are common. We go over the coils, drain and wiring, settle the price up front, and leave a healthy system alone.',
+    'Sayler Park is hemmed in by steep hills on one side and Route 50 on the other, and Census figures put about half its homes at 1939 or earlier. Those houses went decades without central air, and when it came, installers ran ducts through closets and attics and set the condenser wherever the sloping lot left a flat spot. Owners live in most of them, and two-family houses are common. Systems fitted in like that need a careful look, so we go over the coils, drain and wiring, settle the price up front, and leave a healthy system alone.',
   commonIntro:
     'In the older houses around Sayler Park, a spring tune-up tends to follow one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for one when nobody knows the last time the system was opened, when you’ve just taken the keys to a house here, or when something new appears: a stained ceiling under the attic unit, an overflowing drain, a fresh rattle, an upstairs that lags. Don’t pay for one on an AC we tuned last spring that still behaves. Warm air or iced lines call for AC Repair instead. If we’ve told you the equipment is finished, put the money into AC Installation & Replacement. We leave window units to their owners. A single visit per year is what we recommend.',
+        body: 'Pay for one when nobody knows the last time the system was opened, when you’ve just taken the keys to a house here, or when something new appears: a stained ceiling under the attic unit, an overflowing drain, a fresh rattle, an upstairs that lags. On the other hand, don’t pay for one on an AC we tuned last spring that still behaves. Some problems call for a different service: warm air or iced lines mean AC Repair, and if we’ve told you the equipment is finished, put the money into AC Installation & Replacement. Window units we leave to their owners. For central systems, a single visit per year is what we recommend.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Sayler Park',
@@ -40,7 +40,7 @@ export const saylerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Sayler Park Book AC Maintenance With Us',
     whyParagraph:
-      'Cooling added to old houses on hillside lots is most of what we service in Sayler Park. Licensed and insured technicians, background checks and drug tests on every employee, and a price you approve first.',
+      'Cooling added to old houses on hillside lots is most of what we service in Sayler Park. The technicians doing it are licensed and insured, every employee has passed a background check and drug test, and you approve the price first.',
     sharedFaqs: [
       {
         q: 'How much is AC maintenance in Sayler Park?',
@@ -52,7 +52,7 @@ export const saylerPark: LocationServiceCopy = {
       },
       {
         q: 'Is there AC upkeep I can handle between tune-ups?',
-        a: 'Yes. Slide in a clean filter once the old one greys, rake hillside leaves and brush off the condenser, keep rugs and furniture clear of the returns, and replace thermostat batteries. Leave the condenser’s screwed-on panels and its copper lines for us.',
+        a: 'Yes. Slide in a clean filter once the old one grays, rake hillside leaves and brush off the condenser, keep rugs and furniture clear of the returns, and replace thermostat batteries. Leave the condenser’s screwed-on panels and its copper lines for us.',
       },
     ],
   },

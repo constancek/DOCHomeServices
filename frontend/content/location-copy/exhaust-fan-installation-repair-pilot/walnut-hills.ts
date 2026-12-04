@@ -35,12 +35,12 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Walnut Hills',
-        body: 'In older apartment kitchens in Walnut Hills, there’s often no fan at all, or a range hood that just blows the air back into the room. Cooking steam, heat and grease then settle on cabinets, walls and ceilings. We revive weak kitchen fans, replace dead ones and vent them to the outside. Better kitchen ventilation makes the room more comfortable to cook in and keeps surfaces cleaner, which tenants notice.',
+        body: 'In older apartment kitchens in Walnut Hills, there’s often no fan at all, or a range hood that just blows the air back into the room, so cooking steam, heat and grease settle on cabinets, walls and ceilings. We revive weak kitchen fans, replace dead ones and vent them to the outside, where that air belongs. Better kitchen ventilation makes the room more comfortable to cook in and keeps surfaces cleaner, which tenants notice.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walnut Hills Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians measure the airflow and trace the duct to wherever it really stops before pricing. A fan worth saving is saved. A replacement gets code wiring and an outdoor vent, at the agreed price.',
+      'Our licensed electricians measure the airflow and trace the duct to wherever it really stops before pricing, because that decides what the fan needs. A fan worth saving is saved, and a replacement gets code wiring and an outdoor vent, at the agreed price.',
     sharedFaqs: [
       {
         q: 'How do you price an exhaust fan job in Walnut Hills?',

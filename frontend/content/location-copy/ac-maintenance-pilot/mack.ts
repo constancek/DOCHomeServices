@@ -12,7 +12,7 @@ export const mack: LocationServiceCopy = {
     },
     {
       q: 'Can you check the AC and furnace together at a house in Mack?',
-      a: 'They’re usually one stack in a basement here, the cooling coil riding on top of the gas furnace. Most owners split it, cooling in spring and heating in fall, each with its own price. Our Comfort Club covers both yearly tune-ups for anyone who’d rather not keep the dates themselves.',
+      a: 'We can, since they’re usually one stack in a basement here, with the cooling coil riding on top of the gas furnace. Most owners still split it, cooling in spring and heating in fall, each with its own price, and our Comfort Club covers both yearly tune-ups for anyone who’d rather not keep the dates themselves.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money if the paperwork on the system is missing, the house is new to you, there’s water by the furnace, or a rattle or squeal has started. Uneven bedrooms are another fair reason. Keep the money if we were out within the past year and it’s running as it should. A unit that has already quit cooling, or one with ice forming on its lines, is an AC Repair call. Where we’ve told you the system has reached the end, the better spend is AC Installation & Replacement. Window units get replaced, not serviced. One visit a year is the usual advice.',
+        body: 'A tune-up is worth the money if the paperwork on the system is missing, the house is new to you, there’s water by the furnace, a rattle or squeal has started or the bedrooms cool unevenly. Keep the money if we were out within the past year and it’s running as it should. Some problems are past what maintenance covers: a unit that has already quit cooling, or one with ice forming on its lines, is an AC Repair call, and where we’ve told you the system has reached the end, the better spend is AC Installation & Replacement. Window units get replaced, not serviced. For the rest, one visit a year is the usual advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mack',

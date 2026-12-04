@@ -27,24 +27,24 @@ export const erlanger: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Erlanger',
-        body: 'On a tank, we empty it fully and rinse the silt off the bottom, then check the anode, the metal rod inside that rusts away so the tank wall doesn’t, quoting a new one if it’s spent. We test the relief valve and confirm its discharge pipe is sound and runs down toward the floor. On gas units we look at burner, pilot, flue and gas connection; on electric units, the elements and thermostats. Then the shutoff valve and supply lines, and in the older houses, extra care at the drain fitting. Anything worn is priced before we touch it.',
+        body: 'On a tank, we empty it fully and rinse the silt off the bottom, then check the anode, the metal rod inside that rusts away so the tank wall doesn’t, quoting a new one if it’s spent. We test the relief valve and confirm its discharge pipe is sound and runs down toward the floor, since that pipe carries scalding water safely away if the valve ever opens. On gas units we look at the burner, pilot, flue and gas connection, and on electric units, the elements and thermostats. The shutoff valve and supply lines come next, and in the older houses we take extra care at the drain fitting. Anything worn is priced before we touch it.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'A yearly service earns its keep when the heater still works but nobody has drained it, or when it’s started to pop or rumble. It’s also worth it after buying a house with no service history, or if you own several rental units. It isn’t worth it once the shell leaks; rinsing won’t save it, and that’s a replacement. With rusty hot water, or a heater clearly near retirement, we’ll tell you to keep the fee for a new one. If you’re handy, run a bucket off the drain fitting between visits. We advise once a year.',
+        body: 'A yearly service earns its keep when the heater still works but nobody has drained it, or when it’s started to pop or rumble. It’s also worth it after buying a house with no service history, or if you own several rental units. It isn’t worth it once the shell leaks; rinsing won’t save it, and that’s a replacement. With rusty hot water, or a heater clearly near retirement, we’ll tell you to keep the fee for a new one. For a heater still worth keeping we advise once a year, and if you’re handy, run a bucket off the drain fitting between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Erlanger',
-        body: 'Gas heat and electric heat are both common in Erlanger. A gas tank gets burner and flue checks as part of the visit; an electric tank gets its elements and thermostats metered. Tankless heaters are descaled by pumping a cleaning solution through the heat exchanger, and the inlet screen is rinsed. When your tank is close to retiring, tankless deserves one honest conversation and no more.',
+        body: 'Gas heat and electric heat are both common in Erlanger, so the visit follows whichever your tank runs on: a gas tank gets burner and flue checks, and an electric tank gets its elements and thermostats metered. Tankless heaters are descaled by pumping a cleaning solution through the heat exchanger, and the inlet screen is rinsed. When your tank is close to retiring, tankless deserves one honest conversation and no more.',
       },
     ],
     whyTitle: 'Why Homeowners in Erlanger Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Garage and basement heaters in houses built from the 1950s to the 1990s keep us busiest in Erlanger. Licensed, insured, drug-tested technicians, flat pricing approved in advance, and financing if a part becomes a bigger job.',
+      'Garage and basement heaters in houses built from the 1950s to the 1990s keep us busiest in Erlanger. Our technicians are licensed, insured and drug-tested, pricing is flat and approved in advance, and financing is there if a part becomes a bigger job.',
     sharedFaqs: [
       {
         q: 'What does it cost to have a water heater serviced in Erlanger?',
-        a: 'One flat price, agreed before we start. The kind of heater, whether it runs on gas or electricity and how easy it is to reach all factor in. A garage tank with space around it is a quicker job than one boxed into a closet. No overtime on weekends.',
+        a: 'One flat price, agreed before we start. The kind of heater, whether it runs on gas or electricity and how easy it is to reach all factor in, so a garage tank with space around it is a quicker job than one boxed into a closet. Weekend visits cost the same, with no overtime added.',
       },
       {
         q: 'How often should a water heater be maintained?',

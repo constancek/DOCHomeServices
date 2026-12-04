@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const clifton: LocationServiceCopy = {
   localParagraph:
-    'In Clifton, the switch that buzzes is usually older than anyone living in the house. By Census figures, half the homes went up by 1938, roughly six in ten predate 1940, and over a third of households live in buildings holding ten or more flats. Big Victorian rooms were wired for a few lamps, so tenants and owners now plug strips into strips. We test the switch or outlet, its circuit and the panel, tell you if a reset was all it needed, and fix a price first.',
+    'In Clifton, the switch that buzzes is usually older than anyone living in the house. By Census figures, half the homes went up by 1938, roughly six in ten predate 1940, and over a third of households live in buildings holding ten or more flats. Big Victorian rooms were wired for a few lamps, so tenants and owners now plug strips into strips, and that load lands on devices and wiring of the same age. We test the switch or outlet, its circuit and the panel, tell you if a reset was all it needed, and fix a price first.',
   emergencyParagraph:
     'Call at once about a scalding dimmer, a browned receptacle smelling of burnt plastic, a plug welded into its socket, a tingle from a brass plate, or a breaker that refuses to latch. Switch off that breaker if the floor is dry. If smoke appears, get out and dial 911. Most such calls see us the same day, weekends too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Clifton',
-        body: 'Picture two meters inside a GFCI, one on the hot conductor and one on the neutral. They should read the same. A shortfall says electricity is wandering off, perhaps through a person standing at a sink, and the device opens within a blink. Moisture alone never trips it, yet dampness explains most of the wandering. Code asks for GFCIs in kitchens, bathrooms, garages, basements and outside. In Clifton, we most often find old bathrooms, basement laundries and apartment kitchens without one. A USB receptacle is a comfort item for a desk or nightstand where phones and laptops live.',
+        body: 'Picture two meters inside a GFCI, one on the hot conductor and one on the neutral. They should read the same. A shortfall says electricity is wandering off, perhaps through a person standing at a sink, and the device opens within a blink. Moisture alone never trips it, yet dampness explains most of the wandering, which is why code asks for GFCIs in kitchens, bathrooms, garages, basements and outside. In Clifton, we most often find old bathrooms, basement laundries and apartment kitchens without one. While receptacles are being replaced, a USB receptacle is a comfort item for a desk or nightstand where phones and laptops live.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Clifton',
@@ -37,7 +37,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Clifton',
-        body: 'For outlets added to an old house, the panel is our first stop in Clifton. Both it and the existing runs get tested, and where breaker space has run out or original wire can’t take more load, the quote says so and lists Electrical Panel Replacement or Home Rewiring as its own line. You choose. Electrical permits here are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we handle that.',
+        body: 'For outlets added to an old house, the panel is our first stop in Clifton. Both it and the existing runs get tested, and where breaker space has run out or original wire can’t take more load, the quote says so and lists Electrical Panel Replacement or Home Rewiring as its own line, so you can choose whether to take it on. Electrical permits here are reviewed and inspected by Inspection Bureau, Inc. (IBI), and we handle that.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Clifton Choose Us for Switches and Outlets',

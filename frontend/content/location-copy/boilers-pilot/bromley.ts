@@ -29,16 +29,16 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Check a few things before calling us. Make sure the thermostat is on heat and the boiler’s service switch is on. If a radiator is warm at the bottom and cold on top, bleed it. Then read the boiler gauge; a hot water system that is low after bleeding needs refilling. If heat returns, you’re set. We need to see it when pressure keeps falling, water pools at the boiler, the pipes bang, or a zone won’t heat. If the boiler was under water, don’t try any of this; leave it off. Gas smell: leave without touching switches, then call the gas company or 911 from outside.',
+        body: 'Check a few things before calling us. Make sure the thermostat is on heat and the boiler’s service switch is on. If a radiator is warm at the bottom and cold on top, bleed it, then read the boiler gauge, because a hot water system that is low after bleeding needs refilling. If heat returns, you’re set. We need to see it when pressure keeps falling, water pools at the boiler, the pipes bang, or a zone won’t heat. If the boiler was under water, don’t try any of this; leave it off. If you smell gas, leave without touching switches, then call the gas company or 911 from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Bromley?',
-        body: 'For a Bromley boiler, the label matters more than the house: it shows the install year, and a boiler that has sat through floods may need parts sooner than its age suggests. Pumps, igniters, valves and expansion tanks are repairs. If the heat exchanger or a section leaks, or the boiler needs fixing each winter, we price a replacement next to the repair. A 60 to 90 minute service each fall covers pressure, the expansion tank, safety controls, the burner and its venting, checks for leaks and corrosion, and bleeds the radiators.',
+        body: 'For a boiler in Bromley, the label matters more than the house: it shows the install year, and a boiler that has sat through floods may need parts sooner than its age suggests. Pumps, igniters, valves and expansion tanks are repairs. If the heat exchanger or a section leaks, or the boiler needs fixing each winter, we price a replacement next to the repair. To keep it out of that territory, a 60 to 90 minute service each fall covers pressure, the expansion tank, safety controls, the burner and its venting, checks for leaks and corrosion, and bleeds the radiators.',
       },
     ],
     whyTitle: 'Why Bromley Homeowners Call Us',
     whyParagraph:
-      'Bromley is small, old and close to the river, and three in four homes are owner-occupied. You get a licensed, insured technician who has passed a background check and drug test, with the price approved before work.',
+      'Bromley is small, old and close to the river, and three in four homes are owner-occupied, so most boiler calls come from the people who live with them. You get a licensed, insured technician who has passed a background check and drug test, with the price approved before work.',
     sharedFaqs: [
       {
         q: 'What does a boiler repair cost in Bromley?',
@@ -46,11 +46,11 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace a flood-damaged Bromley boiler?',
-        a: 'It depends on what the water reached. If only the controls or burner got wet, replacing those parts can be enough. If the heat exchanger is corroded or the boiler was submerged for days, we price a new boiler beside the repair and you choose. Financing is available.',
+        a: 'It depends on what the water reached. If only the controls or burner got wet, replacing those parts can be enough. A corroded heat exchanger or a boiler that sat submerged for days is a bigger question, so we price a new boiler beside the repair and you choose, with financing available if replacement wins.',
       },
       {
         q: 'Why are some radiators cold in my Bromley house?',
-        a: 'Air in the radiator is the usual cause; it shows as a cold top and warm bottom, and bleeding fixes it. Then check the boiler pressure. A radiator valve closed by mistake or stuck shut gives the same cold room. If bleeding and the valve check don’t help, we look at the pump.',
+        a: 'Air in the radiator is the usual cause: it shows as a cold top and warm bottom, bleeding fixes it, and afterward you should check the boiler pressure. If the radiator is cold all over, a valve closed by mistake or stuck shut gives the same cold room. When bleeding and the valve check don’t help, we look at the pump.',
       },
     ],
   },

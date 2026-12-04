@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'We do two kinds of tune-up in Addyston. Small company houses from before 1930 had cooling added decades later, which leaves cramped duct runs and an outdoor unit jammed into a strip of yard between neighbors. Census figures show 61.1% of homes here are rented, so many visits are for a landlord with apartments to keep running through summer. Either way, you see a flat price before we touch anything, and if your system turns out fine, we tell you so and leave.',
+    'We do two kinds of tune-up in Addyston. The first is in small company houses from before 1930, which had cooling added decades later and so carry cramped duct runs and an outdoor unit jammed into a strip of yard between neighbors. The second is for landlords, since Census figures show 61.1% of homes here are rented, and many visits are for an owner with apartments to keep running through summer. Either way, you see a flat price before we touch anything, and if your system turns out fine, we tell you so and leave.',
   commonIntro:
     'These are the signs that usually send an owner or landlord to book a spring visit for an AC in Addyston.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const addyston: LocationServiceCopy = {
     },
     {
       q: 'As a tenant, can I book AC maintenance on my apartment in Addyston?',
-      a: 'That system belongs to the landlord, and so does the booking. Send a short written note saying what’s wrong, whether it’s a rattle, a puddle or weak cooling. Under Ohio’s ORC 5321.04 (A)(4), air conditioning an owner supplies has to be kept in good and safe working order. We service air conditioners, not leases.',
+      a: 'That system belongs to the landlord, and so does the booking: under Ohio’s ORC 5321.04 (A)(4), air conditioning an owner supplies has to be kept in good and safe working order. What you can do is send a short written note saying what’s wrong, whether it’s a rattle, a puddle or weak cooling. We service air conditioners, not leases, so the call to us comes from the owner.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book one if nobody can tell you when the AC was last serviced, if the deed just changed hands, or if you own several rental units in the village. Skip it for a system that had a proper service within the last year and still cools without complaint. Once a unit has quit cooling, or frost has crept along its copper, it’s an AC Repair call. On your own, slide in a new filter when the old one turns grey, trim plants back from the condenser and keep furniture off the registers. Panels and refrigerant piping stay with us. Yearly service is our advice.',
+        body: 'Book one if nobody can tell you when the AC was last serviced, if the deed just changed hands, or if you own several rental units in the village. Skip it for a system that had a proper service within the last year and still cools without complaint. A unit that has quit cooling, or has frost creeping along its copper, is past maintenance and needs an AC Repair call instead. Between visits, a few jobs are yours: slide in a new filter when the old one turns gray, trim plants back from the condenser and keep furniture off the registers. Panels and refrigerant piping stay with us, and yearly service is our advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Addyston',

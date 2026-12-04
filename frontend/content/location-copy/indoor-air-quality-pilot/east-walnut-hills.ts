@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'About half the homes in East Walnut Hills were built in 1939 or earlier, by Census figures, and a big share of the rest are units in large apartment and condo buildings. A tall old house near DeSales Corner drafts at every window, collects damp below grade and moves dust through aged ductwork. A condo is sealed, so stale air and cooking smells have nowhere to go. Readings decide the fix, the flat price is settled before installation, and a new filter may turn out to be plenty.',
+    'About half the homes in East Walnut Hills were built in 1939 or earlier, by Census figures, and a big share of the rest are units in large apartment and condo buildings. A tall old house near DeSales Corner drafts at every window, collects damp below grade and moves dust through aged ductwork. A condo is the opposite, sealed so tightly that stale air and cooking smells have nowhere to go. Since the two fail in different ways, readings decide the fix, a new filter may turn out to be plenty, and the flat price is settled before installation.',
   commonIntro:
     'Between the old houses and the big buildings around Madison Road, these complaints bring us out most often.',
   localFaqs: [
@@ -39,7 +39,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in East Walnut Hills',
-        body: 'Summers in this part of the Ohio Valley turn heavy and humid, and winters with the heat running swing the other way. A dehumidifier tied into the HVAC system keeps a damp lower level from growing mildew. A humidifier on the furnace stops the dry-air static once heating season arrives. A purifier or media filter at the furnace catches dander, spores and germs in each room on the ducts, which a portable unit in one corner can’t do.',
+        body: 'Summers in this part of the Ohio Valley turn heavy and humid, and winters with the heat running swing the other way, so the equipment has to handle both. A dehumidifier tied into the HVAC system keeps a damp lower level from growing mildew in summer, and a humidifier on the furnace stops the dry-air static once heating season arrives. All year, a purifier or media filter at the furnace catches dander, spores and germs in each room on the ducts, which a portable unit in one corner can’t do.',
       },
     ],
     whyTitle: 'Why Residents in East Walnut Hills Choose Us for Indoor Air Quality',

@@ -31,7 +31,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Ross',
-        body: 'A shaky fan often needs only a screwdriver. Go around each blade and the bracket above the canopy and snug every screw. If it still wobbles, the stick-on weights and plastic clip packed with most fans will find the light blade. Try a fresh remote battery, and see if the pull chain and wall switch are out of step. Slide the direction switch each spring and fall. Hang no fan from a box that isn’t fan-rated, though, and leave new wiring, a new switch, vaulted ceilings and any motor that drones, runs hot or dims the room to us. We do Recessed Lighting and Lighting Fixture Installation too.',
+        body: 'A shaky fan often needs nothing more than a screwdriver, so start by going around each blade and the bracket above the canopy and snugging every screw. If it still wobbles, the stick-on weights and plastic clip packed with most fans will help you find the light blade. When the fan won’t respond at all, try a fresh remote battery and check whether the pull chain and wall switch are out of step. Slide the direction switch each spring and fall so the airflow suits the season. Never hang a fan from a box that isn’t fan-rated, though, and leave new wiring, a new switch, vaulted ceilings and any motor that drones, runs hot or dims the room to us. We handle Recessed Lighting and Lighting Fixture Installation too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Ross',
@@ -40,7 +40,7 @@ export const ross: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians open the ceiling box and test its wiring first. We say straight when a wobble only needs a clip on one blade, and a new fan gets braced, wired to code and balanced at the quoted price.',
+      'Our licensed electricians open the ceiling box and test its wiring first, since that shows whether the trouble is the fan or its support. We say straight when a wobble only needs a clip on one blade, and a new fan gets braced, wired to code and balanced at the quoted price.',
     sharedFaqs: [
       {
         q: 'How much does a new ceiling fan installation cost in Ross?',

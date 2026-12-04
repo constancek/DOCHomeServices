@@ -35,12 +35,12 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Northgate',
-        body: 'Living in the house during the job works fine. Crews finish one room’s pipe at a time, keep water flowing elsewhere and switch it off only briefly for each splice. Expect a few days to a week depending on home size. We explain every step before it starts and leave the house swept at the close of each workday, with water back on in every finished room.',
+        body: 'Living in the house during the job works fine. Expect a few days to a week depending on home size, with crews finishing one room’s pipe at a time, keeping water flowing elsewhere and switching it off only briefly for each splice. We explain every step before it starts and leave the house swept at the close of each workday, with water back on in every finished room.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Repiping',
     whyParagraph:
-      'Licensed plumbers inspect your whole system, chart fresh runs around the layout of the house, fit PEX or copper sized for it and pressure-test each joint. The work zone is left tidy, and estimate approval comes first.',
+      'Licensed plumbers inspect your whole system, chart fresh runs around the layout of the house, fit PEX or copper sized for it and pressure-test each joint. You approve the estimate before any of that starts, and the work zone is left tidy when we go.',
     sharedFaqs: [
       {
         q: 'What signs tell an owner a house in Northgate needs repiping?',

@@ -27,15 +27,15 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Bridgetown',
-        body: 'A post-war house in Bridgetown tends to start with a single long stroke of light along the eave, with the rest of the design built outward from it. Glowing shrubs along the foundation fill the band under the roof, a wrapped tree gives the front some height, and lights edging the drive or the walk lead visitors in. A lit wreath and garland can dress the door. White, color or a blend is up to you, as is the focal point. Commercial-grade lights hold up for the full winter, and evenly spaced clips stop the long run from wavering.',
+        body: 'A post-war house in Bridgetown tends to start with a single long stroke of light along the eave, with the rest of the design built outward from it. Glowing shrubs along the foundation fill the band under the roof, a wrapped tree gives the front some height, and lights edging the drive or the walk lead visitors in. A lit wreath and garland can dress the door. White, color or a blend is up to you, as is the focal point. Whatever you pick, commercial-grade lights hold up for the full winter, and evenly spaced clips stop that long run along the eave from wavering.',
       },
       {
         title: 'Safe Holiday Light Installation in Bridgetown',
-        body: 'A low roof still puts a ladder on frozen ground, and that is the job we take on. We come by to look at the house with you, send over a sketch and a fixed price, and install after you sign off. Most homes are finished in a single day. Every attachment is chosen to stay fastened through wind and snow until the takedown. The area sees around 100 nights a year at or below freezing, so ice on the roof is a real limit. Book early, because our calendar fills from November.',
+        body: 'A low roof still puts a ladder on frozen ground, and that is the job we take on. We come by to look at the house with you, send over a sketch and a fixed price, and install after you sign off, with most homes finished in a single day. Every attachment is chosen to stay fastened through wind and snow until the takedown, and the weather sets limits too: the area sees around 100 nights a year at or below freezing, so ice on the roof is a real constraint on when we can work. Book early, because our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Bridgetown',
-        body: 'An eave, a tree and a shrub row together can draw more than a single outdoor circuit should carry. We share that load across circuits and protect each exterior run with GFCI and weather-rated plugs. When a section fails, hit the GFCI reset and check the breaker, and set aside any strand with a split socket. Repairs in the season are on us, and the takedown is booked with the install.',
+        body: 'An eave, a tree and a shrub row together can draw more than a single outdoor circuit should carry. We share that load across circuits and protect each exterior run with GFCI and weather-rated plugs. When a section fails, hit the GFCI reset and check the breaker, and set aside any strand with a split socket. If the fault goes past that, repairs in the season are on us, and the takedown is booked with the install so the lights don’t outstay the holidays.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Holiday Lighting',
@@ -44,7 +44,7 @@ export const bridgetown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you work out a holiday lighting price in Bridgetown?',
-        a: 'By the size of the house, how much of the yard joins the design and the materials. The eave on its own is the simplest version, while a tree, a shrub row and the drive each add to it. We price on site, and you approve a flat rate before work begins.',
+        a: 'It depends on the size of the house, how much of the yard joins the design and the materials. The eave on its own is the simplest version, and each extra piece, such as a tree, a shrub row or the drive, adds to it. We price on site, and you approve a flat rate before work begins.',
       },
       {
         q: 'How long does installing holiday lights take in Bridgetown?',

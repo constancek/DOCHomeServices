@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Service in Pendleton tends to happen down a narrow cellar stair, under a brick rowhouse or a three- or four-unit building. Census figures say 80.4% of homes date to 1939 or earlier, and most share a building with neighbors, so it’s common to find a row of tanks along one foundation wall, each with its own aging drain valve and flue pipe. The condos built since 2010 are quick. You’ll have the price before we begin, and an honest word if a tank isn’t worth it.',
+    'Service in Pendleton tends to happen down a narrow cellar stair, under a brick rowhouse or a three- or four-unit building. Census figures say 80.4% of homes date to 1939 or earlier, and most share a building with neighbors, so it’s common to find a row of tanks along one foundation wall, each with its own aging drain valve and flue pipe. The condos built since 2010 are the exception and go quickly. Whichever you have, you’ll get the price before we begin, and an honest word if a tank isn’t worth it.',
   commonIntro:
     'Old brick and lots of rental units shape the work here. Owners usually call when they notice:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Here, the strongest case is a sound tank with no records, and that describes most cellars we walk into. Buying a building, hearing new thumps, or owning several units on separate heaters all argue for it too. The case falls apart when the tank body is wet from a leak: that’s replacement, and rinsing won’t help. Same with rust-tinted hot water or a heater at the end of the road; we’ll tell you to put the money toward a new one. A handy owner can let a pail run out between visits. Book it yearly, and keep the receipt with the building papers.',
+        body: 'Here, the strongest case is a sound tank with no records, and that describes most cellars we walk into. Buying a building, hearing new thumps, or owning several units on separate heaters all argue for it too. The case falls apart when the tank body is wet from a leak, because that’s replacement and rinsing won’t help, and the same goes for rust-tinted hot water or a heater at the end of the road, where we’ll tell you to put the money toward a new one. Between visits, a handy owner can let a pail run out at the drain. Book it yearly, and keep the receipt with the building papers.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Pendleton',
-        body: 'Tank heaters, the usual here, get the rinse and the anode check. Condos with a tankless unit get it descaled: a cleaning solution is cycled through the heat exchanger, and the inlet filter is cleared. Gas service is common in Pendleton, so burners and flues are part of most visits, and electric tanks get elements and thermostats tested. Tankless is a conversation for replacement time, not now.',
+        body: 'Tank heaters are the usual here, and they get the rinse and the anode check. Condos with a tankless unit get it descaled instead, with a cleaning solution cycled through the heat exchanger and the inlet filter cleared. Since gas service is common in Pendleton, burners and flues are part of most visits, while electric tanks get their elements and thermostats tested. Switching to tankless is a conversation for replacement time, not for a maintenance visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pendleton Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Since 1993 our family business has worked in Cincinnati cellars like these. Licensed, insured, background-checked technicians; a flat rate the owner approves up front; and a promise to make it right or you don’t pay.',
+      'Since 1993 our family business has worked in Cincinnati cellars like these. Our technicians are licensed, insured and background-checked, the owner approves a flat rate up front, and we promise to make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price water heater maintenance in Pendleton?',
@@ -52,7 +52,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'Could I flush a water heater in my building myself?',
-        a: 'Running a little water out through the drain valve is fine if you’re handy. The risk in these old cellars is a valve that won’t seat again and drips where nobody looks. Gas burners and the relief valve test are better left with us.',
+        a: 'Running a little water out through the drain valve is fine if you’re handy. The risk in these old cellars is a valve that won’t seat again afterward and drips where nobody looks. The gas burner and the relief valve test are a different matter, and those are better left with us.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'For most patio jobs in Withamsville, the deciding question is whether the back wall has a working outdoor outlet within reach of the chairs. Census figures put the median house here at 1980, so the streets off Ohio Pike mix post-war ranches sitting on a plain slab with 1990s two-storeys whose decks step off the kitchen. Just over half the households rent, often in apartment buildings, which puts a landlord in charge. We walk out back, trace a power source, and quote the circuit before a shovel touches the lawn.',
+    'For most patio jobs in Withamsville, the deciding question is whether the back wall has a working outdoor outlet within reach of the chairs. The answer depends a lot on the house: Census figures put the median house here at 1980, so the streets off Ohio Pike mix post-war ranches sitting on a plain slab with 1990s two-story houses whose decks step off the kitchen. Just over half the households rent, often in apartment buildings, which puts a landlord in charge of any new wiring. Either way, we walk out back, trace a power source, and quote the circuit before a shovel touches the lawn.',
   commonIntro:
     'Ranch owners, deck owners and landlords around Withamsville tend to ask us about the same handful of things.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Withamsville',
-        body: 'We start by asking what happens out there after supper. Cooking gets a focused light over the grill lid, eating gets an even glow above the table, and the chairs get something lower and warmer. Stair edges and the drop off a deck get their own small lights. A tree or flower bed past the rail can take a single accent so the yard keeps some depth at night. Then we choose fixtures, mark where each one sits, wire it, and switch it on after sunset to judge the brightness. One day covers most patio installs.',
+        body: 'We start by asking what happens out there after supper. Cooking gets a focused light over the grill lid, eating gets an even glow above the table, and the chairs get something lower and warmer. Stair edges and the drop off a deck get their own small lights. A tree or flower bed past the rail can take a single accent so the yard keeps some depth at night. Then we choose fixtures, mark where each one sits, wire it, and switch it on after sunset to judge the brightness, all of which fits into one day on most patio installs.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Withamsville',
@@ -52,7 +52,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         q: 'What keeps wired patio lights safe in Withamsville through winter?',
-        a: 'A GFCI device heads each outdoor circuit and drops the power if melting snow or rain lets current leak. Lanterns facing open sky are wet-listed; those beneath an overhang are damp-listed. Wire nuts get sealed inside gasketed enclosures, tape never, and bulb strings clip to a steel messenger so the cords bear no load.',
+        a: 'A GFCI device heads each outdoor circuit and drops the power if melting snow or rain lets current leak. Each fixture is rated for where it hangs, so lanterns facing open sky are wet-listed and those beneath an overhang are damp-listed. Wire nuts get sealed inside gasketed enclosures rather than wrapped in tape, and bulb strings clip to a steel messenger so the cords bear no load.',
       },
     ],
   },

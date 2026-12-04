@@ -8,7 +8,7 @@ export const eastWestwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My apartment in East Westwood has a broken ceiling fan. Can I call you?',
-      a: 'Report it to the landlord or management office, ideally in writing, because they’re the ones who approve and schedule work inside the unit. Under Ohio’s ORC 5321.04 (A)(4), a landlord who supplied the fan must keep it in good and safe working order. Our part is the ceiling, not the lease. You can still swap a remote battery yourself.',
+      a: 'Report it to the landlord or management office, ideally in writing, because they’re the ones who approve and schedule work inside the unit. Under Ohio’s ORC 5321.04 (A)(4), a landlord who supplied the fan must keep it in good and safe working order. Once they book us, our part is the fan and the ceiling box, not the lease. If the fan runs on a remote, you can still swap its battery yourself first.',
     },
     {
       q: 'Can you replace fans across a whole rental building in East Westwood?',
@@ -27,7 +27,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in East Westwood',
-        body: 'Most bedrooms in apartments and 1950s houses here are on the small side, and a low-profile fan that hugs the ceiling suits them. Living rooms that open onto a dining area can take a wider fan to cover the whole space. If the room has a single fixture in the center, a fan with an integrated light gives you both. Front stoops and covered patios need a fan made for outdoor air. Landlords buying for several units should compare airflow ratings, because a fan that moves more air keeps tenants more comfortable without running on high.',
+        body: 'Most bedrooms in apartments and 1950s houses here are on the small side, and a low-profile fan that hugs the ceiling suits them. Living rooms that open onto a dining area are the opposite case and can take a wider fan to cover the whole space. If the room has a single fixture in the center, a fan with an integrated light gives you both, and front stoops and covered patios need a fan made for outdoor air. Landlords buying for several units should compare airflow ratings, because a fan that moves more air keeps tenants more comfortable without running on high.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in East Westwood',
@@ -40,7 +40,7 @@ export const eastWestwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Tenants in East Westwood Choose Us for Ceiling Fans',
     whyParagraph:
-      'A licensed electrician looks at the ceiling box and the cable feeding it before anything else. When balancing solves it, you hear that. When it doesn’t, the fan is anchored, wired and balanced to code at a price okayed first.',
+      'A licensed electrician looks at the ceiling box and the cable feeding it before anything else, since those decide whether the fan needs more than balancing. If balancing solves it, you hear that, and if it doesn’t, the fan is anchored, wired and balanced to code at a price okayed first.',
     sharedFaqs: [
       {
         q: 'How do you price ceiling fan installation in East Westwood?',

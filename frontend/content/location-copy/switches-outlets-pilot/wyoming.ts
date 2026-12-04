@@ -28,7 +28,7 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Wyoming',
-        body: 'The principle is simple. A GFCI expects every bit of current it sends to the toaster or curling iron to come home again, and when some doesn’t, that current is reaching ground another way, maybe through someone rinsing dishes, so the receptacle shuts off right away. Moisture is only the usual cause of that leak, not the thing it senses. Kitchen counters, bathrooms, garages, basements and outside walls all need GFCI protection under current code. In Wyoming, older kitchens and baths, unfinished basements and the receptacle by the back door are the usual gaps. USB outlets sit well on kitchen counters and nightstands for charging.',
+        body: 'The principle is simple. A GFCI expects every bit of current it sends to the toaster or curling iron to come home again, and when some doesn’t, that current is reaching ground another way, maybe through someone rinsing dishes, so the receptacle shuts off right away. Moisture is only the usual cause of that leak, not the thing it senses. Kitchen counters, bathrooms, garages, basements and outside walls all need GFCI protection under current code, and in Wyoming, older kitchens and baths, unfinished basements and the receptacle by the back door are the usual gaps. If we’re already swapping receptacles in those rooms, USB outlets sit well on kitchen counters and nightstands for charging.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Wyoming',

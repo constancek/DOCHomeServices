@@ -10,7 +10,7 @@ export const deerPark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Why is the basement floor drain the first to overflow in Deer Park?',
-      a: 'Sitting lower than every sink and toilet in the house, that grate is where sewage finds daylight first once the lateral clogs. In Deer Park, with so many basements from the 1940s, that drain is often the earliest clue. Our camera then travels from the cleanout to the clog itself.',
+      a: 'Sitting lower than every sink and toilet in the house, that grate is where sewage finds daylight first once the lateral clogs. In Deer Park, with so many basements from the 1940s, that drain is often the earliest clue. To find where the lateral is blocked, our camera then travels from the cleanout to the clog itself.',
     },
     {
       q: 'If I rent a house in Deer Park, who arranges the sewer repair?',
@@ -29,7 +29,7 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Deer Park',
-        body: 'Roots top our list in Deer Park. Close to eight in ten houses went up before 1960, and a root hair needs only a hairline gap at a clay or cast-iron joint to slip inside, then thickens until it chokes the pipe. Cast iron from that era also rusts thin, cracks or caves in, and a caved-in stretch never reopens with a cable. Where soil sank under the line, a belly forms, holding water and trapping solids. Kitchen grease adds its layer year by year. Occasionally the public main is at fault. Because every one of those calls for a different fix, the camera comes before any quote.',
+        body: 'Roots top our list in Deer Park. Close to eight in ten houses went up before 1960, and a root hair needs only a hairline gap at a clay or cast-iron joint to slip inside, then thickens until it chokes the pipe. Cast iron from that era also rusts thin, cracks or caves in, and a caved-in stretch never reopens with a cable. Where soil sank under the line, a belly forms, holding water and trapping solids. Kitchen grease adds its layer year by year, and occasionally the public main is at fault rather than your lateral. Because every one of those calls for a different fix, the camera comes before any quote.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Deer Park',

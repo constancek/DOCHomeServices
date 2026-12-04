@@ -4,7 +4,7 @@ export const westernHills: LocationServiceCopy = {
   localParagraph:
     'Western Hills is not a town at all but an old west-side name that takes in pieces of Cincinnati, Cheviot and Green Township. Half the homes in ZIP 45211 were built by 1958 and half in 45238 by 1962, going by Census medians, so this is mostly mid-century housing, built around gas furnaces that most homes still use. A ductless head here usually cools a finished attic, a basement rec room or a rear addition. We track the fault down, and you approve a fixed price before work starts.',
   emergencyParagraph:
-    'Finished attics run past the 86F that the National Weather Service gives as the normal July high around Cincinnati. When a head quits above a sleeping infant, a grandparent or anyone ill, most calls get a technician that day, weekends included. Water spilling from a head, or a breaker that trips again after a reset, means leave it off.',
+    'Finished attics run past the 86F that the National Weather Service gives as the normal July high around Cincinnati, so a dead head up there is more than a nuisance. When one quits above a sleeping infant, a grandparent or anyone ill, most calls get a technician that day, weekends included. Until then, if water is spilling from a head or a breaker trips again after a reset, leave the system off.',
   commonIntro:
     'Across Western Hills, most ductless repairs are in mid-century houses where the head covers a room the furnace ducts can’t.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const westernHills: LocationServiceCopy = {
     },
     {
       q: 'After a power cut, how do I get my mini-split running again in Western Hills?',
-      a: 'Once the power is back, a mini-split’s board sometimes needs a fresh start. Shut the system’s breaker, give it a short pause, and switch it on again, then check the disconnect outside. Duke Energy Ohio deals with the outage itself for Cheviot and Green Township. A code that stays means a visit.',
+      a: 'Once the power is back, a mini-split’s board sometimes needs a fresh start. Shut the system’s breaker, give it a short pause, and switch it on again, then check the disconnect outside. The outage itself is Duke Energy Ohio’s to deal with for Cheviot and Green Township, but a code that stays on the unit after that reset means a visit from us.',
     },
   ],
   overrides: {

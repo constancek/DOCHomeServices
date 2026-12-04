@@ -12,7 +12,7 @@ export const addyston: LocationServiceCopy = {
     },
     {
       q: 'As a tenant in Addyston, how do I get recessed lights put in?',
-      a: 'Ask whoever owns the building, because sawing into a ceiling is their decision and they schedule us. Ohio law, ORC 5321.04 (A)(4), already makes a landlord in Addyston keep supplied electrical fixtures good and safe. We wire ceilings and leave the lease to you two. Swapping a bulb stays your business.',
+      a: 'Ask whoever owns the building, because sawing into a ceiling is their decision and they schedule us. Ohio law, ORC 5321.04 (A)(4), already makes a landlord in Addyston keep supplied electrical fixtures good and safe. We wire ceilings and leave the lease to you two. Everyday upkeep is a different matter, and swapping a bulb in the fixtures you already have stays your business.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Addyston',
-        body: 'What’s overhead decides everything. Under the attic of a 1960s or 1980s house in Addyston, blown or batt insulation usually lies against the joists, so we use IC-rated housings, the kind built to sit buried in it. Between stacked apartments, the ceiling may be built to hold back fire, and a hole there gets a sealed, rated enclosure or a different route. Most new runs of cans earn a circuit of their own; at minimum we tally what the existing one already feeds. Old cable stays untouched as we fish new wire past it. Gutted kitchens go quickly, finished plaster slowly. Where a permit applies, we pull it.',
+        body: 'What’s overhead decides everything about how the cans go in. Under the attic of a 1960s or 1980s house in Addyston, blown or batt insulation usually lies against the joists, so we use IC-rated housings, the kind built to sit buried in it. Between stacked apartments, the ceiling may be built to hold back fire, and a hole there gets a sealed, rated enclosure or a different route. Power comes next, since most new runs of cans earn a circuit of their own, and at minimum we tally what the existing one already feeds. Old cable stays untouched as we fish new wire past it, which is why a gutted kitchen goes quickly and finished plaster takes longer. Where a permit applies, we pull it.',
       },
       {
         title: 'LED Recessed Lighting by Room in Addyston',
-        body: 'Small pre-1930 rooms suit LED cans because nothing hangs down to bump a head. Over a galley counter they spread an even wash where knives and cutting boards work. In a cramped bath, a trim listed for damp locations sits above the tub. Landlords like that LEDs go a long stretch between changes, and a ceiling with no dated dome makes a unit look current in listing photos.',
+        body: 'Small pre-1930 rooms suit LED cans because nothing hangs down to bump a head, and that flush ceiling helps in every tight space these houses have. Over a galley counter, cans spread an even wash where knives and cutting boards work, and in a cramped bath, a trim listed for damp locations sits right above the tub. For landlords the appeal is practical: LEDs go a long stretch between changes, and a ceiling with no dated dome makes a unit look current in listing photos.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Addyston Choose Us for Recessed Lighting',
@@ -44,7 +44,7 @@ export const addyston: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of recessed lights for a house in Addyston?',
-        a: 'You see one flat figure after we’ve sketched the layout. Three things move it, namely how many cans the room wants, how hard the ceiling is to reach, and how much new wire has to run. Plaster ceilings in the old company houses take longer than a kitchen opened to the joists. Qualifying homeowners can finance.',
+        a: 'You see one flat figure after we’ve sketched the layout. Three things move it, namely how many cans the room wants, how hard the ceiling is to reach, and how much new wire has to run. Plaster ceilings in the old company houses take longer than a kitchen opened to the joists, and for the bigger layouts, qualifying homeowners can finance the cost.',
       },
       {
         q: 'Can a small bathroom in an old house in Addyston take recessed lights?',

@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortMitchell: LocationServiceCopy = {
   localParagraph:
-    'Two kinds of housing share Fort Mitchell, and the plumbing emergencies follow suit: prewar houses near Dixie Highway, and rented flats stacked in multi-unit blocks. Census figures place roughly one dwelling in six before 1940, peg the midpoint at 1971 and count about four in ten households as renters. So a cracked cast-iron stack can drip on downstairs neighbors, and corroded galvanized line can give out behind plaster. Owners, landlords and tenants belong on this page. Water gets stopped first, and nothing proceeds until you approve the flat price.',
+    'Two kinds of housing share Fort Mitchell, and the plumbing emergencies follow suit: prewar houses near Dixie Highway, and rented flats stacked in multi-unit blocks. Census figures place roughly one dwelling in six before 1940, peg the midpoint at 1971 and count about four in ten households as renters. In practice that means a cracked cast-iron stack can drip on downstairs neighbors, and corroded galvanized line can give out behind plaster. Owners, landlords and tenants belong on this page. Water gets stopped first, and nothing proceeds until you approve the flat price.',
   emergencyParagraph:
-    'Wastewater creeping toward a toy corner, or a ruptured line raining through drywall onto a finished room, compounds hourly. NOAA normals give Cincinnati about 100 freezing nights yearly, and any exterior-wall pipe in Fort Mitchell can let go during one. Expect a plumber that same day on most calls, Saturdays and Sundays alike.',
+    'Wastewater creeping toward a toy corner, or a ruptured line raining through drywall onto a finished room, gets worse with every hour it runs. Frozen pipes are a common cause here: NOAA normals give Cincinnati about 100 freezing nights yearly, and any exterior-wall pipe in Fort Mitchell can let go during one. When it happens, expect a plumber that same day on most calls, Saturdays and Sundays alike.',
   commonIntro:
     'These four calls come up again and again in Fort Mitchell, from family houses built before the war to rented flats in shared buildings.',
   localFaqs: [
       {
         q: 'How quickly can an emergency plumber get to Fort Mitchell?',
-        a: 'Typically within hours. Emergency calls are answered seven days a week, and most households in Fort Mitchell see a plumber that day, Sundays included. Meanwhile, shut the main or the fixture stop, keep everybody clear of the soaked area and stay by the phone for our guidance.',
+        a: 'Typically within hours. Emergency calls are answered seven days a week, and most households in Fort Mitchell see a plumber that day, Sundays included. While the plumber is on the way, shut the main or the fixture stop to keep more water from coming, keep everybody clear of the soaked area and stay by the phone so we can guide you.',
       },
       {
         q: 'What should I do when water leaks through my ceiling from an upstairs apartment in Fort Mitchell?',
@@ -33,7 +33,7 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Fort Mitchell',
-        body: 'Decades of scale inside old cast-iron drains here can choke a line until sewage surfaces in the lowest tub, or several fixtures burp and overflow together. Inside multi-unit blocks, a plugged common stack empties onto whichever tenant lives lowest. We auger it open, scope it with a camera when blockages recur and walk you through the video. A heater tank that ruptures, or one that simply quits, strands a crowded household without showers; we mend, swap or install a replacement that afternoon when possible. Runaway toilets and pressure vanishing throughout the house rank equally urgent. Safety gets restored before any permanent repair.',
+        body: 'Decades of scale inside old cast-iron drains here can choke a line until sewage surfaces in the lowest tub, or several fixtures burp and overflow together. Inside multi-unit blocks, a plugged common stack empties onto whichever tenant lives lowest. We auger it open, scope it with a camera when blockages recur and walk you through the video. A heater tank that ruptures, or one that simply quits, strands a crowded household without showers, so we mend, swap or install a replacement that afternoon when possible. Runaway toilets and pressure vanishing throughout the house rank equally urgent, and on every one of these calls we make things safe first and handle any permanent repair after.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Fort Mitchell',

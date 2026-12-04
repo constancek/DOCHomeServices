@@ -16,7 +16,7 @@ export const harrison: LocationServiceCopy = {
     },
     {
       q: 'Who books new lighting in a rented townhouse in Harrison?',
-      a: 'The landlord, or the association for shared areas. Ohio’s ORC 5321.04(A)(4) puts a landlord in charge of the electrical fixtures that came with the unit, so report a failing light by email or letter. Lease disputes aren’t ours to settle. New fixtures or wiring need the owner’s okay.',
+      a: 'The landlord does, or the association for shared areas. Ohio’s ORC 5321.04(A)(4) puts a landlord in charge of the electrical fixtures that came with the unit, so report a failing light by email or letter, and know that new fixtures or wiring need the owner’s okay. We do the lighting work once they book it, while lease disputes aren’t ours to settle.',
     },
   ],
   overrides: {
@@ -31,20 +31,20 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Harrison',
-        body: 'An open floor plan needs light designed across the whole space, since walls no longer divide one room from the next. In the kitchen we put pendants over the island and recessed housings along the counters. A great room works best with general light overhead and accent from wall brackets or picture lights, each on a separate switch. Bedrooms and baths get fixtures matched to their purpose and style, such as a vanity bar that lights a face evenly. A finished basement or garage gets light pushed out to every wall. For a light that suddenly quits, try a new bulb, the switch and the breaker first.',
+        body: 'An open floor plan needs light designed across the whole space, since walls no longer divide one room from the next. In the kitchen we put pendants over the island and recessed housings along the counters. A great room works best with general light overhead and accent from wall brackets or picture lights, each on a separate switch. Bedrooms and baths get fixtures matched to their purpose and style, such as a vanity bar that lights a face evenly. A finished basement or garage gets light pushed out to every wall. Not every dark room needs a new design, though: for a light that suddenly quits, try a new bulb, the switch and the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Harrison',
-        body: 'Houses on the older streets can still have ceiling boxes that were never grounded, which limits the fixtures that can hang there. Even some newer houses, built before the code began asking for one at most switches, have switch boxes with no neutral conductor, and a lot of smart switches depend on it. Both can be fixed, ideally before a fixture is ordered. We see how the room gets used, plan the wiring, install and test. A fresh circuit is explained and priced up front, and every splice meets the present code. Inspection Bureau, Inc. inspects electrical work in Harrison, and we pull the permit where one is needed.',
+        body: 'Houses on the older streets can still have ceiling boxes that were never grounded, which limits the fixtures that can hang there. Even some newer houses, built before the code began asking for one at most switches, have switch boxes with no neutral conductor, and a lot of smart switches depend on it. Both can be fixed, ideally before a fixture is ordered, so we start by seeing how the room gets used, then plan the wiring, install and test. Any fresh circuit is explained and priced up front, every splice meets the present code, and where a permit is needed we pull it with Inspection Bureau, Inc., which inspects electrical work in Harrison.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Harrison',
-        body: 'Builder-grade fixtures in a lot of newer houses here went in with older, less efficient bulbs. An LED fixture runs on less electricity and lasts far longer, which suits an open kitchen and great room lit all evening and a high entry chandelier nobody wants to climb to. Fewer bulb changes mean less upkeep where the family spends its time. We choose fixtures to fit each room.',
+        body: 'Builder-grade fixtures in a lot of newer houses here went in with older, less efficient bulbs. An LED fixture runs on less electricity and lasts far longer, which suits an open kitchen and great room lit all evening and a high entry chandelier nobody wants to climb to, since fewer bulb changes mean less upkeep where the family spends its time. A great room and an entry ask different things of a fixture, so we choose each one to fit its room.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Indoor Lighting',
     whyParagraph:
-      'Our licensed electricians confirm the ceiling box is grounded before mounting anything. We light great rooms and tall entries around how you live in them, meet the present code and give you the price before work starts.',
+      'Before mounting anything, our licensed electricians confirm the ceiling box is grounded. With that settled, we light great rooms and tall entries around how you live in them, meet the present code and give you the price before work starts.',
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Harrison?',

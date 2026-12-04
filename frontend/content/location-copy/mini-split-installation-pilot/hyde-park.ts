@@ -27,7 +27,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Hyde Park, and Where It Doesn’t',
-        body: 'Ductless pays off wherever the ducts stop short in Hyde Park, from a finished third floor to an enclosed porch to a house that never had any. It also suits a home office kept cooler than the rest of the house. Skip it if your central air is working and the stuffy room turns out to have a shut register, a matted filter or a crushed duct; we look at those before quoting anything. A guest room used a few weekends a summer can live with a window unit. If the central system is failing, AC Installation & Replacement may have the better answer. Both prices go on paper.',
+        body: 'Ductless pays off wherever the ducts stop short in Hyde Park, from a finished third floor to an enclosed porch to a house that never had any, and it also suits a home office kept cooler than the rest of the house. Skip it if your central air is working and the stuffy room turns out to have a shut register, a matted filter or a crushed duct; we look at those before quoting anything. A guest room used a few weekends a summer can live with a window unit. If the central system itself is failing, AC Installation & Replacement may have the better answer, and in that case both prices go on paper so you can compare them.',
       },
       {
         title: 'Choosing the Right Mini-Split in Hyde Park',

@@ -40,7 +40,7 @@ export const milford: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician sees how your fan moves air and where it vents before anything else. Keeping the fan you own comes first when it’s sensible. If not, the new one meets code and is priced up front.',
+      'A licensed electrician sees how your fan moves air and where it vents before anything else, because that decides whether the fan you own can stay. Keeping it comes first when it’s sensible, and if not, the new one meets code and is priced up front.',
     sharedFaqs: [
       {
         q: 'What does exhaust fan work in Milford usually cost?',

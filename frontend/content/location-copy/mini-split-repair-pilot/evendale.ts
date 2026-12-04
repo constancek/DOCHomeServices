@@ -4,13 +4,13 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'Every home counted in Evendale is a detached house, nearly all owner-occupied, and 57.2% went up between 1980 and 1999, with a 1982 median by Census figures. Gas heat and central ducts are the norm, so a mini-split here is usually the extra system, cooling a screened porch that was enclosed, a bonus room over the garage, a lower-level office or a primary suite added on. Those rooms are why people call. After a proper diagnosis we give you one price, and you decide whether we go ahead.',
   emergencyParagraph:
-    'National Weather Service normals put the July high near 86F, and an enclosed porch or bonus room runs hotter once its head stops. Call if a baby, an elderly parent or someone with a breathing condition uses that room. A head pouring water on hardwood needs its breaker off. Most calls are seen the same day, weekends too.',
+    'National Weather Service normals put the July high near 86F, and an enclosed porch or bonus room runs hotter than that once its head stops. Call if a baby, an elderly parent or someone with a breathing condition uses that room. If the head is pouring water on hardwood, switch its breaker off while you wait. Most calls are seen the same day, weekends too.',
   commonIntro:
     'In a village of 1980s and 1990s houses, the mini-split is nearly always the add-on system. These four problems are what we see most.',
   localFaqs: [
     {
       q: 'Do I need a permit in Evendale to replace a mini-split?',
-      a: 'Yes. The village Building Department lists HVAC among the jobs that need a permit, using its Mechanical, Fire Suppression, and Storage Tank Permit Application. A residential HVAC job needs a site plan but no construction drawings. We prepare and file it for a replacement. A repair to your current system doesn’t need one.',
+      a: 'Yes. The village Building Department lists HVAC among the jobs that need a permit, filed on its Mechanical, Fire Suppression, and Storage Tank Permit Application. For a residential HVAC job, that application needs a site plan but no construction drawings, and we prepare and file it whenever we replace a system. A repair to your current system doesn’t need one.',
     },
     {
       q: 'Is it worth fixing the mini-split in a bonus room over my garage?',
@@ -42,7 +42,7 @@ export const evendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is the cost of mini-split repair in Evendale?',
-        a: 'It follows the fault, the part and access to both units. We read the code before quoting. A cleared condensate line sits at the small end, and a compressor-side part or a board at the larger end. A head in a vaulted bonus room takes a ladder and more time. No overtime fees apply.',
+        a: 'The cost follows the fault, the part and how easy both units are to reach, which is why we read the code before quoting. A cleared condensate line sits at the small end, and a compressor-side part or a board at the larger end. Access adds its own share, since a head in a vaulted bonus room takes a ladder and more time. Whatever the job turns out to be, no overtime fees apply.',
       },
       {
         q: 'Should I repair or replace an aging mini-split in Evendale?',

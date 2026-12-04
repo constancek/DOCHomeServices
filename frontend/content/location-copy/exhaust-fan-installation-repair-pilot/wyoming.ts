@@ -31,7 +31,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Wyoming',
-        body: 'Steam pushed into an attic beds down in the insulation and on the rafters, and mold follows. In Wyoming, a fan retrofitted into an older house often has its duct ending a short way above the ceiling. Our crew runs sealed duct all the way out through a roof or sidewall hood that has a backdraft flap. Downstairs bathrooms in two-story houses typically get a run through the floor framing to the nearest exterior wall. Where a new hood would be visible from the street in the Village Historic District, we check with the city first.',
+        body: 'Steam pushed into an attic beds down in the insulation and on the rafters, and mold follows. It happens often in Wyoming, where a fan retrofitted into an older house often has its duct ending a short way above the ceiling. Our crew runs sealed duct all the way out through a roof or sidewall hood that has a backdraft flap, and downstairs bathrooms in two-story houses typically get a run through the floor framing to the nearest exterior wall. Where a new hood would be visible from the street in the Village Historic District, we check with the city first.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Wyoming',
@@ -40,7 +40,7 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Exhaust Fans',
     whyParagraph:
-      'Before advising, our licensed electricians test airflow and see where the duct leads, and they’ll fix your existing fan when that’s the sensible route. A new fan goes in to code with its own path outdoors, priced before work begins.',
+      'Before advising, our licensed electricians test airflow and see where the duct leads, and they’ll fix your existing fan when that’s the sensible route. When it isn’t, a new fan goes in to code with its own path outdoors, priced before work begins.',
     sharedFaqs: [
       {
         q: 'What sets the cost of bathroom fan work in Wyoming?',

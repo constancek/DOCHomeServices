@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'In West Price Hill, more than a third of the houses predate 1940 and close to half came between 1940 and 1969, Census figures show. The oldest may run on fuses or a tiny first breaker box. The postwar ones often have a panel that went in before anyone had central air, an electric dryer and a full kitchen. We go through the panel breaker by breaker, check the wire feeding each and the meter base, point out when a single repair covers it, and agree the price up front.',
   emergencyParagraph:
-    'Call the same day, weekends included, for a burning or hot-plastic smell, a buzzing panel, sparks or brown marks, or a breaker that flips back off once pushed on. A basement leak that reached the panel means nobody touches it. Turn that breaker off only with a dry floor and cool cover. If smoke appears, get outside and call 911.',
+    'Call the same day, weekends included, for a burning or hot-plastic smell, a buzzing panel, sparks or brown marks, or a breaker that flips back off once pushed on. If a basement leak has reached the panel, nobody touches it, and otherwise turn that breaker off only when the floor is dry and the cover is cool. If smoke appears, get outside and call 911.',
   commonIntro:
     'In the old houses and postwar homes of West Price Hill, panel problems tend to show up like this:',
   localFaqs: [
@@ -29,24 +29,24 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in West Price Hill',
-        body: 'For the pre-1940 houses in West Price Hill, a new panel ends the fuse changes and adds circuits where the kitchen and bedrooms share one. For the postwar ones, it creates room for central air, an electric range or an EV charger in a detached garage without trips. Each circuit gets labeled, which helps owners and tenants alike. A panel that can handle the house as it’s used now means fewer problems later. And when you sell, the buyer’s home inspector opens the panel early on, so a current one helps the sale.',
+        body: 'For the pre-1940 houses in West Price Hill, a new panel ends the fuse changes and adds circuits where the kitchen and bedrooms share one. For the postwar ones, it creates room for central air, an electric range or an EV charger in a detached garage without trips. In both, each circuit gets labeled, which helps owners and tenants alike when a breaker does trip. A panel that can handle the house as it’s used now means fewer problems later, and that pays off again when you sell, because the buyer’s home inspector opens the panel early on and a current one helps the sale.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in West Price Hill',
-        body: 'A house from the 1920s and one from the 1950s can get the same answer, because the panel decides, not the year it was built. Worn breakers, a lug that loosened and began to cook, or a circuit with one bad run get repaired and the panel keeps serving. Fuse boxes, a box with no empty space, heat marks on the bus, and panels whose parts nobody stocks get replaced. We price both and you choose. Try the tripped breaker off and back on and see whether it stays, then check the GFCI outlets in the kitchen, baths, basement and outdoors, since a single trip can kill several.',
+        body: 'A house from the 1920s and one from the 1950s can get the same answer, because the panel decides, not the year it was built. Worn breakers, a lug that loosened and began to cook, or a circuit with one bad run get repaired and the panel keeps serving. Fuse boxes, a box with no empty space, heat marks on the bus, and panels whose parts nobody stocks get replaced. We price both and you choose. Before booking, try the tripped breaker off and back on and see whether it stays, then check the GFCI outlets in the kitchen, baths, basement and outdoors, since a single trip can kill several.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in West Price Hill',
-        body: 'The replacement gets sized for the house as it’s used now and as you plan to use it, with central air or a garage charger in mind, not to mirror what came out. Older houses here sometimes need a new meter base or service drop before more capacity is possible, which grows the job. Duke Energy Ohio drops and restores power. For the city, electrical permits are reviewed and inspected by Inspection Bureau, Inc.; we apply for yours.',
+        body: 'The replacement gets sized for the house as it’s used now and as you plan to use it, with central air or a garage charger in mind, not to mirror what came out. Older houses here sometimes need a new meter base or service drop before more capacity is possible, which grows the job. On the day, Duke Energy Ohio drops and restores power, and on the paperwork side, the city’s electrical permits are reviewed and inspected by Inspection Bureau, Inc., and we apply for yours.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Pre-war houses, postwar homes and two-family buildings make up most of our panel work in West Price Hill. Our electricians are licensed and insured, the price is flat and approved first, and there’s no overtime on weekends.',
+      'Pre-war houses, postwar homes and two-family buildings make up most of our panel work in West Price Hill. The electricians who do it are licensed and insured, and the price is flat, approved first and free of weekend overtime.',
     sharedFaqs: [
       {
         q: 'How is a panel replacement priced in West Price Hill?',
-        a: 'Expect one flat rate once we’ve seen it. That number reflects the panel, the service the house should carry from here on, a meter base swap if needed, and the permit. Older houses sometimes need more meter work, which you’ll see before agreeing. Weekend jobs aren’t marked up.',
+        a: 'Expect one flat rate once we’ve seen it. That number reflects the panel, the service the house should carry from here on, a meter base swap if needed, and the permit. Older houses sometimes need more meter work, and if yours does, you’ll see it in the figure before agreeing. The rate holds on weekends as well, since weekend jobs aren’t marked up.',
       },
       {
         q: 'What tells me a panel in West Price Hill should be replaced?',

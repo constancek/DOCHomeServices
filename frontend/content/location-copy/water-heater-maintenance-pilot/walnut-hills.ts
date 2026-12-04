@@ -27,15 +27,15 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Walnut Hills',
-        body: 'Each tank in Walnut Hills is emptied through the drain cock at its base until the hose stops running cloudy. All water drops minerals as it warms, and they bury the burner or lower element; that’s the popping, and the short showers. The anode, a rod hung from the top that corrodes so the walls last, gets pulled and quoted if it’s down to the core. The T&P relief valve is lifted to see it reseats, and its pipe followed, which matters in a closet above someone’s ceiling. Gas tanks: flame, pilot, draft hood and gas fitting. Electric: upper and lower elements and their thermostats, metered. Parts are priced first.',
+        body: 'Each tank in Walnut Hills is emptied through the drain cock at its base until the hose stops running cloudy. All water drops minerals as it warms, and they bury the burner or lower element, which is what causes the popping and the short showers. The anode, a rod hung from the top that corrodes so the walls last, gets pulled and quoted if it’s down to the core. The T&P relief valve is lifted to see it reseats, and its pipe followed, which matters in a closet above someone’s ceiling. On gas tanks we check the flame, pilot, draft hood and gas fitting, and on electric ones we meter the upper and lower elements and their thermostats. Any parts are priced first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Walnut Hills a tune-up round earns its place on working tanks nobody has ever emptied, a building just bought with no maintenance log, or a closet that has begun to rumble at night. Landlords get the most from it with every unit booked on one visit. It earns nothing on a tank whose shell is already weeping; no flush closes steel, and that unit wants replacing. Brown hot water, or a heater that’s plainly done, is the same: we’ll tell you to keep the money for the new one. Once a year is what we advise.',
+        body: 'In Walnut Hills a tune-up round earns its place on working tanks nobody has ever emptied, a building just bought with no maintenance log, or a closet that has begun to rumble at night. Landlords get the most from it when every unit is booked on one visit, so each tank in the building gets the same attention at once. It earns nothing on a tank whose shell is already weeping, because no flush closes steel and that unit wants replacing. Brown hot water, or a heater that’s plainly done, falls in the same camp: we’ll tell you to keep the money for the new one. For tanks still worth keeping, once a year is what we advise.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Walnut Hills',
-        body: 'Tanks get the drain-out and an anode look. A tankless heater has no tank to silt up, but scale lines its heat exchanger, so a small pump runs descaler through it and we rinse the strainer on the cold intake. Electric models get both elements and thermostats metered; gas ones get flame and venting checked. Gas service is widespread in Walnut Hills. Tankless can come up when an owner replaces tanks later, never as a pitch.',
+        body: 'Tanks get the drain-out and an anode look. A tankless heater has no tank to silt up, but scale lines its heat exchanger, so a small pump runs descaler through it and we rinse the strainer on the cold intake. Electric models get both elements and thermostats metered, and gas ones get flame and venting checked, which covers most heaters here because gas service is widespread in Walnut Hills. Tankless can come up when an owner replaces tanks later, never as a pitch.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Walnut Hills Book Water Heater Maintenance With Us',
@@ -52,7 +52,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'Can our building’s handyman drain the tanks between visits?',
-        a: 'Yes, letting a bucket or two out of the drain cock is fine for a handy person. Old drain cocks that won’t reseal, gas burners and lifting the T&P valve are where we come in. A drain that keeps dripping inside a closet above another unit is trouble you don’t want.',
+        a: 'Yes, letting a bucket or two out of the drain cock is fine for a handy person. Old drain cocks that won’t reseal, gas burners and lifting the T&P valve are where we come in, because a drain that keeps dripping inside a closet above another unit is trouble you don’t want.',
       },
     ],
   },

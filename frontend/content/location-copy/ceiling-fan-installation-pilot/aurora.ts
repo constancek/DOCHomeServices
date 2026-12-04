@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'Fan jobs here usually start with an old ceiling. In Aurora, the typical house dates to 1952, per Census figures, and plenty are older still, so the box overhead was often set for a glass globe fixture and fastened to lath rather than a joist. Roughly a fifth of homes are in buildings of two to four units. We open that box first, tell you plainly when snugging the mount ends the wobble, and fix the price while the old light still hangs.',
+    'Fan jobs here usually start with an old ceiling. In Aurora, the typical house dates to 1952, per Census figures, and plenty are older still, so the box overhead was often set for a glass globe fixture and fastened to lath rather than a joist. Roughly a fifth of homes are in buildings of two to four units, and those ceilings get the same check. A fan is heavier than that old globe and it moves, so we open the box first, tell you plainly when snugging the mount ends the wobble, and fix the price while the old light still hangs.',
   commonIntro:
     'These four fan complaints come up more than any others in Aurora, thanks to old plaster ceilings, river damp and small rental buildings.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Aurora',
-        body: 'Plenty of what goes wrong overhead can be sorted by the owner. Go round every blade screw and the bracket bolts, then stick the clip-on weights from the fan’s balancing packet where the sway is worst. Put fresh cells in the remote. Tug the pull chain through its settings, check the wall switch, and move the reverse slider as the seasons turn. Leave us the rest, meaning a box not built for a fan, any fresh cable or switch, a lofty or sloped ceiling, and a motor that hums, gives off heat or makes lamps dip. Recessed lighting and lighting fixtures are ours too.',
+        body: 'Plenty of what goes wrong overhead can be sorted by the owner. Go round every blade screw and the bracket bolts, then stick the clip-on weights from the fan’s balancing packet where the sway is worst. If the remote has gone quiet, put fresh cells in it, and if the fan won’t start, tug the pull chain through its settings and check the wall switch; the reverse slider is yours to move as the seasons turn. Leave us the rest, meaning a box not built for a fan, any fresh cable or switch, a lofty or sloped ceiling, and a motor that hums, gives off heat or makes lamps dip. Recessed lighting and lighting fixtures are ours too, so the room’s other lights can come into the same plan.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Aurora',
-        body: 'Gas furnaces heat most homes in Aurora, and that warm air climbs straight to old ceilings. Reverse the fan for the cold months and keep it creeping on low. It lifts cool air off the floor and lets the warm layer spill down the walls, so a draughty front room with old sash windows loses its chill and the furnace runs a little easier. Hung from a sound box, the fan is fine in any season.',
+        body: 'Gas furnaces heat most homes in Aurora, and that warm air climbs straight to old ceilings. A ceiling fan can bring it back down: reverse the fan for the cold months and keep it creeping on low. It lifts cool air off the floor and lets the warm layer spill down the walls, so a drafty front room with old sash windows loses its chill and the furnace runs a little easier. Hung from a sound box, the fan is fine in any season.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Ceiling Fans',

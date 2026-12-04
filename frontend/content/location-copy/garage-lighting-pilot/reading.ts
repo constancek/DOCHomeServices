@@ -12,7 +12,7 @@ export const reading: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Reading. Could new garage lights go in?',
-      a: 'Added fixtures, circuits or outdoor lamps need your landlord’s okay, and the landlord schedules us, though swapping a burned-out bulb remains up to you. Under ORC 5321.04 (A)(4), Ohio landlords must keep electrical fixtures they provide safe and working. Leases aren’t our department; garage wiring is.',
+      a: 'Added fixtures, circuits or outdoor lamps need your landlord’s okay, though swapping a burned-out bulb remains up to you. Under ORC 5321.04 (A)(4), Ohio landlords must keep electrical fixtures they provide safe and working, so the landlord is the one who schedules us. Leases aren’t our department; garage wiring is.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const reading: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Reading',
-        body: 'Freestanding garages in Reading usually get LED shop-style strips or slim panels from us, screwed to the ceiling or straight onto exposed rafters. They put out lots of light for little power, stay cool and almost never need replacing, which suits a building you walk out to only now and then. An unheated outbuilding gets bitterly cold, and NOAA tallies about 100 nights yearly at or under freezing at CVG, so we choose fixtures certified for cold starts. Around 4000K gives honest workshop white. When a lamp quits, first swap the bulb and flip the wall switch and breaker.',
+        body: 'Freestanding garages in Reading usually get LED shop-style strips or slim panels from us, screwed to the ceiling or straight onto exposed rafters. They put out lots of light for little power, stay cool and almost never need replacing, which suits a building you walk out to only now and then. Cold is the other thing a detached garage asks a fixture to handle. An unheated outbuilding gets bitterly cold, and NOAA tallies about 100 nights yearly at or under freezing at CVG, so we choose fixtures certified for cold starts, at around 4000K for honest workshop white. When a lamp quits, first swap the bulb and flip the wall switch and breaker.',
       },
       {
         title: 'Garage Lighting Layouts in Reading',
-        body: 'A hotter bulb in that same old socket only darkens the shadow behind your back. Scattering fixtures over the bench, the shelving and the parking spot works far better and keeps the floor lit where cords, rakes and the mower wait. Inside a long, narrow garage behind the yard, we often run a line of fixtures from the overhead door to the back wall. Placement follows your layout and existing wiring, then we mount, connect and test. Better light makes the side door and the walk to the house safer after dark. Plan on a few hours for most jobs.',
+        body: 'A hotter bulb in that same old socket only darkens the shadow behind your back. Scattering fixtures over the bench, the shelving and the parking spot works far better and keeps the floor lit where cords, rakes and the mower wait. Inside a long, narrow garage behind the yard, we often run a line of fixtures from the overhead door to the back wall, and the better light makes the side door and the walk to the house safer after dark. Placement follows your layout and existing wiring, then we mount, connect and test, which takes a few hours on most jobs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Reading',
@@ -40,7 +40,7 @@ export const reading: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Garage Lighting',
     whyParagraph:
-      'We plan fixtures around how your garage actually gets used, pick lamps proven to light on freezing nights, wire each fixture and circuit to code and agree a fixed price before anything goes up. Every electrician holds a license.',
+      'We plan fixtures around how your garage actually gets used and pick lamps proven to light on freezing nights. A licensed electrician wires each fixture and circuit to code, and we agree a fixed price before anything goes up.',
     sharedFaqs: [
       {
         q: 'What does garage lighting installation run in Reading?',

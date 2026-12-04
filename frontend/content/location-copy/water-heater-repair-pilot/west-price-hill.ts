@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Most West Price Hill water heaters are in the basements of houses built between the 1920s and the 1960s. Census figures show 48.1% of homes date from 1940 to 1969 and 60.2% are detached single-family houses, so the usual call is a gas tank near the furnace with copper or galvanized lines feeding it. Half the homes are rented, and owners of doubles often run two heaters. Gas service is common. We work out what failed and give you a flat price before starting.',
+    'Most water heaters in West Price Hill are in the basements of houses built between the 1920s and the 1960s. Census figures show 48.1% of homes date from 1940 to 1969 and 60.2% are detached single-family houses, and gas service is common, so the usual call is a gas tank near the furnace with copper or galvanized lines feeding it. Half the homes are rented, and owners of doubles often run two heaters. Whether the call comes from an owner or a tenant, we work out what failed and give you a flat price before starting.',
   emergencyParagraph:
-    'Leaking tank: the cold-water valve at its top gets closed first, then its gas or breaker. Gas smell in a West Price Hill basement: out the door, switches untouched, no relighting, call the gas company once outside. Carbon monoxide alarm: everyone leaves first. Infants, older relatives and the sick feel it most. Most calls are same day, weekends included.',
+    'If the tank is leaking, close the cold-water valve at its top first, then shut off its gas or breaker. If you smell gas in a basement in West Price Hill, get out the door without touching switches or relighting anything, and call the gas company once outside. If a carbon monoxide alarm sounds, everyone leaves first, since infants, older relatives and the sick feel it most. Most calls are same day, weekends included.',
   commonIntro:
     'West Price Hill is mostly mid-century houses and doubles, with the heater in the basement. These problems come up most:',
   localFaqs: [

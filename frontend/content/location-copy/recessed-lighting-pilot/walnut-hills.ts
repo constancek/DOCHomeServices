@@ -31,11 +31,11 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Walnut Hills',
-        body: 'Plaster on wood lath is heavy and brittle, so every opening is scored, cut and screwed back to framing before a housing goes in. Top-floor cavities here can be shallow, and any insulation packed in them demands an IC-rated can. In the larger apartment buildings, a ceiling between units is a fire separation that we keep intact with rated enclosures. New cans often need a fresh circuit, and at minimum we total the existing load. Any older cable nearby stays untouched. A gutted room is far simpler than finished plaster. Inspection Bureau, Inc. (IBI) handles review and inspection for the city electrical permit.',
+        body: 'Plaster on wood lath is heavy and brittle, so every opening is scored, cut and screwed back to framing before a housing goes in. Top-floor cavities here can be shallow, and any insulation packed in them demands an IC-rated can. In the larger apartment buildings, a ceiling between units is a fire separation, and we keep it intact with rated enclosures. On the wiring side, new cans often need a fresh circuit, at minimum we total the existing load, and any older cable nearby stays untouched. A gutted room is far simpler to work in than finished plaster. Inspection Bureau, Inc. (IBI) handles review and inspection for the city electrical permit.',
       },
       {
         title: 'LED Recessed Lighting by Room in Walnut Hills',
-        body: 'In a narrow rowhouse kitchen in Walnut Hills, LED cans along the counter end the habit of cooking in your own shadow. A clawfoot tub gets a wet-rated trim overhead. Gimbal trims can light a carved mantel or original built-ins without a lamp in sight. LEDs stay cool against old plaster, rarely need changing on a tall ceiling and pull far less power than the bulbs they replace.',
+        body: 'In a narrow rowhouse kitchen in Walnut Hills, LED cans along the counter end the habit of cooking in your own shadow. The same fixtures suit the rest of an older house: a clawfoot tub gets a wet-rated trim overhead, and gimbal trims can light a carved mantel or original built-ins without a lamp in sight. Wherever they go, the LEDs stay cool against old plaster, rarely need changing on a tall ceiling and pull far less power than the bulbs they replace.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Walnut Hills Choose Us for Recessed Lighting',

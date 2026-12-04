@@ -31,7 +31,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Spending makes sense for a household with allergies or asthma, a musty lower level, winter air that cracks skin and lips, or dogs and cats shedding into the ducts. Dust that is back two days after you clean counts too. Spending makes no sense when the filter is choked, since replacing it may settle things. A portable unit can handle one stuffy room. Mold fed by a leak means fixing the leak first. On your own, swap the filter when it’s dirty, run the bathroom fan after showers, and keep furniture off the return grilles.',
+        body: 'Spending makes sense for a household with allergies or asthma, a musty lower level, winter air that cracks skin and lips, or dogs and cats shedding into the ducts, and dust that is back two days after you clean counts too. Spending makes no sense when the filter is choked, since replacing it may settle things, or when the trouble is one stuffy room, which a portable unit can handle. Mold fed by a leak means fixing the leak first. On your own, a few habits help: swap the filter when it’s dirty, run the bathroom fan after showers, and keep furniture off the return grilles.',
       },
       {
         title: 'Humidity and Filtration for Homes in Newtonsville',
@@ -48,7 +48,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'What are the usual signs that indoor air is poor?',
-        a: 'Sneezing and stuffiness that get worse at home, a stale or musty smell, dust that coats shelves again quickly, condensation on windows on cold mornings and very dry air in the heating season. Any one alone can be nothing much. Two or three together are worth testing.',
+        a: 'The usual signs are sneezing and stuffiness that get worse at home, a stale or musty smell, dust that coats shelves again quickly, condensation on windows on cold mornings and very dry air in the heating season. Any one alone can be nothing much, but two or three together are worth testing.',
       },
       {
         q: 'How often should a furnace or heat pump filter be changed?',

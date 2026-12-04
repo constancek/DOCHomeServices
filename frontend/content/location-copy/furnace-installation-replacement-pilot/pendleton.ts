@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Pendleton is old building stock, and Census figures place 80.4% of homes in 1939 or earlier, mostly rowhouses and buildings of two or more units. In those cellars the furnace usually vents into a brick chimney. A high-efficiency replacement trades that for plastic pipe through an exterior wall plus a condensate drain, and a water heater left alone in the chimney may then need a liner. Condos from the 2010s are mostly closet swaps. You see the price before we start, and we recommend a repair when it will do.',
+    'Pendleton is old building stock, and Census figures place 80.4% of homes in 1939 or earlier, mostly rowhouses and buildings of two or more units. In those cellars the furnace usually vents into a brick chimney, which is what shapes the replacement. A high-efficiency furnace trades the chimney for plastic pipe through an exterior wall plus a condensate drain, and a water heater left alone in the chimney may then need a liner. The condos from the 2010s are simpler, mostly closet swaps. You see the price before we start, and we recommend a repair when it will do.',
   emergencyParagraph:
-    'January lows near 23F are dangerous for babies, elderly neighbors and anyone ill. If you smell gas, leave the building without using a switch, then phone the gas company. If the CO alarm sounds, get out. A cracked heat exchanger means no restart. Most calls get same-day replacement, weekends included, with the furnace stocked; otherwise we spell out today’s options.',
+    'January lows near 23F are dangerous for babies, elderly neighbors and anyone ill, so a dead furnace is urgent, but safety comes before heat. If you smell gas, leave the building without using a switch, then phone the gas company, and if the CO alarm sounds, get out. A cracked heat exchanger means the furnace cannot be restarted. Most calls get same-day replacement, weekends included, when the furnace is stocked; otherwise we spell out today’s options.',
   commonIntro:
     'Rowhouses from before 1940, small apartment buildings and a few newer condos make up Pendleton, and furnace trouble here tends to look like this:',
   localFaqs: [
     {
       q: 'Who replaces a broken furnace in a rented apartment in Pendleton?',
-      a: 'The owner. Notify your landlord in writing and hold onto a copy. Cincinnati rules keep rentals where tenants don’t control the heat at 70F or more in cold weather, and Ohio law adds a duty to supply reasonable heat. We install furnaces, not leases; the owner or manager calls us.',
+      a: 'The owner does. Notify your landlord in writing and keep a copy for yourself. Cincinnati rules require rentals where tenants don’t control the heat to stay at 70F or more in cold weather, and Ohio law adds a duty to supply reasonable heat, so a dead furnace falls to the landlord. We install furnaces, not leases, which means the owner or manager is the one who calls us.',
     },
     {
       q: 'Does a furnace replacement in Pendleton need a city permit?',
@@ -41,12 +41,12 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Pendleton',
-        body: 'A new furnace in Pendleton can be financed. The credit answer comes back instantly once approved, and an early payoff costs nothing extra. Since the flat-rate price is agreed before work, a tenant shivering through a cold snap isn’t stuck waiting while someone saves. An owner replacing furnaces unit by unit through one building, or across a few rowhouses, can finance every one of them.',
+        body: 'A new furnace in Pendleton can be financed, with the credit answer coming back instantly once approved and no extra cost for paying it off early. Because the flat-rate price is agreed before work, the money question gets settled up front, so a tenant shivering through a cold snap isn’t stuck waiting while someone saves. An owner replacing furnaces unit by unit through one building, or across a few rowhouses, can finance every one of them.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Pendleton Choose Us for Furnace Installation',
     whyParagraph:
-      'Tight cellar stairs, party walls and furnaces tucked into closets are ordinary work for us in Pendleton. We have been family owned since 1993; the technicians are licensed, insured, background-checked and drug-tested, and the price comes before the wrench.',
+      'Tight cellar stairs, party walls and furnaces tucked into closets are ordinary work for us in Pendleton, and we have handled them as a family owned company since 1993. The technicians who come are licensed, insured, background-checked and drug-tested, and you see the price before anyone picks up a wrench.',
     sharedFaqs: [
       {
         q: 'How do you price a new furnace in Pendleton?',
@@ -54,7 +54,7 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an old furnace in Pendleton?',
-        a: 'Yes if it’s fairly new and only one part failed. No if the heat exchanger is cracked, it breaks every winter, parts are no longer made, or the top floor never warms. Both prices go to whoever decides, which in a rental is the owner.',
+        a: 'Yes if it’s fairly new and only one part failed, since fixing that part buys more years from it. No if the heat exchanger is cracked, it breaks every winter, parts are no longer made, or the top floor never warms, because then each repair just delays the replacement. Both prices go to whoever decides, which in a rental is the owner.',
       },
       {
         q: 'How fast can a furnace in Pendleton be replaced?',

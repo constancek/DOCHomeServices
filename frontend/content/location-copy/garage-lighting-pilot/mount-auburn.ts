@@ -16,7 +16,7 @@ export const mountAuburn: LocationServiceCopy = {
     },
     {
       q: 'I’m a tenant in Mount Auburn. Who decides on new garage lights?',
-      a: 'Your landlord does. Under ORC 5321.04 (A)(4), Ohio owners have to keep the electrical fixtures they furnish in good and safe working order, and any added fixture or circuit needs their go-ahead. Replace a burnt-out bulb if you like and report the rest. We handle wiring, never leases.',
+      a: 'Your landlord does. Under ORC 5321.04 (A)(4), Ohio owners have to keep the electrical fixtures they furnish in good and safe working order, and any added fixture or circuit needs their go-ahead. You can swap a burnt-out bulb yourself if you like, but report anything past that to the owner, because we take on the wiring once they approve it and stay out of lease matters.',
     },
   ],
   overrides: {
@@ -35,16 +35,16 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Mount Auburn',
-        body: 'Many carriage-era garages run narrow, and one central lamp drops your silhouette over whatever sits on the bench. Strung along the ceiling instead, several fixtures light the car, the bench and the shelving against both walls evenly. Where the garage doubles as a workshop, an extra task light goes right above the vise. Clear light also keeps you from catching a rake handle or a cracked, uneven old floor. Count on a few hours for most installs, more when wire has to cross the yard again.',
+        body: 'Many carriage-era garages run narrow, and one central lamp drops your silhouette over whatever sits on the bench. Strung along the ceiling instead, several fixtures light the car, the bench and the shelving against both walls evenly, and where the garage doubles as a workshop, an extra task light goes right above the vise. Even light helps you move around safely too, keeping you from catching a rake handle or tripping on a cracked, uneven old floor. Count on a few hours for most installs, more when wire has to cross the yard again.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mount Auburn',
-        body: 'Weather-rated lamps over the door and the alley gate, plus motion sensors along the path back to the house, make that after-dark walk much safer. When the garage cable is overloaded or shared with half the house, we pull a dedicated circuit and price it first. Tool outlets can ride along on that visit, saving another trip and permit. Inspection Bureau, Inc. (IBI) handles city electrical permits, and we file whenever required.',
+        body: 'Weather-rated lamps over the door and the alley gate, plus motion sensors along the path back to the house, make that after-dark walk much safer. Lights like these need a sound circuit behind them, so when the garage cable is overloaded or shared with half the house, we pull a dedicated circuit and price it first. Tool outlets can ride along on that same visit, which saves another trip and another permit. Inspection Bureau, Inc. (IBI) handles city electrical permits, and we file with them whenever the work requires it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Garage Lighting',
     whyParagraph:
-      'Our licensed electricians know alley garages and century-old house cables on this hill. We position fixtures around your habits, choose housings that light in winter, wire each circuit to code and quote before starting.',
+      'Our licensed electricians know alley garages and century-old house cables on this hill, and that shapes each job. We position fixtures around how you use the garage, choose housings that still light in winter cold, wire each circuit to code and quote before starting.',
     sharedFaqs: [
       {
         q: 'How is garage lighting priced in Mount Auburn?',

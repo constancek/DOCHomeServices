@@ -27,11 +27,11 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in East Walnut Hills',
-        body: 'Around DeSales Corner the house basements and the condo closets get one list. The filter is pulled, judged and replaced. The blower wheel is cleaned of packed dust and the motor checked. Thermostat, control board and wiring get a test under load, and the limit switch, flame sensor and pressure switch are each proven to cut out. Gas units add burners, igniter, flame, a careful look at the heat exchanger for cracks, and the flue, which in the older houses in East Walnut Hills runs into an old chimney. Condo closets mean tight elbows. One full heat cycle ends it. Repairs come priced first.',
+        body: 'Around DeSales Corner the house basements and the condo closets get one list. The filter is pulled, judged and replaced, and the blower wheel is cleaned of packed dust while the motor gets checked. Thermostat, control board and wiring get a test under load, and the limit switch, flame sensor and pressure switch are each proven to cut out. Gas units add burners, igniter, flame, a careful look at the heat exchanger for cracks, and the flue, which in the older houses in East Walnut Hills runs into an old chimney. The condo closets bring their own challenge in tight elbows. One full heat cycle ends the visit, and repairs come priced first.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book the visit for a furnace with no known service date, for a house or condo you’ve owned a matter of weeks, for a hot-dust odor that keeps resurfacing once the season is underway, for a fresh rumble or squeal, or for run times turning short and choppy. Landlords with several units should do them together. Hold off if a technician went through it within the past year and it runs right. If there’s no heat, that’s Furnace Repair. If we’ve already confirmed a cracked heat exchanger, spend the money on replacement instead. Boiler or heat pump homes book those services. Yearly is our advice.',
+        body: 'Book the visit for a furnace with no known service date, for a house or condo you’ve owned a matter of weeks, for a hot-dust odor that keeps resurfacing once the season is underway, for a fresh rumble or squeal, or for run times turning short and choppy. Landlords with several units should do them together. Hold off if a technician went through it within the past year and it runs right. Some situations belong elsewhere: no heat at all is Furnace Repair, a cracked heat exchanger we’ve already confirmed means the money should go to replacement instead, and boiler or heat pump homes book those services. For everyone else, yearly is our advice.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in East Walnut Hills',
@@ -40,11 +40,11 @@ export const eastWalnutHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Condo Owners in East Walnut Hills Book Furnace Maintenance With Us',
     whyParagraph:
-      'Old basements, condo closets and apartment buildings in East Walnut Hills are all regular work for us. Licensed, insured, background-checked and drug-tested technicians, family owned since 1993, and flat prices approved first.',
+      'Old basements, condo closets and apartment buildings in East Walnut Hills are all regular work for us. Our technicians are licensed, insured, background-checked and drug-tested, we have been family owned since 1993, and flat prices are approved first.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for furnace maintenance in East Walnut Hills?',
-        a: 'Expect a single flat figure up front. A gas furnace in a roomy basement and an electric one wedged in a condo closet won’t price the same, because access is part of it. Any worn part we find is quoted on its own for your yes. There are no overtime fees.',
+        a: 'Expect a single flat figure up front, set by your furnace and where it sits. A gas furnace in a roomy basement and an electric one wedged in a condo closet won’t price the same, because access is part of the work. If we find a worn part, it gets its own quote and waits for your yes, and there are no overtime fees on any of it.',
       },
       {
         q: 'How often does a furnace need servicing, and when should we book?',

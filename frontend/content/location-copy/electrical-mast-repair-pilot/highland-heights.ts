@@ -10,7 +10,7 @@ export const highlandHeights: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent near NKU in Highland Heights and the mast outside looks damaged. What should I do?',
-      a: 'Keep clear of any wire that’s down, then tell your landlord or the building manager about the mast. Kentucky leaves the booking to the owner, so your part is reporting it. For condos and townhouses, the association may have to approve outside work before it starts.',
+      a: 'Keep clear of any wire that’s down, then tell your landlord or the building manager about the mast. Kentucky leaves booking the repair to the owner, so reporting it is your whole part, and the owner takes it from there. If the place is a condo or townhouse, the association may also have to approve outside work before it starts, which is another step the owner handles.',
     },
     {
       q: 'Who handles mast repair on a condo building in Highland Heights?',
@@ -33,7 +33,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Highland Heights',
-        body: 'Wind and falling branches cause most of our mast work here. The overhead wires tie off at the pole and at your building, and a branch dropping on them bends the building end while the pole stays put. Wind leans it slowly. The trouble is what the lean does to the roof seal and the wire bracket, because once they open, rain runs in and Duke won’t restore the service. On the owner’s side, that damage belongs with the owner’s insurance rather than the utility. After limbs come down, check from the driveway or lot for a plumb mast, a tight weatherhead and a flat meter box.',
+        body: 'Wind and falling branches cause most of our mast work here. The overhead wires tie off at the pole and at your building, and a branch dropping on them bends the building end while the pole stays put; steady wind leans it the same way, only slower. The trouble is what the lean does to the roof seal and the wire bracket, because once they open, rain runs in and Duke won’t restore the service. On the owner’s side, that damage belongs with the owner’s insurance rather than the utility. After limbs come down, check from the driveway or lot for a plumb mast, a tight weatherhead and a flat meter box.',
       },
       {
         title: 'The Utility’s Side and Yours in Highland Heights',

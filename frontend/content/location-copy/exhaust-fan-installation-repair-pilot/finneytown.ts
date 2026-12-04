@@ -12,7 +12,7 @@ export const finneytown: LocationServiceCopy = {
     },
     {
       q: 'Can you reuse the old fan housing in a bathroom in Finneytown?',
-      a: 'It depends on the housing. If it’s solid and mounted securely, a new motor and grille may be all it takes. Many housings from the 1950s and 60s are too small for a fan that clears the room well, so we often enlarge the opening for a new unit. We show you both options and the price of each.',
+      a: 'It depends on the housing. If it’s solid and mounted securely, a new motor and grille may be all it takes. Many housings from the 1950s and 60s, though, are too small for a fan that clears the room well, and a new motor in one would still leave the room short of airflow, so we often enlarge the opening for a new unit. We show you both options and the price of each.',
     },
   ],
   overrides: {
@@ -52,7 +52,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'Why does my bathroom in Finneytown stay steamy with the fan on?',
-        a: 'Look for one of four causes, a fan too weak for the room, a duct dumping into the attic, a duct packed with lint and dust, or a motor that has worn down. We check them in turn so the fix matches what’s actually wrong.',
+        a: 'One of four causes is usually behind it: a fan too weak for the room, a duct dumping into the attic, a duct packed with lint and dust, or a motor that has worn down. We check them in turn, starting at the fan and following the duct out, so the fix matches what’s actually wrong.',
       },
     ],
   },

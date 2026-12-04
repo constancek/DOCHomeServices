@@ -39,7 +39,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Wilder',
-        body: 'Many condo patios have no outdoor receptacle, and new wire through a shared wall goes through the association first. When fixtures should switch from inside, we run a new circuit through the wall, the soffit or the patio ceiling. Every circuit gets GFCI protection, and connections go in weatherproof boxes because NOAA counts about 100 freezing nights a year here. We pull the permit where one is needed and quote the circuit first.',
+        body: 'Many condo patios have no outdoor receptacle, and because new wire through a shared wall touches the whole building, it goes through the association first. When fixtures should switch from inside, we run a new circuit through the wall, the soffit or the patio ceiling. Every circuit gets GFCI protection, and the connections go in weatherproof boxes because NOAA counts about 100 freezing nights a year here. We pull the permit where one is needed and quote the circuit before any wire is pulled.',
       },
     ],
     whyTitle: 'Why Owners and Associations in Wilder Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const wilder: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does patio lighting cost in Wilder?',
-        a: 'Sconces, ceiling lights or café strings make up one share. After that, we look at whether your unit or house has a live outdoor outlet today, how much fresh cable has to reach back to the panel, and whether a switch by the sliding door is wanted. A flat quote follows our visit, and qualifying homeowners may finance.',
+        a: 'The fixtures themselves, whether sconces, ceiling lights or café strings, make up one share of the price. After that, we look at whether your unit or house has a live outdoor outlet today, how much fresh cable has to reach back to the panel, and whether a switch by the sliding door is wanted. A flat quote follows our visit, and qualifying homeowners may finance.',
       },
       {
         q: 'How disruptive is patio lighting installation in Wilder?',

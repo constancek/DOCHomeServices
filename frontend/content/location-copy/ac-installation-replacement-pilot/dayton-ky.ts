@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'There are two very different AC jobs in Dayton. Census figures show 47.5% of homes went up in 1939 or earlier, and in those houses cooling arrived decades later, with ducts threaded through plaster walls and cramped attics and condensers tucked beside the next house. Some never got ductwork, which leaves new runs or ductless heads. Homes and apartments built since 2000 usually swap cleanly onto existing pads and wiring. With 42.9% of households renting, owners make many of these calls. Where a fix will do, they hear that first.',
   emergencyParagraph:
-    'Older relatives, babies and anyone ill or short of breath feel the heat first when cooling fails. The National Weather Service puts the July normal high at 86F. A ceiling stain spreading under the indoor unit means turning the thermostat off. Most calls, weekends included, get a replacement that day if we carry the size, or options before dark.',
+    'Older relatives, babies and anyone ill or short of breath feel the heat first when cooling fails, and the National Weather Service puts the July normal high at 86F. If a ceiling stain is spreading under the indoor unit, turn the thermostat off so the leak stops feeding it. Most calls, weekends included, get a replacement that day if we carry the size, or options before dark.',
   commonIntro:
     'In Dayton, narrow-lot pre-war houses and newer apartments show they need a new system in these ways:',
   localFaqs: [
@@ -33,15 +33,15 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Dayton, and When a Repair Will Do',
-        body: 'Judge it by the machine’s condition, not whether the house dates from 1910 or 2010. When a reasonably new system has a single failure, perhaps a weak capacitor, the outdoor fan motor, a contactor or a pinhole where a line meets the coil, we repair it and say why. A burned compressor, a coil leaking all over, summer-after-summer breakdowns or parts nobody manufactures anymore tell a different story. Rooms that never cool after repairs point the same direction. Many owners here prefer a spring install to a July emergency. You get both prices side by side and decide.',
+        body: 'Judge it by the machine’s condition, not whether the house dates from 1910 or 2010. When a reasonably new system has a single failure, perhaps a weak capacitor, the outdoor fan motor, a contactor or a pinhole where a line meets the coil, we repair it and say why. A burned compressor, a coil leaking all over, summer-after-summer breakdowns or parts nobody manufactures anymore tell a different story, and rooms that never cool after repairs point the same direction. When replacement is the answer, many owners here prefer a spring install to a July emergency. Either way, you get both prices side by side and decide.',
       },
       {
         title: 'Choosing the Right New AC in Dayton',
-        body: 'We size the system from the heat your rooms collect on a summer afternoon, not from what the outgoing condenser says. Too much capacity makes the compressor short-cycle, which leaves uneven rooms and clammy air. In pre-war houses we check whether the retrofit ducts are big enough and sealed; in a house without any, we price new runs or ductless heads. The outdoor unit must pair with the indoor coil and furnace, sit level and have open space around it on a tight lot. Older wiring may need a fresh circuit. Old refrigerant is recovered before removal.',
+        body: 'We size the system from the heat your rooms collect on a summer afternoon, not from what the outgoing condenser says, because too much capacity makes the compressor short-cycle and leaves uneven rooms and clammy air. In pre-war houses we check whether the retrofit ducts are big enough and sealed; in a house without any, we price new runs or ductless heads. The outdoor unit must pair with the indoor coil and furnace, sit level and have open space around it on a tight lot, and older wiring may need a fresh circuit to feed it. When the old system comes out, its refrigerant is recovered before removal.',
       },
       {
         title: 'Financing a New AC in Dayton',
-        body: 'Financing helps when replacing the AC right now would strain the budget. Approved applicants receive an instant credit decision, and paying off early never carries a charge. Landlords replacing systems in more than one rental in Dayton can use the same option. Because the flat-rate price is set before work, a unit that gave out during a heat wave gets replaced promptly, and payments can come later.',
+        body: 'Financing helps when replacing the AC right now would strain the budget. Approved applicants receive an instant credit decision, paying off early never carries a charge, and landlords replacing systems in more than one rental in Dayton can use the same option. It pairs well with our pricing, too: because the flat-rate price is set before work, a unit that gave out during a heat wave gets replaced promptly, and the payments can come later.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for AC Installation',
@@ -58,7 +58,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'Is a same-day AC replacement possible in Dayton?',
-        a: 'On most calls, yes, provided the right unit is in our warehouse, and a straight swap generally finishes within one workday. A first install needing new ducts in an older house runs longer. When equipment has to be ordered, you hear our interim plan that afternoon.',
+        a: 'On most calls, yes, provided the right unit is in our warehouse, and a straight swap of old equipment for new generally finishes within one workday. A first install that needs new ducts in an older house in Dayton runs longer, because the ductwork has to go in before the unit can. When equipment has to be ordered, you hear our interim plan that afternoon.',
       },
     ],
   },

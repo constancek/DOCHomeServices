@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walnutHills: LocationServiceCopy = {
   localParagraph:
-    'A furnace replacement here is mostly an apartment job: Census data show 78.6% of homes in Walnut Hills are rented, with more than half the units stacked in buildings of five or more. There the furnace tucks into a closet or the building runs central heat. Electric heat, heat pumps included, covers 63.2%. Basement furnaces belong to the 48.3% of houses older than 1940, often flued into masonry a condensing unit can’t reuse. The owner signs off on one price beforehand, and a cheap fix gets flagged when it exists.',
+    'A furnace replacement here is mostly an apartment job: Census data show 78.6% of homes in Walnut Hills are rented, with more than half the units stacked in buildings of five or more. In those buildings the furnace tucks into a closet or the building runs central heat, and electric heat, heat pumps included, covers 63.2%. Basement furnaces belong to the 48.3% of houses older than 1940, often flued into masonry a condensing unit can’t reuse, which brings venting into the job. Whichever kind you have, the owner signs off on one price beforehand, and a cheap fix gets flagged when it exists.',
   emergencyParagraph:
-    'National Weather Service normals have January lows close to 23F, dangerous for babies, elderly tenants and the sick. Tenants who smell gas should walk out without touching a switch or pilot and phone the gas company from outside. A CO alarm empties the building. We swap most dead or tagged furnaces that same day, weekends too, stock permitting.',
+    'National Weather Service normals have January lows close to 23F, cold that is dangerous for babies, elderly tenants and the sick when a furnace quits. A dead furnace is not the only hazard, though: tenants who smell gas should walk out without touching a switch or pilot and phone the gas company from outside, and a CO alarm empties the building. Once it’s safe, we swap most dead or tagged furnaces that same day, weekends too, stock permitting.',
   commonIntro:
     'From closet units in the big buildings near Peebles’ Corner to cellar furnaces under the rowhouses on Gilbert, these are what usually force the decision:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Walnut Hills',
-        body: 'Financing is offered on furnaces in Walnut Hills. Applications are answered on the spot, and paying off ahead of time triggers no fee. You okay the flat rate before anyone picks up a tool, so heat lost in a freeze can come back now. An owner replacing furnaces in several apartments, in one building or spread over a few, can run all of them through one plan.',
+        body: 'Financing is offered on furnaces in Walnut Hills, with applications answered on the spot and no fee for paying off ahead of time. Because you okay the flat rate before anyone picks up a tool, heat lost in a freeze can come back now rather than once the money is together. An owner replacing furnaces in several apartments, in one building or spread over a few, can run all of them through one plan.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Walnut Hills Choose Us for Furnace Installation',
@@ -54,7 +54,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'Can you replace a furnace the same day in Walnut Hills?',
-        a: 'Most calls, yes, weekends too, when the correct furnace is in our stock, and a normal install wraps up within the working day. Older closets can demand an unusual size. If we don’t carry it, the owner learns that at the first visit, along with what we can do immediately and the install date.',
+        a: 'Most calls, yes, weekends too, when the correct furnace is in our stock, and a normal install wraps up within the working day. The exception is an older closet that demands an unusual size, and if we don’t carry it, the owner learns that at the first visit, along with what we can do immediately and the install date.',
       },
     ],
   },

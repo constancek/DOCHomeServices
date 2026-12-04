@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'Groesbeck’s houses span several decades, so the inspection depends on which one yours came from. Census figures put the median home at 1970, with most built between the 1940s and the 1970s, when panels were smaller and rooms had fewer circuits than a family uses now. About one home in six is from 2000 or later, and those usually just need a check before a sale or a big new load. There are apartments and mobile homes here too. Every visit ends with a written report and prices.',
+    'Groesbeck’s houses span several decades, so the inspection depends on which one yours came from. Census figures put the median home at 1970, with most built between the 1940s and the 1970s, when panels were smaller and rooms had fewer circuits than a family uses now. About one home in six is from 2000 or later, and those usually just need a check before a sale or a big new load. Apartments and mobile homes are part of the mix too, and whatever the building, every visit ends with a written report and prices.',
   commonIntro:
     'Groesbeck mixes postwar houses, homes from the 1970s, newer builds, apartments and mobile homes. What we find most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Groesbeck?',
-        body: 'Most Groesbeck findings end in repairs, not rewiring. Loose terminals, a breaker that runs hot, outlets with no GFCI protection where code calls for it now: those get fixed on the spot or on a return visit. A panel that’s full or failing gets replaced, and that is the usual big job in houses from the 1950s to the 1970s. A full rewire only comes up when we find extensive old cloth-covered wiring. We pull the permit and arrange the inspection for anything that needs one. You keep the report and choose who does the work.',
+        body: 'Most findings in Groesbeck end in repairs, not rewiring. Loose terminals, a breaker that runs hot, outlets with no GFCI protection where code calls for it now: those get fixed on the spot or on a return visit. The usual big job in houses from the 1950s to the 1970s is a panel that’s full or failing, which gets replaced, while a full rewire only comes up when we find extensive old cloth-covered wiring. We pull the permit and arrange the inspection for anything that needs one. You keep the report and choose who does the work.',
       },
     ],
     whyTitle: 'Why Groesbeck Residents Call Us',
@@ -44,7 +44,7 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         q: 'What’s checked during an inspection?',
-        a: 'The panel and breakers, grounding and bonding, outlets and their GFCI and AFCI protection, exposed wiring in the basement, garage or crawlspace, and whether the smoke alarms have power. It all goes into a written report. If a buyer, lender or insurer asks for one, it’s ready.',
+        a: 'We check the panel and breakers, grounding and bonding, outlets and their GFCI and AFCI protection, exposed wiring in the basement, garage or crawlspace, and whether the smoke alarms have power. Everything we find goes into a written report, so if a buyer, lender or insurer asks for one, it’s ready to hand over.',
       },
       {
         q: 'Do you have to do the repairs you find?',

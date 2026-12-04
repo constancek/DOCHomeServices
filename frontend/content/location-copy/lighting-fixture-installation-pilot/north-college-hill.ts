@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'Owners in North College Hill often ask us about a dark hallway lit by one small glass bowl near the bathroom door, and brightening it depends on that box, its ground and how far new cable would have to travel. Half the houses off Galbraith Road and Simpson Avenue went up between 1940 and 1959, Census numbers show, with a median of 1952. Post-war builders gave most rooms one ceiling light, and a few older ceilings carry no ground. We inspect, then fix the price before touching the bowl.',
+    'Owners in North College Hill often ask us about a dark hallway lit by one small glass bowl near the bathroom door. Half the houses off Galbraith Road and Simpson Avenue went up between 1940 and 1959, Census numbers show, with a median of 1952, and post-war builders gave most rooms one ceiling light, with a few older ceilings carrying no ground. Brightening that hallway therefore depends on the box, its ground and how far new cable would have to travel. We inspect, then fix the price before touching the bowl.',
   commonIntro:
     'Brick and frame post-war houses packed into a small city, many of them rented, set up most of our fixture work in North College Hill.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const northCollegeHill: LocationServiceCopy = {
     },
     {
       q: 'Who pays for a broken light in a rented house in North College Hill?',
-      a: 'The landlord arranges and pays for it. Under ORC 5321.04(A)(4), an Ohio landlord has to keep the electrical fixtures that came with the rental in good and safe working order. Tenants report the problem and the owner calls us. We stay out of leases, and bulbs remain the tenant’s job.',
+      a: 'The landlord arranges and pays for it. Under ORC 5321.04(A)(4), an Ohio landlord has to keep the electrical fixtures that came with the rental in good and safe working order, so the tenant reports the problem and the owner calls us to fix it. Bulbs are the exception and remain the tenant’s job. We stay out of leases and do the repair the owner books.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in North College Hill',
-        body: 'When a light dies, put a fresh bulb in, work the switch, look for a tripped breaker, and check that a dimmer controlling it is listed for LED use. Those frosted bowls and amber shades from the 1950s are what we unscrew most around Galbraith Road. Behind one, we make sure the box hasn’t pulled loose, look for cracked rubber insulation from decades of bulb heat and test whether a ground exists. Where the box or the splices fall short of code, they get updated first. Then the replacement is snugged tight and switched on before we pack up.',
+        body: 'When a light dies, put a fresh bulb in, work the switch, look for a tripped breaker, and check that a dimmer controlling it is listed for LED use. When the fixture itself has to go, the ones we unscrew most around Galbraith Road are those frosted bowls and amber shades from the 1950s. Behind one, we make sure the box hasn’t pulled loose, look for cracked rubber insulation from decades of bulb heat and test whether a ground exists. Where the box or the splices fall short of code, they get updated first, and then the replacement is snugged tight and switched on before we pack up.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in North College Hill',
@@ -35,7 +35,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in North College Hill',
-        body: 'Current fixtures are largely built for LED, so the light holds steady, draws less from the panel, keeps the canopy cool and rarely needs a new bulb. A narrow post-war hallway walks better with two or three small fixtures than one bowl. A kitchen benefits from a stronger ceiling light over the work area. Dining fixtures should light the table, and living rooms do well pairing a ceiling light with lamps.',
+        body: 'Current fixtures are largely built for LED, so the light holds steady, draws less from the panel, keeps the canopy cool and rarely needs a new bulb. The bigger gain comes from placing them room by room. A narrow post-war hallway walks better with two or three small fixtures than one bowl, and a kitchen benefits from a stronger ceiling light over the work area. In the dining room the fixture should light the table, and living rooms do well pairing a ceiling light with lamps.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Light Fixtures',

@@ -4,7 +4,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
     'Census figures show 82.7% of homes in Lower Price Hill are rented and 64.9% went up in 1939 or earlier, many of them doubles and three- or four-unit buildings near State Avenue and West Eighth Street. A furnace replacement here is usually the owner’s decision, and the furnace may sit in a cellar under an 1850s house or in an apartment closet. Heat is split nearly evenly between gas and electricity, with some fuel oil left. We give the price before work and say so when a repair is enough.',
   emergencyParagraph:
-    'January lows near 23F make no heat an emergency on State Avenue, worst for babies and ill or elderly neighbors. If you smell gas, go out without flipping a switch and phone the gas company. Everyone heads outside when a CO alarm sounds. We mostly replace a furnace tagged for a cracked heat exchanger same day, weekends included, if stocked.',
+    'January lows near 23F make no heat an emergency on State Avenue, and it hits babies and ill or elderly neighbors hardest. If you smell gas, go out without flipping a switch and phone the gas company, and if a CO alarm sounds, everyone heads outside. When a furnace is tagged for a cracked heat exchanger, we mostly replace it the same day, weekends included, if the unit is stocked.',
   commonIntro:
     'In the old rowhouses and small apartment buildings around Oyler Park and State Avenue, a furnace near the end tends to show it like this:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const lowerPriceHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Lower Price Hill Choose Us for Furnace Installation',
     whyParagraph:
-      'Old cellars and tight apartment closets are routine work for us in Lower Price Hill. Family owned since 1993, our licensed, insured technicians quote one flat price and wait for your approval before anything starts.',
+      'Old cellars and tight apartment closets are routine work for us in Lower Price Hill, and the people doing it are licensed, insured technicians from a company family owned since 1993. Before a furnace comes out of either space, they quote one flat price and wait for your approval.',
     sharedFaqs: [
       {
         q: 'What does a furnace replacement cost in Lower Price Hill?',
-        a: 'The owner sees one flat figure before work. Fuel, the size the unit needs, venting, ductwork and how awkward the cellar or closet is to reach all move it. Old chimneys and oil-to-gas conversions take extra work, and the figure shows that. Financing is available too.',
+        a: 'Each replacement gets one flat figure, and the owner sees it before any work starts. What moves that figure is the fuel, the size the unit needs, the venting, the ductwork and how awkward the cellar or closet is to reach. Old chimneys and oil-to-gas conversions take extra work, and the quote shows where that extra work goes. Financing is available too, if the total is more than you want to pay at once.',
       },
       {
         q: 'Should a landlord fix or replace an old furnace in Lower Price Hill?',
@@ -54,7 +54,7 @@ export const lowerPriceHill: LocationServiceCopy = {
       },
       {
         q: 'Can a dead furnace in Lower Price Hill be replaced the same day?',
-        a: 'Usually. With the furnace that apartment needs on our shelf, most calls end with heat back that day, and most replacements are done in a day. If it isn’t there, the owner hears before we leave what can happen today and when the new one can go in. Weekends carry no extra charge.',
+        a: 'Usually. When the furnace that apartment needs is on our shelf, most calls end with heat back that day, and most replacements are done in a day. If it isn’t there, the owner hears before we leave what can happen today and when the new one can go in, and weekends carry no extra charge either way.',
       },
     ],
   },

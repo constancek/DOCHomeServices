@@ -4,7 +4,7 @@ export const newport: LocationServiceCopy = {
   localParagraph:
     'Newport furnace calls mostly take us into old brick. By Census figures, 46.5% of homes here date from 1939 or before, so the furnace was fitted decades after the walls, often in a low basement or a closet carved out of a converted flat. Gas heats a little over half of homes, and electric furnaces and heat pumps cover most of the rest. More than half of households rent, so the landlord often signs off on the repair. We find the fault and quote it before any work.',
   emergencyParagraph:
-    'A Newport rowhouse or third-floor apartment without heat is hardest on babies, elderly neighbors and anyone getting over an illness. NOAA puts average January lows at the CVG station near 23 degrees, enough to freeze pipes in a cold building. Gas or electric furnace, we usually make it out the day you call, Saturday and Sunday included.',
+    'A rowhouse or third-floor apartment in Newport without heat is hardest on babies, elderly neighbors and anyone getting over an illness. NOAA puts average January lows at the CVG station near 23 degrees, which is enough to freeze pipes in a cold building. Gas or electric furnace, we usually make it out the day you call, Saturday and Sunday included.',
   commonIntro:
     'Newport’s furnaces work inside pre-war brick rowhouses and divided apartment buildings, and that shapes the faults we find. The most common:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Some Newport no-heat calls can be solved from the hallway. A blank thermostat screen usually means flat batteries; replace them and set it to heat. The furnace switch often hangs by the basement stairs, and the breaker sits in the panel, so check both. Slide in a fresh filter and push the blower door until it seats, since an open door keeps most furnaces off. Warm air again? Then you can skip us. Tenants, tell the landlord before anything else. Call for short-cycling, a squealing blower or a breaker that won’t hold. Smell gas: get out, flip nothing and phone Duke Energy Kentucky outside.',
+        body: 'Some Newport no-heat calls can be solved from the hallway. A blank thermostat screen usually means flat batteries, so replace them and set it to heat. If the screen is fine, look at power: the furnace switch often hangs by the basement stairs, and the breaker sits in the panel, so check both. Slide in a fresh filter while you’re down there and push the blower door until it seats, since an open door keeps most furnaces off. Warm air again? Then you can skip us. Tenants, tell the landlord before anything else. Short-cycling, a squealing blower or a breaker that won’t hold are faults those checks won’t cure, and that’s when to call. Smell gas: get out, flip nothing and phone Duke Energy Kentucky outside.',
       },
       {
         title: 'Repair or Replace Your Furnace in Newport?',
-        body: 'Let the furnace decide. A pre-1940 Newport rowhouse can hold a furnace put in two or three winters ago, and a worn igniter or a stuck pressure switch on it is worth the repair. A heat exchanger with a crack is not, since carbon monoxide can work through it into the rooms; we turn that unit off and price a new one. If the CO alarm goes off, clear the building first and make calls from outside. New furnaces need a city permit, and we pull it. Before any of that, a gas bill jumping in a mild month tells you the furnace is struggling.',
+        body: 'Let the furnace decide. A rowhouse in Newport from before 1940 can hold a furnace put in two or three winters ago, and a worn igniter or a stuck pressure switch on it is worth the repair. The first warning can come on paper, when a gas bill jumps in a mild month and tells you the furnace is struggling. A heat exchanger with a crack is not worth repairing, since carbon monoxide can work through it into the rooms; we turn that unit off and price a new one. If the CO alarm goes off, clear the building first and make calls from outside. New furnaces need a city permit, and we pull it.',
       },
     ],
     whyTitle: 'Why Newport Homeowners and Landlords Call Us for Heating',
@@ -46,7 +46,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an older furnace in Newport?',
-        a: 'Usually, as long as just one part failed and the heat exchanger has no cracks. Old brick walls say nothing about the furnace’s age. A cracked exchanger, or a unit chewing through big parts, gets a replacement quote beside the repair so the owner or landlord can weigh them.',
+        a: 'Usually, as long as just one part failed and the heat exchanger has no cracks. Old brick walls say nothing about the furnace’s age, so we judge the unit itself. A cracked exchanger, or a unit chewing through big parts, gets a replacement quote beside the repair so the owner or landlord can weigh them.',
       },
       {
         q: 'Why is my Newport furnace blowing cold air?',

@@ -4,7 +4,7 @@ export const northFairmount: LocationServiceCopy = {
   localParagraph:
     'Up on the hill over the Mill Creek valley, the plumbing in North Fairmount tends to be as old as the houses, and Census figures date close to two in three of those before 1940. Expect rusty galvanized feed lines choking down from inside and cast-iron waste pipe thinning at the hubs. Half the households rent, so we write this for owners, landlords and tenants alike, and tenants should flag a leak to the landlord. Nobody cuts plaster until you’ve okayed our fixed written quote.',
   emergencyParagraph:
-    'When a water line splits behind a wall, it keeps dumping water into the rooms below until somebody reaches the main shutoff. Soggy plaster breeds mold, which is rough on anyone whose asthma flares. January nights around Cincinnati average about 23°F. Burst lines in North Fairmount usually see our plumber that same day, Saturday and Sunday no exception.',
+    'When a water line splits behind a wall, it keeps dumping water into the rooms below until somebody reaches the main shutoff, and the soggy plaster it leaves breeds mold, which is rough on anyone whose asthma flares. Cold is often what splits the line in the first place, since January nights around Cincinnati average about 23°F. Burst lines in North Fairmount usually see our plumber that same day, Saturday and Sunday no exception.',
   commonIntro:
     'In North Fairmount’s pre-war houses, failing pipe usually tips its hand in four ways.',
   localFaqs: [
@@ -50,7 +50,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'How does a leak repair visit go in North Fairmount?',
-        a: 'We trace the drip with detection gear first, then show you the spot and a fixed price on paper. Once you agree, we open one small section, swap the damaged fitting or pipe, run water through it under pressure and close the hole. Tenants only need to let us in.',
+        a: 'We trace the drip with detection gear first, then show you the spot and give you a fixed price on paper. Once you agree, we open one small section, swap the damaged fitting or pipe, run water through it under pressure to prove the repair holds and close the hole. If you rent, all you need to do is let us in.',
       },
       {
         q: 'Will a bottle of drain opener hurt cast iron in North Fairmount?',

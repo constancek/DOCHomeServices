@@ -27,7 +27,7 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Silverton',
-        body: 'In Silverton, most houses date from the 1940s and 1950s, and whatever panel they carry now draws the boundaries for a spa. Over the decades they’ve taken on central air, a clothes dryer and a kitchen counter lined with appliances. We study what the service already carries, work a load calculation from it, pick the breaker the spa maker calls for and see whether a position is open. A panel without room or headroom gets an Electrical Panel Replacement price on the same quote, and we go over the trade-offs together before work starts.',
+        body: 'In Silverton, most houses date from the 1940s and 1950s, and whatever panel they carry now draws the boundaries for a spa, because over the decades those panels have taken on central air, a clothes dryer and a kitchen counter lined with appliances. We study what the service already carries, work a load calculation from it, pick the breaker the spa maker calls for and see whether a position is open. A panel without room or headroom gets an Electrical Panel Replacement price on the same quote, and we go over the trade-offs together before work starts.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Silverton',
@@ -40,7 +40,7 @@ export const silverton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Tight lots and crowded mid-century panels are everyday work for our licensed electricians. They check the panel first, then run the spa line, shutoff and bonding to code at a set figure, treating it as safety work.',
+      'Tight lots and crowded mid-century panels are everyday work for our licensed electricians, so they check the panel first to see what it can carry. Then they run the spa line, shutoff and bonding to code at a set figure, treating it as safety work.',
     sharedFaqs: [
       {
         q: 'What does hot tub wiring cost in Silverton?',

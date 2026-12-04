@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bethel: LocationServiceCopy = {
   localParagraph:
-    'In Bethel, a plumbing emergency lands in an apartment about as often as in a house, because the village has slightly more renters than owners, by Census numbers. Over a third of its units sit in buildings with three or more households, so a cracked line upstairs rarely stays upstairs. Houses here run old, with roughly half put up before 1960. This page serves owners, landlords and the tenants who notice the drip first. Our first job is stopping the water; the repair waits until a flat price is agreed.',
+    'In Bethel, a plumbing emergency lands in an apartment about as often as in a house, because the village has slightly more renters than owners, by Census numbers. Over a third of its units sit in buildings with three or more households, so a cracked line upstairs rarely stays upstairs. Houses here run old, with roughly half put up before 1960. This page is for owners, landlords and the tenants who notice the drip first, and whoever calls, our first job is stopping the water; the repair waits until a flat price is agreed.',
   emergencyParagraph:
     'A split line soaking the apartment below, or sewage rising where a toddler plays, gets costlier with each hour. The Cincinnati area logs about 100 freezing nights a year in NOAA normals, plenty of chances for pipe in a cold outside wall to crack. Most addresses in Bethel see a plumber the same day they phone, Saturdays and Sundays included.',
   commonIntro:
@@ -42,7 +42,7 @@ export const bethel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Renters and Landlords in Bethel Call Us for Emergency Plumbing',
     whyParagraph:
-      'Our licensed plumbers, each background-checked, answer seven days a week and get to most of the village on the day it calls. Water comes off before anything, the flat price holds on weekends, and the part that failed gets fixed.',
+      'Our licensed plumbers, each background-checked, answer seven days a week and get to most of the village on the day it calls. Once we’re inside, the water comes off before anything else, and then the part that failed gets fixed at a flat price that holds on weekends.',
     sharedFaqs: [
       {
         q: 'Which plumbing problems count as an emergency in Bethel?',

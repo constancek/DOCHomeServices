@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Most of Blue Ash was built in the 1970s and 80s, and Census figures put the median house at 1981. Houses from that era more often have a tall or sloped great room and a deck, so plenty of fan jobs here begin with choosing a down rod. Some builder bedrooms still carry a plain light box, and about a third of households rent, mostly in larger complexes. We check the box before quoting, tell you when a wobble is a loose blade, and set the price first.',
+    'Most of Blue Ash was built in the 1970s and 80s, and Census figures put the median house at 1981. Houses from that era more often have a tall or sloped great room and a deck, so plenty of fan jobs here begin with choosing a down rod. Bedrooms can raise the opposite question, because some builder bedrooms still carry a plain light box that has to be checked before a fan hangs from it. About a third of households rent, mostly in larger complexes. Wherever the fan goes, we check the box before quoting, tell you when a wobble is a loose blade, and set the price first.',
   commonIntro:
     'Great rooms with high ceilings, backyard decks and bedrooms wired for a single light cover most of what we see in Blue Ash.',
   localFaqs: [
@@ -35,11 +35,11 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Blue Ash',
-        body: 'Owners can sort plenty of fan trouble themselves. Work around every blade screw and the hanger bracket with a screwdriver, then clip on the balancing weights tucked in the fan’s carton. Drop a new battery into the remote, cycle the pull chain, confirm the wall switch, and slide the direction toggle as the weather turns. It’s time for an electrician when a builder light box would end up carrying the fan, when the room needs a run of wire or a new switch, when the ceiling rises two stories, or when the motor hums, smells hot or makes lamps flicker. Recessed Lighting and Lighting Fixture Installation are ours too.',
+        body: 'Owners can sort plenty of fan trouble themselves. Work around every blade screw and the hanger bracket with a screwdriver, then clip on the balancing weights tucked in the fan’s carton. Drop a new battery into the remote, cycle the pull chain, confirm the wall switch, and slide the direction toggle as the weather turns. It’s time for an electrician when a builder light box would end up carrying the fan, when the room needs a run of wire or a new switch, when the ceiling rises two stories, or when the motor hums, smells hot or makes lamps flicker. If the room needs other light alongside the fan, Recessed Lighting and Lighting Fixture Installation are ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Blue Ash',
-        body: 'Heat drifts up and pools beneath a tall great-room ceiling, so in winter that room tends to feel cooler than the rest of the house. Set the fan to reverse and let it turn slowly. The warm air trapped up there gets pushed down the walls and across the seating, the room evens out, and the furnace or heat pump carries a lighter load. A fan that was hung right runs safely either direction.',
+        body: 'Heat drifts up and pools beneath a tall great-room ceiling, so in winter that room tends to feel cooler than the rest of the house. Setting the fan to reverse at a slow turn pushes the trapped warm air down the walls and across the seating, which evens out the room and gives the furnace or heat pump a lighter load. As long as the fan was hung right, it runs safely in either direction.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Ceiling Fans',

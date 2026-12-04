@@ -9,7 +9,7 @@ export const lakesidePark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can my pre-war house in Lakeside Park get three-prong outlets?',
-      a: 'Yes, though a new three-prong face alone doesn’t make it grounded. We test each box. If a ground wire is there, we connect to it; if not, the choices are GFCI protection labelled “no equipment ground” or new grounded wiring, and we price both.',
+      a: 'Yes, though a new three-prong face alone doesn’t make it grounded, so we test each box first. If a ground wire is there, we connect to it; if not, the choices are GFCI protection labeled “no equipment ground” or new grounded wiring, and we price both.',
     },
     {
       q: 'Why does my stair light switch only work from one end in Lakeside Park?',
@@ -28,7 +28,7 @@ export const lakesidePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Lakeside Park',
-        body: 'Here is what a GFCI does in plain terms. Every bit of current that leaves for the toaster or the hair dryer should come back the same way, and the device keeps checking that it does. If the two amounts differ, part of the current is going somewhere else, which can be through a person, and the receptacle trips before the shock does real harm. It has no water sensor at all. Code calls for GFCIs in kitchens and bathrooms, garages, basements and at outdoor receptacles, and in Lakeside Park, pre-war baths and older basements are the usual gaps. USB receptacles help at the counter or bedside.',
+        body: 'Here is what a GFCI does in plain terms. Every bit of current that leaves for the toaster or the hair dryer should come back the same way, and the device keeps checking that it does. If the two amounts differ, part of the current is going somewhere else, which can be through a person, and the receptacle trips before the shock does real harm. It has no water sensor at all. Code calls for GFCIs in kitchens and bathrooms, garages, basements and at outdoor receptacles, and in Lakeside Park, pre-war baths and older basements are the usual gaps. While we’re filling those, a USB receptacle at the counter or bedside is a simple addition.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Lakeside Park',

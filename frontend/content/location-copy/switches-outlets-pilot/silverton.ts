@@ -4,7 +4,7 @@ export const silverton: LocationServiceCopy = {
   localParagraph:
     'Silverton’s narrow lots hold postwar houses next to small apartment buildings. The median home was finished in 1959, per Census Bureau figures, and roughly two of every five were put up across the 1940s and 1950s, when a room needed a lamp and a radio. Renters fill just under six in ten households, and nearly half of all homes share a building with two or more neighbors. Visits begin by testing the outlet, circuit and panel; a reset gets called a reset, and the price is set up front.',
   emergencyParagraph:
-    'Heat or scorching at a receptacle, sparks or smoke from a switch, a burnt smell, a melted plug, a shock, or a breaker that flips off again once reset are urgent. An electrician comes the same day for most, weekends included. Cut that circuit only with dry hands. If there’s smoke or fire, everyone goes outside before anyone calls 911.',
+    'Heat or scorching at a receptacle, sparks or smoke from a switch, a burnt smell, a melted plug, a shock, or a breaker that flips off again once reset are urgent, and an electrician comes the same day for most, weekends included. Until then, cut that circuit only with dry hands, and if there’s smoke or fire, everyone goes outside before anyone calls 911.',
   commonIntro: 'From fourplexes to single houses, these are the four we hear most in Silverton:',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Silverton',
-        body: 'The job of a GFCI is to notice missing current. It meters what’s sent out to the toaster or hair dryer and what returns, and if any fails to come home, that current may be running through a person, so it trips and cuts power quickly. It isn’t a water detector, even if water starts most of those leaks. Code requires GFCIs in bathrooms, garages, kitchens, basements and outdoors. In Silverton, postwar kitchens and baths and the basements under them often predate those rules. In apartments, USB receptacles beside the bed or on the kitchen wall are a small upgrade tenants notice.',
+        body: 'The job of a GFCI is to notice missing current. It meters what’s sent out to the toaster or hair dryer and what returns, and if any fails to come home, that current may be running through a person, so it trips and cuts power quickly. It isn’t a water detector, even if water starts most of those leaks. Code requires GFCIs in bathrooms, garages, kitchens, basements and outdoors, and in Silverton, postwar kitchens and baths and the basements under them often predate those rules. While we’re updating outlets in apartments, USB receptacles beside the bed or on the kitchen wall are a small upgrade tenants notice.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Silverton',
-        body: 'Say the kitchen counter outlet quits in a fourplex in Silverton. The likeliest culprit is a GFCI elsewhere in the unit, maybe in the bath, the basement, a garage or near the back door, which tripped and took the counter with it, so press its button first. Next, find the panel and look for a lever stuck halfway. Then try the switch by the doorway, because postwar living rooms often put a lamp outlet on it. Fitting a smart switch or a USB charging outlet is about convenience, never about faults. Heat, buzzing, scorch marks, sparks, or a breaker that jumps again right after reset are where we come in.',
+        body: 'Say the kitchen counter outlet quits in a fourplex in Silverton. The likeliest culprit is a GFCI elsewhere in the unit, maybe in the bath, the basement, a garage or near the back door, which tripped and took the counter with it, so press its button first. Next, find the panel and look for a lever stuck halfway. Then try the switch by the doorway, because postwar living rooms often put a lamp outlet on it. A smart switch or a USB charging outlet is something people add for convenience, not a cure for any of these faults. Heat, buzzing, scorch marks, sparks, or a breaker that jumps again right after reset are where we come in.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Silverton',
@@ -45,7 +45,7 @@ export const silverton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price switch and outlet repairs in Silverton?',
-        a: 'After testing, the owner sees a single flat rate and signs off before work. Device count leads, followed by GFCI or USB and any wiring or panel work the new load requires. Landlords outfitting several units in one building can finance it.',
+        a: 'After testing, the owner sees a single flat rate and signs off before work. Device count leads the price, followed by GFCI or USB upgrades and any wiring or panel work the new load requires. Landlords outfitting several units in one building can finance it.',
       },
       {
         q: 'What is a GFCI outlet checking for?',

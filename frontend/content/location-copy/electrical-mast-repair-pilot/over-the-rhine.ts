@@ -37,12 +37,12 @@ export const overTheRhine: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Over-the-Rhine',
-        body: 'Ownership changes hands where the drop conductors fasten to the building. Back toward the pole, plus the meters, it’s the utility’s. Mast, weatherhead, riser, entrance cable and meter box are the property owner’s. Power is cut by the utility, our electricians typically wrap up within a single day, Inspection Bureau, Inc. (IBI) inspects for the city, and power returns. Visible exterior changes in a historic setting can draw city review, so we check with the city and file early.',
+        body: 'Ownership changes hands where the drop conductors fasten to the building. Everything back toward the pole, plus the meters, belongs to the utility, while the mast, weatherhead, riser, entrance cable and meter box are the property owner’s, and that is the part we repair. The utility cuts power first, our electricians typically wrap up within a single day, Inspection Bureau, Inc. (IBI) inspects for the city, and power returns. Because visible exterior changes in a historic setting can draw city review, we check with the city and file early so that step doesn’t hold up the work.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Over-the-Rhine Choose Us for Mast Repair',
     whyParagraph:
-      'Before quoting, a licensed electrician studies the full service entrance of your building. The mast is then repaired or rebuilt to code with fresh roof flashing, the permit is filed at booking, and the owner agrees the cost up front.',
+      'Before quoting, a licensed electrician studies the full service entrance of your building. The mast is then repaired or rebuilt to code with fresh roof flashing, the permit is filed at booking, and the owner agrees to the cost up front.',
     sharedFaqs: [
       {
         q: 'How is mast repair priced for a building in Over-the-Rhine?',

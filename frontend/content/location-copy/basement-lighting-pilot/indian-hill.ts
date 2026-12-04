@@ -35,7 +35,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Indian Hill',
-        body: 'Basements here sometimes hold a bathroom, a wet bar or a sump, so fixtures near moisture carry a damp rating and those circuits may need GFCI protection. Layers of light add load, and rooms finished in rounds often end up sharing one older circuit. We check the panel, add capacity where it’s needed and tell you that cost before starting. We pull the permit where one is needed.',
+        body: 'Basements here sometimes hold a bathroom, a wet bar or a sump, so fixtures near moisture carry a damp rating and those circuits may need GFCI protection. Layers of light add load, and rooms finished in rounds often end up sharing one older circuit. We check the panel, add capacity where it’s needed and tell you that cost before starting, and if the new circuits call for a permit, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const indianHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of basement lighting in Indian Hill?',
-        a: 'How many fixtures each room takes, how the rooms connect, whether we’re above drywall, tile or open joists, and whether a dedicated circuit is part of it. After we walk the level, you approve a flat rate. Financing is open to qualifying homeowners.',
+        a: 'The price comes from how many fixtures each room takes, how the rooms connect, whether we’re working above drywall, tile or open joists, and whether a dedicated circuit is part of the job. We walk the level first, and then you approve a flat rate. Financing is open to qualifying homeowners.',
       },
       {
         q: 'How long does lighting a multi-room basement take?',

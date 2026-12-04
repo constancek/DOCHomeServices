@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const norwood: LocationServiceCopy = {
   localParagraph:
-    'Norwood is a city of its own, ringed by Cincinnati, and its housing is old even by local standards. Census figures put the median year built at 1938, with two homes in three from 1939 or before and barely one in ten from 1980 on. About a quarter of homes sit in two- to four-unit buildings, so one root-choked lateral can flood the basement under several families. Just over half are rented. Before anything is cut or dug, you see the camera footage and approve one fixed number.',
+    'Norwood is a city of its own, ringed by Cincinnati, and its housing is old even by local standards. Census figures put the median year built at 1938, with two homes in three from 1939 or before and barely one in ten from 1980 on. About a quarter of homes sit in two- to four-unit buildings, so one root-choked lateral can flood the basement under several families, and since just over half are rented, those families are often tenants waiting on an owner. Before anything is cut or dug, you see the camera footage and approve one fixed number.',
   emergencyParagraph:
-    'Backed-up sewage carries germs, so children and animals stay out of that basement. Ask the other unit, if you share the building, to stop using water too. Shut the incoming water valve if the level is climbing and you can get there dry. We reach most backup calls in Norwood on the day you phone, Saturdays and Sundays included.',
+    'Backed-up sewage carries germs, so children and animals stay out of that basement. If you share the building, ask the other unit to stop using water too, because whatever they drain adds to the backup. Shut the incoming water valve if the level is climbing and you can get there dry. We reach most backup calls in Norwood on the day you phone, Saturdays and Sundays included.',
   commonIntro:
     'In a city this old, sewer trouble in Norwood tends to announce itself in a handful of ways before the floor drain overflows.',
   localFaqs: [
@@ -46,7 +46,7 @@ export const norwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Sewage just came up through my floor drain in Norwood. What now?',
-        a: 'Keep everyone out of the wet area, especially young children and pets, and stop every tap, toilet and appliance in the building. If the water keeps rising and the shutoff is reachable without stepping through it, close it. Then phone us. Porous things the sewage soaked, like carpet or drywall, need removing.',
+        a: 'Keep everyone out of the wet area, especially young children and pets, and stop every tap, toilet and appliance in the building so no more water goes down the line. If the water keeps rising and the shutoff is reachable without stepping through it, close it, then phone us. Once the backup is cleared, porous things the sewage soaked, like carpet or drywall, need removing.',
       },
       {
         q: 'How do you price a sewer repair in Norwood?',

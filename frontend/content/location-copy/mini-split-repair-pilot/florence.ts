@@ -4,7 +4,7 @@ export const florence: LocationServiceCopy = {
   localParagraph:
     'Florence rents more than it owns, with 51.2% of homes rented by Census figures, so a good share of our ductless work here is for landlords and property managers. A head on a living room wall in an apartment is the manager’s call to fix. In the 1960s and 1970s houses that make up much of the rest, the mini-split usually serves a sunroom or lower level the ducts skip. We locate the failure and hand over a set price before the repair goes ahead.',
   emergencyParagraph:
-    'The National Weather Service counts about 21 days a year at 90F or more at CVG, here in Boone County. A dead wall unit turns a closed-up apartment stifling for toddlers, seniors and the chronically ill. If water spills across the floor or the breaker refuses to reset, power it down. Most calls get seen that day, weekends included.',
+    'The National Weather Service counts about 21 days a year at 90F or more at CVG, here in Boone County, and on those days a dead wall unit turns a closed-up apartment stifling for toddlers, seniors and the chronically ill. If water spills across the floor or the breaker refuses to reset, power the unit down and leave it off. Most calls get seen that day, weekends included.',
   commonIntro:
     'Across rented apartments, condos and older subdivisions, here is what usually goes wrong with ductless equipment in Florence.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Florence',
-        body: 'Read the unit’s data plate before deciding anything. Plenty of ductless systems in Florence were bolted onto houses and condos long after the drywall went up. Worth repairing are a tired blower motor, a thermistor that reads wrong, a condensate pump that’s stopped lifting water and a flare nut seeping refrigerant. Different story when the compressor is finished, the coil itself leaks, the board has been discontinued, or a multi-zone outdoor unit is losing heads one by one. Both quotes land in front of you. For a replacement, the Boone County Building Department issues the HVAC permit, and our office applies for it.',
+        body: 'Read the unit’s data plate before deciding anything, because plenty of ductless systems in Florence were bolted onto houses and condos long after the drywall went up, and the plate tells you how old the equipment really is. A tired blower motor, a thermistor that reads wrong, a condensate pump that’s stopped lifting water or a flare nut seeping refrigerant are all worth repairing. It’s a different story when the compressor is finished, the coil itself leaks, the board has been discontinued, or a multi-zone outdoor unit is losing heads one by one. Either way, both quotes land in front of you so you can weigh them side by side. If you choose a replacement, the Boone County Building Department issues the HVAC permit, and our office applies for it.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Florence Choose Us for Mini-Split Repair',

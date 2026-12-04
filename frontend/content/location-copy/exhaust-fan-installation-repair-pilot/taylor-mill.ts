@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'Two generations of houses make up most of Taylor Mill, and their fans go wrong in opposite directions. Census figures count nearly a third from 1940 to 1959 and an even bigger slice from the 1980s and 1990s, roughly four in five of them detached and mostly owner-occupied. Postwar bathrooms leaned on a small window, so any fan was a later add-on, often aimed at the attic. The newer houses got fans that tend to be undersized. We follow the duct to its end and price the work up front.',
+    'Two generations of houses make up most of Taylor Mill, and their fans go wrong in opposite directions. Census figures count nearly a third from 1940 to 1959 and an even bigger slice from the 1980s and 1990s, roughly four in five of them detached and mostly owner-occupied. Postwar bathrooms leaned on a small window, so any fan was a later add-on, often aimed at the attic. The newer houses got fans that tend to be undersized. Because the fault depends on which era your house belongs to, we follow the duct to its end before deciding anything, and we price the work up front.',
   commonIntro:
     'From the postwar ranches to the 1990s two-stories off Taylor Mill Road, these are the four signs we get called about most.',
   localFaqs: [
@@ -48,7 +48,7 @@ export const taylorMill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price exhaust fan work in Taylor Mill?',
-        a: 'Tracing the airflow comes first, and a flat rate follows. Four things drive it, namely getting to the wiring, the duct the route requires, your fan choice and the shape the outside vent is in. Homeowners who qualify can finance.',
+        a: 'Tracing the airflow comes first, and a flat rate follows from what we find. Four things drive it, namely getting to the wiring, the duct the route requires, your fan choice and the shape the outside vent is in. Homeowners who qualify can finance.',
       },
       {
         q: 'How long does it take to replace a bathroom exhaust fan?',
@@ -56,7 +56,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Why doesn’t my bathroom fan get rid of the moisture?',
-        a: 'Expect one of four answers. The fan is too weak for that bathroom, or its duct quits in the attic, or dust has packed the duct, or the motor is wearing out. Readings at the grille and at the cap outside show which applies.',
+        a: 'Usually it comes down to one of four reasons. The fan may be too weak for that bathroom, its duct may quit in the attic, dust may have packed the duct, or the motor may be wearing out. Each leaves a different trace, so readings at the grille and at the cap outside show which applies.',
       },
     ],
   },

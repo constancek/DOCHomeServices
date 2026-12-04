@@ -31,16 +31,16 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Pay for it when the system has no paper trail, you’ve just bought the townhouse or house, the closet drain once spilled, a buzz or grind has started, or the upstairs bedroom lags. Owners renting out several condos do best booking them as one round. Skip it if someone serviced the unit within the year and it behaves. Lukewarm air or iced lines call for AC Repair. A system we’ve already marked for replacement doesn’t deserve tune-up money; put that toward the new one. Window units we leave alone. Yearly service is our usual advice.',
+        body: 'Pay for it when the system has no paper trail, you’ve just bought the townhouse or house, the closet drain once spilled, a buzz or grind has started, or the upstairs bedroom lags. Owners renting out several condos do best booking them as one round. Skip it if someone serviced the unit within the year and it behaves. Some problems are past a tune-up: lukewarm air or iced lines call for AC Repair, and a system we’ve already marked for replacement doesn’t deserve tune-up money, so put that toward the new one. Window units we leave alone. For everything else, yearly service is our usual advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Mulberry',
-        body: 'Electricity heats over six homes in ten here, which makes heat pumps likelier than in most nearby places, though baseboard and electric furnaces share that figure. A heat pump never gets a season off, so it needs spring and fall visits, the second one for heating. Plain central air beside a gas furnace needs spring alone. Our Heat Pumps page covers repairs.',
+        body: 'Electricity heats over six homes in ten here, which makes heat pumps likelier than in most nearby places, though baseboard and electric furnaces share that figure. A heat pump never gets a season off, so it needs spring and fall visits, the second one for heating, while plain central air beside a gas furnace needs spring alone. If a heat pump needs more than a tune-up, our Heat Pumps page covers repairs.',
       },
     ],
     whyTitle: 'Why Homeowners in Mulberry Book AC Maintenance With Us',
     whyParagraph:
-      'Closet air handlers, rows of condensers and lots of heat pumps fill our schedule in this part of Miami Township. Licensed, insured technicians, background and drug screening for all staff, and a flat price agreed up front.',
+      'Closet air handlers, rows of condensers and lots of heat pumps fill our schedule in this part of Miami Township. The technicians we send are licensed and insured, all staff pass background and drug screening, and the flat price is agreed up front.',
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost in Mulberry?',

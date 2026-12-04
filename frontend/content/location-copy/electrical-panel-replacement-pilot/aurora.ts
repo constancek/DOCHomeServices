@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'By Census figures, almost four in ten houses predate 1940 in Aurora, many in and around the downtown historic district. Those may still run on screw-in fuses or a small first panel. Houses from the 1950s and 60s tend to have panels that filled once central air and an electric range arrived. We go over the meter base, the panel, its breakers and the wiring to them. If a single breaker or loose terminal is the problem, that’s the fix; otherwise the panel’s price is fixed before removal.',
+    'By Census figures, almost four in ten houses predate 1940 in Aurora, many in and around the downtown historic district, and those may still run on screw-in fuses or a small first panel. Houses from the 1950s and 60s have a different problem, since their panels tend to have filled up once central air and an electric range arrived. We go over the meter base, the panel, its breakers and the wiring to them. If a single breaker or loose terminal is the problem, that’s the fix, and if the panel has to go, its price is fixed before removal.',
   emergencyParagraph:
-    'If the Ohio got into the basement, stay away from the panel. Call the same day for a burning smell, a buzz, sparks, scorching or a breaker that won’t stay reset. Flip a breaker only on dry ground, never a hot one. Smoke or fire means getting out and dialing 911. We reach most calls same day, weekends too.',
+    'If the Ohio got into the basement, stay away from the panel. Otherwise, call the same day for a burning smell, a buzz, sparks, scorching or a breaker that won’t stay reset, and flip a breaker only while standing on dry ground, never one that feels hot. Smoke or fire means getting out and dialing 911. We reach most calls same day, weekends too.',
   commonIntro:
     'In Aurora, old river-town houses, mid-century streets and two- to four-unit buildings all show these signs:',
   localFaqs: [
@@ -33,15 +33,15 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Aurora',
-        body: 'In Aurora, a new panel is how an old house catches up. Central air, an electric range, a heat pump or a car charger can run together on their own breakers instead of sharing a few tired circuits. Fuses go, and resetting a breaker takes a second. Spare spaces are left for whatever comes next. Every circuit is marked on the door, which helps in a two- to four-unit building where several households share a basement. When a house sells, the buyer’s home inspector looks hard at the panel, and a current one shortens that conversation.',
+        body: 'In Aurora, a new panel is how an old house catches up. Central air, an electric range, a heat pump or a car charger can run together on their own breakers instead of sharing a few tired circuits. The fuses leave with the old box, so a tripped circuit means resetting a breaker, which takes a second, and spare spaces are left for whatever the house adds next. Every circuit is marked on the door, which helps in a two- to four-unit building where several households share a basement and need to find the right breaker. The new panel pays off again when the house sells, because the buyer’s home inspector looks hard at the panel, and a current one shortens that conversation.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Aurora',
-        body: 'Plenty of panels in Aurora are fine apart from one problem, and that one problem is what we fix. Usually it’s a breaker that has quit, a connection gone loose and hot, or a lone faulty circuit. A full replacement is for screw-in fuse boxes, boxes too crowded for the circuits a house now needs, anything scorched or heat-damaged, and models with no breakers left on the market. Both prices land on the quote, and you decide. Try two checks first. Reset the tripped breaker and see if it holds, then press the reset on GFCI outlets in the kitchen, bath, garage and outside, since one can cut several.',
+        body: 'Plenty of panels in Aurora are fine apart from one problem, and that one problem is what we fix. Usually it’s a breaker that has quit, a connection gone loose and hot, or a lone faulty circuit. A full replacement is for screw-in fuse boxes, boxes too crowded for the circuits a house now needs, anything scorched or heat-damaged, and models with no breakers left on the market. Both prices land on the quote, and you decide. Before calling, try two checks: reset the tripped breaker and see if it holds, then press the reset on GFCI outlets in the kitchen, bath, garage and outside, since one can cut several.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Aurora',
-        body: 'We size the panel from a load calculation, adding the heat pump, car charger or addition you’re planning to what the house already runs. Copying the old panel’s size isn’t the method. A meter base or service line that needs work widens the job, and we tell you before you agree. The utility owns the meter and the line and does the disconnect and the reconnect; we work from the meter base in. Permit and inspection are on us.',
+        body: 'We size the panel from a load calculation, adding the heat pump, car charger or addition you’re planning to what the house already runs, rather than copying the old panel’s size. Sometimes that calculation shows the meter base or service line needs work too, which widens the job, and we tell you before you agree. The utility owns the meter and the line and does the disconnect and the reconnect, so we work from the meter base in, and the permit and inspection are on us.',
       },
     ],
     whyTitle: 'Why Homeowners in Aurora Choose Us for Electrical Panel Replacement',
@@ -54,7 +54,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         q: 'What are the warning signs of a failing panel in Aurora?',
-        a: 'In the older houses here, it’s usually a fuse box or a panel too small to add central air. Also watch for breakers that trip in ordinary use, lights that sink when the dryer or air conditioner starts, a hot smell, buzzing or a warm door. A single breaker acting up is more often a repair.',
+        a: 'In the older houses here, the usual sign is a fuse box or a panel too small to add central air. Beyond that, watch for breakers that trip in ordinary use, lights that sink when the dryer or air conditioner starts, a hot smell, buzzing or a warm door. A single breaker acting up is more often a repair than a reason to replace the panel.',
       },
       {
         q: 'Should I try replacing my own electrical panel?',

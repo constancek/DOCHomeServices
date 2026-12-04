@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'New Miami grew up around coke ovens and a steel mill, and a lot of its houses date from those working years. Census figures put the median home at 1960, with 19.4% built in 1939 or earlier, and 80.1% of homes heat with gas. Most of those run gas furnaces, but the older houses often still have a gas boiler and radiators. Typical calls are pressure loss, air in radiators and worn circulator pumps. Homes with ducts should use our furnace repair page. We price the fix before starting.',
+    'New Miami grew up around coke ovens and a steel mill, and a lot of its houses date from those working years. Census figures put the median home at 1960, with 19.4% built in 1939 or earlier, and 80.1% of homes heat with gas. Most of those run gas furnaces, but the older houses often still have a gas boiler and radiators. Typical calls are pressure loss, air in radiators and worn circulator pumps. If your home has ducts instead, our furnace repair page covers it, and for radiator systems we price the fix before starting.',
   emergencyParagraph:
     'Normal January lows near 23F (NOAA, CVG) make a dead boiler in New Miami a problem by morning, especially with a baby in the house, an older relative or someone who is sick. If the outage stretches over several frigid days, radiator piping could freeze. We get to most no-heat calls on the day you phone, weekend days included.',
   commonIntro:
@@ -29,16 +29,16 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Try these at home. Open the bleeder on a radiator that’s cold up top and let air hiss out until water shows. On a hot water system, look at the boiler gauge afterwards and refill if it reads below normal. Then see that the thermostat is set to heat and the boiler’s own switch is on. Heat restored means we aren’t needed. Get us out for pressure that keeps sinking, a drip from the boiler or a valve, banging pipes, a lockout or a flame burning yellow. With any gas odor, everyone goes outside, nobody touches a switch, and you ring the gas company from there.',
+        body: 'Try these at home first. Open the bleeder on a radiator that’s cold up top and let air hiss out until water shows, and on a hot water system, look at the boiler gauge afterward and refill if it reads below normal. Then see that the thermostat is set to heat and the boiler’s own switch is on. Heat restored means we aren’t needed. Get us out for pressure that keeps sinking, a drip from the boiler or a valve, banging pipes, a lockout or a flame burning yellow. With any gas odor, everyone goes outside, nobody touches a switch, and you ring the gas company from there.',
       },
       {
         title: 'Boiler Maintenance or Replacement in New Miami?',
-        body: 'The boiler’s data plate gives its install year, and in New Miami that year may have little to do with when the house was built. A tired circulator, zone valve, igniter or expansion tank is a part swap. We bring up replacement, and quote it beside the repair, when a section, the vessel or the heat exchanger leaks, or when one boiler has been fixed winter after winter. Schedule service yearly ahead of the cold; it runs around 60 to 90 minutes, testing pressure, the expansion tank, joints for leaks, safety controls, the burner and the vent pipe, and bleeding radiators. That venting check is your carbon monoxide safeguard.',
+        body: 'The boiler’s data plate gives its install year, and in New Miami that year may have little to do with when the house was built. A tired circulator, zone valve, igniter or expansion tank is a part swap. We bring up replacement, and quote it beside the repair, when a section, the vessel or the heat exchanger leaks, or when one boiler has been fixed winter after winter. Yearly service ahead of the cold keeps watch on all of this. The visit runs around 60 to 90 minutes, testing pressure, the expansion tank, joints for leaks, safety controls, the burner and the vent pipe, and bleeding radiators, and that venting check is your carbon monoxide safeguard.',
       },
     ],
     whyTitle: 'Why New Miami Homeowners Call Us',
     whyParagraph:
-      'New Miami is a village of single houses, most of them owner-occupied and about half built before 1960. Our technicians are licensed, insured, background-checked and drug-tested, and the flat-rate price is settled before work starts.',
+      'New Miami is a village of single houses, most of them owner-occupied and about half built before 1960, so we are usually working for the person who lives there. Our technicians are licensed, insured, background-checked and drug-tested, and the flat-rate price is settled before work starts.',
     sharedFaqs: [
       {
         q: 'What does boiler repair cost in New Miami?',

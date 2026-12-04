@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount is detached hillside houses, and Census figures show 63.9% went up in 1939 or before. The basement furnace usually vents up an old chimney, and the ducts were sized for heat two generations back. Going high-efficiency means a plastic pipe out the side wall and a line to drain condensate, and a lone water heater in the chimney may then need lining. Owners rent out 50.1% of homes, so they often decide. You sign off on the price beforehand, and if a repair covers it, we’ll say so.',
+    'North Fairmount is detached hillside houses, and Census figures show 63.9% went up in 1939 or before. The furnace in those basements usually sends its exhaust up an old chimney and pushes air through ducts sized for heat two generations back. A high-efficiency unit vents instead through a plastic pipe out the side wall and needs a line to drain condensate, which can leave a lone water heater in the chimney needing a liner. With owners renting out 50.1% of homes, the landlord often decides. You approve the price before we start, and if a repair covers it, we’ll tell you.',
   emergencyParagraph:
-    'At 23F in January, a dead furnace hits babies, the sick and elders first. Step outside before flipping anything if you smell gas, then call the gas company. Evacuate when the CO alarm sounds. Never relight a furnace with a cracked exchanger. With it stocked, most calls get a swap that day, weekends too, or we plan with you.',
+    'At 23F in January, a dead furnace hits babies, the sick and elders first. Smell gas, and you step outside before flipping anything, then call the gas company. A CO alarm means everyone evacuates. A furnace with a cracked exchanger never gets relit. If your unit is in stock, most calls end with a swap that day, weekends too, and if not, we work out a plan with you.',
   commonIntro:
     'In the pre-1940 houses that fill North Fairmount, a furnace on its way out usually gives one of these signs:',
   localFaqs: [

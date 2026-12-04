@@ -4,7 +4,7 @@ export const walnutHills: LocationServiceCopy = {
   localParagraph:
     'The city annexed Walnut Hills in 1869, and nearly half its homes still date from 1939 or earlier, Census figures show. Close to four households in five rent, many in big apartment buildings, yet the side streets hold plenty of old houses, doubles and rowhouses. On those, the mast often punches up through the roof, and the flashing around it has had decades of patching and weather. That’s where water starts creeping toward the meter. We go over cap, pipe, cable, meter and panel, then give the owner a price.',
   emergencyParagraph:
-    'When a fallen branch has the mast dangling, the weatherhead is arcing or part of the house has gone dark, get on the phone quickly. Don’t approach a line lying on the sidewalk or yard. It may be live, so call Duke Energy Ohio and keep people away. We usually reach house-side damage the same day, weekends included.',
+    'When a fallen branch has the mast dangling, the weatherhead is arcing or part of the house has gone dark, get on the phone quickly. A line lying on the sidewalk or in the yard may be live, so don’t approach it, keep people away and call Duke Energy Ohio. Damage on the house side is ours, and we usually reach it the same day, weekends included.',
   commonIntro:
     'Owners of old houses and rowhouses in Walnut Hills usually call us about one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Walnut Hills',
-        body: 'In Walnut Hills, more masts come down from storms than from old age. Picture a big limb settling on the line between the pole and a tall old house. The pole hardly flexes, so the full pull lands on the pipe bolted to the roof. Wind does the same over a winter. Once that lean cracks the seal at the roof or loosens the line’s anchor, rain gets in and the utility waits to reconnect until it’s right. For the owner’s side, storm damage is an insurance question, not a utility one. After a storm, cross the street and look back at the pipe and the cap.',
+        body: 'In Walnut Hills, more masts come down from storms than from old age. Picture a big limb settling on the line between the pole and a tall old house. The pole hardly flexes, so the full pull lands on the pipe bolted to the roof, and a winter of wind does the same. When that lean cracks the seal at the roof or loosens the line’s anchor, rain gets in and the utility waits to reconnect until it’s right. Storm damage on the owner’s side is an insurance question, not a utility one. After a storm, cross the street and look back at the pipe and the cap, because a lean on a tall house shows best from a distance.',
       },
       {
         title: 'The Utility’s Side and Yours in Walnut Hills',
@@ -54,7 +54,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'Do storms cause most of the mast damage you see?',
-        a: 'Most of what we fix here started with weather. A limb sagging the line toward the street levers the mast out of plumb, the flashing around it splits, and rain then trickles inside the entrance cable to the meter. Strong wind bends some over a winter. After a storm, the homeowner’s side is an insurance matter, not the utility’s.',
+        a: 'Yes, and most of what we fix here started with weather. A limb sagging the line toward the street levers the mast out of plumb, the flashing around it splits, and rain trickles inside the entrance cable down to the meter. Over a winter, strong wind bends some masts too. When a storm has done the damage, the homeowner’s side goes to insurance rather than the utility.',
       },
     ],
   },

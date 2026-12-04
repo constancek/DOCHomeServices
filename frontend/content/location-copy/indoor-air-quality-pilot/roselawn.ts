@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'Roselawn is largely a neighbourhood of small apartment buildings. Census figures put 1,185 homes in buildings of three or four units and nearly two in three households renting, so most air quality work here is ordered by owners and managers. The typical building went up around 1961, often with a furnace or air handler for each unit and short duct runs that recirculate the same dust. The older houses have damp basements to watch. We test first, quote each fix flat, and say so when a filter is enough.',
+    'Roselawn is largely a neighborhood of small apartment buildings. Census figures put 1,185 homes in buildings of three or four units and nearly two in three households renting, so most air quality work here is ordered by owners and managers. The typical building went up around 1961, often with a furnace or air handler for each unit and short duct runs that recirculate the same dust. The older houses have a different worry in their damp basements. We test first, quote each fix flat, and say so when a filter is enough.',
   commonIntro:
     'In the fourplexes and larger complexes of Roselawn, these are the calls we take most often:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Fitting a purifier or humidity control pays off in a unit where a tenant lives with allergies or asthma, where a cat or dog sleeps on the bed, where top-floor windows run wet all January, or where the laundry room under an older house smells of mildew. It doesn’t pay when the closet furnace filter is just packed with lint; a new one and a week of watching comes first. A single stuffy room in an apartment can do with a portable unit. A plumbing leak from upstairs feeding mold needs repair first. Tenants can keep registers clear and ask management for a new filter.',
+        body: 'Fitting a purifier or humidity control pays off in a unit where a tenant lives with allergies or asthma, where a cat or dog sleeps on the bed, where top-floor windows run wet all January, or where the laundry room under an older house smells of mildew. It doesn’t pay when the closet furnace filter is just packed with lint, so a new one and a week of watching comes first. A single stuffy room in an apartment can do with a portable unit, and mold fed by a plumbing leak from upstairs needs that leak repaired first. Day to day, tenants can keep registers clear and ask management for a new filter.',
       },
       {
         title: 'Humidity and Filtration for Homes in Roselawn',
-        body: 'Small apartments feel the weather fast. Sticky Ohio Valley summers leave ground-floor units and older basements damp, and a dehumidifier on the system pulls that moisture out and helps stop mold and mildew. Dry heat in January gets a humidifier on the furnace. A whole-home purifier or media filter scrubs the air in each unit it serves, taking out airborne bacteria and pet dander.',
+        body: 'In Roselawn, small apartments feel the weather fast, in both directions. Sticky Ohio Valley summers leave ground-floor units and older basements damp, and a dehumidifier on the system pulls that moisture out and helps stop mold and mildew. January swings the other way with dry heat, which a humidifier on the furnace evens out. Whatever the season, a whole-home purifier or media filter scrubs the air in each unit it serves, taking out airborne bacteria and pet dander.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Roselawn Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Much of our work in Roselawn is in fourplexes and complexes where every unit runs a closet furnace of its own. Licensed and insured technicians, background checks and drug tests for every employee, and no overtime fees.',
+      'Much of our work in Roselawn is in fourplexes and complexes where every unit runs a closet furnace of its own. The technicians who service those units are licensed and insured, every employee has passed a background check and a drug test, and we charge no overtime fees.',
     sharedFaqs: [
       {
         q: 'How do you price indoor air quality work in Roselawn?',
@@ -48,11 +48,11 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'What are the common signs of poor air in a home?',
-        a: 'Tenants usually notice sneezing or wheezing that eases outdoors, a shut-in or mildewy smell, dust back on the shelves by morning, water streaming down cold windows, or static and dry skin in heating season. Several at once deserve a test; tenants should tell the landlord, and owners can book us.',
+        a: 'Tenants usually notice sneezing or wheezing that eases outdoors, a shut-in or mildewy smell, dust back on the shelves by morning, water streaming down cold windows, or static and dry skin in heating season. When several show up at once, the air deserves a test, so tenants should tell the landlord and owners can book us.',
       },
       {
         q: 'How often should the furnace filter be replaced?',
-        a: 'Swap it once it looks grey or clogged, not on a schedule. Closet furnaces in apartments get forgotten, so look at yours whenever the place seems dustier. Pets and long runs of heating or cooling load filters quicker. A filter that clogs very fast tells us something, and testing finds out what.',
+        a: 'Swap it once it looks gray or clogged, not on a schedule. Closet furnaces in apartments get forgotten, so look at yours whenever the place seems dustier, and check more often with pets or during long runs of heating or cooling, which load filters quicker. A filter that clogs very fast tells us something about the air, and testing finds out what.',
       },
     ],
   },

@@ -10,7 +10,7 @@ export const groesbeck: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who deals with a sewer backup if I rent an apartment in Groesbeck?',
-      a: 'Your landlord or the management office. Put it in writing the moment it starts. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the plumbing fixtures they provide in good and safe working order. Pipes are our business and leases are not. Ask the neighbors on your stack to hold their water too.',
+      a: 'Your landlord or the management office, and put it in writing the moment it starts. Ohio’s ORC 5321.04 (A)(4) obliges landlords to keep the plumbing fixtures they provide in good and safe working order, so arranging the repair falls to them. Pipes are our business and leases are not. While you wait, ask the neighbors on your stack to hold their water too, since what they drain can surface in your unit.',
     },
     {
       q: 'Why do newer homes in Groesbeck get grease clogs in the sewer?',
@@ -33,7 +33,7 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Groesbeck',
-        body: 'For the mid-century houses in Groesbeck, roots come first. Those clay and iron laterals can run a long way, and every joint is a door for roots. Homes built in the last few decades see more grease, which lines the pipe until one heavy evening of dishes closes it. Apartment buildings push a lot of waste through one line, so buildup happens faster there. Sags and cracked pipe show up too, and sometimes the public sewer is the one that is plugged. We find out which before deciding on the repair.',
+        body: 'For the mid-century houses in Groesbeck, roots come first, because those clay and iron laterals can run a long way and every joint is a door for roots. Homes built in the last few decades tend to see grease instead, which lines the pipe slowly until one heavy evening of dishes closes it. Apartment buildings push a lot of waste through one line, so that buildup happens faster there. Sags and cracked pipe show up too, and sometimes the house line is fine and the public sewer is the one that is plugged. Each of those calls for a different fix, so we find out which one you have before deciding on the repair.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Groesbeck',

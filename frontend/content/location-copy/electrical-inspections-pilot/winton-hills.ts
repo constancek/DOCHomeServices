@@ -27,11 +27,11 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Owners in Winton Hills often get calls that aren’t electrical faults at all. A dead bathroom or kitchen outlet is usually a GFCI that tripped; the reset button may be on another outlet in the unit, or in the basement or outside. One breaker that trips and then holds is normal. Plan an inspection when tenants report breakers tripping every winter night, lights dimming hard as heaters cycle, or several circuits flickering, or when you buy a building with no recent electrical records. We inspect, write it up and price fixes before any work.',
+        body: 'Owners in Winton Hills often get calls that aren’t electrical faults at all. A dead bathroom or kitchen outlet is usually a GFCI that tripped, and the reset button may be on another outlet in the unit, or in the basement or outside. Likewise, one breaker that trips and then holds is normal. An inspection is worth planning when tenants report breakers tripping every winter night, lights dimming hard as heaters cycle, or several circuits flickering, or when you buy a building with no recent electrical records. We inspect, write it up and price fixes before any work.',
       },
       {
         title: 'Inspection, Repair or Rewire in Winton Hills?',
-        body: 'Let the report guide the spend, not the building’s age. A loose connection, a breaker that won’t latch or a missing GFCI by a sink is a repair. Heat that pulls more than the panel can supply, or a panel that’s failing, calls for a panel replacement. Where original wiring is worn through several units, we price rewiring next to spot repairs. Our inspection is a safety check with a written report; when the work needs a permit, we pull the permit and arrange the official inspection. You can hire anyone for the repairs.',
+        body: 'Let the report guide the spend, not the building’s age. A loose connection, a breaker that won’t latch or a missing GFCI by a sink is a repair. Heat that pulls more than the panel can supply, or a panel that’s failing, calls for a panel replacement, and where original wiring is worn through several units, we price rewiring next to spot repairs so the owner can compare. Our inspection itself is a safety check with a written report; when the follow-up work needs a permit, we pull the permit and arrange the official inspection. You can hire anyone for the repairs.',
       },
     ],
     whyTitle: 'Why Winton Hills Landlords Call Us',

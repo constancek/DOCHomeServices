@@ -4,7 +4,7 @@ export const crestviewHills: LocationServiceCopy = {
   localParagraph:
     'Here in Crestview Hills, pipes seldom fail from old age. By Census count half the housing went up after 1984 and only a sliver predates 1960, so the copper and plastic is mid-career. What breaks is a cracked fitting, a seized stop valve or a hose bib that iced over. Attached houses and apartment buildings account for more than half the homes, and a drip there can wander through a party wall unnoticed. You see the culprit and sign off on a written flat rate before any saw touches drywall.',
   emergencyParagraph:
-    'Should a line burst behind drywall, turn the main stop valve clockwise until it bites. Soggy insulation turns into a mold farm, and that is hardest on asthmatic lungs. Frost strikes when January bottoms out near 23°F along an exterior wall. Crestview Hills gets a plumber at the door the same day for most bursts, Saturdays and Sundays too.',
+    'Should a line burst behind drywall, turn the main stop valve clockwise until it bites, because every minute of running water soaks more of the insulation. Soggy insulation turns into a mold farm, and that is hardest on asthmatic lungs. Frost strikes pipes along an exterior wall when January bottoms out near 23°F. Crestview Hills gets a plumber at the door the same day for most bursts, Saturdays and Sundays too.',
   commonIntro:
     'Attached or stand-alone, homes in Crestview Hills tend to flag pipe trouble like so.',
   localFaqs: [

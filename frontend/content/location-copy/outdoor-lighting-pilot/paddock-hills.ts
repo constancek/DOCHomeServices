@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'In Paddock Hills, much outdoor lighting work lets the architecture show after dark, since the neighbourhood is known for Dutch Colonial Revival, Tudor Revival and bungalow houses. Census figures date most of the housing around it to before 1940, so an original door lantern on an old feed is common, while the walk, the front steps and the foundation beds often have nothing lighting them. Apartment buildings along Reading Road are their owners’ concern. For houses, we stroll the yard, check the feed and agree the cost first.',
+    'In Paddock Hills, much outdoor lighting work lets the architecture show after dark, since the neighborhood is known for Dutch Colonial Revival, Tudor Revival and bungalow houses. Census figures date most of the housing around it to before 1940, so an original door lantern on an old feed is common, while the walk, the front steps and the foundation beds often have nothing lighting them. Apartment buildings along Reading Road are their owners’ concern, so for houses, we stroll the yard, check the feed and agree the cost first.',
   commonIntro:
     'Gambrel roofs, half-timbered gables and deep front beds explain most of the requests we get here. These four top the list.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Paddock Hills',
-        body: 'In Paddock Hills, a revival house splits its lighting between the building and the garden. On the house, household-current fixtures cover the door lantern, the porch ceiling and a motion head at the back. In the garden, low-voltage uplights graze the brick, stucco or timbering, path stakes mark the walk and well lights sit in the beds, all drawing on a 12-volt transformer. Every outdoor piece must be listed for wet locations, because an indoor lamp gives up after a season or two outside. We install LED throughout. If an old lamp stops, check the bulb, the switch and the timer or photocell.',
+        body: 'In Paddock Hills, a revival house splits its lighting between the building and the garden. On the house, household-current fixtures cover the door lantern, the porch ceiling and a motion head at the back. In the garden, low-voltage uplights graze the brick, stucco or timbering, path stakes mark the walk and well lights sit in the beds, all drawing on a 12-volt transformer. Every outdoor piece must be listed for wet locations, because an indoor lamp gives up after a season or two outside. We install LED throughout, and if an old lamp stops before we get there, check the bulb, the switch and the timer or photocell first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Paddock Hills',
@@ -52,7 +52,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'Should accent lights on my house in Paddock Hills be low-voltage?',
-        a: 'Usually, yes. Uplights, path stakes and well lights aimed at the facade, the beds and the trees run off a transformer, cost less to operate and are safer to work around. Household current is for fixtures fixed to the building, like the door lantern and any security head.',
+        a: 'Usually, yes. Uplights, path stakes and well lights aimed at the facade, the beds and the trees run off a transformer, which makes them cheaper to operate and safer to work around when you’re digging in the beds. Household current is kept for fixtures fixed to the building, like the door lantern and any security head.',
       },
     ],
   },

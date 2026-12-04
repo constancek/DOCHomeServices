@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const overTheRhine: LocationServiceCopy = {
   localParagraph:
-    'In Over-the-Rhine, the person deciding on a ceiling fan is usually whoever owns the building. Census figures count 2,340 of the 3,343 occupied homes as rented, and most units date to 1939 or earlier, with plaster overhead and light boxes no one sized for a spinning load. Tall front rooms in the old walk-ups often need a down rod. Tenants run any fan past the landlord. Owners get the box checked, a plain answer if tightening is the fix, and a price before the old fixture comes down.',
+    'In Over-the-Rhine, the person deciding on a ceiling fan is usually whoever owns the building. Census figures count 2,340 of the 3,343 occupied homes as rented, and most units date to 1939 or earlier, with plaster overhead and light boxes no one sized for a spinning load. Tall front rooms in the old walk-ups often need a down rod as well. Tenants run any fan past the landlord first, and the owner then gets the box checked, a plain answer if tightening is the fix, and a price before the old fixture comes down.',
   commonIntro:
     'Owners of older multi-unit buildings call us about these four fan problems more than any others in Over-the-Rhine.',
   localFaqs: [
     {
       q: 'I rent an apartment in Over-the-Rhine. Can I hire you to hang a fan?',
-      a: 'Not directly. The ceiling and wiring are the owner’s, so the owner or manager says yes and does the booking. Ohio’s ORC 5321.04 (A)(4) holds a landlord to keeping any fan they supplied safe and working. We hang fans, not leases. A new remote battery is fine to fit yourself.',
+      a: 'Not directly. The ceiling and wiring are the owner’s, so the owner or manager says yes and does the booking. Ohio’s ORC 5321.04 (A)(4) holds a landlord to keeping any fan they supplied safe and working, which is one more reason the decision sits with them. We hang fans, not leases. A new remote battery is fine to fit yourself.',
     },
     {
       q: 'Our building in Over-the-Rhine has very tall ceilings. Can a fan still hang level?',
@@ -27,20 +27,20 @@ export const overTheRhine: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Over-the-Rhine',
-        body: 'Ceilings in the older buildings here can run tall, so pick the down rod as carefully as the fan. A short rod keeps the breeze up by the crown molding, while the right length delivers it to the people below. Narrow bedrooms take a smaller blade span, and an open loft needs a wider one to reach the far brick wall. Where a unit has a lone ceiling light, a fan with a light kit keeps it. Rear balconies and roof decks need a weather-rated fan. In a big room, favor the higher airflow rating.',
+        body: 'Ceilings in the older buildings here can run tall, so pick the down rod as carefully as the fan: a short rod keeps the breeze up by the crown molding, while the right length delivers it to the people below. Blade span follows the room, smaller for a narrow bedroom and wider for an open loft so the air reaches the far brick wall. Where a unit has a lone ceiling light, a fan with a light kit keeps it, and rear balconies and roof decks need a weather-rated fan. In a big room, favor the higher airflow rating.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Over-the-Rhine',
-        body: 'A few things are worth a look before anyone books an electrician. A fan that rocks has often just shaken a blade screw or canopy screw loose, and an owner can snug those, then clip a weight from the fan’s balancing kit onto a blade. Tenants can try a new remote battery, make sure the switch and pull chain are on, and move the direction slider for the season. Leave the rest to us, from a plaster box not rated for a fan or a new switch run to a motor that hums, runs hot or makes the lights dip. Lighting fixture installation fits the same visit.',
+        body: 'A few things are worth a look before anyone books an electrician. A fan that rocks has often just shaken a blade screw or canopy screw loose, and an owner can snug those, then clip a weight from the fan’s balancing kit onto a blade. Tenants can try a new remote battery, make sure the switch and pull chain are on, and move the direction slider for the season. Leave the rest to us, from a plaster box not rated for a fan or a new switch run to a motor that hums, runs hot or makes the lights dip, and if a light needs hanging too, lighting fixture installation fits the same visit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Over-the-Rhine',
-        body: 'Heat climbs fast in a room with a tall ceiling, and in an old city building the warmth can pool up near the plaster while the floorboards stay chilly. Set the fan to turn the other way for winter and keep it slow. It draws that heat down the walls, evens out the room and lets the heating run a little less. A properly mounted fan runs safely through both seasons.',
+        body: 'Heat climbs fast in a room with a tall ceiling, and in an old city building the warmth can pool up near the plaster while the floorboards stay chilly. A fan helps in winter too: set it to turn the other way and keep it slow, and it draws that heat down the walls, evens out the room and lets the heating run a little less. Mounted properly, the same fan runs safely through both seasons.',
       },
     ],
     whyTitle: 'Why Building Owners in Over-the-Rhine Choose Us for Ceiling Fans',
     whyParagraph:
-      'Every unit’s box and wiring get a licensed electrician’s eyes before a screw goes in. Some fans only need rebalancing, and we’ll tell the owner so. The rest get anchored, wired and balanced to code, with the price fixed first.',
+      'Every unit’s box and wiring get a licensed electrician’s eyes before a screw goes in. Some fans only need rebalancing, and we’ll tell the owner so, while the rest get anchored, wired and balanced to code, with the price fixed first.',
     sharedFaqs: [
       {
         q: 'How do you price a ceiling fan for a unit in Over-the-Rhine?',

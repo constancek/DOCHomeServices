@@ -4,7 +4,7 @@ export const harrison: LocationServiceCopy = {
   localParagraph:
     'Most Harrison homes heat with electricity, 64.5% by Census figures, and that number includes electric furnaces along with heat pumps. The city is newer than people think, too: 42.4% of homes date from 2000 or later. That means many no-heat calls here involve fairly young equipment with a single failed part, not a worn-out system. About one home in five is in an apartment building. We find the fault, explain it and give you a price before any repair.',
   emergencyParagraph:
-    'NOAA counts roughly 100 nights a year at or below freezing at the Cincinnati airport. If a Harrison house goes cold on one of them, a baby, a grandparent or a family member who’s sick feels it first. We repair heat pumps and electric furnaces, most calls the same day, weekends included.',
+    'NOAA counts roughly 100 nights a year at or below freezing at the Cincinnati airport, and if a house in Harrison loses its heat on one of them, a baby, a grandparent or a family member who’s sick feels the cold first. Those are the calls we move on quickly: we repair heat pumps and electric furnaces, most calls the same day, weekends included.',
   commonIntro:
     'Harrison has a lot of electric heat in newer subdivisions, plus apartments and some mobile homes. These four problems come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Harrison no-heat calls end at the thermostat. Make sure it reads heat, not cool or off. A packed filter starves a heat pump of air, so put in a new one. The panel holds two breakers for this system, outside unit and air handler, and a tripped one shuts it down. Rake leaves and shovel snow off the condenser. During defrost the unit can steam, grow a thin frost and stop its fan for a few minutes; that’s expected. If those steps bring the heat back, skip the call. A lit auxiliary heat light that won’t quit, or grinding outside, is a job for us.',
+        body: 'Plenty of Harrison no-heat calls end at the thermostat, so make sure it reads heat, not cool or off. Next, a packed filter starves a heat pump of air, so put in a new one. The panel holds two breakers for this system, one for the outside unit and one for the air handler, and a tripped one shuts it down. Rake leaves and shovel snow off the condenser as well. During defrost the unit can steam, grow a thin frost and stop its fan for a few minutes, which is expected. If those steps bring the heat back, skip the call, but a lit auxiliary heat light that won’t quit, or grinding outside, is a job for us.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Harrison?',
-        body: 'Read the label on the heat pump, not the deed to the house. With 42.4% of Harrison homes built since 2000, a lot of equipment here is still young, and a dead fan motor or capacitor on it gets fixed. Leaking refrigerant or a seized compressor on an older unit is the bigger call, and you see the fix price and the new-unit price on the same page. A Duke Energy bill that jumps in an ordinary month usually means backup heat strips are making up for a weak heat pump. Renters: Ohio’s ORC 5321.04 puts heating repairs on the landlord, and we fix heat pumps, not leases.',
+        body: 'Read the label on the heat pump, not the deed to the house. With 42.4% of Harrison homes built since 2000, a lot of equipment here is still young, and a dead fan motor or capacitor on it gets fixed. Leaking refrigerant or a seized compressor on an older unit is the bigger call, and you see the fix price and the new-unit price on the same page. A Duke Energy bill that jumps in an ordinary month usually means backup heat strips are making up for a weak heat pump. If you rent, Ohio’s ORC 5321.04 puts heating repairs on the landlord, so the request goes to them, since we fix heat pumps, not leases.',
       },
     ],
     whyTitle: 'Why Harrison Homeowners Call Us',
@@ -46,7 +46,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace the heat pump in my Harrison home?',
-        a: 'Check the install date on the unit’s label. Many Harrison systems are young enough that a single failed part is a clear repair. An older unit with a bad compressor or repeated leaks is worth pricing against a new one, and we give you both prices.',
+        a: 'Check the install date on the unit’s label. Many systems in Harrison are young enough that a single failed part is a clear repair. An older unit with a bad compressor or repeated leaks is worth pricing against a new one, and we give you both prices.',
       },
       {
         q: 'Why is my Harrison heat pump blowing cold air?',

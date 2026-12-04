@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'Burlington has young housing for a rewire. Census figures put the median year built at 1998, with close to half the houses built since 2000, so calls here are mostly for an addition, a finished basement, a remodeled kitchen or one stubborn circuit. The 1960s and 1970s houses are the ones to watch, since some may have aluminum branch wiring. We meter the circuits first, tell you if nothing needs doing, and put the scope and a flat price on paper before a saw touches drywall.',
+    'Burlington has young housing for a rewire. Census figures put the median year built at 1998, with close to half the houses built since 2000, so calls here are mostly for an addition, a finished basement, a remodeled kitchen or one stubborn circuit. The exception is the older stock: the 1960s and 1970s houses are the ones to watch, since some may have aluminum branch wiring. We meter the circuits first, tell you if nothing needs doing, and put the scope and a flat price on paper before a saw touches drywall.',
   commonIntro:
     'Even in the newer subdivisions around Burlington, wiring that needs more than a quick fix gives itself away like this:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const burlington: LocationServiceCopy = {
     },
     {
       q: 'What wiring does a new addition or finished basement need in Burlington?',
-      a: 'Fresh circuits run from the panel into the new space, and a check that the panel has room for them. While we’re in there, we look over the existing wiring and mention anything that’s due. If the panel is full, an upgrade gets priced next to the new circuits so the whole job is on one page.',
+      a: 'Fresh circuits run from the panel into the new space, after a check that the panel has room for them. While we’re in there, we look over the existing wiring and mention anything that’s due. If the panel is full, an upgrade gets priced next to the new circuits so the whole job is on one page.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Burlington',
-        body: 'Here the honest answer is usually partial. Running new circuits to an addition, splitting a kitchen’s appliances onto their own lines, or replacing a single run that keeps faulting is a partial job. A 1960s or 1970s house that turns out to have aluminum on most circuits gets a second quote for the whole house, with fresh breakers, the load shared out, and more panel capacity if the box is full. You choose. Before calling, check whether a GFCI in the kitchen, a bathroom or the garage needs resetting, because one can kill outlets elsewhere. A breaker that resets and holds may need no visit.',
+        body: 'Here the honest answer is usually a partial rewire. Running new circuits to an addition, splitting a kitchen’s appliances onto their own lines, or replacing a single run that keeps faulting all count as partial jobs. A 1960s or 1970s house that turns out to have aluminum on most circuits gets a second quote for the whole house, with fresh breakers, the load shared out, and more panel capacity if the box is full, and you choose between the two. Before calling, check whether a GFCI in the kitchen, a bathroom or the garage needs resetting, because one tripped GFCI can kill outlets elsewhere. A breaker that resets and holds may need no visit.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Burlington',

@@ -31,7 +31,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Mount Healthy',
-        body: 'A duct that stops in a ceiling cavity or the attic leaves a shower’s steam trapped in the house, where it saturates insulation, rots framing and grows mold. Upstairs bathrooms in a story-and-a-half or two-story house usually vent across the attic to a roof cap. A first-floor bath under a second story runs between joists to a wall cap. Basement baths go out the rim joist. Where an earlier owner tacked on a fan without any duct at all, we install one from scratch, seal each connection, and test the flow at the outside cap.',
+        body: 'A duct that stops in a ceiling cavity or the attic leaves a shower’s steam trapped in the house, where it saturates insulation, rots framing and grows mold. The cure is a duct that carries the air all the way outside, and its route depends on where the bathroom sits. Upstairs bathrooms in a story-and-a-half or two-story house usually vent across the attic to a roof cap, a first-floor bath under a second story runs between joists to a wall cap, and basement baths go out the rim joist. Where an earlier owner tacked on a fan without any duct at all, we install one from scratch, seal each connection, and test the flow at the outside cap.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Mount Healthy',
@@ -40,7 +40,7 @@ export const mountHealthy: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Exhaust Fans',
     whyParagraph:
-      'You get a licensed electrician who checks airflow and the duct path first. If repairing what you have makes more sense, we repair it, and a new fan is wired and vented to code for an agreed price.',
+      'You get a licensed electrician who checks airflow and the duct path first. If repairing what you have makes more sense, we repair it, and if a new fan is the better choice, it is wired and vented to code for an agreed price.',
     sharedFaqs: [
       {
         q: 'How much does bathroom fan work cost in Mount Healthy?',

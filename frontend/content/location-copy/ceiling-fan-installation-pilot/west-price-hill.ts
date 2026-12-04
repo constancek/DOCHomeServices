@@ -40,7 +40,7 @@ export const westPriceHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Landlords in West Price Hill Choose Us for Ceiling Fans',
     whyParagraph:
-      'A licensed electrician lifts the old fixture and checks the box and wire first. If balancing fixes it, that’s all we do. Bigger jobs are anchored, wired to code and trued for the price you signed off on.',
+      'A licensed electrician lifts the old fixture and checks the box and wire first, so we know what the fan is hanging from. If balancing fixes it, that’s all we do, and bigger jobs are anchored, wired to code and trued for the price you signed off on.',
     sharedFaqs: [
       {
         q: 'How is the price set for a ceiling fan in West Price Hill?',

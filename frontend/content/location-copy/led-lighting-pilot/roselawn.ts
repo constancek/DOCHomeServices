@@ -27,24 +27,24 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Roselawn',
-        body: 'In Roselawn, landlords mostly want fewer bulb runs and a smaller electric bill for the halls, while homeowners want a living room that finally reads bright and even. LED handles both. The light comes from a diode, a speck of semiconductor that shines as current passes, so no filament has to heat up and little power turns into warmth. Our visit walks each space, settles on fixtures and spacing, maps the hookups, and then we mount, test the brightness and confirm code. For a single dark landing, a new bulb, the wall switch and the panel are worth a look first.',
+        body: 'In Roselawn, landlords mostly want fewer bulb runs and a smaller electric bill for the halls, while homeowners want a living room that finally reads bright and even. LED handles both. The light comes from a diode, a speck of semiconductor that shines as current passes, so no filament has to heat up and little power turns into warmth, which is where the smaller bill comes from. Our visit walks each space, settles on fixtures and spacing and maps the hookups, and then we mount, test the brightness and confirm code. A single dark landing is a different case: a new bulb, the wall switch and the panel are worth a look first.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Roselawn',
-        body: 'Buildings from around 1960 often still carry dimmers made for filament bulbs. They were sized for a much bigger draw, so LEDs make them buzz or pulse, and one rated for LED fixes that quickly. Stairwells with three-way switching sometimes need a worn switch or a cracked box renewed to current code. In a kitchen, cabinet strips or ceiling cans may call for a dedicated circuit. Inspection Bureau, Inc. (IBI) handles electrical permits for city addresses, and we file one when the job requires it. The owner signs off on any wiring cost before work.',
+        body: 'Buildings from around 1960 often still carry dimmers made for filament bulbs. They were sized for a much bigger draw, so LEDs make them buzz or pulse, and swapping in one rated for LED fixes that quickly. Other parts of the wiring may need attention too: stairwells with three-way switching sometimes need a worn switch or a cracked box renewed to current code, and in a kitchen, cabinet strips or ceiling cans may call for a dedicated circuit. When the job requires a permit, we file it with Inspection Bureau, Inc. (IBI), which handles electrical permits for city addresses. The owner signs off on any wiring cost before work.',
       },
       {
         title: 'LED Color Temperature by Room in Roselawn',
-        body: 'Bedrooms and living rooms in the brick houses here feel easiest under warm light. In Roselawn, kitchens and baths work well at 3000K, and a high-CRI lamp over a galley counter keeps the onions white and the meat pink rather than grey. Stairwells and basement laundries can run cooler so each step edge stands out. An LED-rated dimmer gives a living room both bright and soft evenings.',
+        body: 'Bedrooms and living rooms in the brick houses of Roselawn feel easiest under warm light, while kitchens and baths work well at 3000K, and a high-CRI lamp over a galley counter keeps the onions white and the meat pink rather than gray. Stairwells and basement laundries can run cooler so each step edge stands out. Back in the living room, an LED-rated dimmer gives you both bright and soft evenings.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Roselawn Choose Us for LED Lighting',
     whyParagraph:
-      'Licensed electricians who trace stairwell circuits and test old dimmers first, fit LED-rated controls and wire cans and cabinet strips to code. Fourplex owners and homeowners see the flat figure before we start.',
+      'Our licensed electricians trace stairwell circuits and test old dimmers first, then fit LED-rated controls and wire cans and cabinet strips to code. Fourplex owners and homeowners alike see the flat figure before we start.',
     sharedFaqs: [
       {
         q: 'How much does LED work cost for a house or fourplex in Roselawn?',
-        a: 'We quote a flat figure first. LED fixtures are cheap now, so most of it is labour and wiring, such as ceiling cans, cabinet strips, a fresh circuit or a dimmer swap. Fixture count, how tricky the install is and the type of light set the total. Financing is open to qualifying homeowners.',
+        a: 'We quote a flat figure first. LED fixtures are cheap now, so most of the cost is labor and wiring, such as ceiling cans, cabinet strips, a fresh circuit or a dimmer swap, and the total comes from fixture count, how tricky the install is and the type of light. Financing is open to qualifying homeowners.',
       },
       {
         q: 'In Roselawn, why do LED lights in my apartment flicker when turned down?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const california: LocationServiceCopy = {
   localParagraph:
-    'Census figures give a median build year of 1968 for the detached, mostly owner-occupied houses in California. Furnaces sit in basements or utility rooms with a flue already run, so a swap here is usually simple. Three homes in four use gas, and a handful burn propane. A high-efficiency model trades the metal flue for PVC out a wall and needs somewhere to drain condensate. Nothing gets disconnected until you approve the price, and if a repair is enough, that’s what we recommend.',
+    'Census figures give a median build year of 1968 for the detached, mostly owner-occupied houses in California. Furnaces sit in basements or utility rooms with a flue already run, so a swap here is usually simple. Three homes in four use gas, and a handful burn propane. The one bigger change comes with a high-efficiency model, which trades the metal flue for PVC out a wall and needs somewhere to drain condensate. Nothing gets disconnected until you approve the price, and if a repair is enough, that’s what we recommend.',
   emergencyParagraph:
-    'A dead furnace on a 23F January night endangers babies, older family and the sick. If you smell gas, go to the yard and call the gas company without touching a switch or relighting anything. Everybody leaves if the CO alarm goes off. A cracked heat exchanger keeps it shut down. Most stocked calls get same-day replacement, weekends too.',
+    'A dead furnace on a 23F January night endangers babies, older family and the sick, but safety comes before warmth. If you smell gas, go to the yard and call the gas company without touching a switch or relighting anything, and if the CO alarm goes off, everybody leaves. A cracked heat exchanger keeps the furnace shut down. When the right unit is in stock, most calls get same-day replacement, weekends too.',
   commonIntro:
     'In the owner-occupied houses off Kellogg Avenue, a new furnace usually follows one of these:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in California',
-        body: 'When the furnace dies without warning, the savings account doesn’t have to cover it that week. New furnaces can be financed; approval brings a credit answer instantly, and there’s no charge for settling up ahead of schedule. You sign off on the flat-rate price before anything is disconnected, so the amount you finance matches the invoice line for line. It suits a failure in the middle of a January cold spell.',
+        body: 'When the furnace dies without warning, the savings account doesn’t have to cover it that week. New furnaces can be financed, approval brings a credit answer instantly, and there’s no charge for settling up ahead of schedule, which suits a failure in the middle of a January cold spell. You sign off on the flat-rate price before anything is disconnected, so the amount you finance matches the invoice line for line.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Furnace Installation',
     whyParagraph:
-      'We’ve replaced furnaces in houses along the eastern riverfront for a family business that dates to 1993. Technicians carry licenses and insurance, clear background checks and drug tests, and quote one flat price before the old unit comes out.',
+      'We’ve replaced furnaces in houses along the eastern riverfront as a family business that dates to 1993. Our technicians carry licenses and insurance, clear background checks and drug tests, and quote one flat price before the old unit comes out.',
     sharedFaqs: [
       {
         q: 'What does a furnace replacement cost in California?',
@@ -50,7 +50,7 @@ export const california: LocationServiceCopy = {
       },
       {
         q: 'Is it worth repairing an old furnace in California?',
-        a: 'Sometimes. One failed part on a newer furnace is worth fixing, so keep your money. A split heat exchanger, a run of breakdowns, discontinued parts or a furnace that sat in floodwater points the other way. We write up the repair and the replacement and let you pick.',
+        a: 'Sometimes. One failed part on a newer furnace is worth fixing, and that repair keeps the rest of your money in your pocket. A split heat exchanger, a run of breakdowns, discontinued parts or a furnace that sat in floodwater points the other way, toward replacement. We write up both the repair and the replacement and let you pick.',
       },
       {
         q: 'How soon can a new furnace be running in California?',

@@ -27,11 +27,11 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Panel Capacity for a Hot Tub in Bethel',
-        body: 'Your panel sets the scope here. On a first visit in Bethel, we measure what the service already carries, work through a load calculation, and match the spa breaker to the maker’s published figure. A free position in the panel has to exist too. Many village houses went up in the 1940s and 50s, long before anyone pictured a heater and jets running out back through a winter night, and their panels show it. Where yours falls short, we price Electrical Panel Replacement on the same quote and talk you through each route first.',
+        body: 'Your panel sets the scope here. On a first visit in Bethel, we measure what the service already carries, work through a load calculation, and match the spa breaker to the maker’s published figure, and the panel also needs a free position to hold that breaker. Many village houses went up in the 1940s and 50s, long before anyone pictured a heater and jets running out back through a winter night, and their panels show it. Where yours falls short, we price Electrical Panel Replacement on the same quote and talk you through each route first.',
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Bethel',
-        body: 'Handy or not, this is a job we’d argue you out of. Hooking up a spa means opening the panel, landing a GFCI-protected 240-volt line, mounting a shutoff, tying the metal together and calling for an inspection. Water plus that much current is why the rulebook is so strict. When an amateur gets it wrong, the breaker never settles, a pump or heater cooks, the control board fries, or a bather takes a jolt. We bring proper breaker sizing, honest load math, separate hot and neutral runs, tight grounds and a panel termination that won’t loosen.',
+        body: 'Handy or not, this is a job we’d argue you out of. Hooking up a spa means opening the panel, landing a GFCI-protected 240-volt line, mounting a shutoff, tying the metal together and calling for an inspection, and water plus that much current is why the rulebook is so strict. When an amateur gets it wrong, the breaker never settles, a pump or heater cooks, the control board fries, or a bather takes a jolt. Avoiding all of that takes proper breaker sizing, honest load math, separate hot and neutral runs, tight grounds and a panel termination that won’t loosen, and that is what we bring to a spa hookup in Bethel.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Bethel',

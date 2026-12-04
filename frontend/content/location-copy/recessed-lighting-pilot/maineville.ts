@@ -27,15 +27,15 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Maineville',
-        body: 'Builder lighting in Maineville often means one dome per room, which leaves dim corners and shaded counters in otherwise new houses. Rule out a dead bulb, the switch, the breaker and a dimmer not listed for LED first. If the room stays dark, we see how it’s used and what’s overhead, plot the cans, choose housings, wire, install and test. Spacing sets the look, since wide gaps leave shadows and cans packed tight bleach out the room. The fixture count we recommend comes straight from that plan, marked on the ceiling for you.',
+        body: 'Builder lighting in Maineville often means one dome per room, which leaves dim corners and shaded counters in otherwise new houses. Before planning cans, rule out a dead bulb, the switch, the breaker and a dimmer not listed for LED. If the room stays dark, we see how it’s used and what’s overhead, then plot the cans, choose housings, wire, install and test. Spacing sets the look, since wide gaps leave shadows and cans packed tight bleach out the room, and the fixture count we recommend comes straight from that plan, marked on the ceiling for you.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Maineville',
-        body: 'Attics over the top floor in Maineville usually have insulation lying on the drywall, so each can touching it needs an IC rating. Over an attached garage, the ceiling is fire-rated, and we plan how to keep that rating before cutting. Added lights typically get a dedicated circuit or a load calculation on the existing one. We protect cables already run, fasten every housing to framing and put the insulation back where it was. Unfinished basements are simplest, finished ceilings need careful openings and patching, and we pull the permit where one is needed.',
+        body: 'Attics over the top floor in Maineville usually have insulation lying on the drywall, so each can touching it needs an IC rating. Over an attached garage, the ceiling is fire-rated, and we plan how to keep that rating before cutting. The wiring gets the same attention, since added lights typically get a dedicated circuit or a load calculation on the existing one. While we work, we protect cables already run, fasten every housing to framing and put the insulation back where it was. Unfinished basements are simplest, finished ceilings need careful openings and patching, and we pull the permit where one is needed.',
       },
       {
         title: 'LED Recessed Lighting by Room in Maineville',
-        body: 'Across an open kitchen in Maineville, LED cans spread light evenly over the counters. They use a small fraction of an old bulb’s power and rarely need changing. A finished basement stays bright with nothing dangling from the joists. Bathrooms get a damp-listed trim. Accent cans above tall cabinets or a fireplace wall are easy to add while the wiring is going in.',
+        body: 'Across an open kitchen in Maineville, LED cans spread light evenly over the counters, using a small fraction of an old bulb’s power and rarely needing a change. The same cans keep a finished basement bright with nothing dangling from the joists, and in bathrooms they get a damp-listed trim. Accent cans above tall cabinets or a fireplace wall are easy to add while the wiring is already going in.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Recessed Lighting',

@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'Across the river from Cincinnati, Dayton has two housing eras on the same blocks, each clogging its own way. Nearly half its homes date to 1939 or earlier, Census figures show, so much of our work in Dayton is a basement with a cast-iron stack, a floor drain near the laundry and an old lateral roots have found. Infill built since 2000 mostly plugs at the kitchen sink and the shower. About two homes in five are rented; the owner okays our flat rate before any cable goes down.',
   emergencyParagraph:
-    'If sewage pushes up through a basement floor drain, keep toddlers and anybody with a run-down immune system away. Wastewater wicks higher into drywall the longer it stands, so hold every flush and wash load. A hard rain can force an old floor drain up too. Most of these get cleared the same day, Saturdays and Sundays too.',
+    'If sewage pushes up through a basement floor drain, keep toddlers and anybody with a run-down immune system away. Wastewater wicks higher into drywall the longer it stands, so hold every flush and wash load until the line is open. The house’s own drains aren’t always to blame, since a hard rain can force an old floor drain up too. Most of these get cleared the same day, Saturdays and Sundays too.',
   commonIntro:
     'From the old houses inside the floodwall to apartment blocks and newer infill, Dayton keeps us busy with these four drain signs.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Dayton',
-        body: 'In the older houses around Dayton, most headaches start at the main line or the cast-iron stack, and the tell is a toilet, the tub and the kitchen sink all sulking together. Kitchens anywhere in town gum up with bacon fat and whatever the disposal grinds. Bathrooms collect hair matted with soap, and rough old cast iron gives that mat plenty to hang on to. Clean the shower strainer and work a plunger before anything else. A thorough cleaning gets the entire plug out, kills the sewer smell and leaves smoother pipe for the next clog to find.',
+        body: 'In the older houses around Dayton, most headaches start at the main line or the cast-iron stack, and the tell is a toilet, the tub and the kitchen sink all sulking together. Kitchens anywhere in town gum up with bacon fat and whatever the disposal grinds, while bathrooms collect hair matted with soap, and rough old cast iron gives that mat plenty to hang on to. For a single slow drain, clean the shower strainer and work a plunger before anything else. When that doesn’t do it, a thorough cleaning gets the entire plug out, kills the sewer smell and leaves smoother pipe for the next clog to find.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Dayton',
@@ -50,7 +50,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'Is yearly drain cleaning enough for a pre-war house in Dayton?',
-        a: 'About once a year is the baseline for most homes. Go sooner if the house still runs on original cast iron, a big tree shades the sewer line, the household is large or the same drain has clogged twice already.',
+        a: 'For most homes, about once a year is the right baseline, pre-war or not. Go sooner if the house still runs on original cast iron, a big tree shades the sewer line, the household is large or the same drain has clogged twice already, since each of those lets buildup return faster.',
       },
       {
         q: 'In Dayton, what makes the same drain clog over and over?',

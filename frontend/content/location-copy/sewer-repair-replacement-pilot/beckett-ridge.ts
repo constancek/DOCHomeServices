@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Sewer trouble in Beckett Ridge usually comes from the ground around a line rather than the pipe wearing out. The community was begun in the 1970s and mostly built over the next two decades, and Census figures put the median house at 1990, so most laterals are PVC. Problems start at a belly in settled backfill or a joint that was set badly. Most homes are owner-occupied, the townhomes and condos included. The camera shows the cause, and you approve a flat price in writing before any digging.',
+    'Sewer trouble in Beckett Ridge usually comes from the ground around a line rather than the pipe wearing out. The community was begun in the 1970s and mostly built over the next two decades, and Census figures put the median house at 1990, so most laterals are PVC. Problems start at a belly in settled backfill or a joint that was set badly. Most homes are owner-occupied, the townhomes and condos included, so the person approving the work is usually the one living over the line. The camera shows the cause, and you approve a flat price in writing before any digging.',
   emergencyParagraph:
-    'In Beckett Ridge, a sewer backup brings raw sewage into the lowest drain in the house, and small children and anyone with a weak immune system face the most risk, so keep them away. Turn off the washer and hold off flushing. We reach most sewer calls the same day, weekends included.',
+    'In Beckett Ridge, a sewer backup pushes raw sewage up through the lowest drain in the house, and small children and anyone with a weak immune system face the most risk, so keep them well away from it. Every load of laundry and every flush adds to what comes up, so turn off the washer and hold off flushing until the line is clear. We reach most sewer calls the same day, weekends included.',
   commonIntro:
     'In a community built mostly in the 1980s and 1990s, these signs usually point to the main line in Beckett Ridge:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Beckett Ridge',
-        body: 'A camera inspection before buying a house here is worth it, because a belly or offset joint is invisible from the yard. Book one after any repeat backup too, and every couple of years on the oldest houses. Clay often lasts 50 to 60 years and cast iron 50 to 75 years, and PVC goes well beyond either. Cleanouts keep grease and soap from settling in low spots.',
+        body: 'A camera inspection before buying a house here is worth it, because a belly or offset joint is invisible from the yard. The same goes after any repeat backup, and every couple of years on the oldest houses, since the pipe material sets how long a line lasts: clay often lasts 50 to 60 years and cast iron 50 to 75 years, while PVC goes well beyond either. Between inspections, cleanouts keep grease and soap from settling in low spots.',
       },
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'How much does sewer repair cost in Beckett Ridge?',
-        a: 'It depends on the cause and whether one spot needs fixing or the whole line needs replacing. We don’t quote by phone. The camera goes in first, you get a written flat rate, and work starts only after you approve it. Financing is available with a quick application.',
+        a: 'It depends on the cause and whether one spot needs fixing or the whole line needs replacing, and since neither shows up over the phone, we don’t quote by phone. The camera goes in first, you get a written flat rate, and work starts only after you approve it. Financing is available with a quick application.',
       },
       {
         q: 'Can roots get into a PVC sewer line in Beckett Ridge?',

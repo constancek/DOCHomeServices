@@ -27,11 +27,11 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Beckett Ridge',
-        body: 'We test the air for dust and fine particles, check humidity, and look for moisture on windows and in the basement. Then we look at the filter, the ducts and the heat pump, furnace or AC. In houses from the 1980s and 1990s, the test often points to stale air or dry winter air rather than dust, so ventilation and humidity get the closest look. In townhomes, we confirm which system serves your unit. You get a recommendation backed by the test, a flat price for each item, and nothing installed without your agreement.',
+        body: 'We test the air for dust and fine particles, check humidity, and look for moisture on windows and in the basement, then move on to the filter, the ducts and the heat pump, furnace or AC. In townhomes, we confirm which system serves your unit, since that is the equipment the readings point back to. In houses from the 1980s and 1990s, the test often points to stale air or dry winter air rather than dust, so ventilation and humidity get the closest look. You get a recommendation backed by the test, a flat price for each item, and nothing installed without your agreement.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Equipment pays off when a family member has asthma or allergies, a dog sheds on every rug, dinner smells hang around until morning, dust settles back within days or the lower level smells damp. Winter static and cracked skin count too. It doesn’t pay off for a clogged filter, so replace that and see. A portable unit can cover a single stuffy home office. Mold from a leak means the leak comes first. A gas smell or carbon monoxide alarm is an emergency. Run the bath and kitchen fans and keep supply vents unblocked.',
+        body: 'Equipment pays off when a family member has asthma or allergies, a dog sheds on every rug, dinner smells hang around until morning, dust settles back within days or the lower level smells damp, and winter static and cracked skin count too. It doesn’t pay off for a clogged filter, so replace that first and see whether the air improves. A portable unit can cover a single stuffy home office. If mold grew from a leak, the leak comes first, and a gas smell or carbon monoxide alarm is an emergency rather than an air quality project. Day to day, run the bath and kitchen fans and keep supply vents unblocked.',
       },
       {
         title: 'Humidity and Filtration for Homes in Beckett Ridge',
@@ -48,7 +48,7 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'What are the signs of bad indoor air in a newer house?',
-        a: 'Sneezing indoors, stale air, dust back fast, foggy glass and dry winter air are all signs. In a tight newer house, smells that linger for hours are a strong clue that ventilation is short. The test tells you which fix makes sense for your house.',
+        a: 'Sneezing indoors, stale air, dust that comes back fast, foggy glass and dry winter air are all signs. In a tight newer house, smells that linger for hours are the strongest clue, because they show the ventilation is falling short. Since these signs can point to different causes, the test tells you which fix makes sense for your house.',
       },
       {
         q: 'How often should the filter in a heat pump system be changed?',

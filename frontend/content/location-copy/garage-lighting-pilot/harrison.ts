@@ -26,7 +26,7 @@ export const harrison: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Harrison',
-        body: 'Across the newer subdivisions around Harrison, our usual setup is LED strip fixtures or low-profile panels over every bay, a bench lamp where you tinker and a motion-sensing fixture by the mudroom door. Diodes run on far less current than the builder’s original bulbs, hardly warm up and can go years between changes. Some stutter or stay dark below their rated temperature, and NOAA normals count about 100 nights a year at or below freezing here, so we buy housings certified for cold. When a lamp quits without warning, try a fresh bulb, the wall switch and the breaker, and press reset on any tripped GFCI outlet.',
+        body: 'Across the newer subdivisions around Harrison, our usual setup is LED strip fixtures or low-profile panels over every bay, a bench lamp where you tinker and a motion-sensing fixture by the mudroom door. Diodes run on far less current than the builder’s original bulbs, hardly warm up and can go years between changes. Some stutter or stay dark below their rated temperature, and NOAA normals count about 100 nights a year at or below freezing here, so we buy housings certified for cold. If a lamp still quits without warning, try a fresh bulb, the wall switch and the breaker, and press reset on any tripped GFCI outlet.',
       },
       {
         title: 'Garage Lighting Layouts in Harrison',
@@ -34,7 +34,7 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Harrison',
-        body: 'Out front, lamps rated for rain and snow above the overhead door and along the walk, plus a motion-sensing fixture aimed down the drive, make late homecomings simpler. Builders often lumped garage lights onto a circuit shared with other rooms, and a chest freezer, compressor or treadmill can overload it. A dedicated circuit goes in where needed with its cost explained before starting, and tool receptacles fitted during that visit spare you a second appointment and permit.',
+        body: 'Out front, lamps rated for rain and snow above the overhead door and along the walk, plus a motion-sensing fixture aimed down the drive, make late homecomings simpler. Inside, the wiring often needs attention before more light goes up, because builders often lumped garage lights onto a circuit shared with other rooms, and a chest freezer, compressor or treadmill can overload it. Where that happens, a dedicated circuit goes in with its cost explained before starting, and tool receptacles fitted during that same visit spare you a second appointment and permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Garage Lighting',

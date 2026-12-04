@@ -35,12 +35,12 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Northbrook?',
-        body: 'The deed date won’t tell you much; what we find behind the panel cover will. In most Northbrook houses from 1960 to 1980 that means repair work: a neutral that has worked loose, a breaker that has stopped tripping under load. When the panel has no room left or shows burned bus stabs, replacing it comes before any new electric load. Rewiring gets priced only if older cable runs through large parts of the house, and then it sits on the quote beside cheaper targeted fixes. Keep the report and pick any electrician you like.',
+        body: 'The deed date won’t tell you much; what we find behind the panel cover will. In most Northbrook houses from 1960 to 1980 that means repair work, such as a neutral that has worked loose or a breaker that has stopped tripping under load. A panel is a different case when it has no room left or shows burned bus stabs, and then replacing it comes before any new electric load is added. Rewiring gets priced only if older cable runs through large parts of the house, and even then it sits on the quote beside cheaper targeted fixes so you can weigh one against the other. Keep the report and pick any electrician you like.',
       },
     ],
     whyTitle: 'Why Northbrook Homeowners Call Us',
     whyParagraph:
-      'Northbrook houses are mostly owner-occupied and built around 1970, so the questions tend to be about capacity, not antique wiring. Our technicians are licensed, insured, background-checked and drug-tested, and you approve every price first.',
+      'Houses in Northbrook are mostly owner-occupied and built around 1970, so the questions tend to be about capacity, not antique wiring. Our technicians are licensed, insured, background-checked and drug-tested, and you approve every price first.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Northbrook?',

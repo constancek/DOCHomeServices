@@ -31,7 +31,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend on a tune-up in Evendale if the previous owner left no receipts, if the registers still smell scorched a week into heating weather, or if the blower has picked up a squeal or the burners now light and quit in short bursts. Keep your money if we, or anyone, serviced it this past year and it behaves. Stone-cold furnace: that’s Furnace Repair. Cracked heat exchanger already diagnosed: put the cash toward the replacement furnace instead. Homes heated by a boiler or heat pump should book those services. Filters, unblocked vents and thermostat batteries are yours; our visit is yearly.',
+        body: 'Spend on a tune-up in Evendale if the previous owner left no receipts, if the registers still smell scorched a week into heating weather, or if the blower has picked up a squeal or the burners now light and quit in short bursts. Keep your money if we, or anyone, serviced it this past year and it behaves. A furnace that has gone stone cold needs Furnace Repair rather than a tune-up, and if a cracked heat exchanger has already been diagnosed, put the cash toward the replacement furnace instead. Homes heated by a boiler or heat pump should book those services. Between our yearly visits, filters, unblocked vents and thermostat batteries are yours to keep up.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Evendale',

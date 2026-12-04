@@ -44,11 +44,11 @@ export const amelia: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does one landscape lighting quote run higher than another in Amelia?',
-        a: 'The fixture total and how much cable runs between transformer and farthest light. Yard size alone barely moves it. We pace the property and give a fixed figure before installing anything, and homeowners who qualify can finance the job.',
+        a: 'The difference comes from the fixture total and how much cable runs between the transformer and the farthest light, while yard size alone barely moves it. We pace the property and give a fixed figure before installing anything, and homeowners who qualify can finance the job.',
       },
       {
         q: 'Why do you recommend LED landscape lights for newer homes in Amelia?',
-        a: 'LED draws a trickle of current, so the voltage sag that used to dim fixtures on long runs stops mattering. That sag is why old halogen sets ended in weak, yellow lamps. With LED, nobody digs burnt bulbs out of the mulch either.',
+        a: 'Because LED draws only a trickle of current, the voltage sag that used to dim fixtures on long runs stops mattering. That sag is why old halogen sets ended in weak, yellow lamps at the far end of the line. With LED, nobody digs burnt bulbs out of the mulch either.',
       },
       {
         q: 'How do you keep landscape lights running through winter in Amelia?',

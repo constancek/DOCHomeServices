@@ -27,15 +27,15 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Ross',
-        body: 'Shop-style LED strips are our usual pick for a woodshop garage in Ross, with utility lamps above the bench and a sensor fixture by the entry for when your arms hold lumber. LEDs shine brightly on far less power, barely warm up and outlast older bulbs, so the stepladder comes out rarely. Sawdust settles on everything, so choose fixtures with lenses you can wipe. Inside an unheated bay, use a model certified for cold starts, since CVG’s January normal low sits near 23°F (NOAA 1991 to 2020 normals). About 4000K shows grain and wire colors plainly. We wire, test and confirm everything meets code.',
+        body: 'Shop-style LED strips are our usual pick for a woodshop garage in Ross, with utility lamps above the bench and a sensor fixture by the entry for when your arms hold lumber. LEDs shine brightly on far less power, barely warm up and outlast older bulbs, so the stepladder comes out rarely. The shop itself sets a few more rules. Sawdust settles on everything, so choose fixtures with lenses you can wipe, and inside an unheated bay use a model certified for cold starts, since CVG’s January normal low sits near 23°F (NOAA 1991 to 2020 normals). For color, about 4000K shows grain and wire colors plainly. Once it’s all hung, we wire, test and confirm everything meets code.',
       },
       {
         title: 'Garage Lighting Layouts in Ross',
-        body: 'A hotter bulb mid-ceiling still leaves you sawing inside your own shadow, so we scatter fixtures instead. In a double bay doubling as a shop, that usually means a row above the bench, light over the saw or hobby table, and coverage where the pickup still parks. We start by studying the layout and existing wiring, then choose placement so light reaches corners and floor alike. Spotting a cord, an offcut or a blade clearly is the real safety gain. Plan on a few hours for most jobs.',
+        body: 'A hotter bulb mid-ceiling still leaves you sawing inside your own shadow, so we scatter fixtures instead. In a double bay doubling as a shop, that usually means a row above the bench, light over the saw or hobby table, and coverage where the pickup still parks. We start by studying the layout and existing wiring, then choose placement so light reaches corners and floor alike. Spotting a cord, an offcut or a blade clearly is the real safety gain, and getting there rarely takes long: plan on a few hours for most jobs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Ross',
-        body: 'Outdoors, a sealed lamp beside the overhead door and a sensor fixture on the driveway make parking after dark easier. Shops running a saw and compressor often overload the circuit shared with the house, so we add a dedicated one when it’s warranted and install tool receptacles during that trip. You hear that cost first, and we file whatever permit applies.',
+        body: 'Outdoors, a sealed lamp beside the overhead door and a sensor fixture on the driveway make parking after dark easier. Inside, shops running a saw and compressor often overload the circuit shared with the house, so we add a dedicated one when it’s warranted and install tool receptacles on that same trip. You hear that cost first, and we file whatever permit applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Garage Lighting',
@@ -52,7 +52,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'What lights work best for a garage shop in Ross?',
-        a: 'LED shop-style strips, certified for cold starts in a bay without heat, in neutral white that shows true colors. Integrated LED fixtures hold no bulb, so once one eventually fails you replace that unit. Wiping sawdust off lenses keeps them bright.',
+        a: 'LED shop-style strips work best, certified for cold starts in a bay without heat and in neutral white that shows true colors. Integrated LED fixtures hold no bulb, so when one eventually fails you replace that unit. Wiping sawdust off the lenses now and then keeps them bright.',
       },
     ],
   },

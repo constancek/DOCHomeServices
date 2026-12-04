@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const moscow: LocationServiceCopy = {
   localParagraph:
-    'Moscow is a river village, and by Census figures most of its houses predate 1940 and are owner-occupied. Houses that age breathe through every gap, and a basement or crawl space so near the Ohio rarely dries out, which feeds mildew and a musty smell. Duct runs added decades later tend to leak dust. Many homes here run on electric or oil heat, so we check the system before suggesting anything. Testing comes first, the price before the work, and a plain answer if a filter is enough.',
+    'Moscow is a river village, and by Census figures most of its houses predate 1940 and are owner-occupied. Houses that age breathe through every gap, and a basement or crawl space so near the Ohio rarely dries out, which feeds mildew and a musty smell. Duct runs added decades later tend to leak dust into the rooms as well. Many homes here run on electric or oil heat, so we check the system before suggesting anything. Testing comes first, the price comes before the work, and you get a plain answer if a filter is enough.',
   commonIntro:
     'In older river houses in Moscow, these are the problems we see most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In an old river house, equipment earns its keep when the cellar smells like wet leaves, when somebody living there struggles with asthma or hay fever, when a dog or cat sheds indoors, or when dust is back on the mantel by morning. Winter air that leaves hands raw is another reason. It doesn’t earn its keep behind a clogged filter, which a new one may fix. Water still getting in through the foundation has to be stopped before a dehumidifier will help, and a house without ducts may do better with a portable unit. Between visits, change dirty filters, run the bath fan and keep vents uncovered.',
+        body: 'In an old river house, air quality equipment earns its keep when the cellar smells like wet leaves, when somebody living there struggles with asthma or hay fever, when a dog or cat sheds indoors, or when dust is back on the mantel by morning. Winter air that leaves hands raw is another reason. It doesn’t earn its keep when the real trouble is a clogged filter, which a new one may fix on its own. The same goes for water still getting in through the foundation, which has to be stopped before a dehumidifier will help, and a house without ducts may do better with a portable unit. Between visits, change dirty filters, run the bath fan and keep vents uncovered so whatever you have keeps working.',
       },
       {
         title: 'Humidity and Filtration for Homes in Moscow',
@@ -52,7 +52,7 @@ export const moscow: LocationServiceCopy = {
       },
       {
         q: 'When does the filter on my system need replacing?',
-        a: 'Replace it once it looks grey and clogged, rather than on any schedule. Pets and long runs of heating or cooling fill it faster. If it starts clogging far more quickly than before, tell us when we test, because more dust is probably getting into the ducts somewhere.',
+        a: 'Replace it once it looks gray and clogged, rather than on any schedule. Pets and long runs of heating or cooling fill it faster, so the timing changes through the year. If it starts clogging far more quickly than before, tell us when we test, because more dust is probably getting into the ducts somewhere.',
       },
     ],
   },

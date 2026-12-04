@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Most Sayler Park houses are older than central air, and that shapes the repair before anyone opens the condenser. Census figures date 50.8% of homes here to 1939 or earlier, so the cooling runs through ducts fitted decades after the plaster, and the rooms under the roof fall behind first. Most are detached houses lived in by their owners, so the person who calls usually decides. A few dozen manufactured homes add floor ducts to the mix. We find what failed and price it before work starts.',
+    'Most houses in Sayler Park are older than central air, and that shapes the repair before anyone opens the condenser. Census figures date 50.8% of homes here to 1939 or earlier, so the cooling runs through ducts fitted decades after the plaster, and the rooms under the roof fall behind first. Most are detached houses lived in by their owners, so the person who calls usually decides. A few dozen manufactured homes add floor ducts to the mix. Whatever the house, we find what failed and price it before work starts.',
   emergencyParagraph:
-    'The National Weather Service averages 21 days a year at 90 degrees or above around Cincinnati, and the top-floor bedrooms of a 1930s Sayler Park house get hot first. Older residents feel it fastest. We handle central air, heat pumps and the packaged units on manufactured homes, and most urgent calls get a same-day visit, weekends too.',
+    'The National Weather Service averages 21 days a year at 90 degrees or above around Cincinnati, and the top-floor bedrooms of a 1930s house in Sayler Park get hot first, which older residents feel fastest. We handle central air, heat pumps and the packaged units on manufactured homes, and most urgent calls get a same-day visit, weekends too.',
   commonIntro:
     'Sayler Park mixes prewar detached houses, two-families and a few dozen manufactured homes, so the fault often depends on the building. These four come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const saylerPark: LocationServiceCopy = {
     },
     {
       q: 'My Sayler Park home has electric heat. Does that change the AC repair?',
-      a: 'Usually, because the heat pump that warms the house in winter is also your air conditioner. About 35.5% of Sayler Park homes heat with electricity. A worn reversing valve or defrost control can show up in July as weak cooling, so the technician tests both modes before giving you a price.',
+      a: 'Usually, because the heat pump that warms the house in winter is also your air conditioner, and about 35.5% of homes in Sayler Park heat with electricity. Since one machine does both jobs, a worn reversing valve or defrost control can show up in July as weak cooling, so the technician tests both modes before giving you a price.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Some warm houses need no technician at all. Slide out the filter, and if it’s grey and matted, replace it. Then check that the breaker hasn’t tripped and the thermostat is set to cooling. When cold air returns within the hour, you’re finished. Book a repair if the unit hums but the outdoor fan won’t spin, or the larger copper pipe frosts over. Our technician looks at the condenser and at the furnace or air handler inside, points to the part that failed and names a flat-rate price. Work waits for your yes, and afterward we run the system until the vents blow cold.',
+        body: 'Some warm houses need no technician at all. Slide out the filter, and if it’s gray and matted, replace it, then check that the breaker hasn’t tripped and the thermostat is set to cooling. When cold air returns within the hour, you’re finished. Book a repair if it doesn’t, or if the unit hums but the outdoor fan won’t spin, or the larger copper pipe frosts over. Our technician looks at the condenser and at the furnace or air handler inside, points to the part that failed and names a flat-rate price. Work waits for your yes, and afterward we run the system until the vents blow cold.',
       },
       {
         title: 'Repair or Replace Your AC in Sayler Park?',
@@ -38,7 +38,7 @@ export const saylerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Sayler Park Homeowners Call Us',
     whyParagraph:
-      'We work on 1930s houses with retrofitted ducts and manufactured homes with floor ducts. Every technician holds a license and passes a drug test, the price is set first, and a repair that isn’t right costs you nothing.',
+      'We work on 1930s houses with retrofitted ducts and manufactured homes with floor ducts, and the technician who shows up at either one holds a license and has passed a drug test. The price is set before work starts, and a repair that isn’t right costs you nothing.',
     sharedFaqs: [
       {
         q: 'How much does AC repair cost in Sayler Park?',

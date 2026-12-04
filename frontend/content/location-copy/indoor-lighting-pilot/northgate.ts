@@ -8,7 +8,7 @@ export const northgate: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you brighten the garage of my house in Northgate?',
-      a: 'Yes. A bare bulb or a lone fixture is the norm in many garages here. We plan sturdy fixtures that throw light over the floor and the bench alike, so projects and parking stop involving guesswork. If the garage wants a dedicated circuit, you hear why and the price before work.',
+      a: 'Yes. A bare bulb or a lone fixture is the norm in many garages here, which leaves the bench in shadow and the corners dark. We plan sturdy fixtures that throw light over the floor and the bench alike, so working on a project or pulling the car in stops involving guesswork. If the garage wants a dedicated circuit to carry the new lights, you hear why and the price before work starts.',
     },
     {
       q: 'Should I update every dated fixture at once in my house in Northgate?',
@@ -27,7 +27,7 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Northgate',
-        body: 'We match light to the purpose of each room in Northgate. Kitchen counters get concentrated light from above, with recessed cans spread across the rest of the ceiling. The living room gets a broad ambient layer and accent light wherever you want eyes to land. A garage that hosts a workbench gets tough fixtures and shadow-free light. Bedrooms and baths get fixtures in keeping with the house, while the basement gets light carried to its far reaches. When a light goes dark, test it with a fresh bulb, flick the switch and check the panel for a tripped breaker.',
+        body: 'We match light to the purpose of each room in Northgate. Kitchen counters get concentrated light from above, with recessed cans spread across the rest of the ceiling. The living room gets a broad ambient layer and accent light wherever you want eyes to land. A garage that hosts a workbench gets tough fixtures and shadow-free light. Bedrooms and baths get fixtures in keeping with the house, while the basement gets light carried to its far reaches. Before any of that, when a light simply goes dark, test it with a fresh bulb, flick the switch and check the panel for a tripped breaker, since the fix may be that small.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Northgate',

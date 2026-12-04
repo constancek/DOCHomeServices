@@ -27,7 +27,7 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Newport',
-        body: 'Porches on older houses in Newport sit beneath a solid roof, so a ceiling or wall fixture there calls for a damp-location rating, while anything mounted in the open yard calls for a wet-location one. Bulb strings across a narrow courtyard hang from a tension wire with strain relief at both ends, so neither the brick nor the cord takes the pull. Where the rear steps drop into the yard, a small step light set low in the wall keeps each tread readable. An accent lamp on a garden wall finishes the space. If a string quits, check the GFCI on that receptacle and the breaker.',
+        body: 'Porches on older houses in Newport sit beneath a solid roof, so a ceiling or wall fixture there calls for a damp-location rating, while anything mounted in the open yard calls for a wet-location one. Bulb strings across a narrow courtyard hang from a tension wire with strain relief at both ends, so neither the brick nor the cord takes the pull. Where the rear steps drop into the yard, a small step light set low in the wall keeps each tread readable, and an accent lamp on a garden wall finishes the space. If a string quits, check the GFCI on that receptacle and the breaker.',
       },
       {
         title: 'Patio Lighting Layouts in Newport',
@@ -35,7 +35,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Newport',
-        body: 'Lots of older houses here have no outdoor receptacle at all. Then, or when you want porch and yard lights on an indoor switch, we add a fresh wiring run, usually through the porch ceiling or the basement wall instead of under lawn. You hear what it costs first. Everything gets GFCI protection and flush-mount weatherproof boxes, and we pull the permit through the City of Newport Building Department where one is needed.',
+        body: 'Lots of older houses here have no outdoor receptacle at all, and in that case, or when you want porch and yard lights on an indoor switch, we add a fresh wiring run, usually through the porch ceiling or the basement wall instead of under lawn, and you hear what it costs first. Everything gets GFCI protection and flush-mount weatherproof boxes, and we pull the permit through the City of Newport Building Department where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Patio Lighting',

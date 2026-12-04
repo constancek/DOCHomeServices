@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Clogs in Crestview Hills tend to be young-house clogs, meaning kitchen grease and shower hair rather than a collapsing sewer. Census figures put the median home at 1984, and well over half went up during the 1980s and 1990s. Fewer than half are stand-alone houses; condos, townhomes and apartment blocks fill much of the rest, and side-by-side or stacked units often tie into one drain. You okay a flat rate first, then the cable goes in.',
+    'Clogs in Crestview Hills tend to be young-house clogs, meaning kitchen grease and shower hair rather than a collapsing sewer. Census figures put the median home at 1984, and well over half went up during the 1980s and 1990s. Fewer than half are stand-alone houses; condos, townhomes and apartment blocks fill much of the rest, and because side-by-side or stacked units often tie into one drain, a clog in one home can back up into the one next door. Whatever the setup, you okay a flat rate first, and only then does the cable go in.',
   emergencyParagraph:
-    'A backup that sends sewage into a townhome basement or a ground-floor tub needs attention, because toddlers and anyone whose immune defenses are weak can get sick from it. Drywall and carpet keep drinking it in as it sits. Quit flushing, and leave the washer and dishwasher off. We open most backups the same day, and weekends are no exception.',
+    'A backup that sends sewage into a townhome basement or a ground-floor tub needs attention, because toddlers and anyone whose immune defenses are weak can get sick from it. The longer it sits, the more the drywall and carpet drink it in. Until we arrive, quit flushing, and leave the washer and dishwasher off so no more water joins it. We open most backups the same day, and weekends are no exception.',
   commonIntro:
     'Since most homes in Crestview Hills were built after 1980, trouble usually begins at a single fixture, and these four signs come up again and again.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Crestview Hills',
-        body: 'Grease is the main culprit in kitchens across Crestview Hills. It goes down warm, hardens on the pipe wall and catches every crumb the disposal sends after it. In bathrooms, hair and soap residue braid into a plug under the shower drain. Toilets choke on too much paper or a wipe that claimed to be flushable. If the kitchen and a toilet stall at the same moment, look past the fixtures to the main line. Removing the whole mass, instead of poking a hole, brings drains back to full speed and pushes back the next call. For a slow shower, lift the strainer, pull the hair and try a plunger.',
+        body: 'Grease is the main culprit in kitchens across Crestview Hills. It goes down warm, hardens on the pipe wall and catches every crumb the disposal sends after it. In bathrooms, hair and soap residue braid into a plug under the shower drain. Toilets choke on too much paper or a wipe that claimed to be flushable. For a slow shower on its own, lift the strainer, pull the hair and try a plunger. If the kitchen and a toilet stall at the same moment, though, look past the fixtures to the main line. Removing the whole mass there, instead of poking a hole, brings drains back to full speed and pushes back the next call.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Crestview Hills',
@@ -46,7 +46,7 @@ export const crestviewHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Crestview Hills?',
-        a: 'The bill tracks which fixture is blocked, how deep the blockage is and which tool clears it, whether a snake, the jetter or a camera first. A shared condo line runs more than one bathroom sink. We name a flat rate you approve before we begin, and qualifying homeowners can finance.',
+        a: 'The bill tracks which fixture is blocked, how deep the blockage is and which tool clears it, whether a snake, the jetter or a camera first. For that reason a shared condo line runs more than one bathroom sink. We name a flat rate you approve before we begin, and qualifying homeowners can finance.',
       },
       {
         q: 'How often should I schedule drain cleaning in Crestview Hills?',

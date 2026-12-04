@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Homes in Riverside are squeezed into a thin strip between River Road and the hillside, and Census figures show a mix, with about a quarter built before 1940 and roughly half from 1970 to 1999. The old river cottages have plaster ceilings and tiny boxes, while the 1970s apartment buildings have drywall and builder lights. About three in five homes are rented. We lower that fixture to inspect the box first, and if two loose screws explain the shake, we’ll say it, with your quote settled before any rewiring.',
+    'Homes in Riverside are squeezed into a thin strip between River Road and the hillside, and Census figures show a mix, with about a quarter built before 1940 and roughly half from 1970 to 1999. The old river cottages have plaster ceilings and tiny boxes, while the 1970s apartment buildings have drywall and builder lights, and about three in five homes are rented. Whichever you live in, we lower that fixture to inspect the box first, and if two loose screws explain the shake, we’ll say it, with your quote settled before any rewiring.',
   commonIntro:
     'Old river cottages, 1970s apartment blocks and a large rental share account for the four fan troubles we’re called to most in Riverside.',
   localFaqs: [
@@ -27,20 +27,20 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Riverside',
-        body: 'Most rooms here are on the small side, whether in a riverfront cottage or a 1970s apartment. A low ceiling in either suits a fan that mounts flush, with a shorter sweep so it doesn’t crowd the room. A larger living room in a newer single-family house can take longer blades. Rooms that depend on one center light are better with a fan that includes a light. Covered porches facing the river get damp air, so use a weather-rated fan out there. If two fans are equal otherwise, the one listing more airflow moves more air.',
+        body: 'Most rooms here are on the small side, whether in a riverfront cottage or a 1970s apartment, and a low ceiling in either suits a fan that mounts flush, with a shorter sweep so it doesn’t crowd the room. A larger living room in a newer single-family house can take longer blades. Rooms that depend on one center light are better with a fan that includes a light, so the room keeps its only fixture. Covered porches facing the river get damp air, so use a weather-rated fan out there. When two fans are otherwise equal, pick the one listing more airflow, since it moves more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Riverside',
-        body: 'Owners in Riverside can try some basics first. Work a screwdriver around the blade irons and canopy bracket, then press the small weights that ship with the fan onto whichever blade droops. A silent handheld remote usually wants fresh cells. Glance at the chain position, confirm the toggle is up, and set the reverse slider for summer or winter. Hire an electrician for a lath-era box with no fan rating, added cable or a new toggle, an especially tall room, and droning, overheating fans that make bulbs blink. Lighting fixtures are another thing we install.',
+        body: 'Owners in Riverside can try some basics first. Work a screwdriver around the blade irons and canopy bracket, then press the small weights that ship with the fan onto whichever blade droops. A silent handheld remote usually wants fresh cells, and it’s worth a glance at the chain position, the toggle and the reverse slider for summer or winter. Hire an electrician for a lath-era box with no fan rating, added cable or a new toggle, an especially tall room, and droning, overheating fans that make bulbs blink. While we’re there, lighting fixtures are another thing we install.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Riverside',
-        body: 'Cottages by the river leak heat through old sash and thin walls, and what warmth they hold collects up near the plaster. Choose reverse at a crawl so floor air rises and that heat slips down past the windows to where you sit. Gas or electric heat then runs slightly less. Fastened securely, a fan is safe turning clockwise or counterclockwise.',
+        body: 'Cottages by the river leak heat through old sash and thin walls, and what warmth they hold collects up near the plaster. Running the fan in reverse at a crawl lifts the floor air so that heat slips down past the windows to where you sit, and the gas or electric heat then runs slightly less. Fastened securely, a fan is safe turning clockwise or counterclockwise, so the same fan serves both seasons.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Riverside Choose Us for Ceiling Fans',
     whyParagraph:
-      'Licensed electricians lower the old fixture and inspect box and splices first. If weights cure the wobble, we say it. Real faults get a sturdy anchor, code wiring and true blades for a set price.',
+      'Licensed electricians lower the old fixture and inspect the box and splices first. If balancing weights will cure the wobble, we say so, and real faults get a sturdy anchor, code wiring and true blades for a set price.',
     sharedFaqs: [
       {
         q: 'How much should I budget for a ceiling fan in Riverside?',
@@ -48,7 +48,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         q: 'Can a ceiling fan hang safely in a tall living room in Riverside?',
-        a: 'It is when the rod length suits the drop, the box ties into framing able to carry a heavy, restless fixture, and the crew has ladders or planks that truly reach. We sort out those three points on the spot ahead of lifting anything.',
+        a: 'Yes, it hangs safely when the rod length suits the drop, the box ties into framing able to carry a heavy, restless fixture, and the crew has ladders or planks that truly reach the ceiling. We sort out those three points on the spot, before lifting anything.',
       },
       {
         q: 'Why does my apartment ceiling fan drone or rattle?',

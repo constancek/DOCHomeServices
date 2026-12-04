@@ -4,7 +4,7 @@ export const madeira: LocationServiceCopy = {
   localParagraph:
     'Madeira is mostly 1950s houses, nearly all owner-occupied: Census figures put the median home at 1960 and owners at 92.2%. For a tankless unit, a house from that era usually has a basement wall to mount on and a gas line that needs running larger. The vent has to be new, since the unit can’t tie into the furnace chimney. Newer houses built in the last decade or so are simpler. We give you the price before anything starts.',
   emergencyParagraph:
-    'If the heater in a 1950s basement in Madeira drips, close its cold inlet, then the gas or power. Smelling gas, you leave by the front door, flip nothing and phone the gas company from the street. A carbon monoxide alarm means nobody stays in. Babies, aging parents and anyone ill get a same-day visit on most calls, weekends included.',
+    'If the heater in a 1950s basement in Madeira drips, close its cold inlet, then shut off the gas or power. If you smell gas, leave by the front door, flip nothing and phone the gas company from the street, and if a carbon monoxide alarm sounds, nobody stays in. Homes with babies, aging parents or anyone ill get a same-day visit on most calls, weekends included.',
   commonIntro:
     'In Madeira, most tankless calls start with one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Madeira',
-        body: 'Since a tankless heater only warms water while a faucet runs, the second and third showers match the first, and it frees the corner of a 1950s basement where the tank stood. Here the work is mostly gas pipe, which often needs going up a size, and a fresh vent through the side wall. Sizing follows the fixtures your family uses together. When a tank still works in a two-person house, keep it; we’ll say so. Financing is available, with an instant credit decision on approval and no prepayment penalties.',
+        body: 'Since a tankless heater only warms water while a faucet runs, the second and third showers match the first, and it frees the corner of a 1950s basement where the tank stood. In these houses the work is mostly gas pipe, which often needs going up a size, and a fresh vent through the side wall, with the unit sized to the fixtures your family uses together. When a tank still works in a two-person house, keep it; we’ll say so. Where tankless fits, financing is available, with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Madeira, and When You Don’t Need It',
-        body: 'In a 1950s ranch, two checks can save a visit. Is the yellow gas handle open, and the breaker up? Gas heaters of this kind run their board on current, so a tripped GFCI or a power cut leaves them dark. Grit in the intake screen rinses out at the basement sink. A faucet left at a trickle may never ask enough of the burner, and a short spurt of cold between showers is normal. Phone us when a code comes back, temperature wanders, the heater stops mid-shower, the flame won’t hold, scale shows or water drips below. You get a repair price and a new-unit price, then decide.',
+        body: 'In a 1950s ranch, two checks can save a visit: make sure the yellow gas handle is open and the breaker is up. Gas heaters of this kind run their board on current, so a tripped GFCI or a power cut leaves them dark. Grit in the intake screen rinses out at the basement sink. Some things that seem like faults are normal behavior, since a faucet left at a trickle may never ask enough of the burner, and a short spurt of cold between showers is expected. Phone us when a code comes back, the temperature wanders, the heater stops mid-shower, the flame won’t hold, scale shows or water drips below. You get a repair price and a new-unit price, then decide.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Madeira',
-        body: 'Descaling, done yearly, is the main job. Descaler circulates through the heat exchanger from both service valves, lifting the minerals water leaves in any heater. Then the intake screen gets washed, a gas model’s flue and condensate drain are checked, and heat and flow are tested before we go. On a 1950s basement install we also look at the gas connection and the old shutoff valves. Anything worn is priced first.',
+        body: 'Descaling, done yearly, is the main job, because water leaves minerals behind in any heater. Descaler circulates through the heat exchanger from both service valves to lift them out. Then the intake screen gets washed, a gas model’s flue and condensate drain are checked, and heat and flow are tested before we go. On a 1950s basement install we also look at the gas connection and the old shutoff valves, and anything worn is priced first.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Tankless Water Heaters',

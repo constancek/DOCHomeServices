@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Electricity edges out gas in Mount Airy, heating 50.1% of homes by Census figures, though that count includes electric furnaces and baseboard as well as heat pumps. Close to four in ten homes are in buildings of five or more units, and most households rent, so many calls come through property managers. The houses date mostly from the 1960s and 1970s. For managed buildings we work with the owner, and every repair is priced and approved before we begin.',
+    'Electricity edges out gas in Mount Airy, heating 50.1% of homes by Census figures, though that count includes electric furnaces and baseboard as well as heat pumps. The houses date mostly from the 1960s and 1970s. Close to four in ten homes are in buildings of five or more units, and most households rent, so many calls come through property managers. For those managed buildings we work with the owner, and every repair is priced and approved before we begin.',
   emergencyParagraph:
     'Freezing nights are routine here: NOAA counts close to 100 a year at the Cincinnati airport. When a Mount Airy apartment goes cold on one, an infant, a grandparent or a neighbor who is unwell is in the most danger. Our technicians fix heat pumps and the electric air handlers behind them, generally the day you call, weekends too.',
   commonIntro:
@@ -37,12 +37,12 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Mount Airy?',
-        body: 'The heat pump decides this, not the building. Mount Airy complexes often have outdoor units of the same age, so when one fails, the others may not be far behind. One failed part on a sound unit is a repair. A dead compressor or a recurring refrigerant leak is when we quote replacement next to repair, and owners with several matching units can plan ahead. If heating costs rise in a normal month, the backup strips are probably carrying the load. We handle the permit for replacements.',
+        body: 'The heat pump decides this, not the building. Mount Airy complexes often have outdoor units of the same age, so when one fails, the others may not be far behind. One failed part on a sound unit is a repair. A dead compressor or a recurring refrigerant leak is different, and that’s when we quote replacement next to repair; owners with several matching units can use that quote to plan for the rest ahead of time. Rising heating costs in a normal month are often the warning, since the backup strips are probably carrying the load the heat pump has dropped. If you go with replacement, we handle the permit.',
       },
     ],
     whyTitle: 'Why Mount Airy Landlords and Tenants Call Us',
     whyParagraph:
-      'Most Mount Airy homes are rented, and many sit in larger complexes. We work with the owners and managers who approve repairs. Technicians are licensed, background-checked and drug-tested, and prices are flat-rate.',
+      'Most Mount Airy homes are rented, and many sit in larger complexes, so we work with the owners and managers who approve repairs. The technicians we send are licensed, background-checked and drug-tested, and every price is flat-rate.',
     sharedFaqs: [
       {
         q: 'How much is heat pump repair in Mount Airy?',
@@ -50,11 +50,11 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         q: 'Should a Mount Airy property owner repair or replace a heat pump?',
-        a: 'Repair it when one part has failed and the compressor is sound. If the compressor has quit or refrigerant keeps escaping, replacement deserves a price, especially when other units in the building are the same age. We quote both, and financing is available.',
+        a: 'Repair it when one part has failed and the compressor is sound. If the compressor has quit or refrigerant keeps escaping, replacement deserves a price, especially when other units in the building are the same age. We quote both so the owner can set them side by side, and financing is available if replacement wins out.',
       },
       {
         q: 'Why is my Mount Airy heat pump blowing cool air?',
-        a: 'Air from a working heat pump is milder than gas furnace air, so a register can feel cool even with nothing wrong. Truly cold air, paired with an outdoor unit frozen over or silent, is a fault. Tenants should tell management instead of adjusting the equipment.',
+        a: 'It may be working fine. Air from a working heat pump is milder than gas furnace air, so a register can feel cool even with nothing wrong. What points to a fault is truly cold air paired with an outdoor unit that is frozen over or silent. Tenants who notice that should tell management instead of adjusting the equipment themselves.',
       },
     ],
   },

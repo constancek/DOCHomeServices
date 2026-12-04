@@ -4,7 +4,7 @@ export const riverside: LocationServiceCopy = {
   localParagraph:
     'Riverside is mostly apartments strung along the Ohio River, so a plumbing repair there often involves a whole building rather than one kitchen. Census figures show about six in ten homes rented and more than a third in buildings of ten or more units, where a single cracked toilet seal can drip into the flat below. The median building dates to 1971, and roughly a quarter predate 1940. Owners and landlords book the visit, tenants report faults to management, and we agree a set price before a wrench moves.',
   emergencyParagraph:
-    'Water from a split supply line or an overflowing toilet upstairs travels straight down into the next unit, and the damage grows hourly. Shut the nearest valve. Older neighbors slip on wet stairs. Once nights fall below freezing, usually after October 25, lines in outside walls can freeze. Most buildings get a plumber the same day, weekends as well.',
+    'Water from a split supply line or an overflowing toilet upstairs travels straight down into the next unit, and the damage grows hourly, so shut the nearest valve first. Wet stairs bring their own hazard, since older neighbors slip on them. Once nights fall below freezing, usually after October 25, lines in outside walls can freeze as well. Most buildings get a plumber the same day, weekends as well.',
   commonIntro:
     'Owners and tenants in the apartment buildings of Riverside usually report one of these.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const riverside: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Riverside',
-        body: 'In a stacked apartment building, a leak tends to surface a floor below its source before anyone upstairs notices. A loose wax ring, a seeping tub drain or a supply line inside a chase can run unseen for weeks. A single leaking unit can waste tens of thousands of gallons of water. We use leak detection to place the source inside the wall or the ceiling between units, open the smallest hole that works and renew the failed joint or pipe. That protects the tenants below and keeps mold out of the shared walls.',
+        body: 'In a stacked apartment building, a leak tends to surface a floor below its source before anyone upstairs notices. A loose wax ring, a seeping tub drain or a supply line inside a chase can run unseen for weeks, and in that time a single leaking unit can waste tens of thousands of gallons of water. To stop it, we use leak detection to place the source inside the wall or the ceiling between units, open the smallest hole that works and renew the failed joint or pipe. Finding it that precisely protects the tenants below and keeps mold out of the shared walls.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Riverside',
@@ -46,7 +46,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which apartment plumbing problems do you repair in Riverside?',
-        a: 'Toilets that run, rock or clog, dripping faucets, tub and shower valves, sluggish drains, sagging pressure, leaks hidden between units and washer or dishwasher hookups. Burst lines, sewer laterals and repiping fall under separate services, and the owner hears which one applies after we inspect.',
+        a: 'We handle toilets that run, rock or clog, dripping faucets, tub and shower valves, sluggish drains, sagging pressure, leaks hidden between units and washer or dishwasher hookups. Burst lines, sewer laterals and repiping fall under separate services, and the owner hears which one applies after we inspect.',
       },
       {
         q: 'How is plumbing repair billed for an apartment building in Riverside?',

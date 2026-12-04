@@ -27,11 +27,11 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'A kitchen or bath outlet that died is often a GFCI somewhere else that tripped, and in a house updated a room at a time the reset button can hide in the basement or garage. Find it and press it. One breaker that tripped and now holds needs nothing. Try another bulb, and flip nearby wall switches. It’s time to book when most rooms have two-prong outlets, the basement still has fuses, cords run under rugs as wiring, several circuits flicker, or you’re buying or selling a house nobody has rewired in years.',
+        body: 'A kitchen or bath outlet that died is often a GFCI somewhere else that tripped, and in a house updated a room at a time the reset button can hide in the basement or garage, so find it and press it. A single breaker that tripped and now holds needs nothing more. For a light that won’t come on, try another bulb and flip nearby wall switches before assuming the wiring is at fault. It’s time to book an inspection in Deer Park when most rooms have two-prong outlets, the basement still has fuses, cords run under rugs as wiring, several circuits flicker, or you’re buying or selling a house nobody has rewired in years.',
       },
       {
         title: 'Inspection, Repair or Rewire in Deer Park?',
-        body: 'What we find settles it. Many 1940s Deer Park houses have been partly rewired already, so the build date alone tells you little. A loose lug, a tired breaker, a bathroom with no GFCI: those are repairs. A panel too small for what the house now runs, or one that’s failing, gets replaced, with IBI signing off. If cloth-insulated or knob-and-tube circuits still carry much of the load, we quote a rewire and a spot-repair option side by side. Take the report to anyone you like.',
+        body: 'What we find settles it. Many 1940s houses in Deer Park have been partly rewired already, so the build date alone tells you little. Small faults such as a loose lug, a tired breaker or a bathroom with no GFCI are repairs. A panel too small for what the house now runs, or one that’s failing, gets replaced, with IBI signing off. If cloth-insulated or knob-and-tube circuits still carry much of the load, we quote a rewire and a spot-repair option side by side. The report is yours to take to anyone you like.',
       },
     ],
     whyTitle: 'Why Deer Park Homeowners Call Us',

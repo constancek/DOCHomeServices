@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const avondale: LocationServiceCopy = {
   localParagraph:
-    'Avondale heat is close to an even split, and that decides which furnace we bring parts for. Census figures show 49.6% of homes heat with electricity and 46.7% with gas, so apartment electric furnaces are as common here as gas units in old basements. About three in four households rent, which means most calls come from owners and building managers. Duke Energy Ohio supplies the gas. We trace the fault and settle the price with whoever approves it before any tools come out.',
+    'Heating in Avondale is close to an even split, and that decides which furnace we bring parts for. Census figures show 49.6% of homes heat with electricity and 46.7% with gas, so apartment electric furnaces are as common here as gas units in old basements, with Duke Energy Ohio supplying the gas. About three in four households rent, which means most calls come from owners and building managers. We trace the fault and settle the price with whoever approves it before any tools come out.',
   emergencyParagraph:
-    'By NOAA normals for CVG, the area gets about 100 nights a year at or below freezing. An Avondale flat without heat on one of those nights is rough on infants, elderly neighbors and anybody sick, and an unheated building risks burst pipes. Gas or electric, our technicians usually restore Avondale heat on the day of the call, weekends included.',
+    'By NOAA normals for CVG, the area gets about 100 nights a year at or below freezing. A flat in Avondale without heat on one of those nights is rough on infants, elderly neighbors and anybody sick, and an unheated building risks burst pipes as well. Gas or electric, our technicians usually get heat back on in Avondale on the day of the call, weekends included.',
   commonIntro:
     'Most Avondale heating sits in older brick apartment buildings, two-family houses and pre-war single homes. These are the faults we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Before an Avondale owner or tenant books anything, check the basics. Thermostat in heat mode with live batteries. Furnace switch on. Breaker not tripped. Filter clean. The access panel latched, because many apartment furnaces sit dead while it’s loose. When heat comes back after that, no visit is needed. If you notice a gas smell, leave every switch alone, step outside and call Duke Energy from the sidewalk. A carbon monoxide alarm means clearing the unit of people before anything else. For a genuine fault, our technician tests the furnace, explains the broken part, prices it for approval and measures the heat at the registers when finished.',
+        body: 'Before an owner or tenant in Avondale books anything, check the basics: the thermostat in heat mode with live batteries, the furnace switch on, the breaker not tripped and the filter clean. Make sure the access panel is latched too, because many apartment furnaces sit dead while it’s loose. When heat comes back after that, no visit is needed. A gas smell is a different matter, so leave every switch alone, step outside and call Duke Energy from the sidewalk, and if a carbon monoxide alarm sounds, clear the unit of people before anything else. For a genuine fault, our technician tests the furnace, explains the broken part, prices it for approval and measures the heat at the registers when finished.',
       },
       {
         title: 'Repair or Replace Your Furnace in Avondale?',
-        body: 'An old Avondale building can hide a fairly young furnace. Many 1920s apartments here picked up electric units during later rehabs, and when one of those loses an element or sequencer, repairing it is money well spent. Gas is another story once the heat exchanger cracks, because carbon monoxide can drift into the apartment through the gap. That furnace gets shut down and priced for replacement. For a new furnace, the City of Cincinnati Department of Buildings & Inspections issues the mechanical permit, and we take care of that for the owner.',
+        body: 'An old building in Avondale can hide a fairly young furnace. Many 1920s apartments here picked up electric units during later rehabs, and when one of those loses an element or sequencer, repairing it is money well spent. Gas furnaces are another story once the heat exchanger cracks, because carbon monoxide can drift into the apartment through the gap, so that furnace gets shut down and priced for replacement. When a new furnace goes in, the City of Cincinnati Department of Buildings & Inspections issues the mechanical permit, and we take care of that for the owner.',
       },
     ],
     whyTitle: 'Why Avondale Landlords and Residents Call Us',
@@ -42,7 +42,7 @@ export const avondale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does furnace repair cost in Avondale?',
-        a: 'It hinges on the fault, and we find that before giving a number. Resetting or replacing a limit switch on an Avondale apartment furnace is quick, while a blower motor wedged into a utility closet takes longer. Whoever is paying approves one flat price before parts change, and weekend calls cost the same.',
+        a: 'It hinges on the fault, and we find that before giving a number. Resetting or replacing a limit switch on an apartment furnace in Avondale is quick, while a blower motor wedged into a utility closet takes longer. Whoever is paying approves one flat price before parts change, and weekend calls cost the same.',
       },
       {
         q: 'Is an old Avondale furnace worth repairing?',

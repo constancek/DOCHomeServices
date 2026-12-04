@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Maineville was named for settlers from Maine, and Census figures put its median year built at 2004, so most panels have open slots. Heating complicates it. Just over half the homes heat with electricity, and a heat pump plus an EV can crowd a panel on a January night. A controller that slows the car while the heat runs often fixes that. We assess the panel and do a load calculation first, say if the car’s cord suffices, and quote a fixed price.',
+    'Maineville was named for settlers from Maine, and Census figures put its median year built at 2004, so most panels have open slots. Heating is the complication. Just over half the homes heat with electricity, and a heat pump plus an EV can crowd a panel on a January night, though a controller that slows the car while the heat runs often fixes that. We assess the panel and do a load calculation first, say if the car’s cord suffices, and quote a fixed price.',
   commonIntro:
     'In a village built mostly since 1980, these are what bring us out for chargers in Maineville:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Maineville',
-        body: 'Most houses in Maineville are owner-occupied, which makes a charger a long-term part of the house. Level 2 puts energy into the pack much faster than an ordinary receptacle, so you net more range per session and the car is parked on the cord for less time. It refills while you sleep, and there’s no driving over to a public station and hoping one is free. Home electricity tends to cost less than public charging, and many utilities charge less outside peak times. A correctly matched breaker, wire and ground keep things from overheating, and buyers of newer houses are starting to expect one.',
+        body: 'Most houses in Maineville are owner-occupied, which makes a charger a long-term part of the house. Level 2 puts energy into the pack much faster than an ordinary receptacle, so you net more range per session and the car is parked on the cord for less time. It refills while you sleep, with no driving over to a public station and hoping one is free, and home electricity tends to cost less than public charging, more so since many utilities charge less outside peak times. A correctly matched breaker, wire and ground keep things from overheating. The charger counts at sale time too, since buyers of newer houses are starting to expect one.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Maineville',
@@ -48,7 +48,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'How long does a home charger install usually take in Maineville?',
-        a: 'Most installs run several hours. Panel work stretches that. You get the plan in writing before we start, including when the house will be without power and for how long, so the day can be planned around it.',
+        a: 'Most installs run several hours, and any panel work stretches that. You get the plan in writing before we start, including when the house will be without power and for how long, so the day can be planned around it.',
       },
       {
         q: 'Could I install a Level 2 charger in Maineville without an electrician?',

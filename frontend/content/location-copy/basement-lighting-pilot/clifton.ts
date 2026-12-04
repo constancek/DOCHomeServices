@@ -31,7 +31,7 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Clifton',
-        body: 'Lower levels in Clifton do double duty, tenant storage and laundry in one house, a quiet study or a drum kit in the next. Layering handles both. Cans across the ceiling provide the base light, a task lamp covers the desk or tool bench, a soft accent suits a sitting nook, and LED strips along shelving keep the storage aisle readable. Bare joists are the faster case. Plaster, drywall or a suspended grid means working above it or opening it with care. Most installs are done within a day.',
+        body: 'Lower levels in Clifton do double duty, tenant storage and laundry in one house, a quiet study or a drum kit in the next. Layering handles both. Cans across the ceiling provide the base light, a task lamp covers the desk or tool bench, a soft accent suits a sitting nook, and LED strips along shelving keep the storage aisle readable. How long it takes depends on what’s overhead. Bare joists are the quickest case, and plaster, drywall or a suspended grid means working above it or opening it with care, though most installs are still done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Clifton',

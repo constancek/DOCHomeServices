@@ -12,7 +12,7 @@ export const lockland: LocationServiceCopy = {
     },
     {
       q: 'Who fixes a broken ceiling light in a rental in Lockland?',
-      a: 'Usually the landlord. Ohio’s ORC 5321.04(A)(4) says a landlord keeps the electrical fixtures he or she supplied in good and safe working order. We wire lights rather than read leases, so who pays is their call. Send the request to them, and they schedule us. Bulbs stay your job.',
+      a: 'Usually the landlord. Ohio’s ORC 5321.04(A)(4) says a landlord keeps the electrical fixtures he or she supplied in good and safe working order, so send the request to them and they schedule us. We wire lights rather than read leases, which leaves who pays as their call. Changing bulbs is the one part that stays your job.',
     },
   ],
   overrides: {

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountRepose: LocationServiceCopy = {
   localParagraph:
-    'Replacement in Mount Repose is mostly a straight swap. Census figures show 84.4% of homes are detached houses and a median year built of 1978, so the furnace usually sits in a basement or utility room with a vent path and ductwork already in place. Gas and electricity split the heating evenly. Where an older gas unit vents into a chimney, we check how the water heater will vent once the furnace moves to plastic pipe. Price first, and a straight answer if repair beats replacement.',
+    'Replacement in Mount Repose is mostly a straight swap. Census figures show 84.4% of homes are detached houses and a median year built of 1978, so the furnace usually sits in a basement or utility room with a vent path and ductwork already in place. Gas and electricity split the heating evenly, and on the gas side one detail needs care: where an older unit vents into a chimney, we check how the water heater will vent once the furnace moves to plastic pipe. You get the price first, and a straight answer if repair beats replacement.',
   emergencyParagraph:
-    'The National Weather Service counts about 100 nights a year at freezing or colder. When a furnace quits in Mount Repose, we usually replace it that day, weekends included, if it’s stocked. If you smell gas, step outside before touching any switch and call the gas company. A carbon monoxide alarm means everybody leaves, small children and frail elders first.',
+    'The National Weather Service counts about 100 nights a year at freezing or colder, so a furnace that quits can’t sit idle for long in Mount Repose, and we usually replace it that day, weekends included, if it’s stocked. If you smell gas, though, step outside before touching any switch and call the gas company, and if a carbon monoxide alarm sounds, everybody leaves, small children and frail elders first.',
   commonIntro:
     'Most furnaces in Mount Repose are in 1960s and 1970s houses or the newer streets that followed. These are the signs we see before a replacement:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mountRepose: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Mount Repose, and When a Repair Will Do',
-        body: 'Plenty of houses in Mount Repose from the 1970s are on their second furnace already, so the house’s age settles nothing. A second-generation unit that lost its igniter or flame sensor gets repaired, priced as a repair. A heat exchanger with a crack in it is a different matter; carbon monoxide can escape, the furnace has to stay off, and replacing it is the only fix. We also suggest a new furnace after the third breakdown of a winter, once parts are discontinued, or when an upstairs bedroom never catches up. Some families simply replace before the cold arrives. We quote both.',
+        body: 'Plenty of houses in Mount Repose from the 1970s are on their second furnace already, so the house’s age settles nothing. A second-generation unit that lost its igniter or flame sensor gets repaired, priced as a repair. A heat exchanger with a crack in it is a different matter: carbon monoxide can escape, the furnace has to stay off, and replacing it is the only fix. We also suggest a new furnace after the third breakdown of a winter, once parts are discontinued, or when an upstairs bedroom never catches up. Some families simply replace before the cold arrives, and in any of these cases we quote both options.',
       },
       {
         title: 'Choosing the Right New Furnace in Mount Repose',
-        body: 'We don’t copy the old furnace’s plate. Instead we work out how much heat the house gives up on a hard Cincinnati winter night; a furnace sized too big cycles on and off and leaves the bedrooms cooler than the kitchen. A gas house goes back to gas once the line passes, an electric one stays electric, and an oil furnace can be matched with oil or swapped for gas if a line reaches the street. Venting and ducts get inspected, the county permit gets filed, and we haul the old unit off. Expect quieter running.',
+        body: 'We don’t copy the old furnace’s plate. Instead we work out how much heat the house gives up on a hard Cincinnati winter night, because a furnace sized too big cycles on and off and leaves the bedrooms cooler than the kitchen. A gas house goes back to gas once the line passes, an electric one stays electric, and an oil furnace can be matched with oil or swapped for gas if a line reaches the street. Venting and ducts get inspected, the county permit gets filed, and we haul the old unit off. With the size matched to the house rather than the old plate, expect quieter running.',
       },
       {
         title: 'Financing a New Furnace in Mount Repose',

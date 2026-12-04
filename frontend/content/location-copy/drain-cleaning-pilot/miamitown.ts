@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const miamitown: LocationServiceCopy = {
   localParagraph:
-    'Here on the west bank of the Great Miami, most drain calls come from apartment complexes off Harrison Pike and State Route 128, where flats stacked over each other empty into one riser. A clog upstairs can surface in the kitchen below. Census tallies show that roughly four in five households rent here, with a median building year of 1973. Older buildings near Front Street add cast iron and floor drains. Tenants tell management, owners book us, and the owner signs off on a flat rate.',
+    'Here on the west bank of the Great Miami, most drain calls come from apartment complexes off Harrison Pike and State Route 128, where flats stacked over each other empty into one riser, so a clog upstairs can surface in the kitchen below. Census tallies show that roughly four in five households rent here, with a median building year of 1973, and the older buildings near Front Street add cast iron and floor drains to the mix. With that many renters, the work runs through the owner: tenants tell management, owners book us, and the owner signs off on a flat rate.',
   emergencyParagraph:
-    'Wastewater pushing up through a tub or floor drain in Miamitown can sicken a baby, a toddler or a resident whose immune defenses are low. It also seeps into plaster and flooring, sometimes into the flat underneath. Stop running water there until the riser is open. We clear nearly all backups that same day, on weekends as well.',
+    'Wastewater pushing up through a tub or floor drain in Miamitown can sicken a baby, a toddler or a resident whose immune defenses are low, and it doesn’t stay put: it seeps into plaster and flooring, sometimes into the flat underneath. Stop running water on that line until the riser is open, since every flush or rinse adds to what comes back up. We clear nearly all backups that same day, on weekends as well.',
   commonIntro:
     'Across the riverside complexes and older streets of Miamitown, owners and managers usually phone about these:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Miamitown',
-        body: 'Caustic liquids from the store bore a thin hole through a blockage and leave the bulk of it stuck in place. Poured into one flat, they travel down a shared riser and rest in older pipe below, wearing it thin. Tenants should leave the bottle closed and report the clog. We strip the buildup off the pipe walls so the riser serves every unit again.',
+        body: 'Caustic liquids from the store bore a thin hole through a blockage and leave the bulk of it stuck in place. In an apartment building the harm spreads, because whatever is poured into one flat travels down a shared riser and rests in older pipe below, wearing it thin. Tenants should leave the bottle closed and report the clog instead, and we strip the buildup off the pipe walls so the riser serves every unit again.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Miamitown Choose Us for Drain Cleaning',
@@ -46,7 +46,7 @@ export const miamitown: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is drain cleaning priced for a building in Miamitown?',
-        a: 'Three factors set it, namely the drain involved, the depth of the blockage and whether a snake, jetter or camera is needed. A riser shared by many flats takes more than one sink. The owner approves a flat amount before work begins, and financing exists for qualifying homeowners.',
+        a: 'Three factors set it, namely the drain involved, the depth of the blockage and whether a snake, jetter or camera is needed. A riser shared by many flats takes more work than one sink, so the figure for a building varies with which line is stopped. Whatever the job turns out to be, the owner approves a flat amount before work begins, and financing exists for qualifying homeowners.',
       },
       {
         q: 'How often should drains in an apartment building in Miamitown be cleaned?',

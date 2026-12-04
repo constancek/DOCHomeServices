@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'In Park Hills, building began in 1926, and Census figures put the typical home in 1953, so most houses here are interwar or postwar. Roughly one in five homes came after 2000, and about three in ten sit in buildings of five or more units. Two thirds are owner-occupied. On the older houses, a mast through the roof usually still carries its first cable and flashing. On newer ones, we mostly see branch damage to the drop. We inspect the whole service entrance, then quote a fixed price.',
+    'In Park Hills, building began in 1926, and Census figures put the typical home in 1953, so most houses here are interwar or postwar. Roughly one in five homes came after 2000, about three in ten sit in buildings of five or more units, and two thirds are owner-occupied. That mix shows up in the mast work. On the older houses, a mast through the roof usually still carries its first cable and flashing, while on newer ones we mostly see branch damage to the drop. In either case we inspect the whole service entrance, then quote a fixed price.',
   emergencyParagraph:
     'If a branch has knocked the mast loose, the weatherhead is sparking or your house is half powered, phone us rather than waiting it out. Leave any fallen line completely alone, as it might still be energized, and get Duke Energy Kentucky involved. House-side repairs are same day on most calls, weekends included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Park Hills',
-        body: 'Your responsibility begins where the overhead wires grip the house. Pole to that grip, plus the meter, stays with the utility. Mast, weatherhead, riser, entrance cable and meter box land on the homeowner. Expect a fixed rhythm, with the utility killing the feed, a single day of our work on most jobs, an inspector’s approval and then the utility relighting the house. We get the permit moving at booking for exactly that reason.',
+        body: 'Your responsibility begins where the overhead wires grip the house. From the pole to that grip, plus the meter, everything stays with the utility, while the mast, weatherhead, riser, entrance cable and meter box land on the homeowner. Because both sides are involved, the job follows a fixed rhythm: the utility kills the feed, we do a single day of work on most jobs, an inspector approves it, and then the utility relights the house. We get the permit moving at booking for exactly that reason.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const parkHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I expect mast repair in Park Hills to cost?',
-        a: 'Pricing is flat and comes after our inspection of the service entrance. Whether the old mast can be saved matters most. After that come the amount of new cable and flashing and the permit. Nothing proceeds until you accept the figure, and financing is open to qualifying homeowners.',
+        a: 'Pricing is flat and comes after we inspect the service entrance, because what we find there decides the cost. Whether the old mast can be saved matters most, and after that come the amount of new cable and flashing and the permit. Nothing proceeds until you accept the figure, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How long is a house in Park Hills without power for a new mast?',

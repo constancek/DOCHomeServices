@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Lawrenceburg heating is split close to down the middle. Census figures show 54.4% of homes on electric heat and 44.3% on gas, so a no-heat call could be an air handler in an apartment closet or a gas furnace in a downtown basement. About a third of the housing went up after 2000, much of it apartments and townhomes, while the older blocks near the levee hold houses from before 1940. With 41.6% of households renting, owners often approve the work. We find the failed part and quote it first.',
+    'Heating in Lawrenceburg is split close to down the middle. Census figures show 54.4% of homes on electric heat and 44.3% on gas, so a no-heat call could be an air handler in an apartment closet or a gas furnace in a downtown basement. About a third of the housing went up after 2000, much of it apartments and townhomes, while the older blocks near the levee hold houses from before 1940. With 41.6% of households renting, owners often approve the work, and in every case we find the failed part and quote it first.',
   emergencyParagraph:
     'Lawrenceburg shares Cincinnati’s winter, and NOAA’s CVG normals put January lows around 23 degrees. A house or apartment that goes without heat in that weather is hardest on small children, aging parents and people who are unwell, and cold rooms can freeze plumbing. Gas or electric, most repairs get done the day you phone, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Lawrenceburg?',
-        body: 'Base it on the furnace, not the age of the building. A brick house near the levee might have a fairly new furnace, and a bad inducer or control board on it is a reasonable repair. A cracked heat exchanger is a safety stop, since it can send carbon monoxide into the house. Electric systems give a warning on the bill from Lawrenceburg Municipal Utilities: a heat pump that’s failing hands the work to its backup strips, and usage jumps before the house goes cold. If we replace equipment, we handle the permit.',
+        body: 'Base it on the furnace, not the age of the building. A brick house near the levee might have a fairly new furnace, and a bad inducer or control board on it is a reasonable repair. A cracked heat exchanger is a safety stop, since it can send carbon monoxide into the house. Electric systems give a warning on the bill from Lawrenceburg Municipal Utilities: a heat pump that’s failing hands the work to its backup strips, and usage jumps before the house goes cold. If the answer turns out to be replacement rather than repair, we handle the permit as part of the job.',
       },
     ],
     whyTitle: 'Why Lawrenceburg Homeowners and Landlords Call Us for Heating Repair',
@@ -46,11 +46,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Lawrenceburg furnace?',
-        a: 'One failed part on a furnace with a sound heat exchanger is normally a repair. A cracked exchanger, a cabinet that sat in flood water, or big parts failing winter after winter all push toward replacement. The label inside the furnace door shows its age, which tells you more than the house does. Both prices come on one visit.',
+        a: 'One failed part on a furnace with a sound heat exchanger is normally a repair. A cracked exchanger, a cabinet that sat in flood water, or big parts failing winter after winter all push toward replacement. To judge where yours falls, check the label inside the furnace door, because the furnace’s own age tells you more than the age of the house does. Both prices come on one visit, so you can weigh them side by side.',
       },
       {
         q: 'Why is my Lawrenceburg furnace blowing cold air?',
-        a: 'Set the thermostat fan to auto and look at the filter. A gas furnace that lights and cuts out usually has a dirty flame sensor or a vent problem. Electric air handlers blow cool when a heat strip or its breaker fails. A heat pump’s short defrost blast of cool air is normal.',
+        a: 'Start by setting the thermostat fan to auto, since “on” blows air even between heating cycles, and look at the filter. Past that, it depends on the system: a gas furnace that lights and cuts out usually has a dirty flame sensor or a vent problem, while electric air handlers blow cool when a heat strip or its breaker fails. On a heat pump, a short defrost blast of cool air is normal.',
       },
     ],
   },

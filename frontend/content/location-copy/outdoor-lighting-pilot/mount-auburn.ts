@@ -12,7 +12,7 @@ export const mountAuburn: LocationServiceCopy = {
     },
     {
       q: 'In Mount Auburn, can renters ask for brighter entry lighting?',
-      a: 'They can ask, yet owners or managers decide and book; renters may still replace bulbs. Ohio’s ORC 5321.04 (A)(4) leaves upkeep of supplied electrical fixtures with landlords. Leases sit outside our trade, so describe that dark doorway or broken lantern to your owner in writing.',
+      a: 'They can ask, but owners or managers decide and book the work, while renters may still replace bulbs themselves. Ohio’s ORC 5321.04 (A)(4) leaves upkeep of supplied electrical fixtures with landlords, and leases sit outside our trade, so describe that dark doorway or broken lantern to your owner in writing.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const mountAuburn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Mount Auburn',
-        body: 'On old fronts, lanterns, sconces and entry lights take household current straight from building circuits. Around back and down side passages, a 12-volt transformer feeds path markers, stoop lights and gentle accent beams washing brick. Exposed spots need wet-location listings, since indoor-rated hardware outdoors gives up inside a couple of seasons. We supply LED throughout, which trims operating cost. Before booking over a lamp that died, try another bulb, flip its switch, look at its breaker, then confirm any timer or photocell hasn’t drifted off schedule.',
+        body: 'On old fronts, lanterns, sconces and entry lights take household current straight from building circuits, while around back and down side passages, a 12-volt transformer feeds path markers, stoop lights and gentle accent beams washing brick. Whichever kind it is, an exposed spot needs a wet-location listing, since indoor-rated hardware outdoors gives up inside a couple of seasons. We supply LED throughout, which trims operating cost. When a lamp does go dark later, try another bulb before booking, flip its switch, look at its breaker, then confirm any timer or photocell hasn’t drifted off schedule.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Mount Auburn',
@@ -35,7 +35,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Mount Auburn',
-        body: 'Century-old brick plus freeze-thaw punishes exterior wiring, and NOAA normals count about 100 nights yearly at or under freezing. We pull outdoor-rated cable into sealed boxes, add GFCI protection and give heavy loads their own breaker when the layout calls for it. Trenching or an indoor switch gets priced first. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we file whenever required.',
+        body: 'Century-old brick plus freeze-thaw punishes exterior wiring, and NOAA normals count about 100 nights yearly at or under freezing, so the parts have to be built for that. We pull outdoor-rated cable into sealed boxes, add GFCI protection and give heavy loads their own breaker when the layout calls for it. Any trenching or an indoor switch gets priced first. Inspection Bureau, Inc. (IBI) reviews city electrical permits, and we file whenever one is required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Outdoor Lighting',

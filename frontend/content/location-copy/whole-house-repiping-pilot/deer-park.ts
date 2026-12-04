@@ -27,11 +27,11 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Deer Park',
-        body: 'In Deer Park, owners repipe mainly so the phone stops ringing about leaks. Steel this old pinholes at one joint, gets patched, then pinholes at another, and every patch merely postpones the next. Swapping the entire network breaks that loop. Because rust buildup is what chokes flow, fresh lines also mean a shower and a kitchen faucet can finally run together without one sputtering. Amber tint disappears from glasses. And PEX or copper, chosen per house, holds up for decades while making a property easier to sell or lease.',
+        body: 'In Deer Park, owners repipe mainly so the phone stops ringing about leaks. Steel this old pinholes at one joint, gets patched, then pinholes at another, and every patch merely postpones the next, so swapping the entire network is what breaks that loop. The new lines fix more than leaks. Because rust buildup is what chokes flow, fresh lines mean a shower and a kitchen faucet can finally run together without one sputtering, and the amber tint disappears from glasses. PEX or copper, chosen per house, then holds up for decades while making a property easier to sell or lease.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Deer Park',
-        body: 'Our visit covers every supply run, start to finish, before anybody talks scope or price. Replacing everything wins out once drips keep surfacing in new rooms, corrosion looks advanced, or old steel still feeds most fixtures. Where one branch has failed while the remainder tests healthy, we just fix that branch and tell you why. Remodeling a kitchen or bathroom opens walls anyhow, making it a smart point for new lines. Your signed, itemized quote comes first, and we pull the permit where code requires one.',
+        body: 'Our visit covers every supply run, start to finish, before anybody talks scope or price. Replacing everything wins out once drips keep surfacing in new rooms, corrosion looks advanced, or old steel still feeds most fixtures. Where one branch has failed while the remainder tests healthy, we just fix that branch and tell you why. If you’re already remodeling a kitchen or bathroom, those walls will be open anyway, which makes it a smart point to run new lines. Your signed, itemized quote comes first, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Deer Park',
@@ -48,11 +48,11 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         q: 'Does a household lose water during a repipe in Deer Park?',
-        a: 'Only briefly. Expect a few days to a week depending on home size, yet water flows nearly all that stretch. We close the main just while splicing new lines into place, warning you ahead each time.',
+        a: 'Only briefly. A repipe takes a few days to a week depending on home size, yet water flows nearly all that stretch, because we close the main just while splicing new lines into place and warn you ahead each time.',
       },
       {
         q: 'What drives the price for new supply lines in Deer Park?',
-        a: 'Square footage, fixture count and PEX versus copper decide it. Nobody here quotes over a phone line. Following our walkthrough, you receive an itemized figure on paper, and work waits until you agree. Financing exists for owners who want it.',
+        a: 'Square footage, fixture count and PEX versus copper decide it, which is why nobody here quotes over a phone line. Following our walkthrough, you receive an itemized figure on paper, and work waits until you agree. Financing exists for owners who want it.',
       },
     ],
   },

@@ -33,7 +33,7 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Greendale',
-        body: 'Roots top the list in Greendale, where so many laterals were laid in clay or cast iron before 1960. They slip through tired joints and knit into a mat. Old pipe also cracks and sags with age, and a low belly traps waste. On parcels inside the mapped flood area, silt washed in by high water can settle in the line, letting a thin stream pass until a full load arrives. Kitchen grease plays a part too, and sometimes the jam is in the district’s pipe. Different causes need different fixes, so we look before we choose one.',
+        body: 'Roots top the list in Greendale, where so many laterals were laid in clay or cast iron before 1960, and they slip through tired joints and knit into a mat. That same old pipe also cracks and sags with age, and a low belly traps waste. On parcels inside the mapped flood area, silt washed in by high water can settle in the line, letting a thin stream pass until a full load arrives. Kitchen grease plays a part too, and sometimes the jam isn’t in your line at all but in the district’s pipe. Different causes need different fixes, so we look before we choose one.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Greendale',
@@ -58,7 +58,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'Does a sewer fix in Greendale mean a trench across the lawn?',
-        a: 'Not every time. Sound pipe can often take a liner from inside. A section that has caved in or come apart is dug up and replaced. The camera shows which you have, and you get the price on paper before any digging begins.',
+        a: 'Not every time. Sound pipe can often take a liner from inside, which leaves the lawn alone, while a section that has caved in or come apart has to be dug up and replaced. The camera shows which you have, and you get the price on paper before any digging begins.',
       },
     ],
   },

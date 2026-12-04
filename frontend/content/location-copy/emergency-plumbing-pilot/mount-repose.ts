@@ -37,7 +37,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mount Repose',
-        body: 'Close the valve on the incoming water line; in houses around here it tends to be in the utility room or beside the heater, and a clockwise turn shuts it. Keep your hands off the fixture that failed, drag towels and boxes aside, and make sure no child or dog wanders into anything a drain coughed up. Should you smell gas, step out to the driveway before ringing the gas company or 911. We can coach you.',
+        body: 'Close the valve on the incoming water line; in houses around here it tends to be in the utility room or beside the heater, and a clockwise turn shuts it. If you can’t find it, we can coach you. Then keep your hands off the fixture that failed, drag towels and boxes aside, and make sure no child or dog wanders into anything a drain coughed up. Should you smell gas, step out to the driveway before ringing the gas company or 911.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Call Us for Emergency Plumbing',

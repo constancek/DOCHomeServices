@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'Wetherington is young by local standards. Its houses went up from the early 1990s on, around the golf club that opened in 1992, and the median one dates from 1998 by Census figures. Lines that new seldom have root or cast-iron trouble, so most calls here are a kitchen run glazed with grease or a shower trap matted with hair. Fewer than one in twenty homes is rented. We find the blockage, quote it, and wait for your yes before any cable goes in.',
+    'Wetherington is young by local standards. Its houses went up from the early 1990s on, around the golf club that opened in 1992, and the median one dates from 1998 by Census figures. Lines that new seldom have root or cast-iron trouble, so most calls here are a kitchen run glazed with grease or a shower trap matted with hair. Fewer than one in twenty homes is rented, so we’re nearly always talking with the owner. We find the blockage, quote it, and wait for your yes before any cable goes in.',
   emergencyParagraph:
     'A main backing sewage into a lower level in Wetherington is no wait-and-see problem. Toddlers and anyone with a weakened immune system should stay away from it, and finished walls and carpet soak it up as long as it sits. Skip flushing and the dishwasher until it drains. Most are running again the same afternoon or evening, weekends too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Wetherington',
-        body: 'Kitchens drive most drain cleaning in Wetherington. Warm grease from a roasting pan slides down, firms up farther along and catches rice and peels until the sink holds water. In the bathrooms, hair and soap film knot together inside shower and tub traps, and toilets stall on wipes. The main line takes everything from every fixture, so two drains slowing at the same moment means the blockage lies past both. For one sluggish shower, clear the strainer and work a plunger first. Cleaning the pipe out properly brings back full flow and leaves less for the next clog to grab.',
+        body: 'Kitchens drive most drain cleaning in Wetherington. Warm grease from a roasting pan slides down, firms up farther along and catches rice and peels until the sink holds water. In the bathrooms, hair and soap film knot together inside shower and tub traps, and toilets stall on wipes. The main line takes everything from every fixture, so two drains slowing at the same moment means the blockage lies past both. A single sluggish shower is a smaller matter, and clearing the strainer and working a plunger is the place to start. When the pipe does need cleaning, doing it properly brings back full flow and leaves less for the next clog to grab.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Wetherington',

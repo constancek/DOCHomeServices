@@ -4,13 +4,13 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Natural gas barely reaches Newtonsville, so furnace work here is mostly electric, with oil close behind. Census figures for the area show 54.2% of homes on electric heat, 16.2% on fuel oil and just 4.9% on gas. That means electric furnaces, heat pumps leaning on backup strips, and oil burners that need nozzles, filters and clean combustion. Most homes are owner-occupied houses from the 1960s through the 1990s, plus a share of manufactured homes. We pin down the real fault and give you the price before any work starts.',
   emergencyParagraph:
-    'In a rural Wayne Township house, a dead furnace is hardest on babies, older relatives and anyone who is ill. NOAA normals count about 100 freezing nights a year in the Cincinnati area, and a long outage puts water lines at risk. We repair electric furnaces, heat pumps and oil furnaces, usually the same day, weekends included.',
+    'In a rural house in Wayne Township, a dead furnace is hardest on babies, older relatives and anyone who is ill. NOAA normals count about 100 freezing nights a year in the Cincinnati area, and a long outage puts water lines at risk along with the people inside. We repair electric furnaces, heat pumps and oil furnaces, usually the same day, weekends included.',
   commonIntro:
     'Newtonsville heat runs mostly on electricity, with a fair number of oil furnaces in the mix. Here’s what we fix most:',
   localFaqs: [
     {
       q: 'Newtonsville isn’t a village anymore. Who issues furnace permits?',
-      a: 'Newtonsville dissolved as a village in 2019 and is now part of Wayne Township, so Clermont County Building Inspection issues the permit, filed under the township. Its reports show HVAC replacements there every year. Repairs need no permit. When a furnace has to be replaced, we take care of the filing.',
+      a: 'Clermont County Building Inspection issues the permit, filed under Wayne Township, because Newtonsville dissolved as a village in 2019 and is now part of the township. Its reports show HVAC replacements there every year. Repairs need no permit, and when a furnace has to be replaced, we take care of the filing.',
     },
     {
       q: 'My house has an oil furnace. Do you work on those?',
@@ -33,12 +33,12 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Newtonsville?',
-        body: 'Go by the furnace in front of us, not the year the house was built. An electric furnace with a failed element or sequencer is almost always worth repairing, since it has no heat exchanger to crack. Oil and gas furnaces do. A cracked one can leak carbon monoxide into the house, so we replace it rather than patch it. If your CO alarm goes off, get everyone out first and phone from outside. A replacement needs a county permit, which we pull. On electric heat, a jump in the winter electric bill often means a failing heat pump has left the backup strips doing the work.',
+        body: 'Go by the furnace in front of us, not the year the house was built. An electric furnace with a failed element or sequencer is almost always worth repairing, since it has no heat exchanger to crack. Oil and gas furnaces do have one, and a cracked one can leak carbon monoxide into the house, so we replace it rather than patch it. If your CO alarm goes off, get everyone out first and phone from outside. When replacement is the answer, it needs a county permit, which we pull. Electric heat gives its own warning: a jump in the winter electric bill often means a failing heat pump has left the backup strips doing the work.',
       },
     ],
     whyTitle: 'Why Newtonsville Homeowners Call Us for Heating',
     whyParagraph:
-      'Most Newtonsville homes heat without natural gas, and our technicians work on electric, heat pump and oil systems all winter. All are licensed and background-checked, and the flat-rate price is yours to approve before we start.',
+      'Most homes in Newtonsville heat without natural gas, so our technicians work on electric, heat pump and oil systems all winter. Every one of them is licensed and background-checked, and the flat-rate price is yours to approve before we start.',
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Newtonsville?',
@@ -50,7 +50,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         q: 'Why is my Newtonsville furnace blowing cold air?',
-        a: 'On a heat pump, a few minutes of cool air during defrost is normal. Longer than that, the backup strips or their breaker may have failed. An electric furnace blows cold when its elements burn out. An oil furnace that stopped firing keeps the fan pushing cold air until the burner is fixed.',
+        a: 'It depends on the system. On a heat pump, a few minutes of cool air during defrost is normal, but if it runs longer than that, the backup strips or their breaker may have failed. An electric furnace blows cold when its elements burn out. An oil furnace that stopped firing keeps the fan pushing cold air until the burner is fixed.',
       },
     ],
   },

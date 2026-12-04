@@ -7,7 +7,7 @@ export const riverside: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Riverside. Who books the furnace tune-up?',
-      a: 'Whoever owns or manages the building, because the furnace comes with the unit. City of Cincinnati rules say a rental where the tenant has no thermostat control must be held at 70F or above in cold spells. We service furnaces, not leases; tell management about any noise or smell and they can send us.',
+      a: 'Whoever owns or manages the building, because the furnace comes with the unit. That owner also carries the heat obligation, since City of Cincinnati rules say a rental where the tenant has no thermostat control must be held at 70F or above in cold spells. We service furnaces, not leases, so tell management about any noise or smell and they can send us.',
     },
     {
       q: 'Water got into our basement in Riverside when the river ran high. Is a tune-up enough?',
@@ -26,15 +26,15 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Riverside',
-        body: 'In Riverside, plenty of apartment furnaces sit in a closet with barely room to kneel. The filter comes out first and gets swapped if it’s caked. We brush the blower wheel, listen to the motor and cycle the thermostat to prove the controls. We snug up the wiring and make the limit switch, pressure switch and flame sensor each trip or read as designed. On a gas unit, we watch it light, judge the flame, inspect the heat exchanger for cracks and trace the vent out of the building. One full cycle finishes it. Every fix is quoted, and approval comes before parts.',
+        body: 'In Riverside, plenty of apartment furnaces sit in a closet with barely room to kneel. The filter comes out first and gets swapped if it’s caked. We brush the blower wheel, listen to the motor and cycle the thermostat to prove the controls, then snug up the wiring and make the limit switch, pressure switch and flame sensor each trip or read as designed. On a gas unit, we watch it light, judge the flame, inspect the heat exchanger for cracks and trace the vent out of the building, and one full heating cycle finishes the visit. Every fix is quoted, and approval comes before parts.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A tune-up is money sensibly spent in Riverside on a closet furnace nobody has logged, on a unit or house that just changed owners, or once the blower squeals, the cabinet rattles or the burner starts and stops in quick bursts. An owner with a full building gets the most by doing every unit in one booking. Don’t pay for one when the furnace had its check within the year and runs quietly. No heat means Furnace Repair, and a known crack in the heat exchanger means the money goes toward a new furnace. Between visits, swap clogged filters and keep vents unblocked. Plan on yearly.',
+        body: 'A tune-up is money sensibly spent in Riverside on a closet furnace nobody has logged, on a unit or house that just changed owners, or once the blower squeals, the cabinet rattles or the burner starts and stops in quick bursts. An owner with a full building gets the most by doing every unit in one booking. Don’t pay for one when the furnace had its check within the year and runs quietly. No heat means Furnace Repair, and a known crack in the heat exchanger means the money goes toward a new furnace. Plan on a yearly visit, and between visits, swap clogged filters and keep vents unblocked.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Riverside',
-        body: 'Heating in Riverside runs about half gas and half electric, and a few still burn oil. With a gas furnace, we light it off and watch the sequence, polish the flame sensor, leak-check the fitting at the gas line, and look into the heat exchanger and up the vent. An electric furnace means a meter on every element, then the sequencers, wiring and airflow. Electric heat here can also be a heat pump or baseboard, which have their own service.',
+        body: 'Heating in Riverside runs about half gas and half electric, and a few still burn oil, so the tune-up follows whatever heats your house. With a gas furnace, we light it off and watch the sequence, polish the flame sensor, leak-check the fitting at the gas line, and look into the heat exchanger and up the vent. An electric furnace means a meter on every element, then the sequencers, wiring and airflow. Not every electric system is a furnace, though: electric heat here can also be a heat pump or baseboard, which have their own service.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Riverside Book Furnace Maintenance With Us',
@@ -43,7 +43,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price a furnace tune-up in Riverside?',
-        a: 'A flat rate, given before we touch anything. Gas or electric, how tight the closet or basement is, and how many furnaces are on the visit set it. Parts we find worn are priced one by one, and none goes in without the owner’s yes.',
+        a: 'A flat rate, given before we touch anything. It’s set by whether the furnace is gas or electric, how tight the closet or basement is, and how many furnaces are on the visit. Parts we find worn are priced one by one, and none goes in without the owner’s yes.',
       },
       {
         q: 'How often do furnaces in Riverside need a tune-up?',

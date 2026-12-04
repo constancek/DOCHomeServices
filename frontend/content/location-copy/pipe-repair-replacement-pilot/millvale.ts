@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const millvale: LocationServiceCopy = {
   localParagraph:
-    'In Millvale, renters fill most townhomes and apartments, so a leaking pipe tends to go through a landlord or a housing manager. Roughly a third of residents live in public housing, much of it townhomes from the 1950s, many renovated in recent years, and Census figures show about nine in ten homes around Beekman Street are rented. This page is written for owners and managers, and for tenants, who report leaks to management. We find the failing pipe, and the owner signs a written price before anything is opened.',
+    'In Millvale, renters fill most townhomes and apartments, so a leaking pipe tends to go through a landlord or a housing manager. Roughly a third of residents live in public housing, much of it townhomes from the 1950s, many renovated in recent years, and Census figures show about nine in ten homes around Beekman Street are rented. With that mix, this page is written for owners and managers, and for the tenants who report leaks to them. When management brings us in, we find the failing pipe, and the owner signs a written price before anything is opened.',
   emergencyParagraph:
-    'A burst pipe in a row of townhomes can push water into the unit next door until the main is shut off. Tenants should call management and close the valve if they can reach it. Mold that follows is hardest on anyone with asthma. Owners and managers get a plumber the same day for most burst pipes, weekends included.',
+    'A burst pipe in a row of townhomes can push water into the unit next door until the main is shut off, so tenants should call management and close the valve if they can reach it. The mold that follows a soaking is hardest on anyone with asthma, which is one more reason not to let the water sit. Owners and managers get a plumber the same day for most burst pipes, weekends included.',
   commonIntro:
     'In the townhomes and apartment buildings of Millvale, pipe trouble usually shows up in one of these ways:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Millvale',
-        body: 'Building age and heavy use drive pipe damage in Millvale. Some older buildings in the neighborhood still have threaded steel supply that rusts from within and leaks at its joints, plus iron drains that crack along the bottom. In busy rental units, stop valves wear at the stem, slip joints under sinks loosen and fittings tire from constant use. Drain lines shared between units clog more often. An exterior wall can let pipe freeze, and caustic drain products eat at older metal. Each cause gets a different repair.',
+        body: 'Building age and heavy use drive most pipe damage in Millvale. Some older buildings in the neighborhood still have threaded steel supply that rusts from within until it leaks at the joints, along with iron drains that crack along the bottom. Busy rental units add wear of their own: stop valves give out at the stem, slip joints under sinks loosen and fittings tire from constant use, while drain lines shared between units clog more often because more households feed them. Outside forces play a part too, since pipe along an exterior wall can freeze and caustic drain products eat at older metal. Each of those causes calls for a different repair.',
       },
       {
         title: 'Pipe Repair or Replacement in Millvale',
-        body: 'In Millvale, most jobs end as a section fix. The bad valve, joint or short length comes out, and new pipe ties into the good pipe on each side. Runs that have cracked, caved in or rusted through are replaced, and when threaded steel keeps failing across a building, re-running those lines beats one service call after another. Trenchless methods help on buried lines in some layouts. A whole-building repipe only fits failure everywhere. The owner approves a written price first, a permit gets pulled when code demands it, and every repair is tested before we go.',
+        body: 'In Millvale, most jobs end as a section fix. The bad valve, joint or short length comes out, and new pipe ties into the good pipe on each side. Runs that have cracked, caved in or rusted through are replaced, and when threaded steel keeps failing across a building, re-running those lines beats one service call after another. For buried lines, trenchless methods help in some layouts, and a whole-building repipe only fits when failure shows up everywhere. The owner approves a written price first, a permit gets pulled when code demands it, and every repair is tested before we go.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Millvale',

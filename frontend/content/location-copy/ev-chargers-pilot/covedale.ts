@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'Almost every home on the Green Township side of Covedale is a detached house, Census figures show, the simple case when the car stays off the street. Age makes it harder. The median house there went up in 1959, and panels from the 1950s to 1970s are frequently packed. Across the city line, most houses predate 1940. Before quoting, we open the panel and work the numbers, tell you if the portable cord will do, and fix the price before wiring.',
+    'Almost every home on the Green Township side of Covedale is a detached house, Census figures show, which is the simple case when the car stays off the street. Age is what complicates it. The median house there went up in 1959, and panels from the 1950s to 1970s are frequently packed, while across the city line most houses predate 1940. Before quoting, we open the panel and work the numbers, tell you if the portable cord will do, and fix the price before wiring.',
   commonIntro:
     'In Covedale, most houses belong to the people living in them and date from the middle of the last century, and the charger calls we get usually start like this.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Covedale',
-        body: 'A car on a Level 2 unit in Covedale gets back its range far faster than one on a household plug, so each charge reaches further and less of the week is spent parked. Plug in on arrival and the battery is full by breakfast, and the charger can wait until late night to start, because many utilities discount off-peak use. Home electricity tends to cost less than public charging, and nobody stands in line. Breaker, wire and ground sized to the charger by a licensed electrician keep a postwar panel from cooking. Buyers are beginning to expect a charger in the house they purchase.',
+        body: 'A car on a Level 2 unit in Covedale gets back its range far faster than one on a household plug, so each charge reaches further and less of the week is spent parked. Plug in on arrival and the battery is full by breakfast, and the charger can wait until late night to start, because many utilities discount off-peak use. That home electricity tends to cost less than public charging, and nobody stands in line for it. Getting there safely depends on the circuit: breaker, wire and ground sized to the charger by a licensed electrician keep a postwar panel from cooking under hours of steady load. The charger also counts when you sell, since buyers are beginning to expect one in the house they purchase.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Covedale',

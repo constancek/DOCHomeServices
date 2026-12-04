@@ -35,7 +35,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Mount Repose',
-        body: 'The load calculation decides it, and a 1978 median build year only hints. With room, the charger gets a circuit that serves it alone. Without room, you see a load-management device priced against a panel or service upgrade, and you choose. Clermont County inspects the rough and final electrical work in Miami Township, and we schedule both visits around you.',
+        body: 'The load calculation decides it, and a 1978 median build year only hints at the answer. If the panel has room, the charger gets a circuit that serves it alone. If it doesn’t, you see a load-management device priced against a panel or service upgrade, and you choose. Clermont County inspects the rough and final electrical work in Miami Township, and we schedule both visits around you.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const mountRepose: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What affects the price of a charger installation in Mount Repose?',
-        a: 'We give a flat rate after the panel check, built from three things, which are the charger, the wire run from panel to parking spot, and any panel work. A detached house with its panel near where the car sits usually comes in lower. Financing is offered, and you approve the figure first.',
+        a: 'We give a flat rate after the panel check, and it’s built from three things: the charger, the wire run from the panel to the parking spot, and any panel work. A detached house with its panel near where the car sits usually comes in lower, since that run is short. You approve the figure first, and financing is offered.',
       },
       {
         q: 'How long should a charger install take in Mount Repose?',

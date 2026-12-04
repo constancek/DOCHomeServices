@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'Census figures date 72.6% of homes in South Fairmount to 1939 or earlier, which tells us what a new AC is up against. Central air arrived decades after those walls went up, so the supply runs snake through old closets and floor joists, and the condenser gets whatever ground is left between houses. Some still have no ductwork. With 59.8% of households renting, the landlord usually signs the order. We quote the full job flat before any tools come out, and tell you plainly when fixing beats replacing.',
+    'Census figures date 72.6% of homes in South Fairmount to 1939 or earlier, which tells us what a new AC is up against. Central air arrived decades after those walls went up, so the supply runs snake through old closets and floor joists, and the condenser gets whatever ground is left between houses. Some houses still have no ductwork at all, which changes the whole plan for the install. Because 59.8% of households rent, the landlord usually signs the order, so we write the quote with the owner in mind: the full job priced flat before any tools come out, and a plain answer when fixing beats replacing.',
   emergencyParagraph:
-    'Grandparents, infants and anyone sick or short of breath suffer first in a hot house. The National Weather Service logs about 21 days a year of 90F or more here. If a breaker won’t hold or something smells scorched, switch it off. When the right condenser is on the shelf, we replace it the same day, weekends included.',
+    'Grandparents, infants and anyone sick or short of breath suffer first in a hot house, and the National Weather Service logs about 21 days a year of 90F or more here. While you wait, if a breaker won’t hold or something smells scorched, switch it off rather than resetting it again. When the right condenser is on the shelf, we replace it the same day, weekends included.',
   commonIntro:
     'Pre-war houses and apartment blocks in South Fairmount tend to show the same warning signs before the AC has to go.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const southFairmount: LocationServiceCopy = {
     },
     {
       q: 'I rent in South Fairmount and the AC died. Does the landlord have to replace it?',
-      a: 'Usually the landlord, if the AC came with your unit. Ohio’s ORC 5321.04 (A)(4) makes an owner who supplies air conditioning keep it in good and safe working order. Tell them in writing, by text or letter you can keep, and let them book the work. We install air conditioners, not leases.',
+      a: 'Usually the landlord, if the AC came with your unit. Ohio’s ORC 5321.04 (A)(4) makes an owner who supplies air conditioning keep it in good and safe working order, so tell them in writing, by text or letter you can keep, and let them book the work. Our part is installing the air conditioner once they do, not interpreting the lease.',
     },
   ],
   overrides: {
@@ -37,16 +37,16 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in South Fairmount',
-        body: 'Few people keep the cost of a new air conditioner sitting in savings, which is why we offer financing. Credit decisions are instant once you apply, and there’s no fee for clearing the balance early. Because you approve one flat price first, the cooling goes back on this week, not next year. Landlords with several flats to re-equip in South Fairmount can roll them into one plan.',
+        body: 'Few people keep the cost of a new air conditioner sitting in savings, which is why we offer financing. Credit decisions are instant once you apply, and there’s no fee for clearing the balance early. You approve one flat price first and finance that amount, so the cooling goes back on this week, not next year. Landlords with several flats to re-equip in South Fairmount can roll them into one plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for AC Installation',
     whyParagraph:
-      'West-side brick doubles, walk-ups and houses older than central air itself fill our install calendar. We send licensed, insured technicians who have passed background checks and drug tests, and our guarantee is plain. If it isn’t right, you don’t pay.',
+      'West-side brick doubles, walk-ups and houses older than central air itself fill our install calendar. We send licensed, insured technicians who have passed background checks and drug tests, and our guarantee is plain: if it isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does a new AC cost in South Fairmount?',
-        a: 'There’s no single number, because the house sets it. Capacity needed, system type, duct condition, any new wiring and how tight the access is all count, and a first install with new ducts costs more than a swap. We hand you one flat figure before starting, with financing if you want it.',
+        a: 'There’s no single number, because the house sets the price. The capacity your rooms need, the system type, the condition of the ducts, any new wiring and how tight the access is all count, and a first install that needs new ducts costs more than swapping an old unit for a new one. Once we’ve looked at all of that, we hand you one flat figure before starting, with financing if you want it.',
       },
       {
         q: 'Is it better to repair or replace an AC in South Fairmount?',

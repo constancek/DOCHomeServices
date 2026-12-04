@@ -42,7 +42,7 @@ export const indianHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Indian Hill Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Long sewer runs draw guesswork and oversized excavation bids. Our licensed plumbers show the footage, say which side of the boundary holds the fault, part repair from replacement and agree a firm price before starting.',
+      'A long sewer run invites guesswork and oversized excavation bids. Our licensed plumbers answer that with evidence: they show the footage, say which side of the boundary holds the fault, separate repair from replacement and agree a firm price before starting.',
     sharedFaqs: [
       {
         q: 'What should we do the moment sewage backs up in Indian Hill?',

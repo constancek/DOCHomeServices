@@ -27,7 +27,7 @@ export const mariemont: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Mariemont',
-        body: 'Porches and terraces in the village are compact and hug the house, so the light mostly comes off the walls and the porch ceiling. A porch beneath a solid roof calls for damp-location fixtures, while an open terrace or garden calls for wet-location ones throughout. Strings across a slim garden clip to a tensioned steel line, which keeps their weight off every socket. Porch stairs and the drop from terrace to lawn get step lights, and a low accent can pick out a garden wall or a tree. If an existing porch lamp dies, reset its GFCI first.',
+        body: 'Porches and terraces in the village are compact and hug the house, so the light mostly comes off the walls and the porch ceiling. Where each fixture sits decides its rating: a porch beneath a solid roof calls for damp-location fixtures, while an open terrace or garden calls for wet-location ones throughout. Strings across a slim garden clip to a tensioned steel line, which keeps their weight off every socket. Porch stairs and the drop from terrace to lawn get step lights, and a low accent can pick out a garden wall or a tree. If an existing porch lamp dies, reset its GFCI first.',
       },
       {
         title: 'Patio Lighting Layouts in Mariemont',

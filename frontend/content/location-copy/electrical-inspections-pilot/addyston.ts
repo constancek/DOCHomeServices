@@ -36,7 +36,7 @@ export const addyston: LocationServiceCopy = {
     ],
     whyTitle: 'Why Addyston Homeowners and Landlords Call Us',
     whyParagraph:
-      'Addyston is a small river village with old houses and a lot of renters, 61.1% of households. Owners and landlords get a licensed, insured electrician who has passed a background check and drug test, with prices agreed first.',
+      'Addyston is a small river village with old houses and a lot of renters, 61.1% of households, so we work for owners and landlords alike. Each gets a licensed, insured electrician who has passed a background check and drug test, with prices agreed first.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Addyston?',

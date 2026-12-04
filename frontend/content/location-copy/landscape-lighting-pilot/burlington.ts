@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'In Burlington, the Boone County seat, most landscape lighting starts from bare ground. Census figures put the median home at 1998, and close to half the houses date from 2000 or later, so the usual lot is a subdivision yard with saplings still staked, mulch beds hugging the foundation and nothing outside but the builder’s pair of coach lights. No old system has to be dug around. Townhouse and condo grounds get planned with their associations. We tour the yard, map the lights and write down one price first.',
+    'In Burlington, the Boone County seat, most landscape lighting starts from bare ground. Census figures put the median home at 1998, and close to half the houses date from 2000 or later, so the usual lot is a subdivision yard with saplings still staked, mulch beds hugging the foundation and nothing outside but the builder’s pair of coach lights. No old system has to be dug around, though townhouse and condo grounds get planned with their associations. Either way, we tour the yard, map the lights and write down one price first.',
   commonIntro:
     'Out in the newer subdivisions of Burlington, these four are where most owners begin.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Burlington',
-        body: 'Almost every new system around Burlington runs from a 12-volt transformer. Line-voltage heads work at full household voltage, involve more complex electrical work and usually need a permit, which we pull where one is needed. You pay for the fixture count and the cable to reach them. We use burial-rated cable sized to each run, sealed waterproof joints and a transformer with spare capacity on a GFCI-protected outlet, hung above where drifts collect.',
+        body: 'Almost every new system around Burlington runs from a 12-volt transformer. Line-voltage heads are the exception, since they work at full household voltage, involve more complex electrical work and usually need a permit, which we pull where one is needed. On a low-voltage system you pay for the fixture count and the cable to reach them, and we use burial-rated cable sized to each run, sealed waterproof joints and a transformer with spare capacity on a GFCI-protected outlet, hung above where drifts collect.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Landscape Lighting',

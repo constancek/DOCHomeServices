@@ -4,7 +4,7 @@ export const mack: LocationServiceCopy = {
   localParagraph:
     'Cut off by the utility, a house in Mack stays dark until our licensed electrician has mended what the homeowner owns, and an inspector normally has to approve that mend too. Census figures put the median house here at 1981, and almost all are detached single-family homes. So we meet fewer pre-war panels and more storm damage, cars into the meter, and recent projects that flunked inspection. Homes from the 1940s and 1950s can still hide weak grounding. You learn the cause and a written figure before work.',
   emergencyParagraph:
-    'Lose the service and heating or cooling stops while the sump pump sits idle, which no basement wants during a downpour. Keep your distance from any meter box wrenched off its wall. For a downed line, ring 911 and Duke Energy first. Most calls bring an electrician to your door that day, Saturdays and Sundays too.',
+    'Lose the service and heating or cooling stops while the sump pump sits idle, which no basement wants during a downpour. Keep your distance from any meter box wrenched off its wall, and for a downed line, ring 911 and Duke Energy first, because those come before any electrician. Once that’s done, most calls bring an electrician to your door that day, Saturdays and Sundays too.',
   commonIntro:
     'Four things account for most of the disconnections we handle in Mack:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Mack',
-        body: 'You phone with the house dark, and our electrician begins up at the riser, then follows the cable down the siding to the socket and breakers, checking ground rods and bonding jumpers last. Those results show whether the riser, the socket or the panel failed, and which permit covers it. Across unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we request yours while fixing the repair date. Grounding comes up to today’s code during the job. When the meter returns, breakers wake singly, the directory gets relabelled, and notes on anything to watch stay with you.',
+        body: 'You phone with the house dark, and our electrician begins up at the riser, then follows the cable down the siding to the socket and breakers, checking ground rods and bonding jumpers last. Those results show whether the riser, the socket or the panel failed, and that in turn decides which permit covers the repair. Across unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, so we request yours at the same time we set the repair date. Grounding comes up to today’s code during the job. When the meter returns, breakers are brought back one at a time, the directory gets relabeled, and you keep our notes on anything to watch.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Mack',
-        body: 'Newer houses here get tagged too, for a dangerous panel, missing grounding or conductors a storm left bare. A tag isn’t paperwork to shrug off. It comes down once our licensed electrician cures the fault and the inspector approves the work, not when branches are hauled away. Keep the door hanger or note, since it usually points us toward the trouble. Never touch a meter the utility pulled or locked. Ohio counts tampering with metering equipment as a criminal offence, and it could energise a service the crew already flagged as dangerous.',
+        body: 'Newer houses here get tagged too, for a dangerous panel, missing grounding or conductors a storm left bare. A tag isn’t paperwork to shrug off, and hauling the branches away doesn’t lift it; it comes down once our licensed electrician cures the fault and the inspector approves the work. Keep the door hanger or note the crew left, since it usually points us toward the trouble and shortens the hunt. Whatever happens, never touch a meter the utility pulled or locked. Ohio counts tampering with metering equipment as a criminal offense, and putting it back could energize a service the crew already flagged as dangerous.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mack',
-        body: 'If a house in Mack has sat unlived-in through a slow sale or an estate, we go carefully before switching it back on. Some of those clear a brief check; others want the panel swapped, and our electrician tells you which on the spot. Rebuilding the old gear or fitting a service sized for today’s household costs about the same in labour, permit and inspection, so you weigh both numbers.',
+        body: 'If a house in Mack has sat unlived-in through a slow sale or an estate, we go carefully before switching it back on. Some of those clear a brief check while others want the panel swapped, and our electrician tells you which on the spot. Rebuilding the old gear or fitting a service sized for today’s household costs about the same in labor, permit and inspection, so you weigh both numbers.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Disconnection Repair',
@@ -50,11 +50,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'How long until my house in Mack has power again?',
-        a: 'Our part commonly fits inside a single day. The inspector’s diary governs the rest, and we can’t rewrite it. Lodging that request the moment your repair gets booked, which is our habit, trims more off the outage than anything else available to us.',
+        a: 'Our part commonly fits inside a single day. The inspector’s diary governs the rest, and we can’t rewrite it, but we can get into it early: lodging that request the moment your repair gets booked, which is our habit, trims more off the outage than anything else available to us.',
       },
       {
         q: 'Can I reconnect the service myself in Mack?',
-        a: 'No. The utility alone reinstalls a meter it pulled or locked, and tampering with one is a criminal offence in Ohio. There is still a fault behind the cut, too, so turning things back on would push power into wiring that has already been called unsafe, inside your own home.',
+        a: 'No. The utility alone reinstalls a meter it pulled or locked, and tampering with one is a criminal offense in Ohio. There is still a fault behind the cut, too, so turning things back on would push power into wiring that has already been called unsafe, inside your own home.',
       },
     ],
   },

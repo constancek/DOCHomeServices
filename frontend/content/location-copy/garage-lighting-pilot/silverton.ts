@@ -27,7 +27,7 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Silverton',
-        body: 'Small garages around the village usually get ceiling-mounted LED or shop-style strips from us, plus a utility fixture above any bench or craft table. LEDs shine brightly while using far less power than older globes, stay cool, and rarely need swapping, handy for landlords living across town. Garages here seldom have heat, and CVG’s January normal low sits near 23°F (NOAA 1991 to 2020 normals), so we choose fixtures certified to fire up when it’s that cold. Roughly 4000K suits fine detail work. Each project moves from how you use the garage, to its layout and old wiring, to placement, mounting and testing.',
+        body: 'Small garages around the village usually get ceiling-mounted LED or shop-style strips from us, plus a utility fixture above any bench or craft table. LEDs shine brightly while using far less power than older globes, stay cool, and rarely need swapping, which is handy for landlords living across town. Garages here seldom have heat either, and CVG’s January normal low sits near 23°F (NOAA 1991 to 2020 normals), so we choose fixtures certified to fire up when it’s that cold. For color, roughly 4000K suits fine detail work. Each project moves from how you use the garage, to its layout and old wiring, to placement, mounting and testing.',
       },
       {
         title: 'Garage Lighting Layouts in Silverton',
@@ -35,7 +35,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Silverton',
-        body: 'Sealed fixtures above the overhead door and sensor lamps along a narrow drive make walking from car to back door easier after dark. Detached garages hanging off one aging feed may need a dedicated circuit, priced for you beforehand. If you want receptacles for tools too, we add those during that trip, sparing a second visit and permit, and file whatever permit applies.',
+        body: 'Sealed fixtures above the overhead door and sensor lamps along a narrow drive make the walk from car to back door easier after dark. A detached garage hanging off one aging feed may need a dedicated circuit to carry them, and we price that for you beforehand. If you want receptacles for tools too, we add them on the same trip, which spares you a second visit and permit, and we file whatever permit applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Silverton Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const silverton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you set a price for garage lighting in Silverton?',
-        a: 'We count fixtures, study the layout, trace wiring routes and check whether a new circuit or driveway lamps belong in the job. After that look, you get one flat-rate quote, before anybody drills, so an owner living elsewhere can approve it by phone. Qualifying homeowners may finance.',
+        a: 'We count fixtures, study the layout, trace wiring routes and check whether a new circuit or driveway lamps belong in the job. After that look, you get one flat-rate quote before anybody drills, so an owner living elsewhere can approve it by phone, and qualifying homeowners may finance it.',
       },
       {
         q: 'How long should garage lighting installation take in Silverton?',
@@ -52,7 +52,7 @@ export const silverton: LocationServiceCopy = {
       },
       {
         q: 'Which fixtures do best in a small garage in Silverton?',
-        a: 'Ceiling-mounted or shop-style LED strips in neutral white, certified for cold starts when the garage stays unheated. Integrated LED units contain no bulb, so when one finally quits you replace that whole fixture. Wiping lenses occasionally keeps dust from dulling them.',
+        a: 'Ceiling-mounted or shop-style LED strips in neutral white do best, and they should be certified for cold starts when the garage stays unheated. Integrated LED units contain no bulb, so when one finally quits you replace that whole fixture. Until then, wiping the lenses occasionally keeps dust from dulling them.',
       },
     ],
   },

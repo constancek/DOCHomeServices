@@ -27,11 +27,11 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Williamsburg',
-        body: 'Plenty of older houses in Williamsburg have glass shades and brass fixtures worth keeping, and warm LED bulbs let them stay. Inside each LED, electricity flows across a tiny chip that glows on its own, with no filament baking away, so the glass shade runs cooler and the meter creeps along. Screw in a replacement you trust, flick the toggle, peek at the panel, and read the dimmer’s label for an LED rating. When a room needs more than new bulbs, we study the layout, recommend fixtures and placement, plan the connections, install, test the light and confirm it all meets code.',
+        body: 'Plenty of older houses in Williamsburg have glass shades and brass fixtures worth keeping, and warm LED bulbs let them stay. Inside each LED, electricity flows across a tiny chip that glows on its own, with no filament baking away, so the glass shade runs cooler and the meter creeps along. If an LED you’ve fitted goes dark, screw in a replacement you trust, flick the toggle, peek at the panel, and read the dimmer’s label for an LED rating. When a room needs more than new bulbs, we study the layout, recommend fixtures and placement, plan the connections, install, test the light and confirm it all meets code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Williamsburg',
-        body: 'Behind the plate of a pre-1940 toggle, the box and its conductors can be original to the house, so we inspect that first and promise nothing until then. Dimmers sized for incandescent loads chatter or set LEDs flickering, and one marked for LED cures it as a minor swap. Fixtures, switches and tired wiring get brought to current code where the new lights need it. The bigger jobs are a cabinet run in a kitchen, new recessed housings or a basement that needs its own circuit. We pull the permit where one is needed, and nothing gets wired until you’ve approved the price.',
+        body: 'Behind the plate of a pre-1940 toggle, the box and its conductors can be original to the house, so we inspect that first and promise nothing until then. The dimmer is the next thing we check, because one sized for incandescent loads chatters or sets LEDs flickering, and one marked for LED cures it as a minor swap. Fixtures, switches and tired wiring get brought to current code where the new lights need it. Past those small fixes, the bigger jobs are a cabinet run in a kitchen, new recessed housings or a basement that needs its own circuit, and for those we pull the permit where one is needed. Nothing gets wired until you’ve approved the price.',
       },
       {
         title: 'LED Color Temperature by Room in Williamsburg',
@@ -44,7 +44,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price LED installation in an older house in Williamsburg?',
-        a: 'We give you a flat rate before work starts. Fixtures are inexpensive now, so the money goes to labour and wiring, which in a pre-war house can mean rewiring a fixture or replacing a dimmer, and elsewhere a cabinet run, new housings or a circuit. Fixture count and lighting type matter too. Qualifying homeowners can use financing.',
+        a: 'We give you a flat rate before work starts. Fixtures are inexpensive now, so the money goes to labor and wiring, which in a pre-war house can mean rewiring a fixture or replacing a dimmer, and elsewhere a cabinet run, new housings or a circuit. Fixture count and lighting type matter too. Qualifying homeowners can use financing.',
       },
       {
         q: 'Why do LED bulbs chatter on the dimmer in a pre-war house?',
@@ -52,7 +52,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'What color of LED light suits each room of a house in Williamsburg?',
-        a: 'Living rooms, bedrooms and period fixtures want warm light, about 2700K. A kitchen or bath looks better at 3000K, and a high-CRI lamp keeps food from going grey. Cool light belongs in a garage or shop. We help match each room before anything is bought.',
+        a: 'Living rooms, bedrooms and period fixtures want warm light, about 2700K. A kitchen or bath looks better at 3000K, and a high-CRI lamp keeps food from going gray. Cool light belongs in a garage or shop. We help match each room before anything is bought.',
       },
     ],
   },

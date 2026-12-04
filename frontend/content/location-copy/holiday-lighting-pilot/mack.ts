@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mack: LocationServiceCopy = {
   localParagraph:
-    'Mack was called Dry Ridge in the 1800s, and we set every clip on a roof off Bridgetown Road to hold through winter wind. Census figures place the typical home at 1981, and nearly all are detached houses lived in by their owners. That usually means a broad gabled front, an attached garage with its own roof edge, shrubs in mulched beds and trees planted with the subdivision. We go over the property, note each outdoor plug and price the plan before climbing.',
+    'Mack was called Dry Ridge in the 1800s. Today we light its houses off Bridgetown Road, and we set every clip on those roofs to hold through winter wind. Census figures place the typical home at 1981, and nearly all are detached houses lived in by their owners. In practice that usually means a broad gabled front, an attached garage with its own roof edge to line, shrubs in mulched beds and trees planted with the subdivision. We go over the property, note each outdoor plug and price the plan before climbing.',
   commonIntro:
     'In Mack, wide rooflines and long driveways set the scope of most holiday jobs. Owners tend to reach out for one of these.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Mack',
-        body: 'Reaching a high gable in cold weather is the job we take on, so no one in the family has to. We start with a walk-through and a quote, move to a plan you approve and finish with the hanging, usually one day per house. Each run is fastened to stand up to winter gusts. Freezes normally start around October 25, iced shingles end roof work for the year, and our calendar packs tight through November, so an October booking keeps your best dates open.',
+        body: 'Reaching a high gable in cold weather is the job we take on, so no one in the family has to. We start with a walk-through and a quote, move to a plan you approve and finish with the hanging, usually one day per house in Mack, and each run is fastened to stand up to winter gusts. Timing matters as much as the hanging. Freezes normally start around October 25, iced shingles end roof work for the year, and our calendar packs tight through November, so an October booking keeps your best dates open.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Mack',
@@ -44,7 +44,7 @@ export const mack: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of holiday lights in Mack?',
-        a: 'House size, design detail and materials set it. Outlining the house and garage and edging a long driveway runs more than lighting the front eaves alone. We price it after walking the property and give you a fixed figure, and the crew starts only after you accept it.',
+        a: 'House size, design detail and materials set it. Outlining the house and garage and edging a long driveway takes more of all three than lighting the front eaves alone, so it runs more. We price it after walking the property and give you a fixed figure, and the crew starts only after you accept it.',
       },
       {
         q: 'How long does the install take in Mack, and when should I book?',

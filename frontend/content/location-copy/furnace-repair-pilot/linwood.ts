@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Nearly every Linwood home heats with gas, and most were built before 1940, so the furnace we fix usually sits in an old basement and vents through a chimney or flue far older than it is. Census figures put 82.1% of the housing at 1939 or earlier. Many are two-family houses, with two furnaces under one roof and two sets of controls to sort out. Duke Energy Ohio supplies the gas. We find what failed, explain it, and agree the price with you first.',
+    'Nearly every home in Linwood heats with gas, supplied by Duke Energy Ohio, and most were built before 1940, so the furnace we fix usually sits in an old basement and vents through a chimney or flue far older than it is. Census figures put 82.1% of the housing at 1939 or earlier. Many are two-family houses, with two furnaces under one roof and two sets of controls to sort out. We find what failed, explain it, and agree the price with you first.',
   emergencyParagraph:
     'In January, CVG lows average about 23F under NOAA normals. Prewar houses here shed heat fast once a burner stops, so a newborn, an elderly parent or someone fighting the flu gets cold first, and supply lines along exterior walls can freeze. Most of our Linwood heating calls get a technician that same day, weekends too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Run through the basics first. Thermostat on heat with batteries that work; the service switch on, which in many old basements looks like a light switch at the foot of the stairs; breaker up; filter not caked; blower door seated so its safety switch closes. Any one of those can be the whole problem, and then you won’t need a visit. Smell gas, and you leave the switches and burners alone, walk out, and phone in the leak from the sidewalk. If the furnace fires and quits, a breaker trips again, or vents blow cold, book us. We test, show you the failed part, and repair it after you approve.',
+        body: 'Run through the basics first: the thermostat set to heat with batteries that work, the service switch on (in many old basements it looks like a light switch at the foot of the stairs), the breaker up, the filter not caked, and the blower door seated so its safety switch closes. Any one of those can be the whole problem, and then you won’t need a visit. If you smell gas, leave the switches and burners alone, walk out, and phone in the leak from the sidewalk. Book us when the furnace fires and then quits, a breaker trips again, or the vents blow cold. We test, show you the failed part, and repair it after you approve.',
       },
       {
         title: 'Repair or Replace Your Furnace in Linwood?',
-        body: 'Your house may be close to a century old, but its furnace probably isn’t, and the furnace is what you’re deciding on. A bad igniter, pressure switch or inducer motor on a newer unit gets repaired. A crack in the heat exchanger flips the answer, since exhaust carrying carbon monoxide can slip into the airstream; we call that a safety failure before a cost question. If the detector goes off, everyone out first, phone second. Swapping a furnace here also means checking the old chimney, because a modern unit may need a liner or new vent. Gas bills rising through a steady winter are an early warning.',
+        body: 'Your house may be close to a century old, but its furnace probably isn’t, and the furnace is what you’re deciding on. A bad igniter, pressure switch or inducer motor on a newer unit gets repaired. A crack in the heat exchanger flips the answer, since exhaust carrying carbon monoxide can slip into the airstream, so we treat it as a safety failure before a cost question, and if the detector goes off, everyone gets out first and phones second. Gas bills rising through a steady winter are an early warning. If the furnace does get swapped, we also check the old chimney, because a modern unit may need a liner or new vent.',
       },
     ],
     whyTitle: 'Why Linwood Homeowners and Landlords Call Us',
@@ -46,7 +46,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         q: 'Is an old Linwood furnace worth repairing?',
-        a: 'Usually, if the exchanger is intact and just one part gave out. A cracked exchanger, or a furnace that needs another big part every season, tips it toward replacement. Plenty of prewar Linwood homes have furnaces far younger than the walls, so we read the data plate and put both prices in front of you.',
+        a: 'Usually, if the exchanger is intact and just one part gave out. A cracked exchanger, or a furnace that needs another big part every season, tips it toward replacement. Plenty of prewar homes in Linwood have furnaces far younger than the walls around them, so we read the data plate rather than guess from the house, and put both prices in front of you.',
       },
       {
         q: 'Why does my Linwood furnace blow cold air?',

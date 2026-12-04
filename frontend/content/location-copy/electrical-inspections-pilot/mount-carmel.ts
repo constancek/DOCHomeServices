@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountCarmel: LocationServiceCopy = {
   localParagraph:
-    'Most Mount Carmel homes went up between the 1940s and the 1970s, and that shapes what an electrical inspection finds. Census figures put the median at 1973. Houses from that stretch often have panels sized for far fewer appliances, too few circuits per room, and outlets added over the years without GFCI protection. With 38.7% of homes rented, landlords book us too. We check the whole system, write it up and price repairs first.',
+    'Most Mount Carmel homes went up between the 1940s and the 1970s, and Census figures put the median at 1973, which shapes what an electrical inspection finds. Houses from that stretch often have panels sized for far fewer appliances, too few circuits per room, and outlets added over the years without GFCI protection. Because 38.7% of homes are rented, many of those inspections are booked by landlords as well as owners. Either way, we check the whole system, write up what we find and price any repairs first.',
   commonIntro:
     'Mount Carmel calls come from mid-century single homes and from apartments and their owners. Most often we find:',
   localFaqs: [
@@ -44,7 +44,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'What’s covered in the inspection?',
-        a: 'Duke Energy Ohio owns the meter and the line in; we start at the meter base. From there: the panel and whatever breakers or fuses it holds, the ground and bonding, a test of each outlet and switch we can reach, GFCI and AFCI coverage, open wiring in the basement or attic, and smoke alarm power.',
+        a: 'Duke Energy Ohio owns the meter and the line in, so we start at the meter base. From there we work through the panel and whatever breakers or fuses it holds, the ground and bonding, a test of each outlet and switch we can reach, GFCI and AFCI coverage, open wiring in the basement or attic, and smoke alarm power.',
       },
       {
         q: 'Will I have to hire you for the repairs?',

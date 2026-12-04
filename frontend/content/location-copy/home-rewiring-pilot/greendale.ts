@@ -27,15 +27,15 @@ export const greendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Greendale',
-        body: 'Lower fire risk tops the list. Bad wiring sits high among the causes of house fires, and in a house built around 1958 the insulation has had a lifetime to crumble while the screw terminals loosen. Additional circuits share out the load, so central air, a larger fridge or an induction cooktop never overworks a single line. Everything meets current code, the system stays steady, and there’s space for smart gear and fresh light fixtures. With a sale on the horizon, a clean inspection report and the bump in resale value can matter as much as the safety gain.',
+        body: 'Lower fire risk tops the list. Bad wiring sits high among the causes of house fires, and in a house built around 1958 the insulation has had a lifetime to crumble while the screw terminals loosen. A rewire also adds circuits to share out the load, so central air, a larger fridge or an induction cooktop never overworks a single line. With everything meeting current code, the system stays steady and there’s space for smart gear and fresh light fixtures. If a sale is on the horizon, a clean inspection report and the bump in resale value can matter as much as the safety gain.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Greendale',
-        body: 'Test readings set the size of the job. If the problem is confined to one room, a couple of worn runs or a kitchen lacking appliance lines, it’s a limited project, and so is changing ungrounded plugs to grounded ones. If original cable runs everywhere, we add a quote for rewiring the whole house, with breakers refreshed, the load rebalanced and a bigger panel if the old one is out of room. You choose which. First reset any GFCI receptacle in the kitchen, bath or garage, because a single tripped one can darken others. A fuse box over good wiring might only need replacing on its own.',
+        body: 'Test readings set the size of the job. If the problem is confined to one room, a couple of worn runs or a kitchen lacking appliance lines, it’s a limited project, and so is changing ungrounded plugs to grounded ones. If original cable runs everywhere, we add a quote for rewiring the whole house, with breakers refreshed, the load rebalanced and a bigger panel if the old one is out of room, and you choose which way to go. Before any of that, reset any GFCI receptacle in the kitchen, bath or garage, because a single tripped one can darken others. A fuse box over good wiring might only need replacing on its own.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Greendale',
-        body: 'Owners usually live at home through the work. We agree a room order with you, warn you before each outage, and the signed plan names every wall and ceiling we’ll open. The permit and the inspection appointment are ours to handle, and we don’t call the job done until it passes. The kitchen and bathroom are never both left without power overnight.',
+        body: 'Owners usually live at home through the work, so the schedule is built around them. We agree a room order with you, warn you before each outage, and the signed plan names every wall and ceiling we’ll open, so the kitchen and bathroom are never both left without power overnight. The permit and the inspection appointment are ours to handle, and we don’t call the job done until it passes.',
       },
     ],
     whyTitle: 'Why Homeowners in Greendale Choose Us for Home Rewiring',

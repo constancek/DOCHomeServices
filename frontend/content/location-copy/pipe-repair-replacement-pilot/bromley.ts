@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bromley: LocationServiceCopy = {
   localParagraph:
-    'Pipe trouble in Bromley is mostly old-house trouble. By Census figures more than half the homes were standing before 1940, and nine in ten are detached houses, many still running threaded steel water lines and cast-iron drains through damp basements. The town sits low beside the Ohio River, so moisture keeps working on any bare metal down there. Roughly three in four households own. We show you the fault and agree a written flat rate before anything is cut.',
+    'Pipe trouble in Bromley is mostly old-house trouble. By Census figures more than half the homes were standing before 1940, and nine in ten are detached houses, many still running threaded steel water lines and cast-iron drains through damp basements. The town sits low beside the Ohio River, so moisture keeps working on any bare metal down there. Roughly three in four households own, so it’s usually the owner we walk through the basement as we show you the fault and agree a written flat rate before anything is cut.',
   emergencyParagraph:
     'Should a line split in Bromley, water keeps running into joists and walls until the main is off, so close it first. Pipe hugging an exterior wall or a chilly basement corner can freeze on a January night near the 23°F average low. Our plumbers get to most bursts here the same day, Saturdays and Sundays included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Bromley',
-        body: 'Two things wear out pipe in Bromley, years and damp. More than half the houses predate 1940, and many still rely on threaded steel supply that rusts closed and cast-iron drains that scale and split. A basement on low river ground stays humid, so exposed joints corrode faster. Lines near an outside wall or a cold corner can freeze in a hard winter. Bottled drain openers eat further into old waste pipe. Each cause takes a different repair, so we pin down which one you have before naming a price.',
+        body: 'Two things wear out pipe in Bromley, years and damp. More than half the houses predate 1940, and many still rely on threaded steel supply that rusts closed and cast-iron drains that scale and split. A basement on low river ground stays humid, so exposed joints corrode faster, and lines near an outside wall or a cold corner can freeze in a hard winter. Household habits add to the wear, since bottled drain openers eat further into old waste pipe. Each cause takes a different repair, so we pin down which one you have before naming a price.',
       },
       {
         title: 'Pipe Repair or Replacement in Bromley',
@@ -50,7 +50,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         q: 'Will a leak repair in my old house in Bromley mean tearing out walls?',
-        a: 'Rarely. Locating the drip with listening and moisture tools first means one small opening at the right spot. The plumber closes that branch, swaps the failed fitting or length, then holds the line under pressure to make sure it’s tight before patching up.',
+        a: 'Rarely, because we locate the drip with listening and moisture tools first, which means one small opening at the right spot instead of a torn-out wall. Through that opening the plumber closes that branch, swaps the failed fitting or length, then holds the line under pressure to make sure it’s tight before patching up.',
       },
       {
         q: 'How long can original plumbing survive in a pre-1940 house in Bromley?',

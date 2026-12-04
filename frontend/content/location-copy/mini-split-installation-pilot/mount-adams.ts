@@ -35,7 +35,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Mount Adams',
-        body: 'For one flat or one bedroom, we pair a single wall head with its own condenser, which is single-zone. A whole floor of a double usually goes multi-zone, two or more heads tied back to one condenser. Each room gets its own load figure, from what a Cincinnati July throws at it; a head sized too big satisfies the thermostat too fast and leaves the air muggy. Heads sit near the ceiling where a bookcase won’t smother them. Refrigerant lines and the drain exit through one small opening behind a cover, and the head runs on a circuit of its own. Older panels may need an upgrade first.',
+        body: 'For one flat or one bedroom, we pair a single wall head with its own condenser, which is single-zone. A whole floor of a double usually goes multi-zone, two or more heads tied back to one condenser. Each room gets its own load figure, from what a Cincinnati July throws at it; a head sized too big satisfies the thermostat too fast and leaves the air muggy. Heads sit near the ceiling where a bookcase won’t smother them. Refrigerant lines and the drain exit through one small opening behind a cover, and the head runs on a circuit of its own, which is why an older panel may need an upgrade first.',
       },
       {
         title: 'Financing a Mini-Split in Mount Adams',
@@ -44,7 +44,7 @@ export const mountAdams: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Adams Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Narrow stairwells and plaster on lath are ordinary work on this hill. Technicians here are licensed, insured, background-checked and drug-tested, and the company has been in one family since 1993.',
+      'Narrow stairwells and plaster on lath are ordinary work on this hill, and the technicians who handle them are licensed, insured, background-checked and drug-tested. The company behind them has been in one family since 1993.',
     sharedFaqs: [
       {
         q: 'How is a mini-split priced for a building in Mount Adams?',

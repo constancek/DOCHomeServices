@@ -27,7 +27,7 @@ export const wetherington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Wetherington',
-        body: 'A spring visit goes like this. A dirty filter is replaced. We shine a light on the evaporator coil, push the condensate drain clear and make sure the pan under it is dry. At the condenser we hose the coil clean and rake out clippings and mulch. Gauges show the refrigerant pressure; if it reads short, something leaks, and that gets its own quote rather than a top-off. The capacitor is metered, the contactor inspected and wire terminals snugged. Blower and airflow are checked, the thermostat is tested, and the system runs a whole cooling cycle. In houses this new, reaching the equipment is easy. Parts wait for your approval.',
+        body: 'In Wetherington, a spring visit opens with the filter, and a dirty one gets replaced. Next comes a flashlight on the evaporator coil, a push to clear the condensate drain and a check that the pan under it is dry. Outside, the condenser coil gets hosed clean and the clippings and mulch raked out. Our gauges read the refrigerant pressure, and a short reading means a leak, which gets its own quote rather than a top-off. We meter the capacitor, inspect the contactor and snug the wire terminals, then check blower and airflow, test the thermostat and run the system through a whole cooling cycle. Houses this new keep the equipment easy to reach, and no part goes in without your approval.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Wetherington',
-        body: 'With most houses here heated by gas, the cooling is usually a standalone air conditioner that sits idle in winter and needs only a spring check. About 30.3% of homes use electric heat, Census figures show, and some of those are heat pumps. A heat pump works in both seasons, so it gets a second visit in fall to test the reversing valve and defrost. See our Heat Pumps page.',
+        body: 'Gas heats most houses here, so the cooling is usually a standalone air conditioner that sits idle through winter and only needs a spring check. Census figures show about 30.3% of homes on electric heat, and some of those are heat pumps. Because a heat pump runs in both seasons, it comes back in fall for a test of the reversing valve and defrost, which our Heat Pumps page covers.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Book AC Maintenance With Us',
     whyParagraph:
-      'Systems that came with the house are most of what we service in Wetherington. Licensed and insured technicians do the work, every employee is background-checked and drug-tested, and the flat price is agreed beforehand.',
+      'Systems that came with the house are most of what we service in Wetherington. Licensed, insured technicians handle them, every employee has been background-checked and drug-tested, and you agree to the flat price beforehand.',
     sharedFaqs: [
       {
         q: 'How much does AC maintenance cost in Wetherington?',
@@ -52,7 +52,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         q: 'What AC maintenance can I do myself?',
-        a: 'Replace the filter when it’s grey, keep mulch beds and shrubs a step back from the outdoor unit, leave registers open and fit new thermostat batteries. The unit’s side panels and the refrigerant tubing are where homeowners should stop; that work belongs to a technician.',
+        a: 'Replace the filter once it turns gray, keep mulch beds and shrubs a step back from the outdoor unit, leave registers open and fit new thermostat batteries. Stop at the unit’s side panels and the refrigerant tubing, since anything past them is a technician’s job.',
       },
     ],
   },

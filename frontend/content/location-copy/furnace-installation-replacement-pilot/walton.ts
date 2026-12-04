@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const walton: LocationServiceCopy = {
   localParagraph:
-    'Walton has two kinds of housing. One home in five predates 1960; there the furnace is usually down in a cellar, often vented into a masonry chimney, on ducts sized for something older. More than half were built after 2000 and take a straight swap with venting in place. Census figures show 59.3% heating with electricity, counting heat pumps and baseboard, plus a few homes on oil. The price is set first, and we’ll say when a repair will do.',
+    'Walton has two kinds of housing. One home in five predates 1960, and there the furnace is usually down in a cellar, often vented into a masonry chimney, on ducts sized for something older. More than half were built after 2000 and take a straight swap with venting in place. Fuel splits the town as well: Census figures show 59.3% heating with electricity, counting heat pumps and baseboard, plus a few homes on oil. Whichever kind of house you have, the price is set first, and we’ll say when a repair will do.',
   emergencyParagraph:
-    'National Weather Service records put January lows near 23F, and an unheated house in Walton is no place for babies, grandparents or anyone sick. Smelling gas means going outdoors, leaving lights and the pilot alone, and phoning the gas company. A carbon monoxide alarm empties the house first. Most calls get same-day replacement if stocked, weekends included.',
+    'National Weather Service records put January lows near 23F, and an unheated house in Walton is no place for babies, grandparents or anyone sick. Before anything else, rule out the dangers: smelling gas means going outdoors, leaving lights and the pilot alone, and phoning the gas company, while a carbon monoxide alarm means emptying the house first. Most calls get same-day replacement if stocked, weekends included.',
   commonIntro:
     'Between the older houses on Main Street and the newer subdivisions in Walton, these are the signs a furnace has had it:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Walton',
-        body: 'We size each furnace from the home’s heat loss through a Cincinnati winter. The old nameplate is no guide, and too large a furnace cycles hard and heats unevenly. The fuel follows the house, so it’s gas on a gas line, electric without one, and oil for the few homes still burning it. A heat pump or dual fuel gets one mention if it fits. On Main Street the chimney and the cellar stairs get a close look; on newer streets it’s the ducts and gas piping. The old furnace leaves with us, and the Boone County permit gets filed.',
+        body: 'We size each furnace from the home’s heat loss through a Cincinnati winter, because the old nameplate is no guide and too large a furnace cycles hard and heats unevenly. The fuel follows the house, so it’s gas on a gas line, electric without one, and oil for the few homes still burning it, and where a heat pump or dual fuel fits, we mention it once. On Main Street the chimney and the cellar stairs get a close look; on newer streets it’s the ducts and gas piping. The old furnace leaves with us, and the Boone County permit gets filed.',
       },
       {
         title: 'Financing a New Furnace in Walton',
@@ -42,19 +42,19 @@ export const walton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Walton Choose Us for Furnace Installation',
     whyParagraph:
-      'From old basements off Main Street to new utility rooms, we replace furnaces across Walton. Every technician is licensed and insured, cleared by background check and drug test; you okay the flat price first, and overtime fees never apply.',
+      'From old basements off Main Street to new utility rooms, we replace furnaces across Walton. Every technician on those jobs is licensed and insured and has cleared a background check and drug test, and you okay the flat price first, with overtime fees never applied.',
     sharedFaqs: [
       {
         q: 'What does a new furnace cost in Walton?',
-        a: 'We give a flat rate before any work. It’s set by the fuel, the size the house needs, the venting, ductwork and access. An old house with a masonry chimney and narrow basement stairs takes more work than a new build with venting in place, and the quote reflects that. Financing is available.',
+        a: 'We give a flat rate before any work, set by the fuel, the size the house needs, the venting, ductwork and access. Those last few explain most of the spread: an old house with a masonry chimney and narrow basement stairs takes more work than a new build with venting in place, and the quote reflects that. Financing is available.',
       },
       {
         q: 'Should I repair or replace a furnace in Walton?',
-        a: 'Newer furnace, single broken part: repair it. Cracked heat exchanger, a pattern of breakdowns, parts no supplier carries, or rooms that stay cold after every fix: replace it. Both prices come to you. Renters should report the problem to the landlord in writing; the owner makes the decision.',
+        a: 'Repair a newer furnace with a single broken part. Replace it if the heat exchanger is cracked, breakdowns keep coming, no supplier carries the parts, or rooms stay cold after every fix. In either case both prices come to you, so you can weigh them. Renters should report the problem to the landlord in writing, since the owner makes the decision.',
       },
       {
         q: 'Can a furnace in Walton be replaced the same day?',
-        a: 'More often than not, yes; with the right furnace sitting in stock it goes in that day, and most replacements are done in a day. Old-town houses may need chimney or vent work before the new unit runs. A furnace on order gets flagged that day, along with the safe options until it comes.',
+        a: 'More often than not, yes; with the right furnace sitting in stock it goes in that day, and most replacements are done in a day. Old-town houses may need chimney or vent work before the new unit runs, which can stretch the job. If the furnace has to be ordered, we flag that the same day and lay out the safe options for heat until it comes.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Census figures place the typical home in Sharonville at 1974, with most built between the 1960s and the 1990s. Half the homes are detached houses and roughly three in ten are in apartment buildings with five or more units. A house from the 1980s or 1990s often has open slots or can get by with load management, while a 1960s panel may be packed. We inspect the panel and total the load first, tell you if the slow cord will do, and quote before any wire is run.',
+    'Census figures place the typical home in Sharonville at 1974, with most built between the 1960s and the 1990s. Half the homes are detached houses and roughly three in ten are in apartment buildings with five or more units. In the houses, the panel’s age sets the job, since one from the 1980s or 1990s often has open slots or can get by with load management, while a 1960s panel may be packed. We inspect the panel and total the load first, tell you if the slow cord will do, and quote before any wire is run.',
   commonIntro:
     'From apartment buildings to detached houses, these four situations come up most in Sharonville.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Sharonville',
-        body: 'A newer build year makes room likely, but only the load calculation confirms it. If there’s capacity, the charger is given a circuit to itself. If there isn’t, you see a price for a controller that throttles charging while the house is busy and a price for a larger panel or service, then choose. The city’s Department of Community Development issues building and electrical permits, so we file there and meet the inspector.',
+        body: 'A newer build year makes room in the panel likely, but only the load calculation confirms it. If there’s capacity, the charger is given a circuit to itself. If there isn’t, you see two prices side by side, one for a controller that throttles charging while the house is busy and one for a larger panel or service, and choose. Either path needs paperwork, and since the city’s Department of Community Development issues building and electrical permits, we file there and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners in Sharonville Choose Us for EV Charger Installation',

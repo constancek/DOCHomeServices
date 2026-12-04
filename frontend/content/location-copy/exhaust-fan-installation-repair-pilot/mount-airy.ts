@@ -12,7 +12,7 @@ export const mountAiry: LocationServiceCopy = {
     },
     {
       q: 'Should I keep the old fan in my 1960s house in Mount Airy?',
-      a: 'It depends what we find above the grille. A sturdy housing feeding a duct that exits the roof can often keep going on a fresh motor or switch. Plenty of fans from that decade were too small the day they went in, though, and a correctly sized unit simply clears the room. You see both prices.',
+      a: 'It depends what we find above the grille. A sturdy housing feeding a duct that exits the roof can often keep going on a fresh motor or switch. Plenty of fans from that decade were too small the day they went in, though, and a correctly sized unit simply clears the room. Since the choice is between a cheaper repair and a fan that actually does the job, you see both prices before deciding.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const mountAiry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Mount Airy',
-        body: 'Three questions decide it, namely how old the fan is, how hard it pulls, and where its air ends up. The year on the deed matters far less. A fan bolted firmly in place and ducted outside generally comes back with a new motor, a snugged-up connection or a new wall switch. A unit that has hung there since the house went up, one that was always too puny for the bath, or one blowing into the attic earns a replacement. Airflow, venting, safety and cost get weighed first, and we walk you through what we saw.',
+        body: 'Three questions decide it, namely how old the fan is, how hard it pulls, and where its air ends up, and the year on the deed matters far less than any of them. A fan bolted firmly in place and ducted outside generally comes back with a new motor, a snugged-up connection or a new wall switch. A unit that has hung there since the house went up, one that was always too puny for the bath, or one blowing into the attic earns a replacement. Before we recommend either, we weigh airflow, venting, safety and cost, and walk you through what we saw.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Mount Airy',
-        body: 'Air that a fan dumps into the attic carries a shower’s worth of water with it. That water condenses on cold roof boards, wets the insulation, and lets mold settle into the rafters. In a one-level house the remedy is usually a short insulated duct over the ceiling joists to a roof cap, sealed at each end. In a two-level house with the bath downstairs, we thread it between joists to a wall cap. Townhouse and condo owners may need the association’s nod before a new outside vent goes in.',
+        body: 'Air that a fan dumps into the attic carries a shower’s worth of water with it. That water condenses on cold roof boards, wets the insulation, and lets mold settle into the rafters, so the fix is getting the air all the way outside. In a one-level house the remedy is usually a short insulated duct over the ceiling joists to a roof cap, sealed at each end. In a two-level house with the bath downstairs, we thread it between joists to a wall cap instead. Townhouse and condo owners may need the association’s nod before a new outside vent goes in, so it helps to ask before the work is booked.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Mount Airy',
-        body: 'Frying, simmering and boiling fill a kitchen with moisture, heat and grease that end up as a sticky coat on cupboard faces and the backsplash. We bring tired kitchen exhaust fans back or swap them for new ones, and every one we touch sends its air outdoors, never into a cabinet or the attic. Cooking feels cooler, and the cleanup goes quicker afterward.',
+        body: 'Frying, simmering and boiling fill a kitchen with moisture, heat and grease that end up as a sticky coat on cupboard faces and the backsplash. We bring tired kitchen exhaust fans back or swap them for new ones, and every one we touch sends its air outdoors, never into a cabinet or the attic. With that air leaving the house instead of settling, cooking feels cooler, and the cleanup goes quicker afterward.',
       },
     ],
     whyTitle: 'Why Residents in Mount Airy Choose Us for Exhaust Fans',

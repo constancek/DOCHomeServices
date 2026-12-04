@@ -4,7 +4,7 @@ export const mountAuburn: LocationServiceCopy = {
   localParagraph:
     'In Mount Auburn, plumbing repair splits between two very different buildings. More than half the housing stood by 1939, much of it 19th-century Italianate and Greek Revival houses now carved into apartments, where taps, toilets and stop valves have been patched for generations. About one in five units dates from 2010 or later, and there the fault is more often a fitting or a pressure imbalance. Census figures show two in three homes rented, so tenants should alert management. We find the fault and agree a fixed price first.',
   emergencyParagraph:
-    'Water from an overflowing toilet or a broken line under an upstairs sink comes through the plaster below fast, and the damage widens hourly. Close the main valve, and keep older relatives off slick floors. From the first freeze, near October 25 by National Weather Service records, outside-wall pipes are at risk. Most repairs are same-day, weekends included.',
+    'Water from an overflowing toilet or a broken line under an upstairs sink comes through the plaster below fast, and the damage widens hourly. Close the main valve to stop it, and keep older relatives off slick floors. Cold weather adds its own risk: from the first freeze, near October 25 by National Weather Service records, outside-wall pipes can burst. Most repairs are same-day, weekends included.',
   commonIntro:
     'Between the carved-up Victorian houses and the newer apartment blocks of Mount Auburn, these are the calls we take most.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Mount Auburn',
-        body: 'Rinse the aerator first when a single tap in Mount Auburn runs weak. When every fixture in a pre-war flat has slowed, the supply is closing up inside, and clean screens won’t restore it. A tub that backs up again soon after clearing has hair matted in the trap or something deeper, and we confirm which before fixing it. Balancing pressure between floors keeps upstairs flats from running short.',
+        body: 'Rinse the aerator first when a single tap in Mount Auburn runs weak. When every fixture in a pre-war flat has slowed, the supply is closing up inside, and clean screens won’t restore it. A tub that backs up again soon after clearing has hair matted in the trap or something deeper, and we confirm which before fixing it. In a building of stacked flats, we also balance pressure between floors so the upstairs units don’t run short.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Plumbing Repair',
@@ -46,7 +46,7 @@ export const mountAuburn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What jobs fall under plumbing repair in Mount Auburn?',
-        a: 'Everyday faults inside a house or flat. We repair running and leaking toilets, dripping taps, worn shower and tub valves, sluggish drains, weak pressure and hidden leaks, and we connect washers and dishwashers. A burst line, a sewer problem or a full repipe goes under its own service.',
+        a: 'It covers the everyday faults inside a house or apartment. We repair running and leaking toilets, dripping faucets, worn shower and tub valves, sluggish drains, weak pressure and hidden leaks, and we connect washers and dishwashers. Bigger jobs, such as a burst line, a sewer problem or a full repipe, each go under their own service.',
       },
       {
         q: 'How much should I expect to pay for plumbing repair in Mount Auburn?',

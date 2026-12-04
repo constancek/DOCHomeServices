@@ -27,16 +27,16 @@ export const clifton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Plenty of Clifton calls end before we’re booked. A dead outlet near a sink or by the back door usually means a GFCI tripped, and that GFCI may sit in another room; reset it. One breaker that tripped while the vacuum and a hair dryer ran, then held, was overloaded, not faulty. Dead bulbs and wall-switched lamp outlets fool a lot of people too. We’re worth booking when ungrounded outlets are the rule throughout the house, fuses still protect the circuits, cords snake under rugs to reach far rooms, or several circuits flicker. Selling a pre-war house that hasn’t had electrical work in years is another reason.',
+        body: 'Plenty of calls in Clifton end before we’re booked. A dead outlet near a sink or by the back door usually means a GFCI tripped, and that GFCI may sit in another room, so find it and reset it. One breaker that tripped while the vacuum and a hair dryer ran, then held, was overloaded, not faulty. Dead bulbs and wall-switched lamp outlets fool a lot of people too. We’re worth booking when ungrounded outlets are the rule throughout the house, fuses still protect the circuits, cords snake under rugs to reach far rooms, or several circuits flicker. Selling a pre-war house that hasn’t had electrical work in years is another reason.',
       },
       {
         title: 'Inspection, Repair or Rewire in Clifton?',
-        body: 'Let the findings decide; a 1938 date alone tells us little. Many problems are repairs: a loose lug, a breaker that no longer trips cleanly, no GFCI protection near water. A panel that’s too small for an addition or showing heat damage is a replacement. If cloth or knob-and-tube wiring still serves most rooms, we price rewiring alongside the spot repairs so you can see both. You keep the report and choose who does the work. Permitted jobs in Clifton are inspected by IBI for the city, and we arrange that.',
+        body: 'Let the findings decide; a 1938 date alone tells us little. Many problems turn out to be repairs, such as a loose lug, a breaker that no longer trips cleanly or no GFCI protection near water. A panel that’s too small for an addition or showing heat damage is a replacement. If cloth or knob-and-tube wiring still serves most rooms, we price rewiring alongside the spot repairs so you can see both costs before deciding. The report is yours to keep, and you choose who does the work. Whoever does it, permitted jobs in Clifton are inspected by IBI for the city, and we arrange that inspection for the work we take on.',
       },
     ],
     whyTitle: 'Why Clifton Homeowners and Landlords Call Us',
     whyParagraph:
-      'Clifton has some of the city’s largest old houses and plenty of apartment buildings, and we inspect both. Our electricians are licensed and insured, background-checked and drug-tested. We’re family owned since 1993.',
+      'Clifton has some of the city’s largest old houses and plenty of apartment buildings, and we inspect both kinds. The electricians who do that work are licensed and insured, background-checked and drug-tested, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Clifton?',

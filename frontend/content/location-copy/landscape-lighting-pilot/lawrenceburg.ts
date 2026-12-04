@@ -12,11 +12,11 @@ export const lawrenceburg: LocationServiceCopy = {
     },
     {
       q: 'Can I add yard lights to a house in the historic downtown?',
-      a: 'Most landscape lights sit low in the yard and out of view by day. Lawrenceburg has its own Historic Preservation Commission, so if a fixture would go on the street face of the house, we ask the city first. Path lights, uplights and step lights set into beds stay low and discreet.',
+      a: 'Usually, yes, because most landscape lights sit low in the yard and out of view by day. Path lights, uplights and step lights set into beds stay low and discreet. The exception is a fixture on the street face of the house: Lawrenceburg has its own Historic Preservation Commission, so for one of those we ask the city first.',
     },
     {
       q: 'I rent in Lawrenceburg. Can I have yard lights put in?',
-      a: 'Only with the landlord’s approval, since the system goes into the owner’s ground and onto the owner’s power. The landlord or property manager books the work and approves the price. If you’d like lighting along a dark walk, put the request to them in writing.',
+      a: 'Only with the landlord’s approval, since the system goes into the owner’s ground and onto the owner’s power. For the same reason, the landlord or property manager books the work and approves the price. If you’d like lighting along a dark walk, put the request to them in writing.',
     },
   ],
   overrides: {
@@ -35,11 +35,11 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Lawrenceburg',
-        body: 'Layering gives a yard depth without the overlit look. Trees and the face of the house get accent light, the walk and drive get path light, and a stone wall, a flight of steps or a planting bed gets feature light. On a small lot near downtown, aim for a soft glow that stays out of the house next door. On a subdivision lot, aim for even light from the curb to the back door. Both give you safer footing, lit entries and dark corners brought up, curb appeal and a yard worth using after sunset. We plan it with you, install, bury the cable and test.',
+        body: 'Layering gives a yard depth without the overlit look. Trees and the face of the house get accent light, the walk and drive get path light, and a stone wall, a flight of steps or a planting bed gets feature light. On a small lot near downtown, aim for a soft glow that stays out of the house next door. On a subdivision lot, aim for even light from the curb to the back door. Whichever lot you have, the result is safer footing, lit entries and dark corners brought up, curb appeal and a yard worth using after sunset. We plan it with you, install, bury the cable and test.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Lawrenceburg',
-        body: 'A 12-volt transformer runs most yards here, so the system is low-voltage, cheap to operate and safe to handle. Each run gets burial-rated cable matched to its length, joints are sealed rather than twisted, and the transformer keeps headroom on a GFCI outlet set above the drift line. You pay by fixture and by cable length. Line-voltage fixtures or a new circuit usually need a permit, and we pull it where one is needed.',
+        body: 'A 12-volt transformer runs most yards here, so the system is low-voltage, cheap to operate and safe to handle. Each run gets burial-rated cable matched to its length, joints are sealed rather than twisted, and the transformer keeps headroom on a GFCI outlet set above the drift line. With a setup like that, you pay by fixture and by cable length. Line-voltage fixtures or a new circuit are a different matter, since they usually need a permit, and we pull it where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Landscape Lighting',

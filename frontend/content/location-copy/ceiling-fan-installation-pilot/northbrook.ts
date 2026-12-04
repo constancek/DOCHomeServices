@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Northbrook is a 1960s and 1970s place, with a median build year of 1970 by Census figures, and seven in ten homes are detached houses off Colerain Avenue and Pippin Road. The bedrooms in those houses have flat ceilings and a shallow pancake box put up for a light, never asked to hold a fan. Family rooms opened up in later remodels often want something bigger. We pull the canopy to check that box, tell you if one firmer screw is the fix, and quote before the fixture is down.',
+    'Northbrook is a 1960s and 1970s place, with a median build year of 1970 by Census figures, and seven in ten homes are detached houses off Colerain Avenue and Pippin Road. The bedrooms in those houses have flat ceilings and a shallow pancake box put up for a light, never asked to hold a fan. Family rooms opened up in later remodels raise a different question, because they often want a bigger fan than the box above them was meant for. In either room we pull the canopy to check that box, tell you if one firmer screw is the fix, and quote before the fixture is down.',
   commonIntro:
     'Houses from the 1960s and 70s, with apartments and townhouses scattered among them, produce most of the fan calls we get in Northbrook.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Northbrook',
-        body: 'Size follows the room. Bedrooms from the 1960s are snug, so a short-bladed fan keeps the blades from crowding the walls, while a family room or a kitchen opened to the living room has space for a longer span. In Northbrook, houses from that era mostly have flat ceilings at the usual height, which suits a hugger or a stubby rod, and a long down rod earns its place only under a raised or angled ceiling. Covered patios still need a weather-rated fan. A room lit by a single ceiling fixture should get a fan that carries a light. Compare airflow ratings, since the higher one moves more air.',
+        body: 'Size follows the room. Bedrooms from the 1960s are snug, so a short-bladed fan keeps the blades from crowding the walls, while a family room or a kitchen opened to the living room has space for a longer span. In Northbrook, houses from that era mostly have flat ceilings at the usual height, which suits a hugger or a stubby rod, and a long down rod earns its place only under a raised or angled ceiling. Covered patios need a weather-rated fan whatever the size. A room lit by a single ceiling fixture should get a fan that carries a light, so the room keeps its overhead light. Between two fans that fit, compare airflow ratings, since the higher one moves more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Northbrook',
-        body: 'Owners can fix plenty. Snug the blade screws and the bracket, and if the sway won’t quit, press one of the kit’s adhesive weights onto whichever blade rides low. A dead remote wants a battery. A dead fan may just have its chain pulled to off or its wall switch flipped down. Reverse the motor toggle in spring and again in fall. Past that, the work belongs to a licensed electrician, for swapping a box nobody rated for a fan, running new wire or a switch, reaching a sloped ceiling, or tracing a hum, a hot smell or blinking lights. Recessed Lighting or Lighting Fixture Installation can come along.',
+        body: 'Owners can fix plenty. Snug the blade screws and the bracket, and if the sway won’t quit, press one of the kit’s adhesive weights onto whichever blade rides low. A dead remote wants a battery, and a dead fan may just have its chain pulled to off or its wall switch flipped down. While you are up there, reverse the motor toggle in spring and again in fall. Past that, the work belongs to a licensed electrician, whether it is swapping a box nobody rated for a fan, running new wire or a switch, reaching a sloped ceiling, or tracing a hum, a hot smell or blinking lights. If the room needs more light as well, Recessed Lighting or Lighting Fixture Installation can come along.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Northbrook',
-        body: 'About a third of homes in Northbrook heat with electricity, and that warm air rises off the vents and parks at the ceiling just as furnace air does. Switch the fan to winter rotation and leave it on low. The blades steer the warmth down to the couch, the room evens out, and whatever heats the house doesn’t run as long. A fan held by a fan-rated box is safe to run like this until spring.',
+        body: 'About a third of homes in Northbrook heat with electricity, and that warm air rises off the vents and parks at the ceiling just as furnace air does. To bring it back down, switch the fan to winter rotation and leave it on low, so the blades steer the warmth down to the couch. The room evens out, and whatever heats the house doesn’t have to run as long to keep it comfortable. As long as the fan hangs from a fan-rated box, it is safe to run like this all the way until spring.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Ceiling Fans',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'A new AC in Sharonville is usually a direct swap. Census figures show most housing went up between 1960 and 1999, so ductwork, a pad and a disconnect are generally there already. Roughly three in ten homes are in buildings of five or more apartments, where replacements are the owner’s decision. Mill Creek runs through the city, so we ask about past flooding before deciding where a condenser should sit. The price is fixed before any work, and you’ll hear about it if a repair would do.',
+    'A new AC in Sharonville is usually a direct swap, because Census figures show most housing went up between 1960 and 1999, and the ductwork, pad and disconnect are generally there already. Where the condenser goes still takes some thought. Mill Creek runs through the city, so we ask about past flooding before deciding where a new one should sit. Roughly three in ten homes are in buildings of five or more apartments, and there replacements are the owner’s decision. In every case the price is fixed before any work, and you’ll hear about it if a repair would do instead.',
   emergencyParagraph:
-    'Infants, elderly neighbors and anyone with a heart condition are the ones heat puts in danger. In this area the July normal high sits at 86F, the National Weather Service reports. If the indoor unit is leaking through a ceiling, turn the system off. When a matching unit is in the warehouse, we usually swap it that day, weekends included.',
+    'Infants, elderly neighbors and anyone with a heart condition are the ones heat puts in danger, and in this area the July normal high sits at 86F, the National Weather Service reports. If the indoor unit is leaking through a ceiling, turn the system off first. When a matching unit is in the warehouse, we usually swap it that day, weekends included, so those people spend less time in a hot house.',
   commonIntro:
     'Across split-levels, apartment complexes and the city’s mobile homes, these are the signs that usually lead to a new AC.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Sharonville, and When a Repair Will Do',
-        body: 'The AC decides it, not the decade the house was built. When a fairly new system fails because of one part, whether a burned contactor, a dead capacitor, a stalled outdoor fan motor or one leaking fitting, we fix it and say so. A seized compressor, a coil losing refrigerant, a third breakdown inside two summers, parts no longer made, or upstairs rooms that stay hot after every fix are the cues to replace. Owners who’d rather not gamble on July book in spring, and landlords often work through a building a few units at a time. One written quote shows both prices.',
+        body: 'The AC decides it, not the decade the house was built. When a fairly new system fails because of one part, whether a burned contactor, a dead capacitor, a stalled outdoor fan motor or one leaking fitting, we fix it and say so. The cues to replace look different: a seized compressor, a coil losing refrigerant, a third breakdown inside two summers, parts no longer made, or upstairs rooms that stay hot after every fix. Owners who’d rather not gamble on July book in spring, and landlords often work through a building a few units at a time. One written quote shows both prices.',
       },
       {
         title: 'Choosing the Right New AC in Sharonville',
-        body: 'We run a heat-gain calculation for each home or apartment, because an oversized system cools in bursts and never dries the air out properly. The ducts are pressure-tested and measured. The condenser is paired with a coil that suits the furnace or air handler, then set level on a pad, raised on lots that have flooded. Plenty of homes here heat with electricity, and if yours has an electric furnace, a heat pump is worth a quote. We pull the permit, then haul away the old unit with its refrigerant recovered.',
+        body: 'We run a heat-gain calculation for each home or apartment, because an oversized system cools in bursts and never dries the air out properly. The ducts get pressure-tested and measured too, since they have to carry whatever the new system puts out. The condenser is paired with a coil that suits the furnace or air handler, then set level on a pad, raised on lots that have flooded. Plenty of homes here heat with electricity, and if yours has an electric furnace, a heat pump is worth a quote. We pull the permit, then haul away the old unit with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Sharonville',
-        body: 'A dead AC rarely waits for the budget to be ready, which is what financing is for. Approval gives an on-the-spot credit decision, and clearing the balance early costs nothing more. We settle the flat-rate price before any work, so the install goes ahead now rather than after you’ve saved. Apartment owners in Sharonville can put several units under one financing arrangement.',
+        body: 'A dead AC rarely waits for the budget to be ready, which is what financing is for. Approval gives an on-the-spot credit decision, so you know where you stand while the house is still warm, and clearing the balance early costs nothing more. We settle the flat-rate price before any work, which means the amount you finance is known from the start and the install goes ahead now rather than after you’ve saved. In Sharonville, apartment owners facing more than one tired system can put several units under one financing arrangement.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Sharonville Choose Us for AC Installation',

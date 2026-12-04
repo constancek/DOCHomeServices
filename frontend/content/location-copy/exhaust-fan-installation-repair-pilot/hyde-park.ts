@@ -27,7 +27,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Hyde Park',
-        body: 'Go by the fan. Plenty of 1930s houses in Hyde Park got a fan during a remodel a few years back, and when one of those falters, swapping the motor, snugging a loose wire or putting in a new switch usually cures it, so long as the box in the ceiling is firm and the duct exits the house. Replacement makes more sense for a fan that drones while the steam hangs there, or a small unit that was meant for a half bath and now serves a shower. A fan matched to the room drags steam out faster. We compare airflow, venting, safety and cost and quote both routes.',
+        body: 'Go by the fan. Plenty of 1930s houses in Hyde Park got a fan during a remodel a few years back, and when one of those falters, swapping the motor, snugging a loose wire or putting in a new switch usually cures it, so long as the box in the ceiling is firm and the duct exits the house. Replacement makes more sense for a fan that drones while the steam hangs there, or a small unit that was meant for a half bath and now serves a shower, because a fan matched to the room drags steam out faster. We compare airflow, venting, safety and cost and quote both routes.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Hyde Park',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Spring Grove Village, the old Winton Place, has a median build year of 1938 in Census figures, and nothing was built since 2010. In houses that age the panel is often small, or crowded with add-on circuits, and that decides whether a surge device can go in. Central air and newer furnaces came later to many of them, bringing control boards a surge can kill. About four in ten homes are rented. The panel gets checked first, you’ll hear if strips would do, and the price is fixed before work.',
+    'Spring Grove Village, the old Winton Place, has a median build year of 1938 in Census figures, and nothing was built since 2010. In houses that age the panel is often small or crowded with add-on circuits, and that decides whether a surge device can go in. Many of them gained central air and newer furnaces later on, and those brought control boards a surge can kill. About four in ten homes are rented. So the panel gets checked first, you’ll hear if strips would do, and the price is fixed before work.',
   commonIntro:
     'In older houses and the equipment added to them since, surge protection calls here usually start with one of these.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Spring Grove Village',
-        body: 'Plenty of households in Spring Grove Village have no use for a panel unit. A tenant whose gear is a TV, a laptop and a router is covered by two quality strips, and we’ll say so. The math shifts in a house near the cemetery running central air, a gas furnace, a dishwasher and fridge with circuit boards, and something online in every room. There the panel unit takes the first hit and strips guard the delicate items. In an old house, flicker or repeated tripping often means a loose splice or a worn panel, so we chase that first. Toss a strip that has absorbed a heavy hit.',
+        body: 'Plenty of households in Spring Grove Village have no use for a panel unit. A tenant whose gear is a TV, a laptop and a router is covered by two quality strips, and we’ll say so. The math shifts in a house near the cemetery running central air, a gas furnace, a dishwasher and fridge with circuit boards, and something online in every room. There the panel unit takes the first hit and strips guard the delicate items. In an old house, flicker or repeated tripping often means a loose splice or a worn panel, so we chase that first. As for the strips themselves, toss any strip that has absorbed a heavy hit, because it may not protect you the next time.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Spring Grove Village',
-        body: 'A surge device wants an unused slot and a correct spot, and a box that has served an old house for decades is often out of room. A full or worn-out panel gets fixed first, through Electrical Panel Replacement if repair isn’t enough, and you decide. It goes in to code and the maker’s instructions. This city neighborhood falls under Inspection Bureau, Inc. (IBI) for electrical permits and inspections; we file and meet the inspector.',
+        body: 'A surge device wants an unused slot and a correct spot, and a box that has served an old house for decades is often out of room. A full or worn-out panel gets fixed first, through Electrical Panel Replacement if repair isn’t enough, and you decide which. The device then goes in to code and the maker’s instructions. This city neighborhood falls under Inspection Bureau, Inc. (IBI) for electrical permits and inspections, so we file with them and meet the inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Spring Grove Village Choose Us for Surge Protection',

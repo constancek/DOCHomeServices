@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greendale: LocationServiceCopy = {
   localParagraph:
-    'Greendale was laid out in 1852, but most houses our plumbers visit there date from the postwar decades, with Census figures putting the median at 1958. Threaded galvanized steel was still common for water lines back then, and it narrows with rust until a joint gives way. Close to nine households in ten own the home they live in, so owners usually make the call themselves. Water comes from the city’s own utility. Before any cutting, you see the fault and approve our written price.',
+    'Greendale was laid out in 1852, but most houses our plumbers visit there date from the postwar decades, with Census figures putting the median at 1958. Threaded galvanized steel was still common for water lines back then, carrying water from the city’s own utility, and it narrows with rust until a joint gives way. Close to nine households in ten own the home they live in, so owners usually make the call themselves. Before any cutting, you see the fault and approve our written price.',
   emergencyParagraph:
-    'A burst line upstairs will keep raining through the ceiling until somebody shuts the main, often found where the service enters the basement. Wet drywall and carpet left too long grow mold, the worst news for anyone asthmatic. Lines inside exterior walls freeze first. Our crew reaches most of Greendale’s burst pipes within the day, weekends no exception.',
+    'A burst line upstairs will keep raining through the ceiling until somebody shuts the main, often found where the service enters the basement. Wet drywall and carpet left too long grow mold, the worst news for anyone asthmatic. In a cold snap, the lines inside exterior walls are the ones that freeze first. Our crew reaches most burst pipes in Greendale within the day, weekends no exception.',
   commonIntro:
     'Postwar plumbing in Greendale usually gives a few warnings before it fails outright.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'Are drain openers from the store safe for older drains in Greendale?',
-        a: 'Not really. Caustic openers keep eating at whatever pipe they sit in, and a cast-iron or galvanized drain from the 1950s has little wall to spare. You can end up with the clog intact and a fresh leak beside it. A camera inspection identifies the blockage properly.',
+        a: 'Not really. Caustic openers keep eating at whatever pipe they sit in, and a cast-iron or galvanized drain from the 1950s has little wall to spare, so you can end up with the clog intact and a fresh leak beside it. A camera inspection identifies the blockage properly and lets us clear it without that damage.',
       },
     ],
   },

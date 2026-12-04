@@ -2,19 +2,19 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Most owners in Westwood are surprised to learn after a storm that the meter box on their wall is theirs, not the utility’s, so a box pulled loose is their repair to arrange. Census figures say roughly two households in three rent here, and close to half of all homes sit in buildings holding five or more units, mostly raised between the 1940s and the 1970s. Older panels and original cable can carry storm damage beyond what’s first visible. We photograph it and settle the price with the owner first.',
+    'Most owners in Westwood are surprised to learn after a storm that the meter box on their wall is theirs, not the utility’s, so a box pulled loose is their repair to arrange. Census figures say roughly two households in three rent here, and close to half of all homes sit in buildings holding five or more units, mostly raised between the 1940s and the 1970s. Buildings that age often still run older panels and original cable, which can carry storm damage beyond what’s first visible, so we photograph all of it and settle the price with the owner first.',
   emergencyParagraph:
-    'In Westwood, a storm can strand a whole apartment block with no furnace, no cooling and a silent sump pump, rain or not. Ring 911 and Duke Energy Ohio before anyone else whenever a wire is down. Owners flood the phones the next morning, but our electricians still reach most calls the same day, weekends included.',
+    'In Westwood, a storm can strand a whole apartment block with no furnace, no cooling and a silent sump pump, rain or not. Whenever a wire is down, ring 911 and Duke Energy Ohio before anyone else, because a downed line is theirs to make safe. Owners flood the phones the next morning, but our electricians still reach most calls the same day, weekends included.',
   commonIntro:
     'Across Westwood, from big apartment buildings to single houses, these storm repairs come up most:',
   localFaqs: [
     {
       q: 'My apartment in Westwood is dark after a storm. Who books the repair?',
-      a: 'Not directly. Your landlord or the office arranges it, so give them a written report and some photos. Ohio’s ORC 5321.04 puts landlords on the hook for keeping the electrical systems they supply in good and safe working order. We carry out the repair for the owner, and the lease is a matter for you and them.',
+      a: 'Your landlord or the office books it, not you directly, so give them a written report and some photos. Ohio’s ORC 5321.04 puts landlords on the hook for keeping the electrical systems they supply in good and safe working order. We carry out the repair for the owner, and the lease is a matter for you and them.',
     },
     {
       q: 'Do condo or townhouse owners in Westwood need approval for storm repairs?',
-      a: 'It can. Damage on a shared meter bank or the building’s outside walls may need the association to approve the work first. We photograph it, explain the repair to the board or its manager and keep things moving so nobody’s reconnect is delayed.',
+      a: 'They may. Damage on a shared meter bank or the building’s outside walls can need the association to approve the work first. We photograph it, explain the repair to the board or its manager and keep things moving so nobody’s reconnect is delayed.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Westwood',
-        body: 'The parking lot lights are on across the road, yet your hallway is black. When the neighbours are lit and you aren’t, the storm has broken equipment the landlord or owner answers for, the meter box included, to most people’s surprise. Poles, the overhead line to the building and the meter belong to the utility. From the panel out to the weatherhead, with the meter box, the mast and its hardware in between, the rest belongs to the owner. Crews won’t energise any of it while it’s damaged. We photograph the damage, repair it, file with Inspection Bureau, Inc. (IBI), see it through inspection and set up the reconnect.',
+        body: 'The parking lot lights are on across the road, yet your hallway is black. When the neighbors are lit and you aren’t, the storm has broken equipment that the landlord or owner answers for, and to most people’s surprise that includes the meter box. The utility owns the poles, the overhead line to the building and the meter. Everything from the panel out to the weatherhead, with the meter box, the mast and its hardware in between, belongs to the owner, and crews won’t energize any of it while it’s damaged. That owner’s side is the part we handle: we photograph the damage, repair it, file with Inspection Bureau, Inc. (IBI), see it through inspection and set up the reconnect.',
       },
       {
         title: 'Storm Safety Before the Repair in Westwood',
@@ -42,7 +42,7 @@ export const westwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Westwood Call Us After a Storm',
     whyParagraph:
-      'When a storm blacks out a building, landlords and homeowners ring our licensed electricians. You can expect photos for the insurance claim, the mast, meter base or entrance cable rebuilt, us beside the inspector and a price settled before work.',
+      'When a storm blacks out a building, landlords and homeowners ring our licensed electricians, and the price is settled before work. We take photos for the insurance claim, rebuild the mast, meter base or entrance cable, and stand beside the inspector when they come.',
     sharedFaqs: [
       {
         q: 'Why is my building in Westwood without power when the street has it?',
@@ -50,7 +50,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'What does an insurer need after storm damage in Westwood?',
-        a: 'An adjuster wants proof of the damage before anyone tidies it up, so photos come before the repair, plus an invoice with each item spelled out. Storm damage on the owner’s side of the meter belongs with the owner’s insurer, not the utility. We take the photos and write the invoice, and qualifying homeowners can use financing.',
+        a: 'An adjuster wants proof of the damage before anyone tidies it up, so photos come before the repair, plus an invoice with each item spelled out. Storm damage on the owner’s side of the meter belongs with the owner’s insurer, not the utility. We take those photos before the work starts and write the invoice item by item, and qualifying homeowners can use financing for the repair.',
       },
       {
         q: 'How soon can an electrician reach Westwood after a storm?',

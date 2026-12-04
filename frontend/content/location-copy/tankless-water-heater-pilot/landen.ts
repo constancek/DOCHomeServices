@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Landen is an all-electric place for the most part: Census figures show 88.4% of homes heat with electricity, and only about one in ten with gas. So a tankless heater here is usually an electric model, and the question is the panel. A 1980s panel may not have the spare capacity a whole-house electric unit draws, and adding it is part of the job. Condos and townhomes add tight closets. We look at the panel first and set the price before any work.',
+    'Landen is an all-electric place for the most part: Census figures show 88.4% of homes heat with electricity, and only about one in ten with gas. So a tankless heater here is usually an electric model, and the question is the panel. A 1980s panel may not have the spare capacity a whole-house electric unit draws, and adding it is part of the job. In condos and townhomes, tight closets put a second limit on what fits. We look at the panel first and set the price before any work.',
   emergencyParagraph:
-    'Water leaking at the unit: close the cold valve below it, then switch the breaker off. If the house has gas and you smell it, leave, flip nothing and phone the gas company outdoors. CO alarm: out first. No hot water is hard on babies, older relatives and anyone ill, so most calls get a same-day visit, weekends included.',
+    'If water is leaking at the unit, close the cold valve below it, then switch the breaker off. If the house has gas and you smell it, leave, flip nothing and phone the gas company from outdoors. When a CO alarm sounds, get everyone out first. No hot water is hard on babies, older relatives and anyone ill, so most calls get a same-day visit, weekends included.',
   commonIntro:
     'Tankless calls from around the lake in Landen usually look like this:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Landen',
-        body: 'An electric tankless heater uses heating elements that switch on the moment water starts moving, so there’s no stored supply to run down, and it mounts flat on a wall, which helps in a townhome closet. In Landen the deciding factor is nearly always the panel: these units pull heavy current, and an older service may need an upgrade first. Peak demand matters too. A family that rarely overlaps showers, with an electric tank that still heats fine, is better off with a like-for-like tank swap, and we’ll say so. Financing is available, with an instant credit decision and no prepayment penalties.',
+        body: 'An electric tankless heater uses heating elements that switch on the moment water starts moving, so there’s no stored supply to run down, and it mounts flat on a wall, which helps in a townhome closet. In Landen the deciding factor is nearly always the panel: these units pull heavy current, and an older service may need an upgrade first. Peak demand matters too, because the heater has to keep up when showers overlap. A family that rarely overlaps showers, with an electric tank that still heats fine, is better off with a like-for-like tank swap, and we’ll say so. Where tankless does make sense, financing is available, with an instant credit decision and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Landen, and When You Don’t Need It',
@@ -37,12 +37,12 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Maintenance in Landen',
-        body: 'Electric units collect mineral scale on their elements and in the exchanger like any other, so once a year we pump descaling solution through the service valves and flush it out. We clean the inlet screen, check wiring connections and breakers, and on a gas unit the exhaust and condensate drain. Last, we test flow and heat at a tap.',
+        body: 'Electric tankless units collect mineral scale on their elements and in the exchanger like any other heater, so once a year we pump descaling solution through the service valves and flush it out. While the unit is open we clean the inlet screen and check the wiring connections and breakers, and on a gas unit we also look at the exhaust and the condensate drain. The visit ends at a tap, where we test flow and heat to confirm the unit is doing its job.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Panel checks, electric units and condo closets are most of our tankless work in Landen. Licensed and insured technicians, background checked and drug tested, flat prices agreed first, family owned since 1993.',
+      'Panel checks, electric units and condo closets make up most of our tankless work in Landen. The technicians doing it are licensed and insured, background checked and drug tested, and they work for a company family owned since 1993, with flat prices agreed first.',
     sharedFaqs: [
       {
         q: 'What sets the price of a tankless job in Landen?',

@@ -10,7 +10,7 @@ export const crescentSprings: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does my condo association in Crescent Springs need to approve mast work?',
-      a: 'Ask first. Mast and meter work happens on the outside of the building, and many associations want to sign off on exterior jobs before they start. Check your bylaws or call the board, then put us on the calendar. If you rent, tell your landlord about the damage, since the owner arranges the fix.',
+      a: 'Ask first. Mast and meter work happens on the outside of the building, and many associations want to sign off on exterior jobs before they start, so check your bylaws or call the board, then put us on the calendar. Renters have a different first step: tell your landlord about the damage, since the owner is the one who arranges the fix.',
     },
     {
       q: 'My home in Crescent Springs is newer. Why is the mast damaged?',
@@ -33,11 +33,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Crescent Springs',
-        body: 'Storms bring in most of the mast work we do in Crescent Springs. A limb dropping onto the overhead line pulls on the pipe at your roof, since the house end gives way long before a pole would, and steady wind leans it more gradually. The real danger is the seal around the pipe or the hook holding the line letting go. Rain then reaches the meter base, and Duke won’t restore power to a damaged service. Your insurer, not the utility, is where storm damage to your own equipment goes. Once the weather passes, look up from the driveway and check that the pipe stands straight.',
+        body: 'Storms bring in most of the mast work we do in Crescent Springs. A limb dropping onto the overhead line pulls on the pipe at your roof, since the house end gives way long before a pole would, and steady wind leans it more gradually. The real danger comes when the seal around the pipe or the hook holding the line lets go, because rain then reaches the meter base, and Duke won’t restore power to a damaged service. Storm damage to your own equipment goes to your insurer, not the utility. Once the weather passes, look up from the driveway and check that the pipe stands straight.',
       },
       {
         title: 'The Utility’s Side and Yours in Crescent Springs',
-        body: 'The overhead line belongs to Duke as far as the hook on your wall, and so does the meter. Under that hook, the weatherhead, pipe, riser and its cable, and the meter box are the owner’s to keep up. Duke cuts the service, our crew is usually done within one working day, the inspector looks it over, and Duke restores power. You’ll have the permit filed the day you book.',
+        body: 'The overhead line belongs to Duke as far as the hook on your wall, and so does the meter. Everything under that hook, the weatherhead, pipe, riser and its cable, and the meter box, is the owner’s to keep up, and that is the part we repair. Duke cuts the service first, our crew is usually done within one working day, the inspector looks it over, and then Duke restores power. You’ll have the permit filed the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for Mast Repair',
@@ -46,7 +46,7 @@ export const crescentSprings: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should mast repair cost in Crescent Springs?',
-        a: 'Once we’ve inspected the service entrance, we give you one firm price. A full rebuild costs more than a repair, and new cable, new flashing and the permit all add to it. Financing is available to homeowners who qualify. Nothing starts until you agree to the number.',
+        a: 'Once we’ve inspected the service entrance, we give you one firm price. A full rebuild costs more than a repair, and new cable, new flashing and the permit each add to it, so the number reflects what your mast actually needs. Nothing starts until you agree to it, and financing is available to homeowners who qualify.',
       },
       {
         q: 'How long will a mast repair in Crescent Springs keep my power off?',

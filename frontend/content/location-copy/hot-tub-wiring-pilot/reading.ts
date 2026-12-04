@@ -35,7 +35,7 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Reading',
-        body: 'Back patios on narrow lots hold most of the spas we wire around Reading. Fittings and conduit are weather-rated, sealed against rain and winter freeze. The disconnect stays in view of the tub without crowding it, all metal near the water is bonded, and we handle the permit and inspection. Where a yard floods, we mount the equipment as high as the layout allows.',
+        body: 'Back patios on narrow lots hold most of the spas we wire around Reading, so the equipment has to fit tight spaces and stand up to the weather. Fittings and conduit are weather-rated, sealed against rain and winter freeze. The disconnect stays in view of the tub without crowding it, and all metal near the water is bonded. Where a yard floods, we mount the equipment as high as the layout allows, and we handle the permit and inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Hot Tub Wiring',

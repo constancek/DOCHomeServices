@@ -27,11 +27,11 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Cold Spring',
-        body: 'For an older ranch here, the main gain is getting rid of aluminum wire, which swells and shrinks more than copper, slowly loosens its terminals and builds heat there. For a newer house it comes down to capacity. Extra circuits stop the existing ones from straining and leave room for a heat pump, an electric range, an EV charger outlet and smart lighting, all inside current code. Electrical faults are one of the main ways houses catch fire, so retiring overloaded or worn circuits cuts that risk. Power stays steadier, and the house keeps its value when it sells.',
+        body: 'For an older ranch here, the main gain is getting rid of aluminum wire, which swells and shrinks more than copper, slowly loosens its terminals and builds heat there. For a newer house it comes down to capacity, since extra circuits stop the existing ones from straining and leave room for a heat pump, an electric range, an EV charger outlet and smart lighting, all inside current code. Either house gains on safety, because electrical faults are one of the main ways houses catch fire, and retiring overloaded or worn circuits cuts that risk. Power stays steadier as well, and the house keeps its value when it sells.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Cold Spring',
-        body: 'Here, most jobs turn out partial, and testing is how we know. A weak run or two, one room, dedicated lines for a remodeled kitchen or grounded outlets in place of two-prong ones all fit that. When aluminum shows up throughout a house, we quote the complete rewire and the partial side by side, with new breakers, a rebalanced load and a panel upgrade if the old one can’t keep up. The choice is yours. Push the reset on any tripped GFCI in the garage, kitchen, bath or patio first, and remember one dead outlet often just needs replacing.',
+        body: 'Here, most jobs turn out partial, and testing is how we know. A weak run or two, one room, dedicated lines for a remodeled kitchen or grounded outlets in place of two-prong ones all fit that. When aluminum shows up throughout a house, we quote the complete rewire and the partial side by side, with new breakers, a rebalanced load and a panel upgrade if the old one can’t keep up, and the choice is yours. Before any of that, push the reset on any tripped GFCI in the garage, kitchen, bath or patio, and remember one dead outlet often just needs replacing rather than new wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Cold Spring',

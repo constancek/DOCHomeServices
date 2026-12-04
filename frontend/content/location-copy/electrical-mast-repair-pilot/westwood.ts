@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is Cincinnati’s biggest neighborhood by population and area, and its houses mostly arrived between the 1940s and the late 1970s. Census figures put just a fifth of homes before 1940. Close to two households in three rent, while a third of homes stand alone as detached houses. On a house from the 1950s or 1960s, the pipe up the side wall and the cable inside it may never have been swapped. We trace the whole entrance, cap to meter, and quote before lifting a tool.',
+    'Westwood is Cincinnati’s biggest neighborhood by population and area, and its houses mostly arrived between the 1940s and the late 1970s; Census figures put just a fifth of homes before 1940. Close to two households in three rent, while a third of homes stand alone as detached houses. Whichever kind you have, age is what we watch: on a house from the 1950s or 1960s, the pipe up the side wall and the cable inside it may never have been swapped. We trace the whole entrance, cap to meter, and quote before lifting a tool.',
   emergencyParagraph:
-    'A limb that wrenched the pipe off the siding, crackling or sparks up at the cap, or lights gone in half the rooms all count as urgent. Wires lying in the yard may still carry power, so keep everyone away and phone Duke Energy Ohio. For your side of the hookup, we’re usually out the same day, weekends included.',
+    'A limb that wrenched the pipe off the siding, crackling or sparks up at the cap, or lights gone in half the rooms all count as urgent. If wires are lying in the yard, they may still carry power, so keep everyone away and phone Duke Energy Ohio. The utility handles its own lines, and for your side of the hookup, we’re usually out the same day, weekends included.',
   commonIntro:
     'Owners of Westwood’s houses and apartment blocks tend to notice one of these first:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Westwood',
-        body: 'Wind and falling branches cause most of the bent masts we straighten in Westwood. Picture a limb draped across the overhead wires to your house. The pole shrugs it off, so the strain travels to the pipe on your wall instead. Months of gusts can lean it the same way. Once the roof boot or the clamp holding the wires pulls loose, rain finds a path in, and the utility won’t restore service until that’s sorted. Insurance handles storm damage on the owner’s equipment, and the utility doesn’t. After a rough night, stand at the curb to see that the pipe is plumb and the meter can sits snug.',
+        body: 'Wind and falling branches cause most of the bent masts we straighten in Westwood. Picture a limb draped across the overhead wires to your house: the pole shrugs it off, so the strain travels to the pipe on your wall instead, and months of gusts can lean it the same way. Once the roof boot or the clamp holding the wires pulls loose, rain finds a path in, and the utility won’t restore service until that’s sorted. The bill follows the equipment, so storm damage on the owner’s side goes to insurance, not the utility. After a rough night, stand at the curb to see that the pipe is plumb and the meter can sits snug.',
       },
       {
         title: 'The Utility’s Side and Yours in Westwood',

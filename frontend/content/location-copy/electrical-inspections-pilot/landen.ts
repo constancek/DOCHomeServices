@@ -16,7 +16,7 @@ export const landen: LocationServiceCopy = {
     },
     {
       q: 'I rent a Landen condo. Who books the inspection?',
-      a: 'Your landlord does. Ohio’s ORC 5321.04 (A)(4) requires an owner who rents out a unit to keep the electrical fixtures they supplied in good and safe working order. Send the problem to them in writing; they schedule the inspection. We inspect wiring, not leases.',
+      a: 'Your landlord does. Ohio’s ORC 5321.04 (A)(4) requires an owner who rents out a unit to keep the electrical fixtures they supplied in good and safe working order, so send the problem to them in writing and they schedule the inspection. We inspect wiring, not leases.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Many dead outlets turn out to be a tripped GFCI. When a bathroom, garage or patio outlet goes dead, find the GFCI that feeds it and press reset. A single breaker that trips and then stays on after a reset isn’t a reason to book. Call us when lights dim hard as the heat kicks on, when a breaker trips again and again, when outlets feel warm, or before you sell, buy or add a big electric load. If your house is newer and a buyer’s inspector found no electrical issues, you can save the money.',
+        body: 'Many dead outlets turn out to be a tripped GFCI, so when a bathroom, garage or patio outlet goes dead, find the GFCI that feeds it and press reset. In the same way, a single breaker that trips and then stays on after a reset isn’t a reason to book. The signs worth a call are different: lights that dim hard as the heat kicks on, a breaker that trips again and again, outlets that feel warm, or a plan to sell, buy or add a big electric load. If your house is newer and a buyer’s inspector found no electrical issues, you can save the money.',
       },
       {
         title: 'Inspection, Repair or Rewire in Landen?',
-        body: 'The report decides, not the house’s age. In Landen’s 1980s and 1990s homes, findings are usually repairs: a loose lug, a breaker that runs hot, an outlet without GFCI protection. The panel is where bigger money sits. If the electric heat leaves no room for a charger or hot tub, we price a panel upgrade alongside smaller fixes, such as moving loads around. Rewiring rarely comes up here. You keep the report and choose who does the work, and if it needs a permit, we pull it and book the official inspection.',
+        body: 'The report decides, not the house’s age. In the 1980s and 1990s homes of Landen, findings are usually repairs: a loose lug, a breaker that runs hot, an outlet without GFCI protection. The panel is where bigger money sits, because if the electric heat leaves no room for a charger or hot tub, we price a panel upgrade alongside smaller fixes, such as moving loads around. Rewiring rarely comes up here. You keep the report and choose who does the work, and if it needs a permit, we pull it and book the official inspection.',
       },
     ],
     whyTitle: 'Why Landen Homeowners Call Us',
     whyParagraph:
-      'Nearly nine in ten Landen homes are owner-occupied, many inside HOA neighborhoods. Licensed, insured electricians do the work, every employee is background-checked and drug-tested, and the price is fixed before we start.',
+      'Nearly nine in ten Landen homes are owner-occupied, many inside HOA neighborhoods, and the electricians who inspect them are licensed and insured. Every employee is background-checked and drug-tested, and the price is fixed before we start.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced in Landen?',

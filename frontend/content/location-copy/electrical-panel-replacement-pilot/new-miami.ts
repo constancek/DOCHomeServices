@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'The village grew up around coke ovens and the steel mill, and Census figures put the median house in New Miami at 1960, with nine in ten standing on their own lots. About one in five predates 1940 and may hide a fuse box, while the post-war houses rarely have slots to spare for central air and an electric range. We test the box, its breakers, the feed wires and the meter base. A worn breaker or loose lug is fixed alone, and a new panel is priced first.',
+    'The village grew up around coke ovens and the steel mill, and Census figures put the median house in New Miami at 1960, with nine in ten standing on their own lots. About one in five predates 1940 and may hide a fuse box, while the post-war houses rarely have slots to spare for central air and an electric range. With that mix, we test the box, its breakers, the feed wires and the meter base before recommending anything. A worn breaker or loose lug is fixed on its own, and when a new panel is the answer, it is priced first.',
   emergencyParagraph:
-    'Black marks on the cover, a burnt or hot-plastic smell, sparks, a humming box, or a breaker that pops off with every reset needs us fast. Leave a wet panel alone. Throw a breaker only when you’re dry and the cover is cool, and with smoke or fire, get outdoors and dial 911. Most get a same-day visit, weekends too.',
+    'Black marks on the cover, a burnt or hot-plastic smell, sparks, a humming box, or a breaker that pops off with every reset needs us fast. If the panel is wet, leave it alone. Throw a breaker only when you’re dry and the cover is cool, and with smoke or fire, get outdoors and dial 911. Most of these calls get a same-day visit, weekends too.',
   commonIntro:
     'On the streets around Whitaker Avenue and Riverside Drive, one of these four is usually what owners and landlords notice first in New Miami.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in New Miami',
-        body: 'Eight in ten houses in New Miami heat with gas, which means the newer electric demand usually comes from central air, an electric range, a charger for the car or a heat pump. A fresh panel hands each its own breaker, and the house quits tripping whenever two run together. Any leftover fuses are thrown out. We write a label next to every breaker, so a renter at night can pick the right switch without a flashlight hunt. When the place is listed, the buyer’s inspector lifts the cover early, and a new, permitted box earns no comment.',
+        body: 'Eight in ten houses in New Miami heat with gas, which means the newer electric demand usually comes from central air, an electric range, a charger for the car or a heat pump. A fresh panel hands each its own breaker, so the house quits tripping whenever two run together, and any leftover fuses are thrown out with the old box. We also write a label next to every breaker, so a renter at night can pick the right switch without a flashlight hunt. That permitted box pays off again when the place is listed, because the buyer’s inspector lifts the cover early and a new panel earns no comment.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in New Miami',
-        body: 'In New Miami, we judge by the readings, not the year the house was framed. A breaker that has quit, a connection gone slack or heat-browned, or a single shorted circuit gets repaired, and the old panel keeps working. Fuses, a box with no spare slot for the circuits you need, scorching, or a make that nobody sells breakers for means a new panel. Both prices are on the table and the decision is yours. Reset the tripped breaker and watch whether it holds, then try the reset buttons on GFCIs at the sinks, the garage and outside outlets, since one can switch off others.',
+        body: 'In New Miami, we judge a panel by the readings, not the year the house was framed. A breaker that has quit, a connection gone slack or heat-browned, or a single shorted circuit gets repaired, and the old panel keeps working. Fuses, a box with no spare slot for the circuits you need, scorching, or a make that nobody sells breakers for means a new panel. Both prices are on the table and the decision is yours. Before calling, reset the tripped breaker and watch whether it holds, then try the reset buttons on GFCIs at the sinks, the garage and outside outlets, since one tripped GFCI can switch off others and look like a bigger problem.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in New Miami',
@@ -50,7 +50,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'How do I tell if my panel in New Miami needs replacing?',
-        a: 'Breakers dropping every few days, lights sagging as the dryer or furnace blower starts, a burnt smell, fuses, or central air that seems short of power. Post-war houses often reach the point of having no open slot for another circuit. One trip that resets and stays reset isn’t a warning.',
+        a: 'Watch for breakers dropping every few days, lights sagging as the dryer or furnace blower starts, a burnt smell, fuses, or central air that seems short of power. Post-war houses often reach the point of having no open slot for another circuit, which is a sign in itself. One trip that resets and stays reset isn’t a warning.',
       },
       {
         q: 'Is a panel swap something I can do myself?',

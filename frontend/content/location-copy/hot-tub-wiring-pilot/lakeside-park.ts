@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lakesidePark: LocationServiceCopy = {
   localParagraph:
-    'In Lakeside Park, most houses are mid-century. Census figures give a median year built of 1964, while about one home in six reaches back to 1939 or earlier. Panels here range from roomy to jammed, so we don’t promise anything sight unseen. A jammed box is sorted before the spa breaker goes in. With a roomy one, the price rides on where the tub sits and the conduit distance. Either way, the spa’s spec sheet goes beside your panel and you get a quote before work starts.',
+    'In Lakeside Park, most houses are mid-century: Census figures give a median year built of 1964, while about one home in six reaches back to 1939 or earlier. Panels here range from roomy to jammed, so we don’t promise anything sight unseen. A jammed box is sorted before the spa breaker goes in, while with a roomy one, the price rides on where the tub sits and the conduit distance. Either way, the spa’s spec sheet goes beside your panel and you get a quote before work starts.',
   commonIntro: 'On the quiet streets of Lakeside Park, owners call us for one of these four.',
   localFaqs: [
     {

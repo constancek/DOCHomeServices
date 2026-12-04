@@ -8,7 +8,7 @@ export const mack: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can a newer house in Mack still need a whole-house repipe?',
-      a: 'It does happen. The usual culprits are polybutylene, which tends to fail at its connectors, or joints giving out in one room after another. A single drip is a repair job. Our plumber goes over every line within reach and says which route suits the house.',
+      a: 'It does happen. The usual culprits are polybutylene, which tends to fail at its connectors, or joints giving out in one room after another. A single drip, on the other hand, is a repair job and doesn’t call for new pipe throughout. Our plumber goes over every line within reach and says which route suits the house.',
     },
     {
       q: 'How long does a repipe run in a bigger house in Mack?',
@@ -27,7 +27,7 @@ export const mack: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Mack',
-        body: 'In Mack, owners mostly repipe to stop chasing drips. Once a newer house has lost connectors in several places, the material is the culprit, and every fix just sits waiting for its neighbor to fail. Trading the supply for PEX or copper made to last breaks that loop. Pressure evens out as well, because the new lines are sized to the house and what it feeds. In the mid-century houses still carrying steel, clearer water is part of the reward. With nearly every home owner-occupied, the bump in resale value matters when a family moves on.',
+        body: 'In Mack, owners mostly repipe to stop chasing drips. Once a newer house has lost connectors in several places, the material is the culprit, and every fix just sits waiting for its neighbor to fail. Trading the supply for PEX or copper made to last breaks that loop. Pressure evens out as well, because the new lines are sized to the house and what it feeds, and in the mid-century houses still carrying steel, clearer water is part of the reward. With nearly every home owner-occupied, the bump in resale value matters when a family moves on.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Mack',
@@ -48,11 +48,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         q: 'How long does repiping take in Mack, and will the water be off the entire time?',
-        a: 'A typical repipe takes a few days to a week depending on home size. Water is not off the entire time. We change the house over one zone at a time and stop the water only briefly as each line connects, with warning beforehand.',
+        a: 'A typical repipe takes a few days to a week depending on home size, but the water is not off the entire time. We change the house over one zone at a time and stop the water only briefly as each line connects, with warning beforehand, so the household can still cook and shower through the job.',
       },
       {
         q: 'What does it cost to repipe a house in Mack?',
-        a: 'The house’s size, its count of fixtures and the material, PEX or copper, decide the figure. We skip phone quotes. Our plumber inspects first, then hands you a written price, and work starts only once you agree. Financing is available.',
+        a: 'The figure depends on the house’s size, its count of fixtures and the material, PEX or copper. Because those vary so much, we skip phone quotes: our plumber inspects first, then hands you a written price, and work starts only once you agree. Financing is available.',
       },
     ],
   },

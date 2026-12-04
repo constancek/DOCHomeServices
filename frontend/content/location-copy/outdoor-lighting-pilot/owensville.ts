@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'In Owensville, the typical lighting job is a front stoop and driveway that never had proper light, plus a back patio poured long after the house went up. By Census figures the median village home dates from 1974, and about half went up between 1960 and 1979, so builder lanterns by the door and garage are often original and tired. Many are rented, so the owner decides on anything new. We try the feed and write the cost down before any trench.',
+    'In Owensville, the typical lighting job is a front stoop and driveway that never had proper light, plus a back patio poured long after the house went up. By Census figures the median village home dates from 1974, and about half went up between 1960 and 1979, so builder lanterns by the door and garage are often original and tired. Many of these homes are rented, which leaves the owner to make the call on anything new, and whoever decides, we try the feed and write the cost down before any trench is dug.',
   commonIntro:
     'Stoops, drives and add-on patios explain most of the dark ground on lots around the village. These four come up again and again.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Owensville',
-        body: 'Stonelick Township winters bring about 100 nights at or below freezing by NOAA normals, and each one works at any joint left unsealed. Our crews pull outdoor-listed cable, seal every connection, guard the run with GFCI and add a breaker when the load wants one. Trench work and indoor switches sit on the quote. Clermont County Building Inspection handles permits in the village, and we file one when the work calls for it.',
+        body: 'Stonelick Township winters bring about 100 nights at or below freezing by NOAA normals, and each one works at any joint left unsealed. To hold up through them, our crews pull outdoor-listed cable, seal every connection, guard the run with GFCI and add a breaker when the load wants one. Any trench work and indoor switches are listed on the quote. Clermont County Building Inspection handles permits in the village, and we file one when the work calls for it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Owensville Choose Us for Outdoor Lighting',

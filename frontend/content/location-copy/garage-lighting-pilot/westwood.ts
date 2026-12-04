@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is Cincinnati’s largest neighborhood, with 33,774 residents at the 2020 census, and about two homes in three are rented, many in apartment buildings along Harrison and Montana. Garages belong to the houses and two-families on the side streets, built mostly from the 1940s to the 1970s by Census figures, usually a one-car garage attached or out back with one fixture. Lighting here means brighter garages and exterior lights that reach the driveway and walk. We check the circuit and quote first.',
+    'Westwood is Cincinnati’s largest neighborhood, with 33,774 residents at the 2020 census, and about two homes in three are rented, many in apartment buildings along Harrison and Montana. The garages belong to the houses and two-families on the side streets, built mostly from the 1940s to the 1970s by Census figures, and the usual one is a single-car garage, attached or out back, with one fixture. Lighting work here means making those garages brighter and adding exterior lights that reach the driveway and walk. We check the circuit and quote first.',
   commonIntro:
     'Owners and landlords off Werk Road and Queen City Avenue usually call about these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Westwood',
-        body: 'Off Werk Road and Queen City Avenue, a typical garage still runs on one lamp. We trade it for LED shop lights above the car and any bench, plus utility fixtures over storage. They sip electricity compared with the old bulb, run cool and seldom need changing, a plus for owners with several rentals. The January normal low at CVG is about 23°F (NOAA normals), so in a garage without heat we use cold-rated units. When a light dies, try a new bulb, the switch and the breaker, and press reset on a tripped GFCI. Then we plan from how the garage is used, install and test to code.',
+        body: 'Off Werk Road and Queen City Avenue, a typical garage still runs on one lamp. We trade it for LED shop lights above the car and any bench, plus utility fixtures over storage. They sip electricity compared with the old bulb, run cool and seldom need changing, a plus for owners with several rentals. The January normal low at CVG is about 23°F (NOAA normals), so in a garage without heat we use cold-rated units. The layout comes from how the garage is used, and we install and test to code. If a light dies later, try a new bulb, the switch and the breaker, and press reset on a tripped GFCI.',
       },
       {
         title: 'Garage Lighting Layouts in Westwood',
@@ -35,7 +35,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Westwood',
-        body: 'Sealed lights over the garage door, a few along the drive and one by the walk, some on motion sensors, take the guesswork out of parking at night. An old circuit shared with the house can trip under new lights or tools, so if a dedicated one is needed, its cost is on the quote first. Receptacles for tools added that day keep it to one trip and one permit. Inspection Bureau, Inc. (IBI) reviews electrical permits across the city.',
+        body: 'Sealed lights over the garage door, a few along the drive and one by the walk, some on motion sensors, take the guesswork out of parking at night. An old circuit shared with the house can trip under new lights or tools, so if a dedicated one is needed, its cost is on the quote first. Receptacles for tools added that day keep it to one trip and one permit, and across the city that permit is reviewed by Inspection Bureau, Inc. (IBI).',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Westwood Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const westwood: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does garage lighting installation cost in Westwood?',
-        a: 'Inside fixtures, outside fixtures, the layout, the wiring path and any added circuit make up the cost. Owners and landlords get it as one flat-rate number before work starts, and it holds once approved. Financing is open to qualifying homeowners anywhere in the neighborhood.',
+        a: 'Inside fixtures, outside fixtures, the layout, the wiring path and any added circuit make up the cost. Owners and landlords get all of that as one flat-rate number before work starts, and it holds once approved. If the figure is more than you want to pay at once, financing is open to qualifying homeowners anywhere in the neighborhood.',
       },
       {
         q: 'How long does garage lighting take to install in Westwood?',

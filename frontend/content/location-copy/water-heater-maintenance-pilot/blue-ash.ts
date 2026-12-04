@@ -27,20 +27,20 @@ export const blueAsh: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Blue Ash',
-        body: 'Grit causes the popping. Each refill leaves a pinch of mineral sediment that beds down on the bottom, and the burner or lower element heats through that bed before reaching the water. A drain and flush removes it. The anode rod, a sacrificial rod that corrodes so the lining stays intact, gets pulled and, if worn, priced for replacement. We lift the relief valve’s lever and look where its discharge pipe ends. Gas heaters: burner, pilot, vent, gas connection. Electric: elements, thermostats. Shutoff and supply lines get a look as well. Nothing is replaced without your yes.',
+        body: 'Grit causes the popping. Each refill leaves a pinch of mineral sediment that beds down on the bottom, and the burner or lower element heats through that bed before reaching the water, so a drain and flush to remove it comes first. The anode rod, a sacrificial rod that corrodes so the lining stays intact, gets pulled and, if worn, priced for replacement. We lift the relief valve’s lever and look where its discharge pipe ends. On a gas heater we check the burner, pilot, vent and gas connection; on an electric one, the elements and thermostats. Shutoff and supply lines get a look as well, and nothing is replaced without your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Four situations in Blue Ash justify the booking. One: a garage tank that runs fine and has never had its drain opened. Two: a home you just moved into, no paperwork on the heater. Three: popping that began lately. Four: rental units, each with a closet tank, under one owner. Skip it if the steel shell is already seeping; nothing but a new tank fixes that. Skip it too if the hot water comes out rust-tinted or the heater is clearly near retirement, since the fee is better spent on its replacement. A handy owner can drain off a little between visits. Yearly is our advice.',
+        body: 'Four situations in Blue Ash justify the booking: a garage tank that runs fine but has never had its drain opened, a home you just moved into with no paperwork on the heater, popping that began lately, and one owner with several rental units that each have a closet tank. Skip it if the steel shell is already seeping, because nothing but a new tank fixes that. Skip it too if the hot water comes out rust-tinted or the heater is clearly near retirement, since the fee is better spent on its replacement. Between visits a handy owner can drain off a little from the tank, but yearly service is still our advice.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Blue Ash',
-        body: 'Both gas and electric service are common in Blue Ash. An electric heater gets each element and thermostat metered; a gas one gets the burner, pilot and vent looked over. Either way the tank is drained and the anode rod checked. Tankless units get descaled, with cleaning solution pumped through the heat exchanger, and the inlet filter cleaned. Curious about tankless? Ask, and you’ll get a straight answer.',
+        body: 'Both gas and electric service are common in Blue Ash, so the visit depends on what you have. An electric heater gets each element and thermostat metered, and a gas one gets the burner, pilot and vent looked over. Either way the tank is drained and the anode rod checked. Tankless units get descaled, with cleaning solution pumped through the heat exchanger, and the inlet filter cleaned, and if you are wondering whether tankless suits your house, ask and you’ll get a straight answer.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Blue Ash Book Water Heater Maintenance With Us',
     whyParagraph:
-      'From garage tanks in 1980s houses to closet heaters in apartment complexes, we work on the setups Blue Ash has. Licensed, insured, background-checked and drug-tested technicians, and a flat price you sign off on first.',
+      'From garage tanks in 1980s houses to closet heaters in apartment complexes, we work on the setups Blue Ash has. The technicians who do it are licensed, insured, background-checked and drug-tested, and they give you a flat price to sign off on first.',
     sharedFaqs: [
       {
         q: 'How much does water heater maintenance cost in Blue Ash?',
@@ -48,7 +48,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         q: 'How often should I get my water heater serviced?',
-        a: 'Yearly is what we suggest. Popping or rumbling that shows up early means grit is building, so call instead of waiting for the date. A first visit on a tank never drained before can run a little long.',
+        a: 'Yearly is what we suggest, but the tank can overrule the calendar: popping or rumbling that shows up early means grit is building, so call instead of waiting for the date. A first visit on a tank never drained before can run a little long, since nothing has cleared that grit out yet.',
       },
       {
         q: 'Can I flush the water heater myself to save a visit?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'In Landen, close to nine in ten homes heat with electricity, Census figures show, and the median build year is 1985. Most are houses and townhomes from the 1970s and 1980s, so stale air and lingering cooking smells come up often. So does dry winter air. Townhome and condo units usually keep the air handler in a narrow closet, which limits what fits. We take readings before suggesting anything, set the price before work, and say so when a new filter is the whole answer.',
+    'In Landen, close to nine in ten homes heat with electricity, Census figures show, and the median build year is 1985. Most are houses and townhomes from the 1970s and 1980s, where stale air and lingering cooking smells come up often, along with dry winter air. Townhome and condo units usually keep the air handler in a narrow closet, which limits what equipment fits. We take readings before suggesting anything, set the price before work, and say so when a new filter is the whole answer.',
   commonIntro:
     'Around Landen Lake and the subdivisions near it, these four air complaints come up most.',
   localFaqs: [
@@ -31,16 +31,16 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For a household with asthma or allergies, a lower level going musty, winter air that splits lips and charges every blanket with static, a sealed 1980s house that feels close by evening, a shedding dog or dust back on the furniture fast, the equipment earns its place. A clogged filter is a different story; replace it and give it a week. One stuffy bonus room may only need a portable unit. Mold that traces to a leak waits until the leak is repaired. A carbon monoxide alarm or gas smell is an emergency call. Day to day, swap filters when they’re dirty and run the bath fan after showers.',
+        body: 'For a household with asthma or allergies, a lower level going musty, winter air that splits lips and charges every blanket with static, a sealed 1980s house that feels close by evening, a shedding dog or dust back on the furniture fast, the equipment earns its place. Some complaints have a simpler answer. A clogged filter is a different story, so replace it and give it a week before judging, and one stuffy bonus room may only need a portable unit. Mold that traces to a leak waits until the leak is repaired, while a carbon monoxide alarm or gas smell is an emergency call rather than an air quality question. Day to day, swap filters when they’re dirty and run the bath fan after showers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Landen',
-        body: 'Southwest Ohio is humid in summer and dry in winter, and a house heated by electricity feels the dry side just as much as one on gas. A humidifier on the air handler adds moisture back through heating season. A dehumidifier on the system handles the muggy months and damp lower levels, which helps stop mildew. A whole-home purifier or media filter takes germs and dander out of the air the heat pump moves.',
+        body: 'Southwest Ohio is humid in summer and dry in winter, and a house heated by electricity feels the dry side just as much as one on gas. Equipment on the system can answer both seasons. A humidifier on the air handler adds moisture back through heating season, while a dehumidifier on the system handles the muggy months and damp lower levels, which helps stop mildew. All year, a whole-home purifier or media filter takes germs and dander out of the air the heat pump moves.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In this part of Deerfield Township, heat pumps, closet air handlers and dry winter air are most of what we see. Our people are licensed, insured, background-checked and drug-tested, and you approve the flat price before we start.',
+      'In this part of Deerfield Township, heat pumps, closet air handlers and dry winter air are most of what we see, and the people who handle them are licensed, insured, background-checked and drug-tested. You approve the flat price before we start.',
     sharedFaqs: [
       {
         q: 'What do humidifiers and air purifiers cost in Landen?',

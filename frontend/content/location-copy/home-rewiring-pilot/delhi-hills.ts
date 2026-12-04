@@ -8,7 +8,7 @@ export const delhiHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is aluminum wiring a problem in older houses in Delhi Hills?',
-      a: 'It can be. Aluminum swells and shrinks more than copper, so terminals loosen and heat builds at outlets and switches. Some 1960s and 1970s houses here may have it. We test, show you what turned up, and price replacing it or a full rewire, or tell you it’s copper and fine.',
+      a: 'It can be. Aluminum swells and shrinks more than copper, so terminals loosen over the years and heat builds at outlets and switches. Some 1960s and 1970s houses here may have it, and a cover plate won’t tell you which you have. We test, show you what turned up, and price replacing it or a full rewire, or tell you it’s copper and fine.',
     },
     {
       q: 'Can I add circuits for a kitchen remodel in Delhi Hills?',
@@ -44,7 +44,7 @@ export const delhiHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the cost of rewiring in Delhi Hills?',
-        a: 'Square footage, circuit count, how easily we can get behind the walls and whether the panel needs updating are what move the number. Testing happens first, and then you approve one flat rate. Swapping aluminum on a few circuits costs far less than a full rewire. Financing is available.',
+        a: 'Square footage, circuit count, how easily we can get behind the walls and whether the panel needs updating are what move the number. Testing happens first, and then you approve one flat rate. The test also shows how far the job has to go, and swapping aluminum on a few circuits costs far less than a full rewire. Either way, financing is available.',
       },
       {
         q: 'Can we live in our house in Delhi Hills while it’s rewired?',

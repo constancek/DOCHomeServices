@@ -35,12 +35,12 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in the East End',
-        body: 'Gas dominates in the East End, so the gas side gets the time: ignition, the burners and flame, the flame sensor, the connection at the gas valve, the heat exchanger and the vent, which in old houses runs up a chimney. Electric heat is only 15.8%, and that figure takes in heat pumps and baseboard as well as electric furnaces. An electric furnace gets its elements, sequencers and wiring tested and its airflow checked.',
+        body: 'With gas heating most houses in the East End, our technicians put their hours into ignition, burners and flame, the flame sensor, the gas valve connection, the heat exchanger and the vent, which climbs an old chimney in many of the older homes. Electric heat accounts for only 15.8%, a share that counts heat pumps and baseboard alongside electric furnaces. On an electric furnace, we test elements, sequencers and wiring, then confirm the airflow.',
       },
     ],
     whyTitle: 'Why Homeowners in the East End Book Furnace Maintenance With Us',
     whyParagraph:
-      'Our furnace visits in the East End run from pre-1940 basements on Eastern Avenue to newer homes along Riverside Drive. Technicians are licensed, insured, background-checked and drug-tested, and you approve a flat price before we start.',
+      'We tune furnaces all over the East End, from pre-1940 basements on Eastern Avenue to newer homes along Riverside Drive. Each technician carries a license and insurance after clearing a background check and drug test, and the flat price waits on your approval.',
     sharedFaqs: [
       {
         q: 'What does furnace maintenance cost in the East End?',

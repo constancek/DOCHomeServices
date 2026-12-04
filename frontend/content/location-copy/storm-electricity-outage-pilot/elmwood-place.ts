@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'If every other porch in Elmwood Place has its light back and yours doesn’t, look up at the mast, the meter box and the cable running down the wall, because that is where the storm usually did its work. Six in ten homes in the village went up before 1940, going by Census figures, a lot of them two-families on tight lots, with original cable and older panels that let a single hit travel. Most families here rent. Photos come first, then a price you approve.',
+    'If every other porch in Elmwood Place has its light back and yours doesn’t, look up at the mast, the meter box and the cable running down the wall, because that is where the storm usually did its work. Six in ten homes in the village went up before 1940, going by Census figures, a lot of them two-families on tight lots, with original cable and older panels that let a single hit travel. Most families here rent, so the call often comes from a landlord. Photos come first, then a price you approve.',
   emergencyParagraph:
-    'Lose the power in a storm and you lose the furnace or air conditioner and the sump pump too, sometimes with water still running down the street. If a wire comes down near you in Elmwood Place, 911 and the utility are told first. The following morning gets busy, yet we reach most households that day, weekends too.',
+    'Lose the power in a storm and you lose the furnace or air conditioner and the sump pump too, sometimes with water still running down the street. If a wire comes down near you in Elmwood Place, tell 911 and the utility first. The morning after a storm gets busy for us, yet we reach most households that day, weekends too.',
   commonIntro:
     'Across a village of prewar houses and two-families, the storm work we get called for looks like this:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Elmwood Place',
-        body: 'Keep a good distance from a fallen wire and assume it’s carrying current. Children and pets come in, branches stay where they lie, and 911 and the utility are rung ahead of any electrician. A generator, if you own one, sits in the open, nowhere near a window or door, and each appliance plugs into the machine itself. Hooked into the panel or a wall socket with no transfer switch, it sends power back along the street wires toward the lineworker, and that can kill. Once a main breaker keeps tripping, leave it off. Phone in the meter or mast before you rake up debris.',
+        body: 'Keep a good distance from a fallen wire and assume it’s carrying current. Children and pets come in, branches stay where they lie, and 911 and the utility are rung ahead of any electrician. A generator, if you own one, sits in the open, nowhere near a window or door, and each appliance plugs into the machine itself. Hooked into the panel or a wall socket with no transfer switch, it sends power back along the street wires toward the lineworker, and that can kill. Inside the house, a main breaker that keeps tripping should be left off rather than forced, and if the storm hit the meter or mast, phone it in before you rake up the debris around it.',
       },
       {
         title: 'Surge Damage After a Storm in Elmwood Place',
@@ -42,7 +42,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Call Us After a Storm',
     whyParagraph:
-      'For a house the storm left dark, our licensed electricians drop other work. Everything gets photographed for the insurer, the failed mast, meter base or cable is rebuilt, the inspector gets met, and the price is fixed beforehand.',
+      'When the storm has left your house dark, our licensed electricians drop other work to get there. We photograph everything for the insurer, rebuild the failed mast, meter base or cable, and meet the inspector, all at a price fixed beforehand.',
     sharedFaqs: [
       {
         q: 'Why is my house in Elmwood Place still without power when the street has it?',
@@ -50,7 +50,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         q: 'What will the insurance adjuster ask for after storm damage in Elmwood Place?',
-        a: 'Your adjuster will probably want pictures from before the repair and a bill listing each part and task separately. Damage on the homeowner’s side of the meter is a claim for your insurer, never the utility. Our photos are taken at the start, the bill comes itemised, and qualifying homeowners can pay over time with financing.',
+        a: 'Your adjuster will probably want pictures from before the repair and a bill listing each part and task separately. Damage on the homeowner’s side of the meter is a claim for your insurer, never the utility. Our photos are taken at the start and the bill comes itemized, so both are ready when the adjuster asks, and qualifying homeowners can pay over time with financing.',
       },
       {
         q: 'How soon can an electrician reach Elmwood Place after a storm?',

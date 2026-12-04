@@ -31,12 +31,12 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book the visit if the service history of the AC is a blank, if you bought the house over the winter, if a damp ring appears beside the basement unit, if a buzz or squeal is new this year, or if the bedrooms over the garage lag behind. Landlords holding several condos can bundle them into one trip. A system tuned last spring that still behaves gets little from another. If it won’t cool, or the copper lines have frosted, AC Repair is the right booking. Window units aren’t something we service. Between visits, change a gray filter, pull mulch back from the slab, and leave the cabinet closed.',
+        body: 'Book the visit if the service history of the AC is a blank, if you bought the house over the winter, if a damp ring appears beside the basement unit, if a buzz or squeal is new this year, or if the bedrooms over the garage lag behind. Landlords holding several condos can bundle them into one trip. On the other hand, a system tuned last spring that still behaves gets little from another. If it won’t cool, or the copper lines have frosted, that is a repair rather than upkeep, so AC Repair is the right booking. Window units aren’t something we service. Between visits, change a gray filter, pull mulch back from the slab, and leave the cabinet closed.',
 
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Blue Ash',
-        body: 'Census figures show 42.9% of homes in Blue Ash heat with electricity, so a heat pump behind a split-level is common here. Where a gas furnace handles winter, the outdoor unit is a plain air conditioner idle all winter, and one spring check covers it. A heat pump works in both seasons. We see it in spring for cooling, then in fall to test the reversing valve and defrost controls.',
+        body: 'Census figures show 42.9% of homes in Blue Ash heat with electricity, so a heat pump behind a split-level is common here, and that changes how often we visit. Where a gas furnace handles winter, the outdoor unit is a plain air conditioner idle all winter, and one spring check covers it. A heat pump works in both seasons, so we see it in spring for cooling, then in fall to test the reversing valve and defrost controls.',
 
       },
     ],

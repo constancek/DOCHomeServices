@@ -4,7 +4,7 @@ export const covington: LocationServiceCopy = {
   localParagraph:
     'Covington sits where the Licking meets the Ohio, and much of its housing predates central air by decades. Census figures put 44% of homes at 1939 or earlier, and 48.2% of households rent. In the older blocks, a ductless system usually cools a third floor, a back addition or an attic no duct ever reached, its copper run down brick to a condenser in a narrow passage. Apartments put the call with the owner. You hear the diagnosis and the price before any part comes off.',
   emergencyParagraph:
-    'The July normal high is 86F, per the National Weather Service, and a third-floor room in Covington with a dead wall unit turns brutal. Babies, grandparents and the sick feel it worst. Water running into the ceiling or a breaker that trips again means leave it off. We’re there same-day on most calls, weekends too.',
+    'The July normal high is 86F, per the National Weather Service, and a third-floor room in Covington with a dead wall unit turns brutal, worst of all for babies, grandparents and the sick. If water is running into the ceiling or the breaker trips again, leave the unit off until we arrive. We’re there same-day on most calls, weekends too.',
   commonIntro:
     'In Covington, ductless repairs mostly mean wall units added to old houses and systems in converted apartment buildings. These are the calls that come in most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const covington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'In Covington, plenty of dead wall units come back with a little effort. Swap the handset batteries and set it to cool, heat or dry. Find the system’s breaker, which may be in a cellar panel several floors below, and the disconnect by the condenser in the side passage. The filters behind the head’s front panel rinse clean under the tap. If Duke Energy Kentucky had an outage, power the system down at the breaker briefly and back up. Running again means you don’t need us. Book us for drips, icing in cooling mode, a fault light that returns or a condenser fan that won’t spin.',
+        body: 'In Covington, plenty of dead wall units come back with a little effort. Start by swapping the handset batteries and setting it to cool, heat or dry. Then find the system’s breaker, which may be in a cellar panel several floors below, and the disconnect by the condenser in the side passage. The filters behind the head’s front panel rinse clean under the tap, and if Duke Energy Kentucky had an outage, power the system down at the breaker briefly and back up. Running again means you don’t need us. Book us for drips, icing in cooling mode, a fault light that returns or a condenser fan that won’t spin.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Covington',

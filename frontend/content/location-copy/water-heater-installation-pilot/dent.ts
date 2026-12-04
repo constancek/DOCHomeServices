@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'Dent is one of the newer areas we serve, and that shapes the job. Census figures show a median build year of 1995, with 42.9% of homes built in 2000 or later, so most replacements are a straight swap in a garage, basement or utility room. About a quarter of homes are condos or apartments in larger buildings, where the tank sits in a closet. Many original tanks are reaching the end of their run. If yours only needs a part, we fix it instead.',
+    'Dent is one of the newer areas we serve, and that shapes the job. Census figures show a median build year of 1995, with 42.9% of homes built in 2000 or later, so most replacements are a straight swap in a garage, basement or utility room. About a quarter of homes are condos or apartments in larger buildings, where the tank sits in a closet. Wherever it sits, many original tanks are reaching the end of their run, though if yours only needs a part, we fix it instead.',
   emergencyParagraph:
-    'Water under the heater: shut the cold inlet at its top, then its gas or breaker. Gas odor: leave, hands off switches and the pilot, phone the gas company once outdoors. Carbon monoxide alarm: the family steps out. Infants, elderly relatives and the ill get priority. Most tanks are replaced same day, weekends included.',
+    'If there is water under the heater, shut the cold inlet at its top, then its gas or breaker. If you smell gas, leave without touching switches or the pilot, and phone the gas company once you are outdoors. If the carbon monoxide alarm sounds, the family steps out, and infants, elderly relatives and anyone ill get priority. Once everyone is safe, most tanks in Dent are replaced the same day, weekends included.',
   commonIntro:
     'Most homes in Dent are newer houses and condos, often still on their first or second tank. These signs mean it’s time for a new one:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Dent',
-        body: 'Builder tanks were often the cheapest model that met the plan, so a replacement is a chance to get one that suits the family. A new heater recovers faster after back-to-back showers and keeps the temperature steady. You get a new shutoff, a new relief valve and fresh connections. In a condo with a unit below, or a house with a finished basement, the lower leak risk is the biggest gain. We check the venting while we’re there. And the new tank is sized for the people living there now.',
+        body: 'Builder tanks were often the cheapest model that met the plan, so a replacement is a chance to get one that suits the family, sized for the people living there now. A new heater recovers faster after back-to-back showers and keeps the temperature steady. It also comes with a new shutoff, a new relief valve and fresh connections, and in a condo with a unit below, or a house with a finished basement, that lower leak risk is the biggest gain of all. While we’re there, we check the venting so the new tank exhausts the way it should.',
       },
       {
         title: 'Choosing the Right New Water Heater in Dent',
-        body: 'Pick a size for your household, not for the builder’s spec sheet. Bathrooms, people and the busiest morning are what count. Both gas and all-electric homes are common in Dent, so we match the fuel you already have unless you want to change. We check the vent and gas line before quoting, file the plumbing permit with Hamilton County Public Health and haul the old tank away. In a tight condo closet, we measure before recommending anything. Tankless can suit some houses here; we’ll say if yours is one.',
+        body: 'Pick a size for your household, not for the builder’s spec sheet, which means counting bathrooms, people and the busiest morning. Both gas and all-electric homes are common in Dent, so we match the fuel you already have unless you want to change. Before quoting we check the vent and gas line, and on the job we file the plumbing permit with Hamilton County Public Health and haul the old tank away. In a tight condo closet, we measure before recommending anything. Tankless can suit some houses here, and we’ll say if yours is one.',
       },
       {
         title: 'Financing a New Water Heater in Dent',
@@ -42,7 +42,7 @@ export const dent: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Water Heater Installation',
     whyParagraph:
-      'We swap builder tanks in Dent garages and fit new heaters into condo closets across Green Township. Licensed, background-checked technicians, upfront flat pricing and a satisfaction guarantee on every installation we do.',
+      'We swap builder tanks in Dent garages and fit new heaters into condo closets across Green Township. The technicians doing that work are licensed and background-checked, the flat price comes upfront, and a satisfaction guarantee covers every installation we do.',
     sharedFaqs: [
       {
         q: 'What does a water heater replacement cost in Dent?',

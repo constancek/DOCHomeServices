@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const campWashington: LocationServiceCopy = {
   localParagraph:
-    'Holiday lighting in Camp Washington is a job for the people who own its old houses and small brick buildings, the landlords who rent them out and the businesses along Colerain Avenue. Almost everything beside the Mill Creek here is pre-war, a lot of it two-family houses and small apartment buildings, and most households rent. A tenant needs the owner’s yes before anything clips to the roof, and residents of bigger buildings ask management. Our first visit checks the outside outlets and prices the layout.',
+    'Holiday lighting in Camp Washington is a job for the people who own its old houses and small brick buildings, the landlords who rent them out and the businesses along Colerain Avenue. Almost everything beside the Mill Creek here is pre-war, a lot of it two-family houses and small apartment buildings, and most households rent. A tenant needs the owner’s yes before anything clips to the roof, and residents of bigger buildings ask management. Our first visit checks the outside outlets and prices the layout, so whoever has to sign off sees the plan and the cost together.',
   commonIntro:
     'Camp Washington is mostly old doubles and small buildings, a lot of them rented, and these are the reasons owners and landlords there call us for the season.',
   localFaqs: [
     {
       q: 'Can a renter get holiday lights put up in Camp Washington?',
-      a: 'Only once the owner agrees, since the clips go on the roof, the gutters or the front of the building. Plenty of landlords are happy to book it when they know the takedown already has a date. In larger buildings, talk to management first. We price the plan for whoever is paying.',
+      a: 'Only once the owner agrees, since the clips go on the roof, the gutters or the front of the building, and in larger buildings that conversation starts with management. Plenty of landlords are happy to book it when they know the takedown already has a date. We price the plan for whoever is paying.',
     },
     {
       q: 'Do you light storefronts and small buildings in Camp Washington?',
@@ -31,11 +31,11 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Camp Washington',
-        body: 'Tall brick fronts, narrow sidewalks and cold weather make the ladder the dangerous part, so our crew handles it. We start with a walk around the building, send a sketch and a fixed figure for approval, then install. A single day finishes most homes. Every attachment is chosen so nothing works loose above the sidewalk before the takedown. Roof work stops being safe once ice forms, and the area sees about 100 nights a year at or below freezing, so book early. Our calendar fills from November.',
+        body: 'Tall brick fronts, narrow sidewalks and cold weather make the ladder the dangerous part of holiday lighting, so our crew handles it. We start with a walk around the building, send a sketch and a fixed figure for approval, then install, and a single day finishes most homes. Every attachment is chosen so nothing works loose above the sidewalk before the takedown. Roof work stops being safe once ice forms, and the area sees about 100 nights a year at or below freezing, so book early, because our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Camp Washington',
-        body: 'Old buildings here rarely have more than one outdoor outlet, so the load is mapped across circuits before anything goes up. A missing exterior receptacle can be added during the same visit, priced first. GFCI guards each outside run, and the connectors are weather-rated. Unplug any set with a split socket or a warm plug. We maintain the lights through December and book the takedown with the install.',
+        body: 'Old buildings here rarely have more than one outdoor outlet, so the load is mapped across circuits before anything goes up. A missing exterior receptacle can be added during the same visit, priced first. GFCI guards each outside run, and the connectors are weather-rated. Once the display is lit, unplug any set that shows a split socket or a warm plug. We maintain the lights through December and book the takedown when we do the install.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Camp Washington Choose Us for Holiday Lighting',

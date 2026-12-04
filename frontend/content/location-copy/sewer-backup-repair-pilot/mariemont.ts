@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'In Mariemont, John Nolen’s planned village of the 1920s, sewer backups usually start with roots or age in an old lateral. Census figures put the median house at 1945, which means many laterals are clay or cast iron and the basement floor drain is where trouble shows first. Attached houses and apartment buildings can share one outlet among several units, so one clog reaches next door too. The camera also catches a fault in the public sewer. A written price is yours to approve before we start.',
+    'In Mariemont, John Nolen’s planned village of the 1920s, sewer backups usually start with roots or age in an old lateral. Census figures put the median house at 1945, which means many laterals are clay or cast iron and the basement floor drain is where trouble shows first. Attached houses and apartment buildings can share one outlet among several units, so one clog reaches next door too. Not every backup starts on private pipe, and the camera also catches a fault in the public sewer, so you know where the trouble sits. A written price is yours to approve before we start.',
   emergencyParagraph:
     'Treat anything that comes up the basement drain as sewage, and keep children and pets away. Stop every flush, shower and appliance, and if you share a line, ask next door to do likewise. Close the main if the level keeps rising and it’s safe to reach. Most such calls in Mariemont see a plumber on the day, Saturdays included.',
   commonIntro:

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const beckettRidge: LocationServiceCopy = {
   localParagraph:
-    'Houses and townhomes from the 1980s and 1990s make up most of the AC work we do in Beckett Ridge, since that’s when the bulk of this planned community was built; Census figures set the median home at 1990. Cooling was part of the design from day one, so ducts tend to be sized sensibly and the outdoor units sit where we can reach them. You approve a flat price before work, and if nothing is needed, we say so.',
+    'We spend most of our cooling visits in Beckett Ridge, a planned community whose bulk went up through the 1980s and 1990s, at houses and townhomes from those two decades; the Census puts the median home at 1990. Builders here planned for cooling from day one, so ducts tend to be sized sensibly and the outdoor units sit where a technician can reach them easily. You agree to the price before we start, and when a system turns out to need nothing, we say so.',
   commonIntro:
     'In Beckett Ridge, one of these is usually what prompts a spring tune-up.',
   localFaqs: [
@@ -40,7 +40,7 @@ export const beckettRidge: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Beckett Ridge Book AC Maintenance With Us',
     whyParagraph:
-      'In Beckett Ridge, our work is mostly on houses and townhomes put up in the 1980s and 1990s. Every technician is licensed, insured, background-checked and drug-tested, and you see the price before work begins.',
+      'Houses and townhomes from the 1980s and 1990s make up most of what we service in Beckett Ridge. The technician who comes to yours holds a license and insurance and has passed a background check and a drug test, and the price is in front of you before any work starts.',
     sharedFaqs: [
       {
         q: 'What does AC maintenance cost in Beckett Ridge?',

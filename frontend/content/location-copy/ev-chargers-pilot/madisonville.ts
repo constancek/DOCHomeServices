@@ -27,15 +27,15 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Madisonville',
-        body: 'For owners in Madisonville, a charger moves fueling up from a public lot to your own wall. Level 2 is much quicker than a regular outlet, so the car picks up more range per session and sits on the plug for less time. You head out in the morning with a full battery instead of waiting at a public station. Charging at home is usually less expensive, and many utilities cut the rate during off-peak hours. A correctly sized breaker, wire and ground keeps the circuit cool, which counts in older houses. For a landlord, a charging station also adds appeal for future buyers and renters.',
+        body: 'For owners in Madisonville, a charger moves fueling up from a public lot to your own wall. Level 2 is much quicker than a regular outlet, so the car picks up more range per session and sits on the plug for less time. You head out in the morning with a full battery instead of waiting at a public station. Charging at home is usually less expensive, and many utilities cut the rate during off-peak hours. All of that depends on the circuit being right, since a correctly sized breaker, wire and ground keeps it cool, which counts in older houses. For a landlord, a charging station also adds appeal for future buyers and renters.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Madisonville',
-        body: 'Not every driver here needs a 240-volt circuit. When the car does short hops around the neighborhood and parks beside a sound outlet, the 120-volt cord from the dealer may be all the charging it needs, slow as it is. Daily commuting or a second EV in the household is where a Level 2 line just for the charger makes sense. Learn what else draws from the cord’s receptacle, don’t add an extension cord, and replace any outlet that’s loose or warm to the touch. Parking on the street usually rules a home charger out.',
+        body: 'Not every driver here needs a 240-volt circuit. When the car does short hops around the neighborhood and parks beside a sound outlet, the 120-volt cord from the dealer may be all the charging it needs, slow as it is. Daily commuting or a second EV in the household is where a Level 2 line just for the charger makes sense. If you stay on the cord, learn what else draws from its receptacle, don’t add an extension cord, and replace any outlet that’s loose or warm to the touch. Parking on the street usually rules a home charger out.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Madisonville',
-        body: 'Whether it’s a pre-war house or a newer building, the load calculation decides more than the age. If the numbers leave capacity, the charger gets a breaker reserved for it. If they don’t, load control gets priced next to more service capacity, and the owner decides. City of Cincinnati addresses have electrical permits reviewed and inspected by Inspection Bureau, Inc., and we file and handle the inspection visit.',
+        body: 'Whether it’s a pre-war house or a newer building, the load calculation decides more than the age. If the numbers leave capacity, the charger gets a breaker reserved for it. If they don’t, load control gets priced next to more service capacity, and the owner decides which to buy. For City of Cincinnati addresses, Inspection Bureau, Inc. reviews and inspects electrical permits, and we file with them and handle the inspection visit.',
       },
     ],
     whyTitle: 'Why Residents and Owners in Madisonville Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const madisonville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to add a home charger in Madisonville?',
-        a: 'After a look in the panel, we name one flat price. The charger, the stretch of wire out to where the car sits, and whether the panel or service needs work. Nothing starts until the price is approved, and financing is on offer.',
+        a: 'After a look in the panel, we name one flat price. It depends on the charger, the stretch of wire out to where the car sits, and whether the panel or service needs work. Nothing starts until the price is approved, and financing is on offer.',
       },
       {
         q: 'How long does a Level 2 install take in Madisonville?',

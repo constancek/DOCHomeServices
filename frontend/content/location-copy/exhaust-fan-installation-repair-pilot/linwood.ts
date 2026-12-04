@@ -40,11 +40,11 @@ export const linwood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Exhaust Fans',
     whyParagraph:
-      'A licensed electrician measures how much the fan moves and where that air exits, house by house. Fans worth saving get repaired. Anything new is wired to code, ducted outside and priced for your approval before the work.',
+      'A licensed electrician measures how much the fan moves and where that air exits, house by house, and that decides the next step: fans worth saving get repaired, and anything new is wired to code, ducted outside and priced for your approval before the work.',
     sharedFaqs: [
       {
         q: 'How much does adding or fixing an exhaust fan cost in Linwood?',
-        a: 'The figure is flat, and you agree to it before any work, once we’ve traced the airflow. Old plaster between us and the wiring, the length of duct, your choice of fan and whether an outside cap must be added or fixed all play into it. Qualifying homeowners can finance.',
+        a: 'The figure is flat, and you agree to it once we’ve traced the airflow and before any work starts. Old plaster between us and the wiring, the length of duct, your choice of fan and whether an outside cap must be added or fixed all play into it. If the total is more than you want to pay at once, qualifying homeowners can finance it.',
       },
       {
         q: 'How long does it take to add a fan to an old bathroom?',

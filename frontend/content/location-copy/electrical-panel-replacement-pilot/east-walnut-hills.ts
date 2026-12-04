@@ -14,7 +14,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     },
     {
       q: 'Who books a panel replacement in a condo or apartment in East Walnut Hills?',
-      a: 'In a rental, the owner or manager does. Tenants should put a tripping or warm panel in writing to the landlord, and Ohio’s ORC 5321.04 (A)(4) makes keeping supplied electrical fixtures in good and safe working order the landlord’s job. We replace panels, not leases. Condo owners should ask the association about meter room access first.',
+      a: 'In a rental, the owner or manager books it. Tenants should put a tripping or warm panel in writing to the landlord, since Ohio’s ORC 5321.04 (A)(4) makes keeping supplied electrical fixtures in good and safe working order the landlord’s job. We replace panels, not leases. Condo owners are in a different spot and should ask the association about meter room access before we schedule anything.',
     },
   ],
   overrides: {
@@ -33,16 +33,16 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in East Walnut Hills',
-        body: 'In the older houses here, age alone proves nothing. Our electrician might find one breaker that won’t latch, a lug browned by heat, or a single dead circuit, and those get fixed while the panel stays. Screw-in fuses, a box without room for the circuits central air or a bigger kitchen would need, burn damage, or a model whose parts vanished years ago gets replaced. Both prices are written down for you. Before booking, try the tripped breaker once. Then press reset on the GFCI in the kitchen, the bathroom, the garage or outside, since one of them can darken outlets in another room.',
+        body: 'In the older houses here, age alone proves nothing. Our electrician might find one breaker that won’t latch, a lug browned by heat, or a single dead circuit, and those get fixed while the panel stays. Replacement is for screw-in fuses, a box without room for the circuits central air or a bigger kitchen would need, burn damage, or a model whose parts vanished years ago, and both prices are written down for you. Before booking, try the tripped breaker once, then press reset on the GFCI in the kitchen, the bathroom, the garage or outside, since one of them can darken outlets in another room.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in East Walnut Hills',
-        body: 'Capacity starts from what the house or condo unit uses now and what’s planned, perhaps a heat pump or an addition, not from the old label. A worn meter base or service line enlarges the job, and you’ll know before approving. Duke Energy Ohio shuts off and restores power at the meter, which is its property. In the city, IBI inspects electrical permits, and the filing is handled by us.',
+        body: 'Capacity starts from what the house or condo unit uses now and what’s planned, perhaps a heat pump or an addition, not from the old label. Sizing it that way sometimes reaches past the panel: a worn meter base or service line enlarges the job, and you’ll know before approving. Duke Energy Ohio shuts off and restores power at the meter, which is its property. In the city, IBI inspects electrical permits, and the filing is handled by us.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in East Walnut Hills Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We replace panels in old houses inside the historic district and in condo units along Madison Road. You get licensed, insured electricians, a flat price you approve first, and a family company in business since 1993.',
+      'We replace panels in old houses inside the historic district and in condo units along Madison Road, and both get the same treatment. You get licensed, insured electricians, a flat price you approve first, and a family company in business since 1993.',
     sharedFaqs: [
       {
         q: 'How is a new electrical panel priced in East Walnut Hills?',

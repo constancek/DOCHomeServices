@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'On the Green Township side of Covedale, recessed lighting usually means a sturdy house from the Eisenhower years, with attic space over the bedrooms and a basement waiting to become a rec room. Census figures put the median there at 1959, and a third of homes went up in the 1950s alone. The Cincinnati side, around Glenway Avenue, runs older, with a median of 1938 and more plaster. Owners live in almost every house. We chalk the layout overhead and fix the price before cutting.',
+    'On the Green Township side of Covedale, recessed lighting usually means a sturdy house from the Eisenhower years, with attic space over the bedrooms and a basement waiting to become a rec room. Census figures put the median there at 1959, and a third of homes went up in the 1950s alone. The Cincinnati side, around Glenway Avenue, runs older, with a median of 1938 and more plaster to work through. On both sides, owners live in almost every house, so the person we plan with is usually the one who lives under the new lights. We chalk the layout overhead and fix the price before cutting.',
   commonIntro:
     'Postwar houses on the township side and older ones near Glenway keep us busy in Covedale with jobs like these.',
   localFaqs: [
@@ -31,15 +31,15 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Covedale',
-        body: 'Houses built in the 1950s were wired for one ceiling box per room, so walls stay dim and the counter catches your shadow. The visit begins with the room and the attic above it, then we place light over the sink, the couch and the path to the back door. Get the spacing wrong and you notice at once. Wide gaps leave dark patches; crowding makes the room harsh. We propose a fixture count for balanced light, choose a housing, then wire, mount and test each can. For a light that flickers now, start with a fresh bulb and a dimmer meant for LED.',
+        body: 'Houses built in the 1950s were wired for one ceiling box per room, so walls stay dim and the counter catches your shadow. The visit begins with the room and the attic above it, then we place light over the sink, the couch and the path to the back door. Spacing is where recessed lighting succeeds or fails, and you notice a mistake at once: wide gaps leave dark patches, while crowding makes the room harsh. We propose a fixture count for balanced light, choose a housing, then wire, mount and test each can. If a light flickers now, start with a fresh bulb and a dimmer meant for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Covedale',
-        body: 'Below an attic, any can sitting in insulation must carry an insulation-contact rating and be sealed so attic air stays put. A first-floor ceiling under a bedroom has joist depth to work within, and a fire-rated ceiling stays uncut until there’s a plan. New lights often need a dedicated circuit or at least a load check, and we guard the original wiring while running new cable. A basement with exposed joists goes quickest. On both sides of the city line, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we arrange it.',
+        body: 'Below an attic, any can sitting in insulation must carry an insulation-contact rating and be sealed so attic air stays put. A first-floor ceiling under a bedroom has joist depth to work within, and a fire-rated ceiling stays uncut until there’s a plan. Whatever the ceiling, new lights often need a dedicated circuit or at least a load check, and we guard the original wiring while running new cable. A basement with exposed joists goes quickest of all. On both sides of the city line, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we arrange that inspection.',
       },
       {
         title: 'LED Recessed Lighting by Room in Covedale',
-        body: 'Down in a finished rec room in Covedale, slim LED cans sit tight to a low ceiling and fill it with light. Ranch kitchens get clean light over the counters and sink. Bathrooms take a damp-listed trim. A hallway that relied on one frosted globe lights evenly. LEDs use less power than old bulbs and seldom need swapping, so the stepladder stays in the garage.',
+        body: 'Down in a finished rec room in Covedale, slim LED cans sit tight to a low ceiling and fill it with light. Upstairs, ranch kitchens get clean light over the counters and sink, bathrooms take a damp-listed trim, and a hallway that relied on one frosted globe lights evenly from end to end. Because LEDs use less power than old bulbs and seldom need swapping, the stepladder stays in the garage.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const covedale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to add downlights to a postwar house in Covedale?',
-        a: 'We sketch the plan with you on the first visit and hand over a single flat rate. Can count, attic or joist access and the length of new cable back to a 1950s panel drive it. Bare basement framing is cheaper to work in than old plaster. Financing is open to qualifying homeowners.',
+        a: 'We sketch the plan with you on the first visit and hand over a single flat rate. The can count, attic or joist access and the length of new cable back to a 1950s panel are what drive that rate, and bare basement framing is cheaper to work in than old plaster. Once you have the number, financing is open to qualifying homeowners.',
       },
       {
         q: 'Is a recessed light over the shower safe in a 1950s bathroom in Covedale?',

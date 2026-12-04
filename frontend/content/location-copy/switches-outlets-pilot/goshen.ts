@@ -29,20 +29,20 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Goshen',
-        body: 'Ground-fault protection exists for one reason. The device sees how much electricity heads out to the appliance and how much makes the trip back, and when the return comes up short it cuts the power before that missing share can do harm to a person in the path. Water is the usual trigger, but the GFCI never senses water itself. Code calls for it in kitchens, bathrooms, garages, basements and outdoors. Across Goshen that means the detached garage, the workshop bench and the receptacles on the deck. USB outlets just make charging tidier, which owners of newer houses tend to request.',
+        body: 'Ground-fault protection exists for one reason. The device sees how much electricity heads out to the appliance and how much makes the trip back, and when the return comes up short it cuts the power before that missing share can do harm to a person in the path. Water is the usual trigger, but the GFCI never senses water itself. Code calls for it in kitchens, bathrooms, garages, basements and outdoors, and across Goshen that means the detached garage, the workshop bench and the receptacles on the deck. USB outlets are a separate, simpler upgrade that just makes charging tidier, and owners of newer houses tend to request them.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Goshen',
-        body: 'Start with the GFCI hunt, because a single tripped one in the garage, a bathroom or outside can kill receptacles in rooms you wouldn’t expect. Press reset on each one you find. Look over the breakers next for one that has moved toward off. Some living rooms here have an outlet tied to the switch by the door, so try that before calling. If that brings the power back, there’s no bill. Adding a smart switch or USB plate doesn’t repair anything. An outlet that runs hot, buzzes, browns or sparks, or a breaker that keeps dropping after a reset, needs a licensed electrician.',
+        body: 'Start with the GFCI hunt, because a single tripped one in the garage, a bathroom or outside can kill receptacles in rooms you wouldn’t expect, so press reset on each one you find. Look over the breakers next for one that has moved toward off. Some living rooms here have an outlet tied to the switch by the door, so try that before calling, and if any of these brings the power back, there’s no bill. A smart switch or USB plate is an upgrade, not a fix, so adding one doesn’t repair anything. An outlet that runs hot, buzzes, browns or sparks, or a breaker that keeps dropping after a reset, needs a licensed electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Goshen',
-        body: 'A workshop circuit or a row of new kitchen outlets can push an old panel too far, so we test capacity and cable condition first. When either falls short, we write up Electrical Panel Replacement or Home Rewiring as its own line beside the outlet price, and you pick. Every device is installed to code. Clermont County Building Inspection issues permits in the township, and we pull one wherever it’s required.',
+        body: 'A workshop circuit or a row of new kitchen outlets can push an old panel too far, so we test capacity and cable condition first. When either falls short, we write up Electrical Panel Replacement or Home Rewiring as its own line beside the outlet price, and you pick. Whatever you choose, every device is installed to code. Clermont County Building Inspection issues permits in the township, and we pull one wherever it’s required.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Switches and Outlets',
     whyParagraph:
-      'You get a licensed electrician who checks the receptacle, the circuit and the panel before naming a price. When pushing a reset button or swapping one worn device is enough, we tell you. Grounded, coded work, priced first.',
+      'You get a licensed electrician who checks the receptacle, the circuit and the panel before naming a price, and when pushing a reset button or swapping one worn device is enough, we tell you. Anything more is grounded and done to code, at a price you see first.',
     sharedFaqs: [
       {
         q: 'What sets the price of outlet work in Goshen?',

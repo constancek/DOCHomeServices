@@ -31,7 +31,7 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Lawrenceburg, and Where It Doesn’t',
-        body: 'We see three kinds of ductless job in Lawrenceburg. Older houses near downtown often have no ducts upstairs. Newer houses usually have ducts but an addition or basement they miss. Apartments make up the third, where tenants want their own control and the owner decides. It won’t fix a house whose central air is fine apart from one stuffy room, which usually comes down to a register pushed shut, a filter packed with dust or a duct crushed behind storage, and we look there first. A room opened for a few summer weekends can make do with a window unit. A failing central AC calls for AC Installation & Replacement.',
+        body: 'We see three kinds of ductless job in Lawrenceburg. Older houses near downtown often have no ducts upstairs, while newer houses usually have ducts but an addition or basement they miss. Apartments make up the third, where tenants want their own control and the owner decides. A mini-split won’t fix a house whose central air is fine apart from one stuffy room, since that usually comes down to a register pushed shut, a filter packed with dust or a duct crushed behind storage, and we look there first. A room opened for a few summer weekends can make do with a window unit. If the central AC itself is failing, that calls for AC Installation & Replacement.',
       },
       {
         title: 'Choosing the Right Mini-Split in Lawrenceburg',
@@ -39,7 +39,7 @@ export const lawrenceburg: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Lawrenceburg',
-        body: 'A ductless system in Lawrenceburg can be financed. The lender gives a credit answer immediately once you’re approved, and paying the loan down early carries no penalty. We write the flat price down before any drilling, so the financed amount equals the quote. Landlords fitting several apartments or townhomes can finance the whole set as one project rather than going unit by unit.',
+        body: 'A ductless system in Lawrenceburg can be financed. The lender gives a credit answer immediately once you’re approved, and paying the loan down early carries no penalty. Because we write the flat price down before any drilling, the financed amount equals the quote. Landlords fitting several apartments or townhomes can finance the whole set as one project rather than going unit by unit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lawrenceburg Choose Us for Mini-Split Installation',

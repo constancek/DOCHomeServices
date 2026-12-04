@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount is a hillside neighborhood of pre-war houses, and Census figures put the median build at 1938. Nearly all are detached, and about half are rented. Houses that age were wired for a light and an outlet or two per room, so many still have ungrounded outlets, worn switches and extension cords doing the work of missing outlets. Landlords call us as often as owners do. Every visit starts with testing the receptacle, its circuit and the panel, and the price is agreed before work.',
+    'North Fairmount is a hillside neighborhood of pre-war houses, and Census figures put the median build at 1938. Nearly all are detached, and about half are rented, so landlords call us as often as owners do. Houses that age were wired for a light and an outlet or two per room, which is why many still have ungrounded outlets, worn switches and extension cords doing the work of missing outlets. Every visit starts with testing the receptacle, its circuit and the panel, and the price is agreed before work.',
   emergencyParagraph:
     'A browned switch plate, a hot-plastic smell at an outlet, a jolt from a lamp, or a breaker that flips back once it’s pushed on are same-day problems in North Fairmount. If the breaker box is dry, flip that circuit off. If something smolders, get everyone outside and dial 911. We’re out that day on most calls, weekends included.',
   commonIntro:
@@ -29,11 +29,11 @@ export const northFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in North Fairmount',
-        body: 'In North Fairmount, kitchens and bathrooms in pre-1940 houses got their outlets long before GFCIs existed, and many still lack one. A GFCI compares outgoing current with returning current, and if some is missing, it is leaking through something, possibly a person, so the receptacle trips quickly. It isn’t sensing water. Water just makes those leaks likely. Code calls for GFCIs in every kitchen and bathroom, in basements and garages, and on outside walls. USB receptacles are a small convenience in a bedroom or front room where phones charge.',
+        body: 'In North Fairmount, kitchens and bathrooms in pre-1940 houses got their outlets long before GFCIs existed, and many still lack one. A GFCI compares outgoing current with returning current. If some is missing, it is leaking through something, possibly a person, so the receptacle trips quickly. It isn’t sensing water at all; water just makes those leaks likely, and that is why code calls for GFCIs in every kitchen and bathroom, in basements and garages, and on outside walls. USB receptacles are a separate and smaller upgrade, a convenience in a bedroom or front room where phones charge.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in North Fairmount',
-        body: 'Tenants can try these too. By a sink or in the cellar, a GFCI with a little button may have popped, and it can kill power to outlets two rooms away, so push that button in. Peek in the breaker box for a handle that isn’t lined up with its neighbors. Wall switches deserve a flick as well, since one can feed half an outlet in North Fairmount. Swapping in USB ports or a smart switch adds comfort and fixes nothing. Heat at a cover plate, crackling, black marks, sparks or a breaker that won’t stay on after one reset are where an electrician takes over.',
+        body: 'Tenants can try these too. By a sink or in the cellar, a GFCI with a little button may have popped, and it can kill power to outlets two rooms away, so push that button in. Next, peek in the breaker box for a handle that isn’t lined up with its neighbors. Wall switches deserve a flick as well, since one can feed half an outlet in North Fairmount. Swapping in USB ports or a smart switch adds comfort but fixes nothing that’s wrong. Heat at a cover plate, crackling, black marks, sparks or a breaker that won’t stay on after one reset are where an electrician takes over.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in North Fairmount',
@@ -42,7 +42,7 @@ export const northFairmount: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in North Fairmount Choose Us for Switches and Outlets',
     whyParagraph:
-      'Whoever owns the house in North Fairmount, the electrician we send is licensed, tests before naming a price, and says if a reset covers it. Devices go in grounded and to code, with the price agreed first.',
+      'Whoever owns the house in North Fairmount, the electrician we send is licensed, tests before naming a price, and tells you if a reset covers the problem. When devices do need replacing, they go in grounded and to code, with the price agreed first.',
     sharedFaqs: [
       {
         q: 'How much will outlet repairs cost in North Fairmount?',

@@ -4,7 +4,7 @@ export const monfortHeights: LocationServiceCopy = {
   localParagraph:
     'In Monfort Heights, the pipe under the lawn could be almost anything, since homes here were built over the better part of a century. Census figures give a median of 1975, yet roughly a third predate 1960 and nearly a quarter postdate 2000. Older houses lean toward clay or cast iron gnawed by roots and rust, while newer ones mostly run PVC, whose usual failing is a slumped stretch or a poorly glued coupling. The camera footage comes first, then a written flat rate you approve before excavation.',
   emergencyParagraph:
-    'Off North Bend Road or West Fork Road, a ruptured main line pushes sewage back up through the basement floor drain. Toddlers and anyone with a weakened immune system belong elsewhere until it’s handled, and flushing and laundry should wait. Most sewer calls get a licensed plumber out the same day, weekends included.',
+    'Off North Bend Road or West Fork Road, a ruptured main line pushes sewage back up through the basement floor drain. Until it’s handled, toddlers and anyone with a weakened immune system belong elsewhere, and flushing and laundry should wait, since every drain in the house empties toward that broken line. Most sewer calls get a licensed plumber out the same day, weekends included.',
   commonIntro:
     'With houses from nearly every decade in Monfort Heights, a failing main line usually shows one of these signs.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const monfortHeights: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Monfort Heights',
-        body: 'An older house here deserves a camera look every few years, and any house deserves one before you buy it or after a backup that returns. Clay tends to last 50 to 60 years and cast iron 50 to 75 years, with PVC expected to outlive both, so the oldest laterals in Monfort Heights are the ones worth watching. Routine cleanouts scour out grease and soap.',
+        body: 'An older house here deserves a camera look every few years, and any house deserves one before you buy it or after a backup that returns. Clay tends to last 50 to 60 years and cast iron 50 to 75 years, with PVC expected to outlive both, so the oldest laterals in Monfort Heights are the ones worth watching. Between inspections, routine cleanouts scour out the grease and soap that collect along the pipe.',
       },
     ],
     whyTitle: 'Why Homeowners in Monfort Heights Choose Us for Sewer Repair',

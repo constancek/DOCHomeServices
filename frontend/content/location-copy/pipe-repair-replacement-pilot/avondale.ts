@@ -4,7 +4,7 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'Avondale, home to the Cincinnati Zoo, is a neighborhood of renters. Census figures show roughly three households in four rent, and fewer than a quarter of homes are detached houses, with the rest in two-families, three- and four-unit buildings and large apartment blocks along streets like Reading Road. More than four in ten units date from before 1940, the era of galvanized risers and cast-iron stacks. Owners, managers and tenants who report to them will find their part here. Nothing is opened until a written price is approved.',
   emergencyParagraph:
-    'A riser that bursts high in an apartment building can soak ceiling after ceiling before anyone reaches the shutoff. Mold follows in walls left wet, worst for residents with asthma. With January lows averaging about 23°F, a pipe in an exterior wall can split. We reach most bursts in Avondale that same day, weekends included.',
+    'A riser that bursts high in an apartment building can soak ceiling after ceiling before anyone reaches the shutoff, and mold follows in walls left wet, worst for residents with asthma. Cold raises the odds of a burst, because with January lows averaging about 23°F, a pipe in an exterior wall can split. We reach most bursts in Avondale that same day, weekends included.',
   commonIntro:
     'Across Avondale, big apartment buildings, two-families and older single houses signal pipe trouble a little differently, but these four come up most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Avondale',
-        body: 'In Avondale, pipes wear out on two clocks, the age of the buildings and the number of people using them. Pre-war houses and older apartment blocks often still carry galvanized risers that narrow with rust and cast-iron stacks that corrode at the hubs. Heavy daily use in a building of many units wears out stops and fittings faster, and a shared drain that clogs often may hide a cracked or scaled section. An empty unit left cold can freeze a pipe in an exterior wall. One tenant’s caustic drain opener can damage a line that serves several. We pin down the cause before pricing.',
+        body: 'In Avondale, pipes wear out on two clocks, the age of the buildings and the number of people using them. Pre-war houses and older apartment blocks often still carry galvanized risers that narrow with rust and cast-iron stacks that corrode at the hubs. Heavy daily use in a building of many units wears out stops and fittings faster, and a shared drain that clogs often may hide a cracked or scaled section. An empty unit left cold can freeze a pipe in an exterior wall, and one tenant’s caustic drain opener can damage a line that serves several. With that many possible causes, we pin down the real one before pricing.',
       },
       {
         title: 'Pipe Repair or Replacement in Avondale',

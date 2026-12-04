@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Ridge runs on gas furnaces. Census figures show 74.0% of homes heat with gas, and more than half date to 1939 or earlier, so the typical Pleasant Ridge furnace lives in an old basement and pushes heat through ductwork fitted long after the plaster went up. Two-family houses are everywhere here, so the call may come from the owner downstairs or a tenant upstairs. Duke Energy Ohio supplies the gas. We pin down the fault and hand you a flat price to approve before touching anything.',
+    'Pleasant Ridge runs on gas furnaces. Census figures show 74.0% of homes heat with gas, which Duke Energy Ohio supplies, and more than half date to 1939 or earlier, so the typical furnace in Pleasant Ridge lives in an old basement and pushes heat through ductwork fitted long after the plaster went up. Two-family houses are everywhere here, so the call may come from the owner downstairs or a tenant upstairs. Whoever calls, we pin down the fault and hand you a flat price to approve before touching anything.',
   emergencyParagraph:
     'A Pleasant Ridge house without heat is hardest on babies, older relatives and anyone ill. NOAA normals at CVG count about 100 freezing nights a year, and an unheated 1930s house can freeze its pipes on one of them. Most Pleasant Ridge furnace calls, gas or electric, get a technician that day, weekends included.',
   commonIntro:
@@ -29,7 +29,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'You can clear some Pleasant Ridge heating problems on your own. Thermostat on heat with working batteries, furnace switch on, breaker set, filter clean, front panel pushed all the way closed. Heat coming back means you don’t need a service call. If you smell gas, leave without using any switch or trying to relight the furnace, and phone the gas company from outside. If the carbon monoxide alarm sounds, get everyone out. Burners that light and quit, or a blower that won’t start, are worth a call to us. We diagnose, price it, fix it once you approve and test it.',
+        body: 'You can clear some heating problems in Pleasant Ridge on your own. Make sure the thermostat is on heat with working batteries, the furnace switch is on, the breaker is set, the filter is clean and the front panel is pushed all the way closed. Heat coming back means you don’t need a service call. If you smell gas, leave without using any switch or trying to relight the furnace, and phone the gas company from outside, and if the carbon monoxide alarm sounds, get everyone out. Burners that light and quit, or a blower that won’t start, are worth a call to us. We diagnose, price it, fix it once you approve and test it.',
       },
       {
         title: 'Repair or Replace Your Furnace in Pleasant Ridge?',

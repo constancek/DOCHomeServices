@@ -27,7 +27,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Mason',
-        body: 'In Mason, the first room to switch is usually the one with the lights on longest, often the kitchen or family room of a 1990s house. Inside an LED, light comes off a semiconductor as current crosses it, with no filament cooking away energy as heat. That is where the lower electricity use, the long gaps between bulb changes and the steady brightness come from. If a single fixture has gone dark, try a new bulb, the wall switch and the breaker, and confirm any dimmer is LED-rated. Our visit reviews the layout, proposes fixtures and spots, plans the wiring, installs, tests the light and checks code.',
+        body: 'In Mason, the first room to switch is usually the one with the lights on longest, often the kitchen or family room of a 1990s house. Inside an LED, light comes off a semiconductor as current crosses it, with no filament cooking away energy as heat, and that is where the lower electricity use, the long gaps between bulb changes and the steady brightness come from. If a single fixture has gone dark before you call, try a new bulb, the wall switch and the breaker, and confirm any dimmer is LED-rated. Our visit then reviews the layout, proposes fixtures and spots, plans the wiring, installs, tests the light and checks code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Mason',
@@ -35,7 +35,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Mason',
-        body: 'In Mason, many open kitchens share a ceiling with the family room, so one color has to suit both. We tend to set 3000K over the island and counters, with high-CRI lamps so food looks like itself and not grey, then 2700K in the family room and bedrooms on dimmers for evening. A garage workbench can run cooler. Keeping one color across an open space stops it looking pieced together.',
+        body: 'In Mason, many open kitchens share a ceiling with the family room, so one color has to suit both. We tend to set 3000K over the island and counters, with high-CRI lamps so food looks like itself and not gray, then 2700K in the family room and bedrooms on dimmers for evening. A garage workbench sits apart from all that and can run cooler. Keeping one color across the open space itself stops it looking pieced together.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const mason: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting installation cost in Mason?',
-        a: 'LED hardware is cheap now, so the bill mostly covers labor and wire, whether that’s recessed housings, under-cabinet runs, a new circuit or dimmers that have to go. We set a flat rate first, based on how many fixtures, how tricky the install and which kind of LED. Qualifying homeowners can finance it.',
+        a: 'LED hardware is cheap now, so the bill mostly covers labor and wire, whether that’s recessed housings, under-cabinet runs, a new circuit or dimmers that have to go. We set a flat rate before any work starts, based on how many fixtures there are, how tricky the install is and which kind of LED you choose, and qualifying homeowners can finance that figure if they’d rather spread it out.',
       },
       {
         q: 'Why do LED bulbs buzz or flicker in my house in Mason?',

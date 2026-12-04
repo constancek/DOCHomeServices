@@ -31,7 +31,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A house or double in St. Bernard is a good candidate if someone has asthma or allergies, the basement smells like wet cardboard, pets shed year-round, or the heated winter air leaves everyone with static. Dust that resettles overnight is another clue. It’s a poor buy when the only fault is a filthy filter; change that first and judge again. A portable unit is plenty for a single stuffy room. Mold growing off a leak means calling a plumber or roofer before us. Meanwhile, owners can keep filters fresh and switch on the bath fan for every shower.',
+        body: 'A house or double in St. Bernard is a good candidate if someone has asthma or allergies, the basement smells like wet cardboard, pets shed year-round, or the heated winter air leaves everyone with static, and dust that resettles overnight is another clue. It’s a poor buy when the only fault is a filthy filter, so change that first and judge again. Smaller or different problems have other answers: a portable unit is plenty for a single stuffy room, and mold growing off a leak means calling a plumber or roofer before us. Meanwhile, owners can keep filters fresh and switch on the bath fan for every shower.',
       },
       {
         title: 'Humidity and Filtration for Homes in St. Bernard',
@@ -48,7 +48,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         q: 'How do I know if the air inside my home is poor?',
-        a: 'You sneeze more at home than at work, the basement smell reaches the kitchen, and shelves need dusting again by the next evening. Beads of water on the window glass mean the air is damp. In the heating season, static shocks and dry, flaking skin mean it’s gone too dry.',
+        a: 'Your body and your house usually tell you: you sneeze more at home than at work, the basement smell reaches the kitchen, and shelves need dusting again by the next evening. Moisture gives its own signs, with beads of water on the window glass meaning the air is damp, while static shocks and dry, flaking skin in the heating season mean it’s gone too dry.',
       },
       {
         q: 'How often should I put in a new HVAC filter?',

@@ -4,13 +4,13 @@ export const california: LocationServiceCopy = {
   localParagraph:
     'California sits where the Little Miami meets the Ohio, and the drain calls here come mostly from mid-century houses with a basement floor drain and a long lateral out to Kellogg Avenue or a side street. Census figures put the median house at 1968, and close to nine in ten homes are owner-occupied, nearly all of them single houses, so the caller owns the whole line. Roots, kitchen grease and bathroom hair cause most clogs. You see the flat rate and approve it before the cable goes in.',
   emergencyParagraph:
-    'Once sewage starts pooling on a basement floor in California, toddlers and anybody with a weak immune system belong upstairs, and nobody should run water. Within 48 hours, let the Metropolitan Sewer District know about the backup. Drywall and flooring keep wicking it up, and we clear most the same day, weekends included.',
+    'Once sewage starts pooling on a basement floor in California, toddlers and anybody with a weak immune system belong upstairs, and nobody should run water. Drywall and flooring keep wicking it up the longer it sits, so we clear most backups the same day, weekends included. Within 48 hours, let the Metropolitan Sewer District know about the backup.',
   commonIntro:
     'From the river side of Kellogg Avenue to the streets behind it, these drain signs come up most in California:',
   localFaqs: [
     {
       q: 'Why does my basement floor drain back up when the river rises in California?',
-      a: 'The National Weather Service names California as one of the places where high Ohio River stages send Little Miami backwater into basements. A floor drain is the lowest opening in the house, so it shows trouble first. A clean main line moves household water out freely even while the sewer is under strain.',
+      a: 'High river is the cause. The National Weather Service names California as one of the places where high Ohio River stages send Little Miami backwater into basements, and a floor drain is the lowest opening in the house, so it shows trouble first. Keeping the main line clean still helps, because a clear main moves household water out freely even while the sewer is under strain.',
     },
     {
       q: 'Can roots get into the sewer lateral of a house in California?',
@@ -29,7 +29,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in California',
-        body: 'Greater Cincinnati Water Works, whose Richard Miller plant stands on Kellogg Avenue, reports hardness of 126 to 140 mg/L. In older cast-iron drains, that scale gives soap and hair a surface to grab, so bathroom drains slow down steadily in a house in California. Kitchen lines clog with fat, peelings and disposal waste more than any other drain. The main line carries everything, so when the toilet, tub and floor drain all slow together, the main is the place to look. Pull hair from the strainer and try a plunger first. A full cleaning restores flow and clears the debris behind odors.',
+        body: 'Greater Cincinnati Water Works, whose Richard Miller plant stands on Kellogg Avenue, reports hardness of 126 to 140 mg/L. In older cast-iron drains, that hardness leaves scale that gives soap and hair a surface to grab, so bathroom drains slow down steadily in a house in California. Kitchen lines clog with fat, peelings and disposal waste more than any other drain. All of it ends up in the main line, so when the toilet, tub and floor drain all slow together, the main is the place to look. For one slow drain, pull hair from the strainer and try a plunger first. When that falls short, a full cleaning restores flow and clears the debris behind odors.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in California',

@@ -4,7 +4,7 @@ export const indianHill: LocationServiceCopy = {
   localParagraph:
     'In Indian Hill, the AC we repair is nearly always in a detached house the owner lives in. Census figures put the median home at 1974, but the stock runs from prewar estates to houses built after 2000, so the equipment inside spans several generations and the house’s age tells you little. Gas heats most homes, and the electrically heated ones often run a heat pump. We trace the failure and give you the price before any work.',
   emergencyParagraph:
-    'A big Indian Hill house takes hours to cool down once its AC quits, which is hard on older owners living by themselves. Cincinnati’s summers bring about 21 days of 90-plus heat in a typical year, per the National Weather Service. We fix heat pumps and split systems alike, typically the same day you ask, Saturdays and Sundays included.',
+    'A big Indian Hill house takes hours to cool down once its AC quits, which is hard on older owners living by themselves, and Cincinnati’s summers bring about 21 days of 90-plus heat in a typical year, per the National Weather Service. On those days we fix heat pumps and split systems alike, typically the same day you ask, Saturdays and Sundays included.',
   commonIntro:
     'Indian Hill homes range from prewar estates to houses built after 2000, almost all owner-occupied and detached. These problems come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Indian Hill?',
-        body: 'Indian Hill’s housing runs from prewar estates to post-2000 builds, so the year on the deed tells you almost nothing about the AC. Go by the condenser’s nameplate. Fixing a fairly new system with a dead fan motor or control board makes sense. When an older compressor fails, or the system has needed a refrigerant top-up two summers in a row, replacement is usually the better spend, and houses with two aging systems sometimes swap both together. The replacement permit is our job, not yours. Meanwhile, a system that runs all afternoon and never reaches the setpoint shows up on the electric bill.',
+        body: 'Indian Hill’s housing runs from prewar estates to post-2000 builds, so the year on the deed tells you almost nothing about the AC. Go by the condenser’s nameplate instead. Fixing a fairly new system with a dead fan motor or control board makes sense. When an older compressor fails, or the system has needed a refrigerant top-up two summers in a row, replacement is usually the better spend, and houses with two aging systems sometimes swap both together. If you go that way, the replacement permit is our job, not yours. While you weigh it up, watch the electric bill, because a system that runs all afternoon and never reaches the setpoint shows up there.',
       },
     ],
     whyTitle: 'Why Indian Hill Homeowners Call Us',

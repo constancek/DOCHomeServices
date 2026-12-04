@@ -35,7 +35,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Mount Washington',
-        body: 'In Mount Washington, hilly lots put most tubs either on a deck off the back of the house or on a patio leveled into the slope below. The conduit and fittings we use are wet-location rated for rain, sleet and August heat. You’ll be able to see the spa from its shutoff, which stays back from the rim, the nearby metal is bonded, and nobody soaks until it passes inspection.',
+        body: 'In Mount Washington, hilly lots put most tubs either on a deck off the back of the house or on a patio leveled into the slope below, and both spots sit out in the weather, so the conduit and fittings we use are wet-location rated for rain, sleet and August heat. You’ll be able to see the spa from its shutoff, which stays back from the rim, the nearby metal is bonded, and nobody soaks until it passes inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Hot Tub Wiring',

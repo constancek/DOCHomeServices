@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monroe: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Monroe are newer, and Census figures show more than half went up in 2000 or later. Central air was part of the build, with ducts sized to match, so a spring visit here centres on the coil, filter, drain and electrical parts. Age is the catch. Many of those systems are still the original builder installs, and their capacitors, contactors and drain lines have worked a lot of summers. The price comes before the work, and if the AC needs nothing, we’ll tell you.',
+    'Most houses in Monroe are newer, and Census figures show more than half went up in 2000 or later. Central air was part of the build, with ducts sized to match, so a spring visit here centers on the coil, filter, drain and electrical parts rather than the layout. Age is the catch, because many of those systems are still the original builder installs, and their capacitors, contactors and drain lines have worked a lot of summers. The price comes before the work, and if the AC needs nothing, we’ll tell you.',
   commonIntro:
     'In Monroe, builder-installed systems tend to show they’re due for a tune-up like this:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it in Monroe if the builder’s system has never had a technician’s hands on it, if you closed on the house this year, if water beads up beside the furnace, if a new buzz has started, or if the upstairs bakes by late afternoon. A system we tuned last spring that cools without fuss can skip a year. Frozen copper or no cold air at all means AC Repair, and once we’ve told you replacement is coming, AC Installation & Replacement is where the money should go. Window units aren’t our work. Clean filters and a weeded pad are the owner’s job between visits.',
+        body: 'Book it in Monroe if the builder’s system has never had a technician’s hands on it, if you closed on the house this year, if water beads up beside the furnace, if a new buzz has started, or if the upstairs bakes by late afternoon. A system we tuned last spring that cools without fuss can skip a year. Frozen copper or no cold air at all means AC Repair, and once we’ve told you replacement is coming, AC Installation & Replacement is where the money should go. Window units aren’t our work, and between visits, clean filters and a weeded pad are the owner’s job.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Monroe',
-        body: 'Gas warms 60.8% of homes in Monroe by Census figures, and in those houses the AC runs only for cooling, so a spring appointment covers it. Electricity heats 34.6%, which is where heat pumps show up. A heat pump never really gets the winter off, so it needs us at both ends of the year, with the reversing valve and defrost board tested at the fall stop. The Heat Pumps page has more.',
+        body: 'Gas warms 60.8% of homes in Monroe by Census figures, and in those houses the AC runs only for cooling, so a spring appointment covers it. Electricity heats 34.6%, which is where heat pumps show up. A heat pump never really gets the winter off, so it needs us at both ends of the year, with the reversing valve and defrost board tested at the fall stop, and the Heat Pumps page covers that service in more detail.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Book AC Maintenance With Us',
@@ -52,7 +52,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'What should I do myself to look after my AC?',
-        a: 'A grey filter can come out and a new one go in, the condenser pad can be kept free of mulch and grass clippings, the registers and return can stay unblocked, and the thermostat can get new batteries. The cabinet panels, copper refrigerant lines and coil fins are technician territory, so leave them shut and untouched.',
+        a: 'A gray filter can come out and a new one go in, the condenser pad can be kept free of mulch and grass clippings, the registers and return can stay unblocked, and the thermostat can get new batteries. Those jobs are yours. The cabinet panels, copper refrigerant lines and coil fins are technician territory, so leave them shut and untouched.',
       },
     ],
   },

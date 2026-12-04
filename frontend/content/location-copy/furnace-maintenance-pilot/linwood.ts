@@ -27,7 +27,7 @@ export const linwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Linwood',
-        body: 'Nearly every furnace here is gas, sitting in an old basement, so we spend our time on the fire side and the venting. The heat exchanger gets inspected for cracks with the burner lit, the flue gets traced to where it enters the brick, and we watch the igniter catch and the flame settle blue. The flame rod is cleaned. High-limit and pressure switches are tested and the wiring tightened. Then the air side: filter replaced if loaded, blower wheel cleaned, motor checked. The thermostat has to start and stop the furnace cleanly before we pack up. Repair prices come first, and you decide.',
+        body: 'Nearly every furnace here is gas, sitting in an old basement, so we spend our time on the fire side and the venting. The heat exchanger gets inspected for cracks with the burner lit, the flue gets traced to where it enters the brick, and we watch the igniter catch and the flame settle blue. While the burner side is open, the flame rod is cleaned, the high-limit and pressure switches are tested and the wiring is tightened. Then comes the air side: filter replaced if loaded, blower wheel cleaned, motor checked. The thermostat has to start and stop the furnace cleanly before we pack up, and if anything needs repair, the price comes first and you decide.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Linwood',
-        body: 'Gas heat is close to universal in Linwood, so most visits cover burners, the igniter, the flame sensor, the gas connection, the heat exchanger and the venting. Duke Energy supplies the gas. Electric furnaces are rare here; when we do find one, we check its heating elements, sequencers, wiring and airflow. A house heated by a boiler needs our boiler service rather than this visit.',
+        body: 'Gas heat is close to universal in Linwood, with Duke Energy supplying the gas, so most visits cover burners, the igniter, the flame sensor, the gas connection, the heat exchanger and the venting. Electric furnaces are rare here, but when we do find one, we check its heating elements, sequencers, wiring and airflow. A house heated by a boiler needs our boiler service rather than this visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Book Furnace Maintenance With Us',

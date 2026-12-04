@@ -4,7 +4,7 @@ export const union: LocationServiceCopy = {
   localParagraph:
     'Panel calls in Union are mostly about adding something, not replacing a worn-out panel. Census figures date about four in five homes here to 2000 or later, so the builder’s panel is usually healthy, just short on room for an EV charger, a hot tub or a finished basement. Our electrician pulls the cover and reads the breakers, the conductors on them and the meter base. When a single breaker or a loose lug is behind the trouble, that’s the fix, priced before any panel comes down.',
   emergencyParagraph:
-    'Heat you can feel through the cover, a hot-plastic smell, buzzing, a spark, or a breaker that drops again once pushed back on gets a same-day visit on most calls, weekends too. Keep back where water has dripped onto the panel. With dry hands and floor, switching that breaker off is fine. Smoke means everyone outside and a 911 call.',
+    'Heat you can feel through the cover, a hot-plastic smell, buzzing, a spark, or a breaker that drops again once pushed back on gets a same-day visit on most calls, weekends too. Until we arrive, you can switch that breaker off if your hands and the floor are dry, but keep back entirely where water has dripped onto the panel. Smoke means everyone outside and a 911 call.',
   commonIntro:
     'In newer subdivisions around Union, panel trouble usually shows up once a family adds load the builder never planned for. These are the signs we see most:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const union: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Union',
-        body: 'In Union, a bigger panel gives a house room for what owners add after move-in: an EV charger in the garage, a hot tub out back, a finished basement with its own circuits. Those loads run without the main breaker tripping or the lights dimming. Every circuit gets a clear label, so whoever resets a breaker years from now knows which one feeds the kitchen. Buyers in a newer subdivision expect the electrical side to match the rest of the house, and their home inspector will open the panel and say whether it does. The original panel often stays if it already has room.',
+        body: 'In Union, a bigger panel gives a house room for what owners add after move-in: an EV charger in the garage, a hot tub out back, a finished basement with its own circuits. Those loads run without the main breaker tripping or the lights dimming. Every circuit gets a clear label, so whoever resets a breaker years from now knows which one feeds the kitchen. Buyers in a newer subdivision expect the electrical side to match the rest of the house, and their home inspector will open the panel and say whether it does. If the original panel already has room for what you plan to add, it often stays.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Union',
-        body: 'With houses this young, a repair is the likelier answer. We fix a breaker that’s worn, a lug that backed off, or a circuit with a damaged stretch of wire, and the panel stays. A new one makes sense when every space is used and the new load has nowhere to land, when heat has marked the bus, or when parts for that model are scarce. You see both numbers and pick. Before calling, turn the tripped breaker off, then on, and see if it stays. Then look for a popped GFCI outlet in the garage, kitchen, a bath or outside, since one can take others down with it.',
+        body: 'With houses this young, a repair is the likelier answer. We fix a breaker that’s worn, a lug that backed off, or a circuit with a damaged stretch of wire, and the panel stays. A new one makes sense when every space is used and the new load has nowhere to land, when heat has marked the bus, or when parts for that model are scarce, and in those cases you see both numbers and pick. Before you call, turn the tripped breaker off, then on, and see if it stays. If something is still dead, look for a popped GFCI outlet in the garage, kitchen, a bath or outside, since one can take others down with it.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Union',
-        body: 'Sizing looks at what the house pulls now, then adds what’s coming, maybe a second charger or a basement suite, and pays no attention to the old panel’s label. Occasionally the meter base or the line in from the street has to be upgraded as well, which changes the scope. The electric utility kills power for the changeover and brings it back. Our office pulls the permit and books the final inspection.',
+        body: 'Sizing looks at what the house pulls now, then adds what’s coming, maybe a second charger or a basement suite, and pays no attention to the old panel’s label. Occasionally the meter base or the line in from the street has to be upgraded as well, which changes the scope. On changeover day the electric utility kills power and brings it back once the new panel is in, and our office pulls the permit and books the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Choose Us for Electrical Panel Replacement',

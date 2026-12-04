@@ -4,7 +4,7 @@ export const withamsville: LocationServiceCopy = {
   localParagraph:
     'Withamsville holds two housing stocks along the Ohio Pike. By Census figures, close to three in ten homes date from the post-war years, when galvanized supply was still common, and about four in ten from the last two decades of the century, when copper and plastic were the norm. Just over half of households rent and four in ten units sit in buildings of five or more, so this page serves owners, landlords and tenants, who take a leak to management first. We price the fix in writing before cutting.',
   emergencyParagraph:
-    'In an apartment, a burst pipe can reach the ceiling below in short order, so close the main or the fixture valve and get management on the phone. Damp left behind grows mold, worst for anyone with asthma. A hard freeze can split pipe in an exterior wall. Most burst pipes get our plumber the same day, weekends included.',
+    'In an apartment, a burst pipe can reach the ceiling below in short order, so close the main or the fixture valve and get management on the phone. A hard freeze can split pipe in an exterior wall, and even after the water is off, the damp left behind grows mold, which is worst for anyone with asthma. Most burst pipes get our plumber the same day, weekends included.',
   commonIntro:
     'In Withamsville, a post-war house and a newer apartment don’t fail the same way, though these four warnings show up in both.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Withamsville',
-        body: 'In Withamsville, the age of the building points to the cause. Post-war houses carry galvanized supply that rusts inward, so pressure drops and threaded joints begin to drip, along with cast-iron drains that corrode and snag buildup. Apartments and houses from the 1980s and 1990s have younger pipe, so leaks there usually start at a worn valve, a cracked supply line to a fixture or a joint that froze in an exterior wall. Frequent chemical drain openers speed up wear on the older metal. Each cause takes a different fix, so we confirm it before starting.',
+        body: 'In Withamsville, the age of the building points to the cause. Post-war houses carry galvanized supply that rusts inward, so pressure drops and threaded joints begin to drip, and their cast-iron drains corrode and snag buildup, wear that frequent chemical drain openers speed up on the older metal. Apartments and houses from the 1980s and 1990s have younger pipe, so leaks there usually start at a worn valve, a cracked supply line to a fixture or a joint that froze in an exterior wall. Each cause takes a different fix, so we confirm it before starting.',
       },
       {
         title: 'Pipe Repair or Replacement in Withamsville',
-        body: 'One joint, a dripping valve or a short split piece gets repaired, and pipe that’s still good stays where it is. Galvanized choked with rust or cast iron that has cracked or caved in is replaced. If a line runs beneath a slab or basement floor, trenchless methods may cut the digging where the layout allows. In apartment buildings, we schedule shutoffs with management so neighbors are without water as briefly as possible. Repiping a whole house only comes up when failures are everywhere. You approve the written price first, and we pressure-test afterward.',
+        body: 'We repair what can be repaired: one joint, a dripping valve or a short split piece gets fixed, and pipe that’s still good stays where it is. Replacement is for pipe that can’t be saved, such as galvanized choked with rust or cast iron that has cracked or caved in. When that line runs beneath a slab or basement floor, trenchless methods may cut the digging where the layout allows, so less of the floor gets broken up. In apartment buildings, we schedule shutoffs with management so neighbors are without water as briefly as possible. Repiping a whole house only comes up when failures are everywhere, not because one section gave out. Whatever the scope, you approve the written price first, and we pressure-test the pipe afterward to confirm the work holds.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Withamsville',

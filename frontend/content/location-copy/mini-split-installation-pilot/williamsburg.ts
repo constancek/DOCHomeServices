@@ -2,17 +2,17 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'In Williamsburg, nearly three in ten homes predate 1940 by Census count, built long before ductwork, with plaster walls and attics too shallow to hide it. One wall head fed through a single small opening cools such a room without a scrap of plaster removed. Newer streets ringing the village bring us lower levels and add-on rooms instead. Owners decide for the 37.6% of homes that are rented. Your price arrives before work does, along with a plain answer if ductless won’t serve.',
+    'In Williamsburg, nearly three in ten homes predate 1940 by Census count, built long before ductwork, with plaster walls and attics too shallow to hide it. In rooms like those, one wall head fed through a single small opening does the cooling without a scrap of plaster removed. The newer streets ringing the village bring us different work, mostly lower levels and add-on rooms. For the 37.6% of homes that are rented, owners make the decision. In every case your price arrives before work does, along with a plain answer if ductless won’t serve.',
   commonIntro:
     'In the village center and the newer streets around it, these are the reasons owners call us about ductless in Williamsburg:',
   localFaqs: [
     {
       q: 'Is a permit required for a mini-split in Williamsburg?',
-      a: 'Clermont County Building Inspection acts as the village’s building department, and county reports show residential HVAC permits pulled inside the village. Village zoning is handled separately, so we check whether it touches the outdoor unit location. Filing with the county and meeting the inspector are part of our job.',
+      a: 'Clermont County Building Inspection serves as the village’s building department, and county reports show residential HVAC permits being pulled inside Williamsburg, so a mini-split install goes through the county. Village zoning is a separate matter, and we check whether it has anything to say about where the outdoor unit sits. Filing with the county and meeting the inspector on site are part of our job, not yours.',
     },
     {
       q: 'As a tenant in Williamsburg, can I ask for a mini-split?',
-      a: 'You can, in writing, to your landlord, though the owner alone decides on adding a system. Ohio’s ORC 5321.04 obliges landlords to keep air conditioning they furnish in good, safe working order. We install mini-splits, not leases, so the owner is the one who books the visit.',
+      a: 'You can ask, in writing, to your landlord, though the owner alone decides on adding a system. Ohio’s ORC 5321.04 obliges landlords to keep air conditioning they furnish in good, safe working order, a duty that covers equipment already supplied rather than a new mini-split. We install mini-splits, not leases, so the owner is the one who books the visit.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Williamsburg, and Where It Doesn’t',
-        body: 'Pre-war houses in Williamsburg are where ductless pays off best, since the other route means cutting plaster for new runs. Add-on rooms the furnace ducts skipped, and rooms someone wants on a separate thermostat, qualify too. A lagging room in a house with working central air is different, because a closed register, a choked filter or a leaky joint is usually behind it, and we hunt for those before quoting. A sewing room used a few weeks each summer is window-unit territory. Failing central air points to AC Installation & Replacement. Both routes come priced, and the call is yours.',
+        body: 'Pre-war houses in Williamsburg are where ductless pays off best, since the other route means cutting plaster for new runs. Add-on rooms the furnace ducts skipped, and rooms someone wants on a separate thermostat, qualify for the same reason. A lagging room in a house with working central air is different, because a closed register, a choked filter or a leaky joint is usually behind it, and we hunt for those before quoting anything new. A sewing room used a few weeks each summer sits at the other end, where a window unit is the sensible fit. And if the central air itself is failing, the answer points to AC Installation & Replacement instead. Whichever route fits, both come priced, and the call is yours.',
       },
       {
         title: 'Choosing the Right Mini-Split in Williamsburg',
-        body: 'Older houses tend to be cooled room by room in Williamsburg, which makes multi-zone, several heads drawing from one condenser, more common there than in newer homes, while a lone room only needs single-zone. Each room gets its own July heat-load figure, because a head larger than the room requires cools in bursts and leaves dampness. Heads go high on exterior walls, the condenser sits level on a pad or bracket, and the copper threads around old framing. Older panels sometimes need attention before the new circuit. Mini-splits heat as well, with the furnace saved for deep cold.',
+        body: 'Older houses tend to be cooled room by room in Williamsburg, which makes multi-zone, several heads drawing from one condenser, more common there than in newer homes, while a lone room only needs single-zone. Each room gets its own July heat-load figure, because a head larger than the room requires cools in bursts and leaves dampness. Heads go high on exterior walls, the condenser sits level on a pad or bracket, and the copper threads around old framing. The system runs on a new circuit, and older panels sometimes need attention before it goes in. Once running, mini-splits heat as well as cool, with the furnace saved for deep cold.',
       },
       {
         title: 'Financing a Mini-Split in Williamsburg',
-        body: 'Mini-splits in Williamsburg can be financed. A credit decision comes instantly with approval, and an early payoff is never charged a fee. The flat rate is signed before the drill comes out, so what you finance equals the quote, line for line. Landlords bringing ductless to several rentals around the village can run every one of those units through one approval.',
+        body: 'Mini-splits in Williamsburg can be financed, with a credit decision that comes instantly with approval and no fee ever charged for an early payoff. Because the flat rate is signed before the drill comes out, what you finance equals the quote, line for line. Landlords bringing ductless to several rentals around the village can run every one of those units through one approval.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Mini-Split Installation',

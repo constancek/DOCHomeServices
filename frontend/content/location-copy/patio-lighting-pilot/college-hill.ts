@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'Behind a lot of houses off Hamilton Avenue sits a concrete patio poured sometime after the war, lit by a lone porch lamp wired to a switch beside the kitchen door. That’s the usual job in College Hill. The grander older homes lean on front porches instead, and Census figures count 1,659 of about 4,692 homes here as built in 1939 or earlier. Often there’s no outlet at all. We study the patio, find where a circuit could start, and you see a price before any sod is lifted.',
+    'Behind a lot of houses off Hamilton Avenue sits a concrete patio poured sometime after the war, lit by a lone porch lamp wired to a switch beside the kitchen door, and often there’s no outlet out there at all. That’s the usual job in College Hill. The grander older homes lean on front porches instead, and Census figures count 1,659 of about 4,692 homes here as built in 1939 or earlier. On either kind of house, we study the space, find where a circuit could start, and you see a price before any sod is lifted.',
   commonIntro:
     'In College Hill, most calls come from mid-century patios and deep porches on older houses, usually for one of these reasons:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const collegeHill: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in College Hill. Who can approve patio lighting?',
-      a: 'That call belongs to your landlord, who also schedules us. In Ohio, ORC 5321.04 (A)(4) makes the landlord keep supplied electrical fixtures in good and safe working order. We wire lights and leave leases alone, so a porch light that has quit belongs on the owner’s list.',
+      a: 'Your landlord makes that call, and the landlord is also the one who schedules us. In Ohio, ORC 5321.04 (A)(4) makes the landlord keep supplied electrical fixtures in good and safe working order, so a porch light that has quit already belongs on the owner’s list, and new patio lighting is the owner’s decision as well. We wire lights and leave leases alone.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in College Hill',
-        body: 'Around College Hill, we lay out a patio the way families actually use one. Cooking and eating happen at the grill and the table, so those spots get clear, direct light, while the lounge chairs get a softer wash that keeps the space relaxed rather than bright. The slab’s edges and the back steps get low markers so nobody misjudges a step after dark. First we ask how evenings go, then recommend fixtures, show where each lands, and check brightness once wired. The yard gains fewer shadows between the house and the detached garage.',
+        body: 'Around College Hill, we lay out a patio the way families actually use one. Cooking and eating happen at the grill and the table, so those spots get clear, direct light, while the lounge chairs get a softer wash that keeps the space relaxed rather than bright. The slab’s edges and the back steps get low markers so nobody misjudges a step after dark, and with those in place the yard gains fewer shadows between the house and the detached garage. To get there, we first ask how your evenings go, then recommend fixtures, show where each lands, and check brightness once wired.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in College Hill',
-        body: 'In College Hill, houses commonly have a single outdoor outlet or none. Where nothing usable is near the chairs, or a kitchen switch sounds better, new cable leaves the panel, pokes out the foundation by the slab, tucks along the soffit or slips under peeled-back lawn. Each added circuit gets ground-fault protection and gasketed boxes, never tape. The price comes first. Inspection Bureau, Inc. (IBI) handles electrical permits for the city, and we pull one where needed.',
+        body: 'In College Hill, houses commonly have a single outdoor outlet or none, so patio lighting often starts with getting power out to the patio at all. Where nothing usable is near the chairs, or a kitchen switch sounds better, new cable leaves the panel, pokes out the foundation by the slab, tucks along the soffit or slips under peeled-back lawn. Because that circuit lives outdoors, each one gets ground-fault protection and gasketed boxes, never tape. You see the price before any of it starts, and where the job needs an electrical permit, we pull it through Inspection Bureau, Inc. (IBI), which handles permits for the city.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Patio Lighting',

@@ -10,7 +10,7 @@ export const riverside: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My Riverside apartment is cold. What does the landlord have to do?',
-      a: 'Riverside is in the City of Cincinnati. If you don’t control your own heat, the landlord must keep the unit at 70F or warmer once it has stayed below 60F outside for 24 hours, and the Health Department can fine them. Report it in writing. We fix furnaces, not leases, and work for the owner or manager.',
+      a: 'Because Riverside is in the City of Cincinnati, the landlord must keep the unit at 70F or warmer once it has stayed below 60F outside for 24 hours, as long as you don’t control your own heat, and the Health Department can fine them for falling short. Report the cold in writing so there is a record. We fix furnaces, not leases, and work for the owner or manager.',
     },
     {
       q: 'The river came up near my Riverside home. Is my furnace safe to run?',
@@ -29,7 +29,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Some cold apartments come back without us. Put the thermostat in heat mode and swap in new batteries. Next to most furnaces sits a switch like a light switch; it should be on, and so should the breaker. Replace a dusty filter. A furnace panel that isn’t latched stops many models cold. Warmth returning means you can skip the call. Gas smell: leave the switches alone, walk out and call the gas company from the street. If the carbon monoxide alarm sounds, get out before anything else. Renters, tell management. For the rest, we find the fault, give the price before work and run the heat with you.',
+        body: 'Some cold apartments come back without us. Put the thermostat in heat mode and swap in new batteries. Next to most furnaces sits a switch like a light switch, and it should be on, as should the breaker. Replace a dusty filter, and check the furnace panel, because one that isn’t latched stops many models cold. Warmth returning means you can skip the call. If you smell gas, leave the switches alone, walk out and call the gas company from the street, and if the carbon monoxide alarm sounds, get out before anything else. Renters should tell management either way. For the rest, we find the fault, give the price before work and run the heat with you.',
       },
       {
         title: 'Repair or Replace Your Furnace in Riverside?',

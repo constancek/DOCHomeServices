@@ -27,11 +27,11 @@ export const newMiami: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in New Miami',
-        body: 'A clogged filter gets swapped first. Next we open the blower compartment, spin the wheel by hand, clean the blades and listen to the motor. The thermostat is cycled through heat calls, and wiring connections get tightened. Three safety parts are tested one by one: the limit switch, the flame sensor, the pressure switch. Burners lit, we judge igniter and flame. A mirror and light go over the heat exchanger for cracks, and in these basements we trace the flue to the chimney and confirm a steady draft. One complete heating run wraps it up. Worn parts are priced; your yes comes before any swap.',
+        body: 'The visit starts with the filter, and a clogged one gets swapped. Next we open the blower compartment, spin the wheel by hand, clean the blades and listen to the motor, then cycle the thermostat through heat calls and tighten the wiring connections. Three safety parts are tested one by one: the limit switch, the flame sensor and the pressure switch. With the burners lit, we judge the igniter and the flame, and a mirror and light go over the heat exchanger for cracks. In these basements we also trace the flue to the chimney and confirm a steady draft. One complete heating run wraps it up, and any worn part we find is priced, with your yes before any swap.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money in New Miami if the furnace has no paper trail, if you’ve only just bought the place, or if a scorched smell outlasts the opening days of the heating season. A new squeal, rattle or short cycling counts too. Skip it if someone qualified went through the furnace last fall and nothing has changed since. A furnace that already quit is a Furnace Repair booking. One we’ve condemned for a split heat exchanger needs replacing, so bank the tune-up money. Houses warmed by a heat pump belong on heat pump service. Yourself: fresh filter when grey, registers uncovered, new thermostat batteries. Yearly is enough.',
+        body: 'Spend the money in New Miami if the furnace has no paper trail, if you’ve only just bought the place, or if a scorched smell outlasts the opening days of the heating season. A new squeal, rattle or short cycling counts too. Skip it if someone qualified went through the furnace last fall and nothing has changed since. Some furnaces need a different booking: one that already quit is a Furnace Repair call, and one we’ve condemned for a split heat exchanger needs replacing, so bank the tune-up money toward that. Houses warmed by a heat pump belong on heat pump service. Between visits you can handle the basics yourself by fitting a fresh filter when the old one turns gray, keeping registers uncovered and putting new batteries in the thermostat. Yearly service is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in New Miami',
@@ -44,7 +44,7 @@ export const newMiami: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of a furnace checkup in New Miami?',
-        a: 'One flat figure, told to you before any tool comes out. It moves with the fuel, gas or electric, with how cramped the basement is, and with what the inspection uncovers. Anything broken gets its own quote, and it sits until you approve it. Saturday costs what Tuesday does.',
+        a: 'You get one flat figure, told to you before any tool comes out. It moves with the fuel, gas or electric, with how cramped the basement is, and with what the inspection uncovers. Anything broken gets its own quote, and that repair sits until you approve it, at the same price on a Saturday as on a Tuesday.',
       },
       {
         q: 'Is there a best season to have the furnace serviced in New Miami?',
@@ -52,7 +52,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'Which furnace chores are safe for a homeowner to handle?',
-        a: 'Slide in a clean filter whenever the old one looks grey, keep furniture off registers and the big return grille, change the thermostat batteries, and keep laundry and paint cans a few steps back from the cabinet. Leave the burner door shut and the gas valve untouched; those belong to a technician.',
+        a: 'Slide in a clean filter whenever the old one looks gray, keep furniture off registers and the big return grille, change the thermostat batteries, and keep laundry and paint cans a few steps back from the cabinet. Leave the burner door shut and the gas valve untouched; those belong to a technician.',
       },
     ],
   },

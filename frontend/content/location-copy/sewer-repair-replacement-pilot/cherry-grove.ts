@@ -29,7 +29,7 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Cherry Grove',
-        body: 'For homes built in the 1960s and 1970s in Cherry Grove, roots are the likeliest cause, working into clay seams that have had decades to loosen. Cast iron from those years rusts inward, and its rough bore catches tissue and fat. Settling soil can pull a seam out of line or leave a dip that holds sewage and re-clogs after every clearing. A pipe weakened by any of these may eventually cave in. Wipes and grease add to it. Since the remedy differs for each, we film before discussing price.',
+        body: 'For homes built in the 1960s and 1970s in Cherry Grove, roots are the likeliest cause, working into clay seams that have had decades to loosen. Cast iron from those years rusts inward, and its rough bore catches tissue and fat. Settling soil can pull a seam out of line or leave a dip that holds sewage and re-clogs after every clearing, and a pipe weakened by any of these may eventually cave in. Wipes and grease make every one of those problems worse. Since the remedy differs for each, we film before discussing price.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Cherry Grove',

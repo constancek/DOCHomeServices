@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'When the block comes back on but your house or double stays dark in Bond Hill, the broken part is nearly always one the owner pays for. The neighbourhood began as a railroad suburb and joined Cincinnati in 1903, and close to half its homes date from before 1940, Census figures show. Many of those still have the mast poking through the roof, so a storm’s damage spreads beyond the piece you can see. We photograph first and price before we pick up a tool.',
+    'When the block comes back on but your house or double stays dark in Bond Hill, the broken part is nearly always one the owner pays for. That has a lot to do with the age of the housing. The neighborhood began as a railroad suburb and joined Cincinnati in 1903, and close to half its homes date from before 1940, Census figures show. Many of those still have the mast poking through the roof, so a storm that pulls on the wires can do damage beyond the piece you can see. We photograph first and price before we pick up a tool.',
   emergencyParagraph:
-    'In Bond Hill, storm outages rarely wait for dry weather. With the service dead, heating and cooling both stop, and the basement sump with them, mid-downpour. Leave a downed line to 911 and Duke Energy Ohio, and phone them first. Bookings pile up by breakfast; even so, most homes have us there by nightfall, Saturdays and Sundays included.',
+    'In Bond Hill, storm outages rarely wait for dry weather, so when the service dies, heating and cooling both stop and the basement sump goes with them, mid-downpour. If a line is down, leave it to 911 and Duke Energy Ohio and phone them before you phone us. Bookings pile up by breakfast; even so, most homes have us there by nightfall, Saturdays and Sundays included.',
   commonIntro:
     'Bond Hill has single houses, doubles and small apartment buildings side by side, and storm calls from all three look like this:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const bondHill: LocationServiceCopy = {
     },
     {
       q: 'Who inspects a storm repair in Bond Hill?',
-      a: 'Because Bond Hill is a Cincinnati neighbourhood, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit. We file it and agree the inspection date. Emergency work can start while the permit is pending, but it has to be filed and passed before the utility will reconnect.',
+      a: 'Because Bond Hill is a Cincinnati neighborhood, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit. We file it and agree the inspection date with them. Emergency work can start while the permit is pending, but the permit has to be filed and passed before the utility will reconnect.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in Bond Hill',
-        body: 'Gas heats most houses in Bond Hill, so lightning near the line usually kills the circuit board in the furnace, and the stove and TVs often go with it. Putting all that right can cost more than the outage. A surge protector wired into the main panel guards every circuit, and nothing else we sell protects as much for the money, and we can fit it in the same visit that rebuilds the service.',
+        body: 'Gas heats most houses in Bond Hill, so lightning near the line usually kills the circuit board in the furnace, and the stove and TVs often go with it. Putting all that right can cost more than the outage itself. A surge protector wired into the main panel guards every circuit, which makes it the most protection for the money of anything we sell, and since the service is being rebuilt anyway, we can fit it on the same visit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Call Us After a Storm',
@@ -46,11 +46,11 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is the rest of my block back on but not my house in Bond Hill?',
-        a: 'Crews from the utility repair the poles, the line and the meter, and nothing on your side of it. A meter box, mast or weatherhead the storm wrecked belongs to the owner, so the service stays dead until a licensed electrician has rebuilt it and the work has passed inspection. That rebuild is ours to do.',
+        a: 'Crews from the utility repair the poles, the line and the meter, and nothing on your side of it. A meter box, mast or weatherhead the storm wrecked belongs to the owner, so the service stays dead until a licensed electrician has rebuilt it and the work has passed inspection, even after your neighbors are back on. That rebuild is ours to do.',
       },
       {
         q: 'What will my insurance company need for storm damage in Bond Hill?',
-        a: 'Your adjuster will ask to see the wreckage as it stood and a bill naming every part and the labour. Storm damage past the meter is a claim on the owner’s own policy, not the utility’s, so we photograph before starting, and qualifying homeowners can also finance the repair.',
+        a: 'Your adjuster will ask to see the wreckage as it stood and a bill naming every part and the labor. Storm damage past the meter is a claim on the owner’s own policy, not the utility’s, so we photograph everything before starting and list each part on the bill. Qualifying homeowners can also finance the repair.',
       },
       {
         q: 'How quickly could an electrician reach Bond Hill after a storm?',

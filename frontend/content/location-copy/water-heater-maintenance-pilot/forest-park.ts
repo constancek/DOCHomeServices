@@ -27,7 +27,7 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Forest Park',
-        body: 'The drain valve gets a hose, the tank gets emptied, and out comes the gritty sludge: minerals from the water that settle on the bottom of every tank and make the burner or elements heat through them. Our technician unthreads the anode, a sacrificial rod that wastes away so the shell doesn’t, and quotes a new one if it’s down to a stub. A quick lift on the relief valve proves it opens, and its discharge pipe should run down toward the floor. Gas: burner, pilot, flue, fitting. Electric: elements, thermostats. In an apartment closet in Forest Park we also check the pan and supply lines. Prices come before repairs.',
+        body: 'The drain valve gets a hose, the tank gets emptied, and out comes the gritty sludge: minerals from the water that settle on the bottom of every tank and make the burner or elements heat through them. Our technician unthreads the anode, a sacrificial rod that wastes away so the shell doesn’t, and quotes a new one if it’s down to a stub. A quick lift on the relief valve proves it opens, and its discharge pipe should run down toward the floor. On a gas heater we go over the burner, pilot, flue and fitting, and on an electric one the elements and thermostats get tested. In an apartment closet in Forest Park we also check the pan and supply lines, and prices come before repairs.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Forest Park',
-        body: 'Tanks: drained of sediment, anode inspected. Tankless: descaled by circulating a cleaning solution through the heat exchanger, with the inlet filter screen cleaned. Gas and electric heat split close to evenly in Forest Park, so either kind of tank can be waiting in the basement, and each gets its own set of tests. If a tank is near replacement, tankless is worth a question; the choice stays yours.',
+        body: 'Gas and electric heat split close to evenly in Forest Park, so either kind of tank can be waiting in the basement, and each gets its own set of tests. Every tank is drained of sediment and has its anode inspected. A tankless unit is descaled instead, by circulating a cleaning solution through the heat exchanger, and its inlet filter screen is cleaned. If a tank is near replacement, tankless is worth a question, though the choice stays yours.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Book Water Heater Maintenance With Us',
@@ -44,7 +44,7 @@ export const forestPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a water heater service cost in Forest Park?',
-        a: 'A flat number, named before work. Heater type, fuel and reach decide it. A tank standing free in a basement is quicker than a closet heater behind a door that barely clears it. Landlords hear a price per unit up front, and any repair is quoted on its own.',
+        a: 'You get a flat number, named before work. Heater type, fuel and reach decide it, so a tank standing free in a basement is quicker than a closet heater behind a door that barely clears it. Landlords hear a price per unit up front, and any repair is quoted on its own.',
       },
       {
         q: 'How often does a tank in Forest Park need a flush?',

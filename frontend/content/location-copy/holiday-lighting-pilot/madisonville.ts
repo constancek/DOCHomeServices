@@ -35,7 +35,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Madisonville',
-        body: 'An older house may have a single outdoor plug, and a full display will trip it, so we split the draw between circuits and protect each outdoor leg with GFCI and sealed, weather-rated joints. When a section drops out, try the GFCI reset and the breaker. Pull any strand with a warm plug or split socket. We return for mid-season repairs, and the January takedown is reserved at booking.',
+        body: 'An older house may have a single outdoor plug, and a full display will trip it, so we split the draw between circuits and protect each outdoor leg with GFCI and sealed, weather-rated joints. If a section drops out during the season, try the GFCI reset and the breaker, and pull any strand with a warm plug or split socket. Past that, we return for mid-season repairs, and the January takedown is reserved at booking.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Choose Us for Holiday Lighting',

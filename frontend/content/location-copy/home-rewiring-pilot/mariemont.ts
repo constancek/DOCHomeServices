@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Ground was broken on Mary Emery’s planned village in 1923, and Census figures put the median house in Mariemont at 1945. Its earliest Tudor and Colonial houses may still hide knob-and-tube or cloth-jacketed wire without a ground. Those finished in the 1940s and 1950s were wired back when a kitchen meant a refrigerator and a toaster, so today’s appliances can swamp them. Plenty still pass. Our electricians test the circuits first, tell you if they’re sound, and put a scope and flat price on paper before plaster is opened.',
+    'Ground was broken on Mary Emery’s planned village in 1923, and Census figures put the median house in Mariemont at 1945. Its earliest Tudor and Colonial houses may still hide knob-and-tube or cloth-jacketed wire without a ground. Those finished in the 1940s and 1950s were wired back when a kitchen meant a refrigerator and a toaster, so today’s appliances can swamp them. Plenty of both still pass, though, so our electricians test the circuits first, tell you if they’re sound, and put a scope and flat price on paper before plaster is opened.',
   commonIntro:
     'Along John Nolen’s planned streets and in the older apartment blocks of Mariemont, we see these faults most.',
   localFaqs: [
@@ -31,20 +31,20 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mariemont',
-        body: 'Testing settles how far a rewire goes in Mariemont, not the year a house was finished. The smaller version might cover one bedroom, a couple of runs that fail, kitchen lines of their own, or ground brought to the two-slot receptacles. Where original cable reaches every room, or knob-and-tube or aluminum shows up throughout, we price the whole house too and put both numbers side by side, the larger one with replacement breakers, a load spread evenly and a bigger panel if the old one is crowded. You decide. A fuse box over wiring that tests sound may only need a panel swap. Check for a tripped GFCI first.',
+        body: 'Testing settles how far a rewire goes in Mariemont, not the year a house was finished. The smaller version might cover one bedroom, a couple of runs that fail, kitchen lines of their own, or ground brought to the two-slot receptacles. Where original cable reaches every room, or knob-and-tube or aluminum shows up throughout, we price the whole house too and put both numbers side by side, the larger one with replacement breakers, a load spread evenly and a bigger panel if the old one is crowded, and the choice between them is yours. A fuse box over wiring that tests sound may only need a panel swap. Before any of that, check for a tripped GFCI.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mariemont',
-        body: 'Most households here stay in the house through the job. We work a room at a time, warn you before each shutoff, and the written scope lists every wall and ceiling to be opened. The Village of Mariemont Building Department issues the permit, while The Inspection Bureau, Inc. does the electrical plan review and inspections. We handle the filing and meet the inspector on site.',
+        body: 'Most households here stay in the house through the job, because we work a room at a time and warn you before each shutoff. The written scope lists every wall and ceiling to be opened, so you know in advance which rooms are affected. The Village of Mariemont Building Department issues the permit, while The Inspection Bureau, Inc. does the electrical plan review and inspections, and we handle the filing and meet the inspector on site.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Home Rewiring',
     whyParagraph:
-      'Plaster walls over 1920s framing are everyday work for our licensed electricians, and they understand grounding and load balance. Every rewire meets current code, with the written scope and flat price in your hands before a wall is touched.',
+      'Plaster walls over 1920s framing are everyday work for our licensed electricians, who understand how grounding and load balance have to come together in a house that age. Every rewire meets current code, with the written scope and flat price in your hands before a wall is touched.',
     sharedFaqs: [
       {
         q: 'What does it cost to rewire a house in Mariemont?',
-        a: 'It’s a flat rate, quoted after testing. A larger house, more circuits, more old plaster to work around, or a panel that needs attention each push the figure up. The partial and whole-house numbers are written next to each other so you can compare.',
+        a: 'It’s a flat rate, quoted after we test the wiring. A larger house, more circuits, more old plaster to work around, or a panel that needs attention each push the figure up, so we price both a partial and a whole-house rewire and write the two numbers next to each other for you to compare.',
       },
       {
         q: 'Can we stay in our house in Mariemont while it’s rewired?',

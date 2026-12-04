@@ -27,7 +27,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Delhi Hills',
-        body: 'Because owners in this part of Delhi Township generally intend to stay, replumbing here functions as a long-range upgrade instead of a stopgap. PEX or copper holds up for decades, so supply lines will not become the next headache as the house ages. Pressure evens out once narrowed or patched stretches disappear. Drips at tired transitions stop, and any rusty tint fades from the water. Down the road, when you list the house, new lines support its value. We size every run to your layout and fixture lineup.',
+        body: 'Because owners in this part of Delhi Township generally intend to stay, replumbing here functions as a long-range upgrade instead of a stopgap. PEX or copper holds up for decades, so supply lines will not become the next headache as the house ages. Some of the gains show up right away: pressure evens out once narrowed or patched stretches disappear, drips at tired transitions stop, and any rusty tint fades from the water. Down the road, when you list the house, new lines support its value. To get all of that from the new pipe, we size every run to your layout and fixture lineup.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Delhi Hills',
@@ -35,7 +35,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Delhi Hills',
-        body: 'Owners keep living there the whole way through. Plumbers move area by area, leave water flowing whenever possible and shut the main only to splice new lines. When the job rides along with a remodel, we schedule around carpenters and other trades. Expect a few days to a week depending on home size. Updates come daily, crews arrive punctually and floors get swept.',
+        body: 'Owners keep living there the whole way through. Plumbers move area by area, leave water flowing whenever possible and shut the main only to splice new lines. When the job rides along with a remodel, we schedule around the carpenters and other trades so the two jobs don’t collide. Depending on home size, expect a few days to a week, with updates daily, crews arriving punctually and floors swept.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'What determines replumbing cost in Delhi Hills?',
-        a: 'Square footage, fixture count and PEX versus copper drive the figure. We do not price jobs over the phone. Following our walkthrough, a written proposal arrives, and work waits for your approval. Financing can help spread the cost.',
+        a: 'Square footage, fixture count and PEX versus copper drive the figure, and those can only be judged on site, so we do not price jobs over the phone. After our walkthrough, a written proposal arrives, and work waits for your approval. Financing can help spread the cost.',
       },
     ],
   },

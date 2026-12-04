@@ -31,7 +31,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Newtonsville',
-        body: 'More ground means placement beats quantity. We begin at the road and walk toward the house with you, flagging drive edges, the front walk and any steps, then picking the beds and trees you want to see from the kitchen window. Light follows your footpath, spaced so there are no glaring pools with black holes between. The back deck or patio gets its own low glow. Good light steadies footing, helps deter unwanted activity near outbuildings and lets the house read from the road. A single day covers most jobs, and we finish within one day unless the trench is unusually long.',
+        body: 'More ground means placement beats quantity. We begin at the road and walk toward the house with you, flagging drive edges, the front walk and any steps, then picking the beds and trees you want to see from the kitchen window. Light follows your footpath, spaced so there are no glaring pools with black holes between, and the back deck or patio gets its own low glow. Placed that way, good light steadies footing, helps deter unwanted activity near outbuildings and lets the house read from the road. A single day covers most jobs, and we finish within one day unless the trench is unusually long.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Newtonsville',
@@ -40,7 +40,7 @@ export const newtonsville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Outdoor Lighting',
     whyParagraph:
-      'We pace out long drives and wide yards with you before choosing a single fixture. Licensed electricians fit weatherproof lights and freeze-tough wiring, keep every connection to code and agree the price before work starts.',
+      'We pace out long drives and wide yards with you before choosing a single fixture, so the plan fits the ground. Then licensed electricians fit weatherproof lights and freeze-tough wiring, keep every connection to code and agree the price with you before work starts.',
     sharedFaqs: [
       {
         q: 'How do you price lighting for a large property around Newtonsville?',

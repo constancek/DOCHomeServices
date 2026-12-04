@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'In Wyoming, the air conditioner is usually decades younger than the house, often a coil set on top of a gas furnace. Census figures put 92.7% of homes here before 1980, with the 1950s the busiest building decade, so ducts laid out for heat often leave upstairs rooms warm. Most owners live in their homes and book the call themselves. Replacing an air conditioner needs a zoning certificate or building permit from the city’s Community Development Department. We find the fault and price it before any work starts.',
+    'In Wyoming, the air conditioner is usually decades younger than the house, often a coil set on top of a gas furnace. Census figures put 92.7% of homes here before 1980, with the 1950s the busiest building decade, so ducts laid out for heat often leave upstairs rooms warm. Most owners live in their homes and book the call themselves. If the answer turns out to be a new unit, replacing an air conditioner needs a zoning certificate or building permit from the city’s Community Development Department. Either way, we find the fault and price it before any work starts.',
   emergencyParagraph:
-    'The National Weather Service counts roughly 21 days in a normal Cincinnati year that top 90 degrees. Most Wyoming homes are lived in by their owners, and an older resident alone in a warm upstairs is the case we worry about most. Furnace-mounted coil or heat pump, we can usually be there that day, weekends as well.',
+    'The National Weather Service counts roughly 21 days in a normal Cincinnati year that top 90 degrees. Most homes in Wyoming are lived in by their owners, and on those days an older resident alone in a warm upstairs is the case we worry about most. Whether the system is a furnace-mounted coil or a heat pump, we can usually be there that day, weekends as well.',
   commonIntro:
     'From Village-area Victorians to 1950s ranches in the Wyoming Hills, few houses here were built with central air. These AC problems come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Wyoming?',
-        body: 'Very few Wyoming homes were built since 2000, so nearly every house here has outlived at least one air conditioner. Read the condenser label. A dozen years or younger with one bad part means repair. An older unit with a seized compressor or a coil that weeps refrigerant means replace. Ducts in 1950s and older houses were laid out for heat, so we match the replacement to their airflow. A replacement goes through the city’s Community Development Department, with extra requirements in the Village Historic District. Until then, a coil caked in grass clippings and dust keeps the compressor laboring, and Duke Energy Ohio bills every hour of it.',
+        body: 'Very few Wyoming homes were built since 2000, so nearly every house here has outlived at least one air conditioner, and the condenser label tells you where yours stands. A dozen years or younger with one bad part means repair, while an older unit with a seized compressor or a coil that weeps refrigerant means replace. Ducts in 1950s and older houses were laid out for heat, so we match the replacement to their airflow, and the job goes through the city’s Community Development Department, with extra requirements in the Village Historic District. Until then, keep the coil clear, because one caked in grass clippings and dust keeps the compressor laboring, and Duke Energy Ohio bills every hour of it.',
       },
     ],
     whyTitle: 'Why Wyoming Homeowners Call Us',

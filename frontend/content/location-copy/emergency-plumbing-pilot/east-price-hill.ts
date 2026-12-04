@@ -4,7 +4,7 @@ export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
     'Here, the leak that travels furthest starts in an upstairs flat and comes through the plaster beneath. Census figures show close to two thirds of households renting in East Price Hill and about two homes in five built in 1939 or earlier, many of them doubles. Owners, landlords and renters all use this page, and a renter’s first moves are a call to the manager and a turn of the valve feeding the drip. We stop the flow, then put one flat price before whoever pays.',
   emergencyParagraph:
-    'Sewage welling up in a bathtub children use, or a split line over a finished room, gets costlier by the hour. Below freezing, any pipe hugging an outside wall is at risk. A whiff of gas means stepping outside to phone the gas company or 911 first. Most calls on this hill get a plumber that same day, Sundays included.',
+    'Sewage welling up in a bathtub children use, or a split line over a finished room, gets costlier by the hour, and below freezing any pipe hugging an outside wall is at risk too. Gas comes before any of that: at a whiff of it, step outside and phone the gas company or 911 first. For the water problems, most calls on this hill get a plumber that same day, Sundays included.',
   commonIntro:
     'Older doubles and apartment blocks produce most of our calls in East Price Hill, and these four lead the list.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in East Price Hill',
-        body: 'Find the main shutoff. In the old doubles it tends to sit low on the street-facing wall where the service pipe comes in, and in bigger buildings it hides in a utility room the manager holds a key to. Renters can shut the stop under the sink or behind the toilet and then ring the manager. Leave the failed fixture unused, keep youngsters away from drain water and drag belongings to dry floor. We talk you through it by phone.',
+        body: 'The first job is finding the main shutoff. In the old doubles it tends to sit low on the street-facing wall where the service pipe comes in, while in bigger buildings it hides in a utility room the manager holds a key to. Renters without that key can shut the stop under the sink or behind the toilet and then ring the manager. Once the water is off, leave the failed fixture unused, keep youngsters away from drain water and drag belongings to dry floor. We talk you through each step by phone.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in East Price Hill Call Us for Emergency Plumbing',

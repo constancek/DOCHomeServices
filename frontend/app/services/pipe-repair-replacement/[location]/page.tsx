@@ -39,7 +39,7 @@ const config: ServiceLocationConfig = {
     },
   ],
   relatedCards: [
-    { slug: 'leak-detection', title: 'Leak Detection' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
     { slug: 'whole-house-repiping', title: 'Whole-House Repiping' },
     { slug: 'sewer-repair-replacement', title: 'Sewer Repair' },
     { slug: 'emergency-plumbing', title: 'Emergency Plumbing' },
@@ -89,7 +89,7 @@ const config: ServiceLocationConfig = {
   },
   related: [
     { label: 'Pipe Repair & Replacement (overview)', href: '/services/pipe-repair-replacement' },
-    { label: 'Leak Detection', href: '/services/leak-detection' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
     { label: 'Whole-House Repiping', href: '/services/whole-house-repiping' },
     { label: 'Sewer Repair & Replacement', href: '/services/sewer-repair-replacement' },
     { label: 'Emergency Plumbing', href: '/services/emergency-plumbing' },

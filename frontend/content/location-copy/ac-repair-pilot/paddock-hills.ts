@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const paddockHills: LocationServiceCopy = {
   localParagraph:
-    'Paddock Hills has two very different kinds of housing, and each breaks down its own way. The Dutch Colonial, Tudor and bungalow houses the neighborhood is known for were built long before home cooling, so the coil usually rides on a gas furnace. Census figures for the area around Paddock Road count plenty of large apartment blocks too, and 69.3% of homes rented, so many calls go through a landlord. We find the fault and quote it before touching a part.',
+    'Paddock Hills has two very different kinds of housing, and each breaks down its own way. The Dutch Colonial, Tudor and bungalow houses the neighborhood is known for were built long before home cooling, so the coil usually rides on a gas furnace. Census figures for the area around Paddock Road count plenty of large apartment blocks too, and with 69.3% of homes rented, many calls go through a landlord. Either way, we find the fault and quote it before touching a part.',
   emergencyParagraph:
-    'About half the homes in Paddock Hills heat with electricity, so many apartments lean on one heat pump in both seasons. The National Weather Service puts the Cincinnati area at about 21 days a year of 90-degree heat. We fix most heat pump and central air failures here the day you reach us, weekends too.',
+    'About half the homes in Paddock Hills heat with electricity, so many apartments lean on one heat pump in both seasons. The National Weather Service puts the Cincinnati area at about 21 days a year of 90-degree heat, which gives a worn heat pump plenty of chances to quit on a bad day. We fix most heat pump and central air failures here the day you reach us, weekends too.',
   commonIntro:
     'Paddock Hills AC trouble follows the building: a revival-era house cooled through its gas furnace, or a 1960s or 1970s apartment on electric heat.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Paddock Hills?',
-        body: 'Look for the manufacture date on the condenser’s data plate. Almost nothing in Paddock Hills has been built after the 1970s, so the building’s age says little and the equipment decides. A unit younger than a dozen years that lost a capacitor or contactor earns a repair. An older one with a seized compressor, or one that keeps losing refrigerant, usually earns a replacement. Putting in new equipment at a Paddock Hills address takes a city mechanical permit through Buildings & Inspections. A matted outdoor coil, meanwhile, keeps the compressor running and shows up on Duke Energy Ohio statements.',
+        body: 'Look for the manufacture date on the condenser’s data plate. Almost nothing in Paddock Hills has been built after the 1970s, so the building’s age says little and the equipment decides. A unit younger than a dozen years that lost a capacitor or contactor earns a repair, while an older one with a seized compressor, or one that keeps losing refrigerant, usually earns a replacement. New equipment at an address in Paddock Hills takes a city mechanical permit through Buildings & Inspections. Whichever way it goes, keep the outdoor coil clean, because a matted coil keeps the compressor running and shows up on Duke Energy Ohio statements.',
       },
     ],
     whyTitle: 'Why Paddock Hills Homeowners and Landlords Call Us',

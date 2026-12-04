@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Plumbing repair in Northbrook usually means a toilet, tap or shower valve that has worn out in a house from the 1960s or 1970s. The Census sets the typical home at 1970, and about seven in ten are detached houses, with apartment buildings making up much of the rest. At that age, fixtures want new parts, and an old washer connection can let go with no warning. Tenants should report problems to the manager. You hear the cause and a set price first.',
+    'Plumbing repair in Northbrook usually means a toilet, tap or shower valve that has worn out in a house from the 1960s or 1970s. The Census sets the typical home at 1970, and about seven in ten are detached houses, with apartment buildings making up much of the rest. At that age, fixtures want new parts, and an old washer connection can let go with no warning. In the apartment buildings, tenants should report those problems to the manager first. Whoever calls, you hear the cause and a set price before we start.',
   emergencyParagraph:
-    'A spilling toilet or a burst washer hose can soak the ceiling underneath, reaching the next unit as the hours pass. A slick floor can topple an older parent, so shut the main. After the first freeze, near October 25, lines in outside walls can freeze. Same-day service covers most of these, weekends too.',
+    'A spilling toilet or a burst washer hose can soak the ceiling underneath, reaching the next unit as the hours pass, and the slick floor it leaves can topple an older parent, so shut the main. Cold weather brings its own version of the problem: after the first freeze, near October 25, lines in outside walls can freeze. Same-day service covers most of these, weekends too.',
   commonIntro:
     'In the houses and apartments of Northbrook, most of them from the 1960s and 1970s, these four bring the calls:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Northbrook',
-        body: 'When the aerator on one spout has silted up, that faucet alone runs thin, and a rinse fixes it. If every tap runs thin, a valve or line that feeds the whole house is the likely cause. A drain that keeps choking may hold its clog in the trap or further down. We work out which, so the fix lasts, and a checkup visit can catch worn valves before they start to drip.',
+        body: 'When the aerator on one spout has silted up, that faucet alone runs thin, and a rinse of the screen fixes it. If every tap in the house runs thin, the trouble sits further back, in a valve or line that feeds the whole house. A drain that keeps choking can be read the same way, since it may hold its clog in the trap right under the sink or further down the line. We work out which of these it is before fixing anything, so the repair lasts, and a checkup visit can catch worn valves before they start to drip.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Plumbing Repair',
     whyParagraph:
-      'Plumbers with a license who figure out why a valve, toilet or fitting quit and tell you before starting. You approve the price first, and most jobs in Northbrook are done in one trip, often the day you call.',
+      'Our plumbers are licensed, and they figure out why a valve, toilet or fitting quit and tell you before starting. You approve the price first, and most jobs in Northbrook are done in one trip, often the day you call.',
     sharedFaqs: [
       {
         q: 'What does plumbing repair cover in Northbrook?',
@@ -50,7 +50,7 @@ export const northbrook: LocationServiceCopy = {
       },
       {
         q: 'How is plumbing repair priced in Northbrook?',
-        a: 'We look first, then put one figure on the job based on your house and what it needs. You approve before we start, and it stays put if the work takes longer. Weekends cost the same, and you hear the number before any tool comes out.',
+        a: 'We look first, then put one figure on the job based on your house and what it needs, and you hear that number before any tool comes out. You approve before we start, the figure stays put if the work takes longer, and weekends cost the same.',
       },
       {
         q: 'Will you repair my toilet in Northbrook or replace it?',

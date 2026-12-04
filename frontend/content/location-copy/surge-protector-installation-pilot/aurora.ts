@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const aurora: LocationServiceCopy = {
   localParagraph:
-    'In Aurora, river-town houses from the 1800s share the hills with postwar streets, and Census figures put nearly four in ten homes before 1940, with the median at 1952. About one in five homes sits in a two-to-four unit building, where one panel may feed a whole floor or each unit has its own small box. That shapes where a protector can mount. Roughly a third are rentals. Our electrician studies that box first, tells you if a few decent strips would cover it, and fixes the figure in writing.',
+    'In Aurora, river-town houses from the 1800s share the hills with postwar streets, and Census figures put nearly four in ten homes before 1940, with the median at 1952. About one in five homes sits in a two-to-four unit building, where one panel may feed a whole floor or each unit has its own small box, and that shapes where a protector can mount. Roughly a third are rentals as well. Whatever the setup, our electrician studies that box first, tells you if a few decent strips would cover it, and fixes the figure in writing.',
   commonIntro:
     'Between the old riverfront buildings and the postwar streets of Aurora, these are the signs that tend to start the conversation about surge protection.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const aurora: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Aurora',
-        body: 'Most surges aren’t lightning. They come from the grid switching loads and from big appliances kicking on and off, and they hit small and often, wearing down the boards in a furnace, an air conditioner or a fridge until one quits for good. A device at the panel pushes that surplus voltage into the ground before the branch circuits pass it along. In an older house or a small rental building in Aurora, that keeps the expensive equipment working, cuts the chance of a spike starting a fire, and helps everything with a plug last longer. Storm season becomes less nerve-racking.',
+        body: 'Most surges aren’t lightning. They come from the grid switching loads and from big appliances kicking on and off, and they hit small and often, wearing down the boards in a furnace, an air conditioner or a fridge until one quits for good. A device at the panel pushes that surplus voltage into the ground before the branch circuits pass it along. In an older house or a small rental building in Aurora, that keeps the expensive equipment working, cuts the chance of a spike starting a fire, and helps everything with a plug last longer, which also makes storm season less nerve-racking.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Aurora',
-        body: 'A tenant in a two-family, or an owner whose valuables amount to a television and a desktop, may do best with two well-made outlet strips. We will tell them exactly that. Panel protection starts to earn its keep when the building holds central air, a furnace, a fridge and washer with control boards, and a stack of gadgets, while strips still guard the delicate pieces. Rule out the obvious first. In houses this old, flicker and nuisance tripping more often trace to a loose splice or a worn panel than to surges, and we test that before talking protection. A strip that once absorbed a heavy jolt may be finished.',
+        body: 'A tenant in a two-family, or an owner whose valuables amount to a television and a desktop, may do best with two well-made outlet strips. We will tell them exactly that. Panel protection starts to earn its keep when the building holds central air, a furnace, a fridge and washer with control boards, and a stack of gadgets, while strips still guard the delicate pieces. Before any of that, rule out the obvious. In houses this old, flicker and nuisance tripping more often trace to a loose splice or a worn panel than to surges, and we test that before talking protection. It also pays to replace a strip that once absorbed a heavy jolt, since it may be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Aurora',

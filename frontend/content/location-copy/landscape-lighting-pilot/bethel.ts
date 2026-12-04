@@ -27,7 +27,7 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Bethel',
-        body: 'We pick fixtures for a lot in Bethel by what each spot has to do. Short path lights follow the front walk, a step light tucks into each riser of a stone stoop, and a flush well light at the base of a maple throws light up into the leaves. LED parts sip so little current that the fixture farthest from the transformer matches the nearest one. A photocell starts the evening, a timer ends it and dimmers turn it down for winter. When everything goes dark, look at the timer, then the GFCI outlet feeding it, then the breaker.',
+        body: 'We pick fixtures for a lot in Bethel by what each spot has to do. Short path lights follow the front walk, a step light tucks into each riser of a stone stoop, and a flush well light at the base of a maple throws light up into the leaves. LED parts sip so little current that the fixture farthest from the transformer matches the nearest one. The schedule runs itself, with a photocell starting the evening, a timer ending it and dimmers turning it down for winter. Since the timer is in charge, it’s the first place to look when everything goes dark, followed by the GFCI outlet feeding the system and then the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Bethel',
@@ -35,7 +35,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Bethel',
-        body: 'Around Bethel, nearly every job runs on a 12-volt transformer that is safe in a flower bed. Line-voltage fixtures or a new circuit usually call for a permit, which we pull where one is needed. Price tracks the light count and cable length. We bury cable rated for direct burial, seal each splice and hang the transformer on a GFCI outlet above the snow line.',
+        body: 'Around Bethel, nearly every job runs on a 12-volt transformer that is safe in a flower bed. The exceptions are line-voltage fixtures or a new circuit, which usually call for a permit, and we pull it where one is needed. Price tracks the light count and the cable length, and the install follows the same steps every time: we bury cable rated for direct burial, seal each splice and hang the transformer on a GFCI outlet above the snow line.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bethel Choose Us for Landscape Lighting',
@@ -44,7 +44,7 @@ export const bethel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will landscape lighting cost for a house in Bethel?',
-        a: 'Two things move the price in Bethel, how many fixtures you pick and how much cable it takes to reach them. Acreage hardly matters. A run out to the back fence line costs more than a tight group by the porch. You get one fixed figure after we see the yard, and financing is there for qualifying homeowners.',
+        a: 'Two things move the price in Bethel: how many fixtures you pick and how much cable it takes to reach them. Acreage hardly matters on its own, though a run out to the back fence line costs more than a tight group by the porch because of that cable. You get one fixed figure after we see the yard, and financing is there for qualifying homeowners.',
       },
       {
         q: 'Is it worth paying for LED landscape lights in Bethel?',

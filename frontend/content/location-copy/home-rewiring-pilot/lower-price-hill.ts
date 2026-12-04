@@ -8,7 +8,7 @@ export const lowerPriceHill: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'The outlets in my apartment in Lower Price Hill have only two prongs. What should I do?',
-      a: 'Put it in a dated letter to your landlord and keep a copy. In Ohio, ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they supply in good and safe working order. Disputes over the lease are yours and the owner’s to settle, and we do wiring. Grounding those outlets is often a smaller job than owners expect.',
+      a: 'Put it in a dated letter to your landlord and keep a copy. In Ohio, ORC 5321.04 (A)(4) obliges landlords to keep the electrical fixtures they supply in good and safe working order, and grounding those outlets is often a smaller job than owners expect, which can make the request easier to grant. Disputes over the lease are yours and the owner’s to settle, and we do the wiring.',
     },
     {
       q: 'Is a rewire limited by the historic district in Lower Price Hill?',
@@ -27,11 +27,11 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Lower Price Hill',
-        body: 'When several households share one old building, a single bad circuit is everyone’s problem. Faulty wiring is a leading cause of house fires, and the brittle insulation and overloaded lines in buildings this old feed that risk. A rewire strips out the damaged runs, gives tenants room to run heaters and appliances without overheating anything, and brings each unit to current code with grounded outlets. Owners in Lower Price Hill see fewer emergency calls, a building ready for modern heating, cooling and lighting, and a stronger position at sale or refinance.',
+        body: 'When several households share one old building, a single bad circuit is everyone’s problem. Faulty wiring is a leading cause of house fires, and the brittle insulation and overloaded lines in buildings this old feed that risk. A rewire strips out the damaged runs, gives tenants room to run heaters and appliances without overheating anything, and brings each unit to current code with grounded outlets. For owners in Lower Price Hill, the payoff is fewer emergency calls, a building ready for modern heating, cooling and lighting, and a stronger position at sale or refinance.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Lower Price Hill',
-        body: 'Testing, not the cornerstone date, sets how far we go on State Avenue or West Eighth. One flat, a handful of runs that fail, a kitchen given its own lines, or ungrounded two-slot receptacles traded for grounded ones can be handled on their own. If the old cable or knob-and-tube threads through every unit, the owner also sees a figure for the full building, which covers new breakers, evened-out circuits and a larger panel where the old one has no room. Owners choose. Before ringing us, reset any GFCI that has popped, since one can darken outlets downstream, and try the breaker once.',
+        body: 'Testing, not the cornerstone date, sets how far we go on State Avenue or West Eighth. One flat, a handful of runs that fail, a kitchen given its own lines, or ungrounded two-slot receptacles traded for grounded ones can be handled on their own. If the old cable or knob-and-tube threads through every unit, the owner also sees a figure for the full building, which covers new breakers, evened-out circuits and a larger panel where the old one has no room, and the owner chooses between them. A dark outlet isn’t always failed wiring, though, so before ringing us, reset any GFCI that has popped, since one can darken outlets downstream, and try the breaker once.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Lower Price Hill',

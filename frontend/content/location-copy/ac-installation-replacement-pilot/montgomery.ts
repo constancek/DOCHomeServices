@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const montgomery: LocationServiceCopy = {
   localParagraph:
-    'In Montgomery, more houses went up in the 1970s than in any other decade, and the Census median is 1976. A lot of them now carry their second or third condenser, feeding ductwork drawn up around the original one, and the gas furnace in the basement is often the youngest piece of the system. Owners live in nine out of ten homes, so the usual job is a basement or attic changeover with the outdoor unit along the side wall. The price comes first, and a repair if that’s enough.',
+    'In Montgomery, more houses went up in the 1970s than in any other decade, and the Census median is 1976. A lot of them now carry their second or third condenser, feeding ductwork drawn up around the original one, and the gas furnace in the basement is often the youngest piece of the system. Owners live in nine out of ten homes, so the usual job is a basement or attic changeover with the outdoor unit along the side wall. You get the price before any work, and if a repair is enough, that is what we recommend.',
   emergencyParagraph:
     'About 21 days a year reach 90F or above, says the National Weather Service, and those afternoons are rough on grandparents, infants and anyone with asthma when the AC quits. A breaker that won’t reset or water dripping through a ceiling means switching the system off. We usually replace that day if the unit is stocked, weekends included.',
   commonIntro:
@@ -37,7 +37,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Montgomery',
-        body: 'If one lump sum doesn’t suit, there’s financing. Once you’re approved, the credit decision is instant, and settling the balance ahead of time carries no penalty. Since the flat price is settled before we begin, there’s no hot week spent saving up. Homeowners doing the AC and the furnace together can put both under the same financing and schedule them back to back.',
+        body: 'If one lump sum doesn’t suit, there’s financing, with an instant credit decision once you’re approved and no penalty for settling the balance ahead of time. Because the flat price is settled before we begin, you know exactly what you’re financing, and there’s no hot week spent saving up. Homeowners doing the AC and the furnace together can put both under the same financing and schedule them back to back.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for AC Installation',
@@ -46,7 +46,7 @@ export const montgomery: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a new AC cost for a house in Montgomery?',
-        a: 'You get one flat rate up front. What moves it is how much cooling the house needs, AC or heat pump, whether the ducts need work, electrical changes and access to the basement or attic. Swapping an existing system is cheaper than a first install, and financing is offered.',
+        a: 'You get one flat rate up front. What moves it is how much cooling the house needs, AC or heat pump, whether the ducts need work, electrical changes and access to the basement or attic. Swapping an existing system is cheaper than a first install, and either way financing is offered if you would rather spread that rate out.',
       },
       {
         q: 'Should I repair or replace an AC in my house in Montgomery?',
@@ -54,7 +54,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         q: 'Can you replace an AC in Montgomery on the same day?',
-        a: 'Most calls, yes. When the matching condenser and coil are on our shelves, the changeover normally finishes the day we start. If the equipment has to be ordered, we call that afternoon with what we can do. Adding central air for the first time takes longer.',
+        a: 'Most calls, yes. When the matching condenser and coil are on our shelves, the changeover normally finishes the day we start, though adding central air for the first time takes longer because there is more to install. If the equipment has to be ordered, we call that afternoon with what we can do.',
       },
     ],
   },

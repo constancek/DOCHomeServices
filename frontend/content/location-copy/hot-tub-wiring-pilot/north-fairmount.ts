@@ -35,7 +35,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in North Fairmount',
-        body: 'Around North Fairmount, lots of owners repair their own homes, and spa wiring is where we’d draw the line for even the handiest. It needs the panel opened, a breaker with ground-fault protection dedicated to the tub, a disconnect mounted nearby, the shell bonded and grounded, and a city inspection. People in water beside 240 volts is the hazard all of that answers. Bad spa work trips breakers over and over, kills circulation pumps and heaters, burns out controllers and can shock a bather. Licensed hands get it right.',
+        body: 'Around North Fairmount, lots of owners repair their own homes, and spa wiring is where we’d draw the line for even the handiest of them. The job needs the panel opened, a breaker with ground-fault protection dedicated to the tub, a disconnect mounted nearby, the shell bonded and grounded, and a city inspection, and each of those steps answers the same hazard: people sitting in water beside 240 volts. When the work is done badly, it trips breakers over and over, kills circulation pumps and heaters, burns out controllers and can shock a bather. Licensed hands get those details right.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in North Fairmount',
@@ -52,11 +52,11 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         q: 'How long does hot tub wiring take on a hillside in North Fairmount?',
-        a: 'Most spa installs take one day here too. A long climb from the panel to a deck partway down the slope adds time, as does panel work that has to come first. The quote includes the schedule.',
+        a: 'Most spa installs take one day here too, even on a hillside. What adds time is a long climb from the panel down to a deck partway along the slope, or panel work that has to come first. The quote includes the schedule, so you know how long the job runs before we start.',
       },
       {
         q: 'Will an old house in North Fairmount need a new panel for a hot tub?',
-        a: 'Quite possibly. Panels in prewar houses often have no open slot or not enough capacity for a spa. If that’s the case, the upgrade happens first. We inspect what you have and explain your options before anything begins.',
+        a: 'Quite possibly. Panels in prewar houses often have no open slot or not enough capacity for a spa, and in that case the panel upgrade happens before the hot tub circuit goes in. We inspect what you have first and explain your options before any work begins.',
       },
     ],
   },

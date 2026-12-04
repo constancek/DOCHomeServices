@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'Half of Mount Healthy rents, 50.3% by Census figures, so tankless work here splits between owners of houses and landlords with apartment buildings. The city’s median home dates to 1956, and 29.3% went up before 1940: in those basements a wall unit usually needs fatter gas pipe and its own vent out the foundation, because the furnace keeps the chimney. In an apartment, the heater sits in a closet and the owner signs off. Every job gets a fixed price up front.',
   emergencyParagraph:
-    'Wall unit dripping onto the floor: shut its cold inlet valve, then the gas or the breaker. Odor of gas: leave, keep hands off switches, and call the gas company once outdoors. Carbon monoxide detector going: everyone out first. A baby’s bath or an ill parent can’t wait long, so most calls are same day, weekends too.',
+    'A wall unit dripping onto the floor needs its cold inlet valve shut, then the gas or the breaker. With an odor of gas, leave, keep hands off switches, and call the gas company only once you’re outdoors. When the carbon monoxide detector goes, everyone gets out before anything else. A baby’s bath or an ill parent can’t wait long, and that’s why most calls are same day, weekends too.',
   commonIntro:
     'Owners, landlords and tenants in Mount Healthy usually reach us over one of these:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Mount Healthy',
-        body: 'For an owner with a row of apartment closets in Mount Healthy, the pitch is space and steadiness. A wall heater the size of a carry-on suitcase replaces the cylinder on the floor, waits cold until a tenant opens a tap, then warms the flow for as long as it runs. Each apartment is judged on its own: how many fixtures it uses together, whether gas pipe and an exterior wall for venting are close, or whether the building’s panels can spare the load. A studio with a sound tank should keep it, and we’ll say that. Financing comes with an instant credit decision on approval and no prepayment penalties.',
+        body: 'For an owner with a row of apartment closets in Mount Healthy, the pitch is space and steadiness. A wall heater the size of a carry-on suitcase takes the place of the cylinder on the floor, sits cold until a tenant opens a tap, then warms the flow for as long as it runs. We judge each apartment on its own, looking at how many fixtures it uses together, whether gas pipe and an exterior wall for venting are close, or whether the building’s panels can spare the load. A studio with a sound tank should keep it, and we’ll say that. Financing comes with an instant credit decision on approval and no prepayment penalties.',
       },
       {
         title: 'Tankless Water Heater Repair in Mount Healthy, and When You Don’t Need It',
-        body: 'Tenant texts about cold showers in Mount Healthy often have a simple cause. Was the gas valve shut at move-out, or the circuit tripped? The heater burns gas but its fan and controls use house power, so a dead outlet or an outage leaves it blank. A strainer packed with sediment chokes it; rinse it under the sink. Very low flow at a tap won’t fire it, and a cold slug between showers comes with the design. We’re needed when a code returns daily, water surges hot then cold, the unit quits, the flame won’t prove, scale builds or water drips. Repair and replacement are priced together.',
+        body: 'Tenant texts about cold showers in Mount Healthy often trace back to something simple, like a gas valve shut at move-out or a tripped circuit. The heater burns gas, but its fan and controls use house power, so a dead outlet or an outage leaves it blank. A strainer packed with sediment chokes it, and a rinse under the sink clears it. Very low flow at a tap won’t fire the burner, and a cold slug between showers comes with the design. We’re needed when a code returns daily, water surges hot then cold, the unit quits, the flame won’t prove, scale builds or water drips, and we price repair and replacement together.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Mount Healthy',
@@ -42,11 +42,11 @@ export const mountHealthy: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'From closets in apartment blocks to basements in houses built before 1940, we work all over Mount Healthy. A family company since 1993, with licensed, insured technicians who clear background checks and drug tests.',
+      'From closets in apartment blocks to basements in houses built before 1940, we work all over Mount Healthy. Our company has stayed in the family since 1993, and the licensed, insured technicians we send have cleared background checks and drug tests.',
     sharedFaqs: [
       {
         q: 'How do you price a tankless water heater in Mount Healthy?',
-        a: 'One flat number, agreed before work starts. Fuel type, any upgrade to gas pipe, venting or panel, and mounting spot drive it. A newer house with a garage wall costs less than a pre-war basement needing a new vent, and landlords get each apartment priced on its own line.',
+        a: 'One flat number, agreed before work starts. It depends on fuel type, any upgrade needed to gas pipe, venting or panel, and the mounting spot. A newer house with a garage wall costs less than a pre-war basement that needs a new vent, and a landlord sees each apartment priced on its own line.',
       },
       {
         q: 'Would tankless make sense for my place?',

@@ -4,7 +4,7 @@ export const mountWashington: LocationServiceCopy = {
   localParagraph:
     'Most houses in Mount Washington went up between the 1940s and the 1970s. Census figures put only about one in nine before 1940, so the typical install is a basement or utility-room swap with room to work, though the gas line and vent still get checked. About two in five homes are rented, and apartment buildings tend to put a tank in each unit’s closet, which is a tighter job. When a part would fix the old heater, we say so before quoting a new one.',
   emergencyParagraph:
-    'A leaking tank: close the cold supply on top, then its gas cock or breaker. Gas smell or carbon monoxide alarm: out of the house, switches and pilot untouched, the gas company rung from the yard. Infants, elderly parents and anyone unwell need hot water most. Same-day replacement on most calls, weekends included.',
+    'If the tank is leaking, close the cold supply on top, then its gas cock or breaker. If you smell gas or a carbon monoxide alarm goes off, get out of the house without touching switches or the pilot, and ring the gas company from the yard. Infants, elderly parents and anyone unwell need hot water most, and we replace the heater the same day on most calls, weekends included.',
   commonIntro:
     'Mid-century houses and apartments in Mount Washington show the same few signs when a tank is finished:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Mount Washington',
-        body: 'The first thing you notice is recovery: a new heater refills with hot water quicker, and the temperature holds instead of drifting. In the 1950s and 1960s houses in Mount Washington, the old heater often has its original shutoff and a relief valve nobody has checked; the install replaces both, along with the supply connectors, and we reseal the vent. If the basement became a family room, a sound new tank lowers the chance of water on the carpet. In apartments, a new closet unit means one less leak over the downstairs neighbor. Each one is sized for who lives there.',
+        body: 'The first thing you notice is recovery: a new heater refills with hot water quicker, and the temperature holds instead of drifting. The parts around the tank get attention too. In the 1950s and 1960s houses in Mount Washington, the old heater often has its original shutoff and a relief valve nobody has checked, so the install replaces both, along with the supply connectors, and we reseal the vent. Where the basement became a family room, a sound new tank lowers the chance of water on the carpet, and in apartments, a new closet unit means one less leak over the downstairs neighbor. Each one is sized for who lives there.',
       },
       {
         title: 'Choosing the Right New Water Heater in Mount Washington',
@@ -37,7 +37,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Mount Washington',
-        body: 'A cold-shower week isn’t necessary just because the money isn’t set aside. Finance the heater: you’ll have an instant credit decision when approved, and an early payoff is free. The price is flat and approved by you before the old tank is disconnected. Owners with several apartments in Mount Washington can run a whole batch of replacements through the same plan.',
+        body: 'A cold-shower week isn’t necessary just because the money isn’t set aside. The heater can be financed, with an instant credit decision when approved and a free early payoff. The price is flat and approved by you before the old tank is disconnected, so the loan matches the job. Owners with several apartments in Mount Washington can run a whole batch of replacements through the same plan.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Water Heater Installation',

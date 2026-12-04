@@ -4,7 +4,7 @@ export const evendale: LocationServiceCopy = {
   localParagraph:
     'Every home in Evendale is a detached house, nearly all of them lived in by their owners, and Census figures place the median build at 1982. Builders then planned for one TV and a landline, not chargers everywhere and a home office. So our work here is mostly adding receptacles, GFCI protection, USB ports or a dedicated circuit, while the few houses from before 1960 can still hold ungrounded outlets. We meter first, tell you if a reset was enough, and agree a flat price.',
   emergencyParagraph:
-    'In Evendale, a receptacle giving off heat, smoke or sparks, a scorched smell at a switch, a shock, a melted plug or a breaker tripping again after reset should be seen today. Kill it at the panel if that’s dry and safe. If fire or smoke appears, leave and call 911. Weekends too, most calls get us that day.',
+    'In Evendale, a receptacle giving off heat, smoke or sparks, a scorched smell at a switch, a shock, a melted plug or a breaker tripping again after reset should be seen today. If the panel is dry and safe to reach, kill that circuit there, and if fire or smoke appears, leave and call 911. Most calls get us out that same day, weekends too.',
   commonIntro: 'Across the 1980s and 90s houses of Evendale, these four start most of our visits.',
   localFaqs: [
     {
@@ -28,15 +28,15 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Evendale',
-        body: 'Garages, finished basements and deck receptacles are where GFCI protection is most often missing in Evendale, and code expects it in all three, alongside kitchens and bathrooms. A GFCI sends current to whatever’s plugged in and counts what comes home. A shortfall suggests the missing part may be passing through a person, so it opens the circuit rapidly. It has no way to sense water. Wet concrete, a hose bib or a laundry sink is just where such shortfalls usually begin. A USB receptacle near the kitchen desk or a nightstand makes charging tidier, and that’s the whole benefit.',
+        body: 'Garages, finished basements and deck receptacles are where GFCI protection is most often missing in Evendale, and code expects it in all three, alongside kitchens and bathrooms. A GFCI sends current to whatever’s plugged in and counts what comes home. A shortfall suggests the missing part may be passing through a person, so it opens the circuit rapidly. It has no way to sense water itself; wet concrete, a hose bib or a laundry sink is just where such shortfalls usually begin, which is why those spots need the protection. A USB receptacle near the kitchen desk or a nightstand is a simpler matter: it makes charging tidier, and that’s the whole benefit.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Evendale',
-        body: 'Owners in Evendale can usually clear a dead receptacle without us. Houses of this age often have one GFCI in the garage, a bath or outside protecting outlets elsewhere, so when that GFCI trips, find it and press reset. Then open the panel door and look for a breaker in the off position. A switch beside the door may also feed a lamp receptacle, so give it a try. USB receptacles and smart switches are upgrades and don’t repair faults. Warmth, a buzz, scorch marks, sparks, or a breaker that trips right after resetting are signs to stop and phone us.',
+        body: 'Owners in Evendale can usually clear a dead receptacle without us. Houses of this age often have one GFCI in the garage, a bath or outside protecting outlets elsewhere, so when that GFCI trips, find it and press reset. Then open the panel door and look for a breaker in the off position. A switch beside the door may also feed a lamp receptacle, so give it a try. Swapping in a USB receptacle or a smart switch won’t cure a fault, since those are upgrades rather than repairs. Warmth, a buzz, scorch marks, sparks, or a breaker that trips right after resetting are signs to stop and phone us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Evendale',
-        body: 'Before new receptacles or a circuit go into a garage, basement or office in Evendale, our electrician tests the panel and the wiring that would serve them. A panel without spare capacity or an undersized circuit gets explained, and Electrical Panel Replacement or Home Rewiring is quoted as its own option. You choose. Devices meet code, and Inspection Bureau, Inc. (IBI), which handles electrical inspections for the village, inspects permitted work.',
+        body: 'Before new receptacles or a circuit go into a garage, basement or office in Evendale, our electrician tests the panel and the wiring that would serve them. If the panel lacks spare capacity or the circuit is undersized, we explain what we found and quote Electrical Panel Replacement or Home Rewiring as its own option, and the choice is yours. Devices meet code, and Inspection Bureau, Inc. (IBI), which handles electrical inspections for the village, inspects permitted work.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Switches and Outlets',

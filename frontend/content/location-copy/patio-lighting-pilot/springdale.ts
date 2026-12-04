@@ -31,15 +31,15 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Springdale',
-        body: 'A slab behind a house of this vintage suits two wet-rated sconces, a downlight aimed squarely at the grill, and café strands or pendant lanterns above the table. Strands clip onto a tensioned steel messenger, keeping weight off their conductors. Where an owner later added a wooden deck, under-rail strips and small tread lights keep edges obvious. Covered patios call for damp-rated fixtures. If a patio outlet stops working, push its GFCI reset button, flip the breaker fully off and on, and inspect the strand for a cracked socket.',
+        body: 'In Springdale, a slab behind a house of this vintage suits two wet-rated sconces, a downlight aimed squarely at the grill, and café strands or pendant lanterns above the table. The strands clip onto a tensioned steel messenger, which keeps their weight off the conductors. Where an owner later added a wooden deck, under-rail strips and small tread lights keep the edges obvious after dark, and a covered patio calls for damp-rated fixtures. If a patio outlet stops working, push its GFCI reset button, flip the breaker fully off and on, and inspect the strand for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in Springdale',
-        body: 'Balance comes from giving the grill and table bright, practical light while lawn chairs sit in something mellow. Steps, the slab perimeter and the walk toward the yard get just enough light to see by. We begin with how your family spends evenings out back, then recommend fixtures and positions, wire outdoor-rated hardware to code and check brightness with you after sunset. Fewer black corners around the back of the house is a welcome side benefit. Most patio installs are done in a single day, inside switch included.',
+        body: 'Balance comes from giving the grill and table bright, practical light while the lawn chairs sit in something mellow, so cooking is easy and sitting out stays relaxed. Steps, the slab perimeter and the walk toward the yard get just enough light to see by, which keeps footing safe without washing out the evening. We begin with how your family spends evenings out back, then recommend fixtures and positions, wire outdoor-rated hardware to code and check the brightness with you after sunset. Lighting those edges also leaves fewer black corners around the back of the house, a welcome side benefit. Most patio installs, inside switch included, are done in a single day.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Springdale',
-        body: 'Without an outlet where the chairs sit, new wiring travels through the soffit or under a strip of lawn, and you get that price before we start. A switch beside the slider keeps control indoors. GFCI protects each circuit, and splices are sealed in weatherproof boxes. Springdale has its own Building Department, which inspects electrical work, and we pull the permit where one is needed.',
+        body: 'Without an outlet where the chairs sit, new wiring travels through the soffit or under a strip of lawn, and you get that price before we start. A switch beside the slider can keep control of the lights indoors. Every circuit gets GFCI protection, and splices are sealed in weatherproof boxes. Springdale has its own Building Department, which inspects electrical work, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const springdale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does patio lighting installation cost in Springdale?',
-        a: 'On houses this age the main question is whether that slider switch can be reused or a fresh circuit must come out from the panel, and how far. Fixture choice and any indoor switch matter too. Our flat rate is quoted before any work, with financing for qualifying homeowners.',
+        a: 'It comes down mostly to the circuit. On houses this age the main question is whether that slider switch can be reused or a fresh circuit must come out from the panel, and how far it has to run. Fixture choice and any indoor switch move the figure too. Our flat rate covers all of it and is quoted before any work, with financing for qualifying homeowners.',
       },
       {
         q: 'How long does a patio lighting job take in Springdale?',
@@ -56,7 +56,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'How do you connect patio lights to power safely in Springdale?',
-        a: 'GFCI cuts an outdoor circuit the instant moisture gives current a stray path. Roofed patios get damp-rated fixtures; open slabs get wet-rated ones. With NOAA putting January lows near 23°F, each connection is made in a gasketed weatherproof box, not wrapped in tape.',
+        a: 'Every patio circuit gets GFCI protection, which cuts power the instant moisture gives current a stray path. Fixtures are matched to their exposure, damp-rated under a roof and wet-rated on an open slab. With NOAA putting January lows near 23°F, each connection is made in a gasketed weatherproof box, not wrapped in tape, so winter moisture has no way in.',
       },
     ],
   },

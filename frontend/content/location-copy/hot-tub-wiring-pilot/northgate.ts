@@ -40,7 +40,7 @@ export const northgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'Electric heat plus a new spa is a heavy load sitting next to water. Our licensed crew checks the panel before anything else, then puts in the tub circuit, disconnect and bonding to code at a price agreed first.',
+      'Electric heat plus a new spa is a heavy load sitting next to water, so our licensed crew checks the panel before anything else. Then they put in the tub circuit, disconnect and bonding to code at a price agreed first.',
     sharedFaqs: [
       {
         q: 'How much does it cost to wire a hot tub in Northgate?',
@@ -48,7 +48,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'How long does a hot tub wiring job take in Northgate?',
-        a: 'A single day handles most installs. A tub far from the panel adds time, and panel work needed before the spa circuit adds more. When you receive the price, the full schedule comes with it.',
+        a: 'A single day handles most installs. A tub far from the panel adds time for the longer cable run, and any panel work needed before the spa circuit adds more. When you receive the price, the full schedule comes with it, so you know which day the yard will be busy.',
       },
       {
         q: 'Will my electric-heat home in Northgate need a panel upgrade for a spa?',

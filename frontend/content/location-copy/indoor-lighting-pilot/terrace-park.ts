@@ -27,7 +27,7 @@ export const terracePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Terrace Park',
-        body: 'Rather than replacing fixtures one by one, we look at the house as a whole and decide what every room is for. Kitchens get bright light on the counters and island, often from cans set into the ceiling. Living and dining rooms get a base of soft light with accents on art, shelving or the fireplace, so the space suits a quiet night or a full table. Bedrooms and baths get fixtures in step with the house’s style, and the basement or garage gets light that leaves no murky corner. If one light fails, check it with a new bulb, cycle the switch and look for a tripped breaker.',
+        body: 'Rather than replacing fixtures one by one, we look at the house as a whole and decide what every room is for. Kitchens get bright light on the counters and island, often from cans set into the ceiling. Living and dining rooms get a base of soft light with accents on art, shelving or the fireplace, so the space suits a quiet night or a full table. Bedrooms and baths get fixtures in step with the house’s style, and the basement or garage gets light that leaves no murky corner. When a single light fails on its own, check it with a new bulb, cycle the switch and look for a tripped breaker before calling.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Terrace Park',
@@ -44,7 +44,7 @@ export const terracePark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does indoor lighting installation cost in Terrace Park?',
-        a: 'Fixture selection drives part of it, then whatever the boxes require, any separate circuit or rewiring a room calls for, and the total count of rooms. You’re quoted one flat rate before any tools come out, and homeowners who qualify may finance the work.',
+        a: 'The fixtures you pick drive part of the cost, and the rest comes from what the boxes need, any separate circuit or rewiring a room calls for, and how many rooms are in the job. Once we’ve seen all of that, you’re quoted one flat rate before any tools come out, and homeowners who qualify may finance the work.',
       },
       {
         q: 'How do you choose the lighting for each room of a house?',

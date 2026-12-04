@@ -4,7 +4,7 @@ export const southCumminsville: LocationServiceCopy = {
   localParagraph:
     'Close to half the homes in South Cumminsville, 45.5% by Census figures, went up before 1940, and most are detached houses on streets like Dreman and Elmore. Putting tankless in one of those means hanging it on the foundation wall, upsizing the pipe from the gas meter, and cutting a fresh exhaust hole to the outside, because the old chimney the furnace uses is off limits to it. Houses built since 2010 go quicker. Your number is fixed and signed off before we start.',
   emergencyParagraph:
-    'Water pooling under the wall-mounted heater: turn the cold handle beneath it, then the gas or its breaker. Gas odor: go, leave every switch alone, and dial the gas company from the sidewalk. Carbon monoxide alarm: people out first. Infants, grandparents and sick relatives can’t wait on hot water. We aim for same-day visits on most calls, weekends too.',
+    'If water is pooling under the wall-mounted heater, turn the cold handle beneath it, then the gas or its breaker. If you smell gas, go, leave every switch alone, and dial the gas company from the sidewalk, and if a carbon monoxide alarm sounds, get people out first. Infants, grandparents and sick relatives can’t wait on hot water, so we aim for same-day visits on most calls, weekends too.',
   commonIntro:
     'Owners in South Cumminsville usually ring us about a tankless heater for one of these reasons:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in South Cumminsville',
-        body: 'An on-demand heater warms water only while a faucet is open, so the fourth shower comes out as hot as the first, and the box lives on a wall rather than the floor. For a house in South Cumminsville the deciding questions are blunt: how many showers, sinks and machines draw at once, can the gas pipe be upsized from the meter, and where can a new exhaust leave the house. Plenty of homes here are on gas. If your tank still works and only two of you live there, keep it, or swap tank for tank on a tight budget. Financing gets an instant credit decision, no prepayment penalty.',
+        body: 'An on-demand heater warms water only while a faucet is open, so the fourth shower comes out as hot as the first, and the box lives on a wall rather than the floor. For a house in South Cumminsville the deciding questions are blunt: how many showers, sinks and machines draw at once, can the gas pipe be upsized from the meter, and where can a new exhaust leave the house. Plenty of homes here are on gas already, which settles part of the second question. If your tank still works and only two of you live there, keep it, or swap tank for tank on a tight budget. If you do go tankless, financing gets an instant credit decision with no prepayment penalty.',
       },
       {
         title: 'Tankless Water Heater Repair in South Cumminsville, and When You Don’t Need It',
@@ -46,7 +46,7 @@ export const southCumminsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will tankless cost me in South Cumminsville?',
-        a: 'One figure, agreed before a wrench comes out. It swings on four things: gas versus electric, whether the meter pipe or panel needs upsizing, how far the exhaust has to travel, and which wall the heater hangs on. Repairs are priced by what broke. Weekend visits carry no overtime.',
+        a: 'You get one figure, agreed before a wrench comes out. It swings on four things: gas versus electric, whether the meter pipe or panel needs upsizing, how far the exhaust has to travel, and which wall the heater hangs on. If an existing unit needs fixing instead, repairs are priced by what broke, and weekend visits carry no overtime either way.',
       },
       {
         q: 'Should my household in South Cumminsville switch from a tank?',

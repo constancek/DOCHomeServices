@@ -35,7 +35,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Forestville',
-        body: 'Electric heat shows up in 38.2% of homes in Forestville by Census figures, a share that bundles heat pumps with electric furnaces and baseboard. A heat pump heats as well as cools, so it’s booked twice a year, with the fall visit covering the reversing valve and defrost controls. Central air beside a gas furnace needs only the spring check. Mini-splits get their wall heads and filters cleaned.',
+        body: 'Electric heat shows up in 38.2% of homes in Forestville by Census figures, a share that bundles heat pumps with electric furnaces and baseboard. How often we visit depends on which system you have. A heat pump heats as well as cools, so it’s booked twice a year, with the fall visit covering the reversing valve and defrost controls before it takes on winter. Central air beside a gas furnace sits idle in the cold months and needs only the spring check. Mini-splits get their wall heads and filters cleaned.',
       },
     ],
     whyTitle: 'Why Homeowners and Property Managers in Forestville Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const forestville: LocationServiceCopy = {
       },
       {
         q: 'When should I schedule AC maintenance each year?',
-        a: 'March through May works best, ahead of June heat and while our openings are wide. Ordinary central air wants only that yearly stop. Heat pumps keep the townhouse warm all winter, which earns them an October visit on top.',
+        a: 'March through May works best, ahead of June heat and while our openings are wide. Ordinary central air wants only that yearly stop, since it sits idle through the cold months. A heat pump works harder than that, because it keeps the townhouse warm all winter as well, and that second season of running earns it an October visit on top of the spring one.',
       },
       {
         q: 'What can I take care of myself between AC tune-ups?',

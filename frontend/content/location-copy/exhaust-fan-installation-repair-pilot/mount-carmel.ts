@@ -31,7 +31,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Mount Carmel',
-        body: 'A fan that blows into the attic doesn’t remove moisture, it relocates it. On a January night that damp air meets cold roof decking, rains back down into the insulation, and gives mold a foothold on the trusses. Over a one-story main bath we lay an insulated duct up to a roof cap and seal both ends. A downstairs powder room in a two-story house usually gets a run between floor joists out to a side wall. Condo and townhouse owners should clear an outside vent with the association. We handle any permit the job needs.',
+        body: 'A fan that blows into the attic doesn’t remove moisture, it relocates it. On a January night that damp air meets cold roof decking, rains back down into the insulation, and gives mold a foothold on the trusses. Over a one-story main bath we lay an insulated duct up to a roof cap and seal both ends. A downstairs powder room in a two-story house usually gets a run between floor joists out to a side wall. Because that vent exits the building, condo and townhouse owners should clear it with the association first, and we handle any permit the job needs.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Mount Carmel',

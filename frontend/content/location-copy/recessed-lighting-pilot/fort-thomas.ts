@@ -31,15 +31,15 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Fort Thomas',
-        body: 'Older rooms in Fort Thomas usually get one fixture overhead and lamps for the rest, which leaves stair treads, counters and reading chairs in half-light. When a light you already have misbehaves, swap the bulb, flip the switch and breaker, and confirm any dimmer is built for LED. For new downlights we study how the room is used and what its ceiling is made of, then plan each can over the place it’s needed. Set them wide and dark bands cross the room; jam them close and it looks washed out. Housing, wiring, mounting and testing follow, and we’ll name the fixture count we’d use.',
+        body: 'Older rooms in Fort Thomas usually get one fixture overhead and lamps for the rest, which leaves stair treads, counters and reading chairs in half-light. For new downlights we study how the room is used and what its ceiling is made of, then plan each can over the place it’s needed, because spacing decides the result: set them wide and dark bands cross the room, jam them close and it looks washed out. Housing, wiring, mounting and testing follow, and we’ll name the fixture count we’d use. If a light you already have misbehaves, swap the bulb, flip the switch and breaker, and confirm any dimmer is built for LED.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Fort Thomas',
-        body: 'Under the roof of a pre-war house, a second-floor ceiling may have only a narrow gap below the rafters, so we use slim housings built for shallow spaces and keep them clear of the framing and insulation. Over a 1950s top floor, the attic usually holds insulation, and each can touching it must carry an IC rating. An attached garage ceiling is often fire-rated and won’t be opened without a plan. New lights generally need their own circuit or a load check, and original wiring stays protected. A gutted room goes fast; finished plaster takes care.',
+        body: 'Under the roof of a pre-war house, a second-floor ceiling may have only a narrow gap below the rafters, so we use slim housings built for shallow spaces and keep them clear of the framing and insulation. Over a 1950s top floor, the attic usually holds insulation instead, and each can touching it must carry an IC rating. An attached garage ceiling is often fire-rated, so we won’t open it without a plan. Whichever ceiling it is, new lights generally need their own circuit or a load check, and the original wiring stays protected. How the room is finished sets the pace: a gutted room goes fast, while finished plaster takes care.',
       },
       {
         title: 'LED Recessed Lighting by Room in Fort Thomas',
-        body: 'Downstairs in a 1950s house in Fort Thomas, a finished basement gets LED downlights that sit flush with a low ceiling. In the kitchen, cans placed over the counters put light on the cutting board. The bathroom takes a damp-rated fixture, and an upstairs hall in an older house can be lit its whole length. LEDs go many years between replacements and draw less power than the bulbs they replace.',
+        body: 'Downstairs in a 1950s house in Fort Thomas, a finished basement gets LED downlights that sit flush with a low ceiling. Upstairs, cans placed over the kitchen counters put light on the cutting board, the bathroom takes a damp-rated fixture, and the hall in an older house can be lit its whole length. Every one of those rooms gains from the LEDs themselves, which go many years between replacements and draw less power than the bulbs they replace.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Recessed Lighting',

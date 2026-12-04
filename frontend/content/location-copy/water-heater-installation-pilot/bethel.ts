@@ -4,13 +4,13 @@ export const bethel: LocationServiceCopy = {
   localParagraph:
     'In Bethel, a water heater replacement is as likely to be for a landlord as for a homeowner. Census figures show 51.7% of households rent, and over a third of units sit in buildings of three or more, where each apartment often has its own small tank in a closet. Half the houses were built by 1958, so basement tanks in them come with tired flue pipe and stiff valves. When a part is all it needs, we say so. Otherwise, the owner signs off on one fixed figure.',
   emergencyParagraph:
-    'In stacked units, a dripping closet tank can’t wait: turn off the cold inlet over it, then the gas cock or breaker. Smell gas and go, switches and pilots untouched, phoning the gas company outdoors. A carbon monoxide alarm empties the building. Infants and elderly tenants struggle most without hot water; we replace most tanks same day, weekends too.',
+    'In stacked units, a dripping closet tank can’t wait, so turn off the cold inlet over it, then the gas cock or breaker. If you smell gas, leave with switches and pilots untouched and phone the gas company from outdoors, and if a carbon monoxide alarm sounds, empty the building. Infants and elderly tenants struggle most without hot water, and we replace most tanks the same day, weekends too.',
   commonIntro:
     'Calls in Bethel split between apartment closet tanks and basement heaters in older houses. Watch for these:',
   localFaqs: [
     {
       q: 'I rent an apartment in Bethel and the water heater is shot. Who replaces it?',
-      a: 'Your landlord. Ohio puts that duty on the owner in ORC 5321.04: appliances the landlord provides have to stay safe and working, and the unit needs a reasonable hot water supply. Write it down and send it to them. We install water heaters, not leases. Where a whole building runs off one big heater, management decides.',
+      a: 'Your landlord replaces it. Ohio puts that duty on the owner in ORC 5321.04: appliances the landlord provides have to stay safe and working, and the unit needs a reasonable hot water supply. Put the problem in writing and send it to them so there is a record. Where a whole building runs off one big heater, management decides how it gets fixed. We install water heaters, not leases.',
     },
     {
       q: 'Does a landlord in Bethel need a permit for each new water heater?',
@@ -29,11 +29,11 @@ export const bethel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Bethel',
-        body: 'For apartments, the big gain is a dry floor. A new tank in a closet, with fresh connections and a pan beneath it, is far less likely to leak through to the tenant downstairs. New shutoff and relief valves mean the next problem can actually be shut off. In the older houses, new venting replaces pipe that has rusted for decades, and faster recovery keeps hot water going for a family through the evening. The temperature holds steadier too. We size each heater to the people using it now, not the people who lived there when it went in.',
+        body: 'For apartments, the big gain is a dry floor. A new tank in a closet, with fresh connections and a pan beneath it, is far less likely to leak through to the tenant downstairs, and new shutoff and relief valves mean the next problem can actually be shut off. In the older houses, new venting replaces pipe that has rusted for decades, and faster recovery keeps hot water going for a family through the evening, at a steadier temperature than before. We size each heater to the people using it now, not the people who lived there when it went in.',
       },
       {
         title: 'Choosing the Right New Water Heater in Bethel',
-        body: 'An apartment closet in Bethel decides a lot: we measure the door, the floor and the clearance before picking a tank. Then come the people, the bathrooms and the hour when everyone wants a shower. Many homes in the village have gas, so a gas heater usually stays gas after we test the line and inspect the flue; electric units stay electric once the circuit checks out. Clermont County Public Health handles the plumbing permit, and we file it. The old tank leaves with us. Tankless rarely fits these closets. A bad thermostat or element is a repair, not a sale.',
+        body: 'An apartment closet in Bethel decides a lot, so we measure the door, the floor and the clearance before picking a tank. Then come the people, the bathrooms and the hour when everyone wants a shower. Many homes in the village have gas, so a gas heater usually stays gas after we test the line and inspect the flue, and electric units stay electric once the circuit checks out. Tankless rarely fits these closets. Clermont County Public Health handles the plumbing permit, we file it, and the old tank leaves with us. Not every call ends in a new tank, either: a bad thermostat or element is a repair, not a sale.',
       },
       {
         title: 'Financing a New Water Heater in Bethel',

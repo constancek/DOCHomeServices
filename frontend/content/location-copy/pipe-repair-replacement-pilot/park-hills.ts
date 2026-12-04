@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'Park Hills, the small Kenton County city beside Devou Park, spans several eras of housing. By Census figures the median home dates to 1953, and about six in ten predate 1960, years when threaded steel was the usual water pipe. One in five homes dates from 2000 or later, where a loose fitting or frozen line is likelier. A third of households rent, and three in ten homes are in buildings of five or more units. You see the fault and a written price before any wall opens.',
+    'Park Hills, the small Kenton County city beside Devou Park, spans several eras of housing. By Census figures the median home dates to 1953, and about six in ten predate 1960, years when threaded steel was the usual water pipe. The one in five homes dating from 2000 or later have different trouble, where a loose fitting or frozen line is likelier. A third of households rent, and three in ten homes are in buildings of five or more units. Whatever the building, you see the fault and a written price before any wall opens.',
   emergencyParagraph:
-    'In Park Hills, a burst pipe keeps soaking the wall or floor until somebody closes the shutoff. Water left standing can turn to mold, which asthma sufferers feel first. The January low runs about 23°F, enough to freeze a line in an exterior wall. Most bursts get a plumber that day, weekends no different.',
+    'In Park Hills, a burst pipe keeps soaking the wall or floor until somebody closes the shutoff, and water left standing can turn to mold, which asthma sufferers feel first. Lines in exterior walls are the usual victims, since the January low runs about 23°F, enough to freeze them. Most bursts get a plumber that day, weekends no different.',
   commonIntro:
     'Around Park Hills, houses and apartment buildings alike tend to show pipe trouble like this.',
   localFaqs: [

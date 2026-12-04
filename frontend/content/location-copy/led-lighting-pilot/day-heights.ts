@@ -31,11 +31,11 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Day Heights',
-        body: 'Rotary dimmers installed when these ranches were new were sized for heavy filament lamps, so a ceiling of LEDs leaves them starved, and the lamps pulse or the knob crackles. Changing to an LED-compatible control is a minor repair. Cellars and garages often want a dedicated circuit or freshened wiring once a row of shop fixtures goes up, and cabinet strips need a hidden feed. In Day Heights, Clermont County Permit Central handles electrical permits. We take one out when the job calls for it and lay out the wiring cost for your approval ahead of time.',
+        body: 'Rotary dimmers installed when these ranches were new were sized for heavy filament lamps, so a ceiling of LEDs leaves them starved, and the lamps pulse or the knob crackles. Changing to an LED-compatible control is a minor repair. Cellars and garages often want a dedicated circuit or freshened wiring once a row of shop fixtures goes up, and cabinet strips need a hidden feed. New wiring like that can need a permit, which Clermont County Permit Central handles in Day Heights, and we take one out when the job calls for it and lay out the wiring cost for your approval ahead of time.',
       },
       {
         title: 'LED Color Temperature by Room in Day Heights',
-        body: 'Each room has its own best tone. A den or bedroom relaxes under 2700K lamps. Out in the garage or at a basement workbench, 4000K and above lets you read a tape measure and find dropped washers. Kitchens fall in the middle, and a lamp with high color rendering keeps tomatoes, peppers and pot roast looking true. Dimmers suit a family room.',
+        body: 'Each room has its own best tone. A den or bedroom relaxes under 2700K lamps, while out in the garage or at a basement workbench, 4000K and above lets you read a tape measure and find dropped washers. Kitchens fall in the middle, and a lamp with high color rendering keeps tomatoes, peppers and pot roast looking true. A family room does best on a dimmer, so the same lights can go bright or soft as the evening changes.',
       },
     ],
     whyTitle: 'Why Homeowners in Day Heights Choose Us for LED Lighting',
@@ -52,7 +52,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         q: 'What color of LED light should go in each room?',
-        a: 'Choose 2700K for dens and bedrooms. Kitchens and bathrooms suit something a little crisper. Save 4000K and up for the garage or a cellar workbench. In a kitchen, also look for high color rendering, which keeps fresh food from looking dull and grey.',
+        a: 'Choose 2700K for dens and bedrooms, where a warm light suits winding down. Kitchens and bathrooms suit something a little crisper, and 4000K and up is best saved for the garage or a cellar workbench. In a kitchen, also look for high color rendering, which keeps fresh food from looking dull and gray.',
       },
     ],
   },

@@ -8,7 +8,7 @@ export const cleves: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Should a new air conditioner be protected at the panel in Cleves?',
-      a: 'Yes, and it’s one of the clearest cases. The outdoor unit and the furnace that pairs with it both run on control boards, and those boards take the brunt of repeated small spikes. Neither one plugs into a strip, so the box is the only place to guard them. We look for space and give you a flat number.',
+      a: 'Yes, and it’s one of the clearest cases. The outdoor unit and the furnace that pairs with it both run on control boards, and those boards take the brunt of repeated small spikes. Since neither one plugs into a strip, the box is the only place to guard them. We check the panel for space and give you a flat number.',
     },
     {
       q: 'Floodwater reached our breaker box in Cleves. What happens now?',
@@ -31,11 +31,11 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Cleves',
-        body: 'We’ll say it plainly. If you rent in Cleves, or you’re protecting little more than a television and a laptop, a few quality strips will probably do and you can skip us. The box-mounted unit pays its way in a house with central air, a furnace, appliances with their own control boards and a tangle of connected gear, and strips stay at the TV and desk. Two checks help first. Breakers that trip a lot or lights that waver are often a loose splice or an aging box, and we find that before we’d recommend any protector. Also, a strip that absorbed one hard hit may be worn out.',
+        body: 'We’ll say it plainly. If you rent in Cleves, or you’re protecting little more than a television and a laptop, a few quality strips will probably do and you can skip us. The box-mounted unit pays its way in a house with central air, a furnace, appliances with their own control boards and a tangle of connected gear, and even there strips stay at the TV and desk. Before any protector goes in, two checks help. Breakers that trip a lot or lights that waver are often a loose splice or an aging box, and we find that before we’d recommend anything. And a strip that already absorbed one hard hit may be worn out, so it may no longer be guarding what’s plugged into it.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Cleves',
-        body: 'First we confirm a free slot and a mounting spot near the main breaker so the leads stay short. A box that’s crowded, water-damaged or worn out gets repaired or replaced before anything is added, and you make that call. The protector is wired to code and to the maker’s instructions. Where a permit is needed, we handle it and the inspection, and we test the unit before leaving.',
+        body: 'First we confirm a free slot and a mounting spot near the main breaker so the leads stay short. If the box is crowded, water-damaged or worn out, it gets repaired or replaced before anything is added to it, and you make that call. Once the panel is sound, the protector is wired to code and to the maker’s instructions. Where a permit is needed, we handle it and the inspection, and we test the unit before leaving.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Surge Protection',

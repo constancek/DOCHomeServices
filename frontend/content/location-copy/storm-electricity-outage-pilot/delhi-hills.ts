@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const delhiHills: LocationServiceCopy = {
   localParagraph:
-    'If your house in Delhi Hills is the lone dark one on the bluff after a storm, the break is nearly always on homeowner equipment, and any generator you lean on while waiting needs careful handling. By Census figures, nearly all the housing here is detached and dates mainly to the 1960s and 1970s, which means one falling limb can bend the mast and strain an ageing panel together. Photos come first, then a price for your approval.',
+    'If your house in Delhi Hills is the lone dark one on the bluff after a storm, the break is nearly always on homeowner equipment, and any generator you lean on while waiting needs careful handling. By Census figures, nearly all the housing here is detached and dates mainly to the 1960s and 1970s, which means one falling limb can bend the mast and strain an aging panel together. We photograph that damage first so you can see what broke, and then you get a price for your approval.',
   emergencyParagraph:
-    'A dark house loses heat and cooling along with the sump, frequently with rain still running down the ravines. Keep well off any fallen line, and make 911 and then the utility your opening calls. Electricians are scarce the morning after, though most calls here are still reached before nightfall, weekends too.',
+    'A dark house loses heat and cooling along with the sump, frequently with rain still running down the ravines, so a wet basement can follow soon after the power drops. Keep well off any fallen line, and make 911 and then the utility your opening calls. Electricians are scarce the morning after, though most calls here are still reached before nightfall, weekends too.',
   commonIntro:
     'Perched on a bluff over the Ohio, Delhi Hills is almost entirely detached houses, and storm work there tends to fall into four kinds:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Delhi Hills',
-        body: 'The neighbours’ garage lights are on, the street lamps glow, and you’re still in the dark in Delhi Hills. Put simply, the broken part is yours. A homeowner here owns the run from weatherhead and mast at the eaves, down the cable on the outside wall, into the meter box and on to the panel. The utility fixes its own lines, then holds off on a pulled box or a kinked mast until it’s been rebuilt. Our electrician photographs the wreckage, rebuilds it, and files the electrical permit with Inspection Bureau, Inc. (IBI), whose inspection comes before the power does.',
+        body: 'The neighbors’ garage lights are on, the street lamps glow, and you’re still in the dark in Delhi Hills, which means the broken part is yours. A homeowner here owns the run from weatherhead and mast at the eaves, down the cable on the outside wall, into the meter box and on to the panel. The utility fixes its own lines, then holds off on a pulled box or a kinked mast until it’s been rebuilt, so that rebuild is what stands between you and power. Our electrician photographs the wreckage, rebuilds it, and files the electrical permit with Inspection Bureau, Inc. (IBI), whose inspection comes before the power does.',
       },
       {
         title: 'Storm Safety Before the Repair in Delhi Hills',
@@ -37,7 +37,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Surge Damage After a Storm in Delhi Hills',
-        body: 'Lightning within a few streets can cost you more than the blackout did. The spike rides whatever was plugged in, and since about half the homes here heat with electricity, a heat pump inverter is a likely casualty, alongside furnace boards, ranges and TVs. With the service open after the storm, it’s the time to install a whole-home surge protector at the panel. Nothing else we install protects the house as cheaply.',
+        body: 'Lightning within a few streets can cost you more than the blackout did. The spike rides whatever was plugged in, and since about half the homes here heat with electricity, a heat pump inverter is a likely casualty, alongside furnace boards, ranges and TVs. With the service already open after the storm, it’s the right moment to install a whole-home surge protector at the panel, because nothing else we install protects the house as cheaply.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Call Us After a Storm',
@@ -46,15 +46,15 @@ export const delhiHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why are my neighbours’ lights on when my house in Delhi Hills has no power?',
-        a: 'Line crews restore the gear the utility maintains and leave the homeowner’s side alone. If the storm kinked the mast or left the meter box dangling, it can’t be energised safely, so your house waits until a licensed electrician rebuilds it and the inspector gives the nod.',
+        a: 'Line crews restore the gear the utility maintains and leave the homeowner’s side alone. If the storm kinked the mast or left the meter box dangling, it can’t be energized safely, so your house waits until a licensed electrician rebuilds it and the inspector gives the nod.',
       },
       {
         q: 'What does an insurer need to see after storm damage to my house?',
-        a: 'Adjusters nearly always want an itemised bill plus pictures of the damage taken before repair. Whatever the wind broke on your service belongs to your own insurance claim, not the utility, and your insurer alone says what gets paid. Qualifying homeowners can spread the cost with financing.',
+        a: 'Adjusters nearly always want an itemized bill plus pictures of the damage taken before repair. Whatever the wind broke on your service belongs to your own insurance claim, not the utility, and your insurer alone says what gets paid. For whatever part of the bill stays with you, qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How quickly can an electrician get to Delhi Hills after a storm?',
-        a: 'Get in touch before the branches are cleared. On the morning after a storm the phone lines light up, and every electrician and inspector works through the list in order. Most calls still see someone arrive before evening, and the repair is normally a one-day job.',
+        a: 'Most calls still see someone arrive before evening, and the repair is normally a one-day job, but get in touch before the branches are cleared. On the morning after a storm the phone lines light up, and every electrician and inspector works through the list in order, so an early call puts your house nearer the top of it.',
       },
     ],
   },

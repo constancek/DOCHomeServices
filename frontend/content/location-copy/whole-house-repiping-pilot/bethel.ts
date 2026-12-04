@@ -52,7 +52,7 @@ export const bethel: LocationServiceCopy = {
       },
       {
         q: 'What decides the price of repiping in Bethel?',
-        a: 'Three things drive it, namely square footage, the count of sinks, tubs and toilets, and PEX versus copper. Nobody here guesses by phone. After the walkthrough the owner gets an itemized written figure, and work begins only once it’s approved. Financing can spread the cost.',
+        a: 'Three things drive it, namely square footage, the count of sinks, tubs and toilets, and PEX versus copper. All three have to be seen, so nobody here guesses by phone; after the walkthrough the owner gets an itemized written figure, and work begins only once it’s approved. Financing can spread the cost.',
       },
     ],
   },

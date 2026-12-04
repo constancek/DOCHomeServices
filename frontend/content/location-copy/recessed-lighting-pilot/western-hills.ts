@@ -8,7 +8,7 @@ export const westernHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Which office handles the permit for recessed lights in Western Hills?',
-      a: 'That depends on the address, since the name Western Hills takes in parts of Cincinnati, Cheviot and Green Township. Inside Cincinnati and in Green Township, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits. In Cheviot, we pull the permit where one is needed. The paperwork stays on our side of the job.',
+      a: 'That depends on the address, since the name Western Hills takes in parts of Cincinnati, Cheviot and Green Township. Inside Cincinnati and in Green Township, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and in Cheviot we pull the permit where one is needed. Whichever office covers your street, the paperwork stays on our side of the job, so you never have to sort out who to call.',
     },
     {
       q: 'Can you add cans to a basement finished in the 1960s in Western Hills?',
@@ -27,15 +27,15 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Western Hills',
-        body: 'Often the job begins when someone takes down a frosted-bowl fixture and decides the room deserves better. Cans look right only on a planned grid. Space them loosely and you get islands of light with gray between; pack them and the walls go flat and harsh. We walk the room, note the reading chair, the counters and the hall, check the ceiling, set the layout, choose housings, then wire, install and test each light. We recommend the fewest fixtures that light the room evenly, not the most that fit. For an existing light that’s dead, try the bulb, the switch and the breaker.',
+        body: 'Often the job begins when someone takes down a frosted-bowl fixture and decides the room deserves better. Cans look right only on a planned grid. Space them loosely and you get islands of light with gray between; pack them and the walls go flat and harsh. We walk the room, note the reading chair, the counters and the hall, check the ceiling, set the layout, choose housings, then wire, install and test each light. We recommend the fewest fixtures that light the room evenly, not the most that fit. Sometimes an old fixture only needs attention, so for an existing light that’s dead, try the bulb, the switch and the breaker before planning anything new.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Western Hills',
-        body: 'In the mid-century houses of Western Hills, any insulation lying on the attic floor calls for IC-rated cans beneath it. The older houses may have plaster and only a shallow pocket under the roof. Drywall between a garage and a room above it is a fire barrier, and we keep it intact with rated enclosures. A set of new cans often earns its own circuit, and we always check the load on the one in place. Old wiring is left protected. A kitchen redo with the ceiling down is easy; a finished ceiling means careful fishing and sometimes extra cable.',
+        body: 'In the mid-century houses of Western Hills, any insulation lying on the attic floor calls for IC-rated cans beneath it, while the older houses may have plaster and only a shallow pocket under the roof, which limits the housing depth. Drywall between a garage and a room above it is a fire barrier, and we keep it intact with rated enclosures. On the electrical side, a set of new cans often earns its own circuit, so we always check the load on the one in place, and old wiring is left protected. How much work all this takes depends on the ceiling: a kitchen redo with the ceiling down is easy, while a finished ceiling means careful fishing and sometimes extra cable.',
       },
       {
         title: 'LED Recessed Lighting by Room in Western Hills',
-        body: 'In Western Hills, LED cans over the counters put light on the food you’re slicing. A low basement ceiling gets even light without glare, and a bathroom takes a trim listed for wet spots over the tub. Adjustable trims can wash a brick fireplace or built-in shelves. LEDs go years between changes and draw far less power than the incandescent floods common in houses this age.',
+        body: 'In Western Hills, LED cans over the counters put light on the food you’re slicing. Elsewhere in the house they solve other problems: a low basement ceiling gets even light without glare, and a bathroom takes a trim listed for wet spots over the tub. Adjustable trims can wash a brick fireplace or built-in shelves. Whatever the room, LEDs go years between changes and draw far less power than the incandescent floods common in houses this age.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Recessed Lighting',

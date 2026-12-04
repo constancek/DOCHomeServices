@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'On the hills around Loveland, a sewer backup usually traces to fat or a settled low spot in a young lateral, since the median house dates from 1985, Census figures show. Roots matter more in the small number of older houses. Over a quarter of homes sit in complexes of five-plus units, where tenants stacked above and below drain through one outlet, so a clog hits many. Footage proves it when the fault lies in the public sewer. Nothing gets touched until you sign a written price.',
+    'On the hills around Loveland, a sewer backup usually traces to fat or a settled low spot in a young lateral, since the median house dates from 1985, Census figures show. Roots matter more in the small number of older houses. Over a quarter of homes sit in complexes of five-plus units, where tenants stacked above and below drain through one outlet, so a clog hits many. Camera footage settles where the fault sits, and it proves the case when the problem lies in the public sewer. Nothing gets touched until you sign a written price.',
   emergencyParagraph:
     'Treat sewage that reaches a basement or ground-floor bathroom as contaminated, and keep children and pets clear of it. Every flush, rinse or wash cycle feeds the overflow, so stop them all. Close the main valve if the water still climbs and getting to it is safe. Most backup calls in Loveland get a plumber that day, including weekends.',
   commonIntro:
@@ -10,11 +10,11 @@ export const loveland: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can floodwater affect a sewer line in Loveland?',
-      a: 'It can. Downtown sits in the river valley and has flooded more than once, and floodwater entering a sewer leaves silt behind in the main. Enough still trickles past that the line seems fine, right up until a full laundry load backs it up. The camera shows silt clearly.',
+      a: 'It can. Downtown sits in the river valley and has flooded more than once, and floodwater entering a sewer leaves silt behind in the main. Enough still trickles past that the line seems fine, right up until a full laundry load backs it up. A camera run shows that silt clearly, so you can have it cleared before the backup happens.',
     },
     {
       q: 'My apartment backed up in Loveland, so who calls the plumber?',
-      a: 'Your landlord or the property manager, once you’ve told them in writing. ORC 5321.04 (A)(4) obliges an Ohio landlord to maintain the plumbing fixtures that come with a rental so they work and are safe. Leases are between you and the owner. We handle the sewer, the owner approves our figure and we fit the visit around you.',
+      a: 'Your landlord or the property manager does, once you’ve told them in writing. ORC 5321.04 (A)(4) obliges an Ohio landlord to maintain the plumbing fixtures that come with a rental so they work and are safe. We handle the sewer and leave the lease between you and the owner, so the owner approves our figure and we fit the visit around you.',
     },
   ],
   overrides: {
@@ -42,7 +42,7 @@ export const loveland: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Loveland Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'No trade sells more pointless excavation than sewer work. Our licensed plumbers walk you through the recording, mark whose side of the boundary the fault sits on, sort the must-replace from the can-clear and agree the price before starting.',
+      'No trade sells more pointless excavation than sewer work, so we show you the evidence instead. Our licensed plumbers walk you through the camera recording, mark whose side of the boundary the fault sits on, sort the must-replace from the can-clear and agree the price before starting.',
     sharedFaqs: [
       {
         q: 'What should I do immediately if sewage backs up in Loveland?',

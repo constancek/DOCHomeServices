@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Gas barely figures in Landen. Census figures put 88.4% of homes on electric heat, so when the heat quits here we expect a heat pump or an electric furnace. Most of the housing, 69.0%, was built between 1980 and 1999, which means many owners are already on their second system, and some of those are getting old too. Condo air handlers are often squeezed into small closets. We check the outdoor half and the indoor half together, then price the repair before work.',
+    'Gas barely figures in Landen. Census figures put 88.4% of homes on electric heat, so when the heat quits here we expect a heat pump or an electric furnace. Most of the housing, 69.0%, was built between 1980 and 1999, which means many owners are already on their second system, and some of those are getting old too. Indoors, condo air handlers are often squeezed into small closets, so we check the outdoor half and the indoor half together, then price the repair before work.',
   emergencyParagraph:
-    'Freezing nights are common: NOAA’s Cincinnati airport records log about 100 a year at 32F or lower. If a Landen heat pump dies on one, the electric strips strain or the house cools down, and an infant, an elderly parent or whoever is sick is hit first. Most heat pump calls get a same-day visit, Saturday and Sunday too.',
+    'Freezing nights are common here: NOAA’s Cincinnati airport records log about 100 a year at 32F or lower. If a heat pump in Landen dies on one of those nights, the electric strips strain to carry the load or the house cools down, and an infant, an elderly parent or whoever is sick feels it first. Because the cold won’t wait for a weekday, most heat pump calls get a same-day visit, Saturday and Sunday too.',
   commonIntro:
     'Almost every Landen call is electric heat, in houses and condos built in the 1980s and 1990s. These four problems come up most:',
   localFaqs: [
@@ -33,12 +33,12 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Heat Pump in Landen?',
-        body: 'Decide on the heat pump itself, not the house around it. A Landen home from 1985 may have a unit that’s only a few years old, and a failed fan motor or contactor on it should be repaired. The hard calls are a refrigerant leak and a compressor that has failed, especially on an older outdoor unit; we price the repair beside a replacement so you can weigh them. Because most homes here rely on electricity for heat, a heat pump that is limping shows up quickly on the power bill as the backup strips run longer.',
+        body: 'Decide on the heat pump itself, not the house around it. A Landen home from 1985 may have a unit that’s only a few years old, and when a fan motor or contactor fails on a system that young, the sensible move is to repair it. The hard calls are a refrigerant leak and a compressor that has failed, especially on an older outdoor unit, and for those we price the repair beside a replacement so you can weigh one against the other. Putting that decision off has a cost here, because most homes in Landen rely on electricity for heat: a heat pump that is limping shows up quickly on the power bill as the backup strips run longer to cover for it.',
       },
     ],
     whyTitle: 'Why Landen Homeowners Call Us',
     whyParagraph:
-      'Landen runs on electric heat, so we come ready for heat pumps and the air handlers behind them. Our technicians are licensed and background-checked. If we don’t make it right, you don’t pay.',
+      'Landen runs on electric heat, so we come ready for heat pumps and the air handlers behind them. The technicians who show up at your door are licensed and background-checked, and the work is backed by a simple rule: if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does it cost to fix a heat pump in Landen?',
@@ -46,7 +46,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace the heat pump in my Landen home?',
-        a: 'Find the install date on the label of the outdoor unit. Most Landen homes date from 1980 to 1999, but the heat pump outside is often a replacement. One bad part on a younger system gets fixed. A dead compressor or a recurring leak on an older one should be priced against new equipment, and we give you both numbers.',
+        a: 'Find the install date on the label of the outdoor unit. Most homes in Landen date from 1980 to 1999, but the heat pump outside is often a replacement, so the house’s age won’t settle it. One bad part on a younger system gets fixed. A dead compressor or a recurring leak on an older one should be priced against new equipment, and we give you both numbers.',
       },
       {
         q: 'Why does my Landen heat pump blow cool air?',

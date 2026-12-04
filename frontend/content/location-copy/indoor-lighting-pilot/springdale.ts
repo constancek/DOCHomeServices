@@ -27,7 +27,7 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Springdale',
-        body: 'Houses of this vintage tend to give each room a dome in the middle, which leaves the edges and the corridor gloomy. We begin with whichever rooms see the most use. The kitchen gets real light over the work surfaces, frequently from recessed cans. The family room gets a broad base layer, then accent light on a shelf or a wall of photos. Corridors get light carried from end to end, and bedrooms and baths get fixtures to suit them. A lower level or garage gets coverage with no dim pockets. When a light quits, swap the bulb, try the switch and check for a tripped breaker.',
+        body: 'Houses of this vintage tend to give each room a dome in the middle, which leaves the edges and the corridor gloomy, so we begin with whichever rooms see the most use. The kitchen gets real light over the work surfaces, frequently from recessed cans, and the family room gets a broad base layer, then accent light on a shelf or a wall of photos. Corridors get light carried from end to end, bedrooms and baths get fixtures to suit them, and a lower level or garage gets coverage with no dim pockets. Before calling about a light that quits, swap the bulb, try the switch and check for a tripped breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Springdale',

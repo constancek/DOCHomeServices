@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villaHills: LocationServiceCopy = {
   localParagraph:
-    'In Villa Hills, a house where half the outlets work and half don’t has usually lost one leg of its service. If the utility has disconnected the whole service, the reconnect waits for a licensed electrician’s repair to the owner’s side and, in most cases, an inspector’s pass. Census figures date nearly half the homes here to the 1960s and 1970s, with a median of 1981. Panels of that vintage often sit on grounding that today’s code wouldn’t accept. Diagnosis comes before a written price.',
+    'In Villa Hills, a house where half the outlets work and half don’t has usually lost one leg of its service. If the utility has disconnected the whole service, the reconnect waits for a licensed electrician’s repair to the owner’s side and, in most cases, an inspector’s pass. Census figures date nearly half the homes here to the 1960s and 1970s, with a median of 1981, and panels of that vintage often sit on grounding that today’s code wouldn’t accept. We diagnose all of that first and hand you a written price after.',
   emergencyParagraph:
-    'If the service is off in Villa Hills, the furnace or air conditioner quits and so does the sump pump, and the trouble grows. Stay clear of a meter box sagging off the siding. Ring 911 and Duke Energy Kentucky ahead of us if a wire lies on the lawn. Same-day help reaches most such calls, weekends as well.',
+    'If the service is off in Villa Hills, the furnace or air conditioner quits and so does the sump pump, and the trouble grows by the hour. Until we arrive, stay clear of a meter box sagging off the siding, and if a wire lies on the lawn, ring 911 and Duke Energy Kentucky before you ring us. Same-day help reaches most such calls, weekends as well.',
   commonIntro:
     'Since most homes in Villa Hills date from the 1960s through the 1990s, a disconnection there tends to start with one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const villaHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Villa Hills',
-        body: 'Your house is dark, so we test everything at once instead of chasing one symptom. The check runs from the roof bracket and weatherhead down to the ground rod, taking in the mast, the cable into the meter base and the panel. What we find picks the repair, whether socket, mast or panel, and the permit to go with it. A 1970s or 1980s service often misses today’s grounding rules, and we correct that during the job because inspectors look. We request the inspection at booking. Afterwards each breaker is closed separately, the panel schedule is written out and you get notes on concerns, aluminium branch wiring among them.',
+        body: 'Your house is dark, so we test everything at once instead of chasing one symptom. The check runs from the roof bracket and weatherhead down to the ground rod, taking in the mast, the cable into the meter base and the panel. What we find picks the repair, whether socket, mast or panel, and the permit to go with it. A 1970s or 1980s service often misses today’s grounding rules, and we correct that during the job because inspectors look for it, which is also why we request the inspection at booking. Afterwards each breaker is closed separately, the panel schedule is written out and you get notes on concerns, aluminum branch wiring among them.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Villa Hills',
-        body: 'Where the utility’s property ends surprises most owners. It owns the overhead line and the meter itself, so the box the meter plugs into is yours, as are the mast, weatherhead, cable and panel. A red tag on any of that is a refusal to energise for a stated reason, often a hazardous panel, missing ground or bare conductors, and a tidy-up won’t reverse it. It lifts after a licensed electrician fixes the root cause and an inspector passes the work. Keep that tag or hanger, since the reason on it saves time. In Kentucky, meter tampering is a criminal offence, so a pulled or locked meter stays untouched.',
+        body: 'Where the utility’s property ends surprises most owners. It owns the overhead line and the meter itself, so the box the meter plugs into is yours, as are the mast, weatherhead, cable and panel. A red tag on any of that is a refusal to energize for a stated reason, often a hazardous panel, missing ground or bare conductors, and a tidy-up won’t reverse it. The tag lifts only after a licensed electrician fixes the root cause and an inspector passes the work, so keep that tag or hanger, since the reason on it saves time. In Kentucky, meter tampering is a criminal offense, so a pulled or locked meter stays untouched.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Villa Hills',
-        body: 'Houses in Villa Hills that sat unoccupied through a long listing get a slower, more careful start-up, because a 1960s or 1970s service may sit well behind current code. Often a short inspection is enough. Occasionally a new panel is needed, and we say which after looking. A refit and a correctly sized upgrade carry identical labour, permit and inspection costs, so both numbers sit in front of you before you choose.',
+        body: 'Houses in Villa Hills that sat unoccupied through a long listing get a slower, more careful start-up, because a 1960s or 1970s service may sit well behind current code. Often a short inspection is enough to bring the power back safely, and occasionally a new panel is needed; we say which only after looking. A refit and a correctly sized upgrade carry identical labor, permit and inspection costs, so both numbers sit in front of you before you choose.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         q: 'Is it safe to put the power back on myself in Villa Hills?',
-        a: 'No, and it isn’t legal either. Kentucky counts interference with a utility’s meter or lock as a criminal offence. Beyond that, the service went dead because something was judged hazardous, and pushing current back into it simply restarts the danger. Our electrician repairs it and lines up the reconnect.',
+        a: 'No, and it isn’t legal either, since Kentucky counts interference with a utility’s meter or lock as a criminal offense. Beyond the law, the service went dead because something was judged hazardous, and pushing current back into it simply restarts the danger. Our electrician repairs whatever was flagged and lines up the reconnect.',
       },
     ],
   },

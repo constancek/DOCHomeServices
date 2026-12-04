@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAiry: LocationServiceCopy = {
   localParagraph:
-    'Along Colerain Avenue and the side streets near Mount Airy Forest, the emergency we hear about most is a shared drain backing up into a ground-floor apartment. Close to four in ten homes in Mount Airy are in buildings of five or more units, the typical one was built around 1964, and a little over six in ten households rent, per Census figures. Owners, landlords and tenants all fit here; renters should alert management first. We contain the mess, then agree a fixed price before the real repair.',
+    'Along Colerain Avenue and the side streets near Mount Airy Forest, the emergency we hear about most is a shared drain backing up into a ground-floor apartment. The housing explains why, since close to four in ten homes in Mount Airy are in buildings of five or more units, the typical one was built around 1964, and a little over six in ten households rent, per Census figures. We take calls from owners, landlords and tenants alike, though renters should alert management first. We contain the mess, then agree a fixed price before the real repair.',
   emergencyParagraph:
-    'Raw sewage spreading across a floor where small children crawl, or water pouring down through a downstairs neighbor’s ceiling, gets harder to clean with every hour. NOAA puts Cincinnati at about 100 freezing nights a year, and mid-century apartment walls hide supply pipe that splits on the worst of them. We usually have someone there that day, weekends counted.',
+    'Raw sewage spreading across a floor where small children crawl, or water pouring down through a downstairs neighbor’s ceiling, gets harder to clean with every hour. Winter adds burst pipes to the list: NOAA puts Cincinnati at about 100 freezing nights a year, and mid-century apartment walls hide supply pipe that splits on the worst of them. We usually have someone there that day, weekends counted.',
   commonIntro:
     'Mid-century apartment blocks and the single houses between them produce these calls most often.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mount Airy',
-        body: 'Shut the water off at the main. In houses it is normally by the meter where the service line comes in; in apartment buildings each unit may have its own valve under the sink, or the manager controls the main. Leave the affected fixtures alone, move belongings and keep everyone out of sewage. If the air smells of gas, get out and ring the gas utility or 911 from the street. We coach you by phone.',
+        body: 'Shut the water off at the main. In houses it is normally by the meter where the service line comes in; in apartment buildings each unit may have its own valve under the sink, or the manager controls the main. Leave the affected fixtures alone, move belongings and keep everyone out of sewage. If the air smells of gas, get out and ring the gas utility or 911 from the street. For everything else, call us, and we coach you through each step by phone.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Mount Airy Call Us for Emergency Plumbing',

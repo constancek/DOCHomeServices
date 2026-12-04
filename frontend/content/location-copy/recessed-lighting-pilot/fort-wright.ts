@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'In Fort Wright, the cheapest moment to add recessed lighting is mid-remodel, while the joists are bare. Census figures put the median home at 1974, and building here spread fairly evenly from the 1940s through the 1990s, so most top floors have drywall under an attic. Mid-century houses near Kyles Lane often have a lower level still waiting to be finished, and the newer ones lean toward open kitchens. Close to two thirds are detached houses. Before cutting, we fix the layout and the price with you.',
+    'In Fort Wright, the cheapest moment to add recessed lighting is mid-remodel, while the joists are bare. Census figures put the median home at 1974, close to two thirds are detached houses, and building here spread fairly evenly from the 1940s through the 1990s, so most top floors have drywall under an attic. Mid-century houses near Kyles Lane often have a lower level still waiting to be finished, and the newer ones lean toward open kitchens. Whichever kind you have, we fix the layout and the price with you before cutting.',
   commonIntro:
     'Mid-century and 1970s houses make up most of what we light in Fort Wright, with newer subdivisions mixed in. These requests lead the list.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Fort Wright',
-        body: 'A room that looks fine at noon can feel gloomy after dark when its only light is a lamp in the corner. Recessed lighting changes that, as long as the spacing is worked out. Give the cans too much room and shadowed stripes run between them; pack them and the room loses all contrast. We review the room and the ceiling, then place each light where life happens, the counter, the couch, the stairs. After that comes the housing that suits the ceiling, then wiring, mounting and a brightness test, plus our suggested fixture count. A light that flickers now may only need a new bulb or an LED dimmer.',
+        body: 'A room that looks fine at noon can feel gloomy after dark when its only light is a lamp in the corner. Recessed lighting changes that, as long as the spacing is worked out. Give the cans too much room and shadowed stripes run between them; pack them in and the room loses all contrast. We review the room and the ceiling, then place each light where life happens, the counter, the couch, the stairs. After that comes the housing that suits the ceiling, then wiring, mounting and a brightness test, plus our suggested fixture count. If an existing light is only flickering, it may need nothing more than a new bulb or an LED dimmer.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Fort Wright',
@@ -39,7 +39,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Fort Wright',
-        body: 'After a kitchen remodel in Fort Wright, LED cans over the island and counters keep the prep area evenly lit. The bathroom gets a damp-rated trim. A finished lower level reads as a real room, with light reaching every corner and nothing dangling, and accent cans can wash a fireplace wall. LEDs need replacing rarely and use less power than the old bulbs.',
+        body: 'After a kitchen remodel in Fort Wright, LED cans over the island and counters keep the prep area evenly lit, and the bathroom gets a damp-rated trim to match. A finished lower level reads as a real room, with light reaching every corner and nothing dangling, and accent cans can wash a fireplace wall. In every room, the LEDs need replacing rarely and use less power than the old bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Recessed Lighting',

@@ -27,15 +27,15 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in California',
-        body: 'Garages in California do best with LED shop-style fixtures above the work area and ceiling-mounted or panel fixtures over the bays. LEDs give strong light for less electricity, run cool and far outlast older bulbs, which suits a garage crowded with gear. This stretch of river sees about 100 nights a year at or below freezing by NOAA normals, so we fit cold-rated fixtures that come on without flickering. They also need to take dust and damp in stride. The work begins with how the garage gets used, then moves through layout and wiring to placement, fitting and testing.',
+        body: 'Garages in California do best with LED shop-style fixtures above the work area and ceiling-mounted or panel fixtures over the bays. LEDs give strong light for less electricity, run cool and far outlast older bulbs, which suits a garage crowded with gear. Because this stretch of river sees about 100 nights a year at or below freezing by NOAA normals, we fit cold-rated fixtures that come on without flickering, and since a garage also collects dust and damp, the fixtures we choose take both in stride. The work begins with how the garage gets used, then moves through layout and wiring to placement, fitting and testing.',
       },
       {
         title: 'Garage Lighting Layouts in California',
-        body: 'The single fixture mid-ceiling is the trouble in most of these garages, since anything parked beneath it blocks the light and you shade the bench whenever you lean in. Several fixtures spread around the room fix that, reaching the shelving, the corners and the workbench from more than one side. Many garages along the river double as storage for boats, fishing kit and yard tools, so light goes where you reach. Clear light shows up hoses and cords on the floor before they trip you. Most jobs take a few hours.',
+        body: 'The single fixture mid-ceiling is the trouble in most of these garages, since anything parked beneath it blocks the light and you shade the bench whenever you lean in. Several fixtures spread around the room fix that, reaching the shelving, the corners and the workbench from more than one side. Many garages along the river double as storage for boats, fishing kit and yard tools, so light goes where you reach for them. Clear, even light also shows up hoses and cords on the floor before they trip you, and most jobs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in California',
-        body: 'Weather-rated fixtures above the overhead door and motion-activated lights down the driveway make backing in a trailer or walking to the door after dark much easier. A freezer, an opener and tools sharing one old circuit can overload it, and we add another where needed with the cost explained first. City electrical permits go through Inspection Bureau, Inc. (IBI), and we file one whenever the job calls for it.',
+        body: 'Weather-rated fixtures above the overhead door and motion-activated lights down the driveway make backing in a trailer or walking to the door after dark much easier. Inside, a freezer, an opener and tools sharing one old circuit can overload it, so we add another where needed, with the cost explained first. City electrical permits go through Inspection Bureau, Inc. (IBI), and we file one whenever the job calls for it.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Garage Lighting',

@@ -8,7 +8,7 @@ export const linwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Our pre-war house in Linwood has a musty basement. What causes it?',
-      a: 'Usually humid air soaking into old masonry, sometimes water coming through a crack or a low spot outside. The test tells the two apart. Water getting in is fixed first. For damp air, a dehumidifier on the HVAC system dries the basement and helps stop mold and mildew spreading upstairs.',
+      a: 'Usually humid air soaking into old masonry, sometimes water coming through a crack or a low spot outside, and our test tells the two apart. If water is getting in, that gets fixed first, since no equipment can dry a basement that keeps taking on water. For damp air, a dehumidifier on the HVAC system dries the basement and helps stop mold and mildew spreading upstairs.',
     },
     {
       q: 'I rent one floor of a two-family house in Linwood. Who handles the air?',
@@ -31,16 +31,16 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In a neighborhood this old, equipment is money well spent for a household with asthma or hay fever, a basement that smells of wet stone, February air that splits knuckles, stuffy back bedrooms, a shedding pet, or dust that’s back on the stair rail in two days. It’s wasted on a filter that just needs changing; put a clean one in and wait. A single stuffy room might do fine with a portable unit. Mold fed by a dripping pipe waits for the plumbing fix. Gas odors and carbon monoxide alarms belong to the emergency list above. Owners and tenants can change filters and run fans.',
+        body: 'In a neighborhood this old, equipment is money well spent for a household with asthma or hay fever, a basement that smells of wet stone, February air that splits knuckles, stuffy back bedrooms, a shedding pet, or dust that’s back on the stair rail in two days. Some problems call for something else first. Equipment is wasted on a filter that just needs changing, so put a clean one in and wait. A single stuffy room might do fine with a portable unit, and mold fed by a dripping pipe waits for the plumbing fix. Gas odors and carbon monoxide alarms belong to the emergency list above. In the meantime, owners and tenants alike can change filters and run fans.',
       },
       {
         title: 'Humidity and Filtration for Homes in Linwood',
-        body: 'Linwood’s houses get the Ohio Valley’s full swing, heavy summer air and a gas furnace drying the rooms all winter. A dehumidifier tied into the ductwork pulls the musty dampness out of an old masonry basement before it climbs the stairs. A humidifier on the furnace puts moisture back from the first cold snap on. A whole-home purifier or media filter catches odors and pet dander in every room the ducts feed.',
+        body: 'Linwood’s houses get the Ohio Valley’s full swing, heavy summer air and a gas furnace drying the rooms all winter, so the fix changes with the season. In the damp months, a dehumidifier tied into the ductwork pulls the musty dampness out of an old masonry basement before it climbs the stairs. From the first cold snap on, a humidifier on the furnace puts moisture back. Year round, a whole-home purifier or media filter catches odors and pet dander in every room the ducts feed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Pre-war houses with damp basements and two-family rentals are nearly all of the air work we do in Linwood. Our technicians are licensed, insured, background-checked and drug-tested, and there are no overtime fees.',
+      'Pre-war houses with damp basements and two-family rentals are nearly all of the air work we do in Linwood, and the technicians who handle it are licensed, insured, background-checked and drug-tested. There are no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does it cost to fix indoor air problems in Linwood?',

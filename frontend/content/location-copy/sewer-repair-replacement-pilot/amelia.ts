@@ -37,7 +37,7 @@ export const amelia: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Amelia',
-        body: 'Get the lateral filmed before you buy a house in Amelia, even one built recently, because a sunken stretch never shows on the surface. Film it again after a backup repeats. Clay generally survives 50 to 60 years and cast iron 50 to 75 years, and plastic outlasts both, so here the shape of the pipe matters more than its age. Landlords with several units on one lateral gain the most from scheduled cleanouts.',
+        body: 'Get the lateral filmed before you buy a house in Amelia, even one built recently, because a sunken stretch never shows on the surface, and film it again if a backup repeats. Clay generally survives 50 to 60 years and cast iron 50 to 75 years, and plastic outlasts both, so here the shape of the pipe matters more than its age. Landlords with several units on one lateral gain the most from scheduled cleanouts, since a single blockage there reaches every unit.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Amelia Choose Us for Sewer Repair',

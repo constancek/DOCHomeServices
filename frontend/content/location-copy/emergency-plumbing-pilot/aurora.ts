@@ -4,7 +4,7 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'Aurora was platted beside the Ohio River, and Census figures show close to four in ten of its homes still date from 1939 or earlier. Roughly one in five sits in a two- to four-unit building, and a bit over a third of households rent. Houses of that vintage tend to fail the old-fashioned way, with rusted galvanized supply finally bursting or cast iron clogging until sewage climbs back up. Our plumber shuts the water off first, and the flat price gets approved after that.',
   emergencyParagraph:
-    'Sewage inching toward a play area, or a broken line drenching whatever room sits underneath, spreads harm with every hour. NOAA normals give this stretch of the river about 100 freezing nights a year, and aging supply in an outer wall can crack on any one. Most calls from Aurora get a plumber that same day, Saturdays and Sundays too.',
+    'Sewage inching toward a play area, or a broken line drenching whatever room sits underneath, spreads harm with every hour. Winter adds breaks of its own: NOAA normals give this stretch of the river about 100 freezing nights a year, and aging supply in an outer wall can crack on any one. Most calls from Aurora get a plumber that same day, Saturdays and Sundays too.',
   commonIntro:
     'Near the riverfront and up through town, older houses and small multi-unit buildings in Aurora usually fail like this:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Aurora',
-        body: 'Cast iron starts plenty of the remaining emergencies in Aurora. Once an old drain cracks or scales nearly shut, sewage surfaces at whichever tub or toilet sits lowest, and in a two-family house the downstairs neighbor usually notices first. Several drains rising together points squarely at the main line. Heaters weeping from beneath earn a repair, or a same-day replacement tank or tankless unit. A sudden pressure sag across the house usually means worn supply giving out, and a toilet that won’t stop filling also qualifies. Making everything safe comes first, with the permanent repair close behind.',
+        body: 'Cast iron starts plenty of the remaining emergencies in Aurora. Once an old drain cracks or scales nearly shut, sewage surfaces at whichever tub or toilet sits lowest, and in a two-family house the downstairs neighbor usually notices first. If several drains rise together, that points squarely at the main line. Water heaters are the next common call, and one weeping from beneath earns a repair, or a same-day replacement tank or tankless unit. A sudden pressure sag across the house usually means worn supply giving out, and a toilet that won’t stop filling also qualifies. Whatever the cause, making everything safe comes first, with the permanent repair close behind.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Aurora',
@@ -42,7 +42,7 @@ export const aurora: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Call Us for Emergency Plumbing',
     whyParagraph:
-      'Around Aurora, homeowners and landlords reach licensed, background-checked plumbers seven days a week, most often arriving that day. They stop water first, set one flat price minus any weekend surcharge, and fix the old pipe behind it.',
+      'Around Aurora, homeowners and landlords reach licensed, background-checked plumbers seven days a week, most often arriving that day. Once there, they stop the water first, set one flat price with no weekend surcharge, and then fix the old pipe behind the leak.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in Aurora?',

@@ -37,7 +37,7 @@ export const montgomery: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Montgomery',
-        body: 'Ownership splits at the hook on your wall. The utility owns the line from its pole up to that hook, and the meter as well. Everything below it is yours, which takes in the mast, cap, riser, conductors and meter box. Power gets shut off first, we complete the electrical work within a single day as a rule, and an inspector looks it over. Reconnection waits for that pass, so the permit and inspection are booked alongside your job.',
+        body: 'Ownership splits at the hook on your wall. The utility owns the line from its pole up to that hook, and the meter as well, while everything below it is yours, which takes in the mast, cap, riser, conductors and meter box. Repairs on your side start with the power shut off, and we complete the electrical work within a single day as a rule. An inspector then looks it over, and because reconnection waits for that pass, the permit and inspection are booked alongside your job.',
       },
     ],
     whyTitle: 'Why Homeowners in Montgomery Choose Us for Mast Repair',

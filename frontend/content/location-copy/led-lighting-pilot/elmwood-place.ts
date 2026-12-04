@@ -27,7 +27,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Elmwood Place',
-        body: 'Nearly every house in the village was wired around filament bulbs, and those spent most of their energy making heat. An LED lamp lights up as current flows through a semiconductor, so it stays cool, uses less electricity and goes far longer between changes. When a single light quits, put in a new bulb and check the switch and breaker before anything else. A full upgrade starts with how the room gets used. Then we propose fixtures and positions, plan the connections, install them, test how bright it is and confirm code. Cans, cabinet strips and accent strips all suit old houses once the wiring is right.',
+        body: 'Nearly every house in the village was wired around filament bulbs, and those spent most of their energy making heat. An LED lamp lights up as current flows through a semiconductor, so it stays cool, uses less electricity and goes far longer between changes. When a single light quits, put in a new bulb and check the switch and breaker before anything else. A full upgrade is a bigger job that starts with how the room gets used. Then we propose fixtures and positions, plan the connections, install them, test how bright it is and confirm code. Cans, cabinet strips and accent strips all suit old houses once the wiring is right.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Elmwood Place',
@@ -35,7 +35,7 @@ export const elmwoodPlace: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Elmwood Place',
-        body: 'Front rooms and bedrooms in these old houses look right in a warm 2700K, close to the bulbs people grew up under. A kitchen or bath does better at 3000K, and a high-CRI lamp keeps the potatoes from looking grey. The cellar workbench can take a brighter, cooler light so you can see what your hands are doing. A dimmer suits a front room used both for reading and for TV.',
+        body: 'Front rooms and bedrooms in these old houses look right in a warm 2700K, close to the bulbs people grew up under. A kitchen or bath does better at 3000K, and a high-CRI lamp keeps the potatoes from looking gray. Down in the cellar, the workbench can take a brighter, cooler light so you can see what your hands are doing, and back upstairs a dimmer suits a front room used both for reading and for TV.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Elmwood Place Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price LED lighting in Elmwood Place?',
-        a: 'LED fittings are a small part of the bill now. Labor and cabling make up the rest, for plaster-ceiling cans, cupboard strips, a new circuit or a replacement dimmer. You hear one flat figure before work, set by how many lights, how hard the old house makes the install and the type. Financing is offered to qualifying homeowners.',
+        a: 'You hear one flat figure before any work starts, set by how many lights you want, the type and how hard the old house makes the install. The LED fittings themselves are a small part of the bill now; labor and cabling make up the rest, whether that means cans in a plaster ceiling, cupboard strips, a new circuit or a replacement dimmer. Financing is offered to qualifying homeowners.',
       },
       {
         q: 'Why does my old dimmer make LED lamps hum and flutter?',

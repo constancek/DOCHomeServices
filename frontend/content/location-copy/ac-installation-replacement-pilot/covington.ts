@@ -4,13 +4,13 @@ export const covington: LocationServiceCopy = {
   localParagraph:
     'Much of the housing in Covington was standing decades before central air existed. Census figures show 44% built in 1939 or earlier, with the median house from 1947, so cooling was usually retrofitted, ducts snaking up narrow stairwells and the condenser crammed into a courtyard or alley strip. A few houses still have no ducts. Close to half of homes are rented, and there the owner decides. You get a flat price before we start, and if a repair will carry it, we quote that.',
   emergencyParagraph:
-    'Old brick walls store the day’s heat and release it overnight, hardest on grandparents, infants and anyone wheezing. The National Weather Service gives 86F as the normal July high. A breaker that won’t hold or a ceiling wet under the indoor unit means power off. With matching equipment available, a swap that day is typical, weekends included.',
+    'Old brick walls store the day’s heat and release it overnight, so the rooms stay warm long after sunset, which is hardest on grandparents, infants and anyone wheezing. The National Weather Service gives 86F as the normal July high, and that is the heat the brick soaks up. If a breaker won’t hold or a ceiling is wet under the indoor unit, turn the power off to the system. With matching equipment available, a swap that day is typical, weekends included.',
   commonIntro:
     'Older houses and two-family buildings across Covington tend to show these signs once cooling equipment is past saving:',
   localFaqs: [
     {
       q: 'Does a new condenser need approval in one of the historic zones in Covington?',
-      a: 'Possibly. The city has Historic Preservation Overlay zones, and any exterior alteration inside one needs a Certificate of Appropriateness from its Historic Preservation Office. Nothing published says whether a condenser qualifies, so we ask that office before relocating or adding one. Dropping the replacement onto the old pad is simplest.',
+      a: 'Possibly. The city has Historic Preservation Overlay zones, and any exterior alteration inside one needs a Certificate of Appropriateness from its Historic Preservation Office. Nothing published says whether a condenser qualifies, so we ask that office before relocating or adding one, while dropping the replacement onto the old pad remains the simplest route.',
     },
     {
       q: 'Who issues the permit for a new AC in Covington?',
@@ -37,7 +37,7 @@ export const covington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Covington',
-        body: 'Three floors of brick gain heat differently from a two-story frame house, so we work out the load for your rooms rather than copying the old nameplate. Oversized equipment cycles on and off in spurts and leaves upstairs air muggy. Retrofitted ducts get measured and sealed. The condenser must suit the indoor coil and furnace, sit level and have room to breathe in a small yard. Where ducts can’t fit, ductless heads are the alternative. When a new circuit or panel upgrade is needed, we coordinate with Duke Energy Kentucky. The old unit leaves on our truck.',
+        body: 'Three floors of brick gain heat differently from a two-story frame house, so we work out the load for your rooms rather than copying the old nameplate. Getting that number right matters, because oversized equipment cycles on and off in spurts and leaves upstairs air muggy. The rest of the system gets the same care: retrofitted ducts are measured and sealed, and the condenser must suit the indoor coil and furnace, sit level and have room to breathe in a small yard. Where ducts can’t fit, ductless heads are the alternative. If the new equipment calls for a new circuit or panel upgrade, we coordinate with Duke Energy Kentucky, and when the job is finished the old unit leaves on our truck.',
       },
       {
         title: 'Financing a New AC in Covington',

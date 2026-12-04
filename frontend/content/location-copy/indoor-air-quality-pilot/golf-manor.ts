@@ -31,7 +31,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'The spend makes sense for a household member with allergies or asthma, a basement whose mustiness reaches the kitchen, or dust you could write your name in a few days after dusting. A shedding dog or cat, or January air that leaves knuckles split, adds to the case. Hold off if the only culprit is a choked filter, because a new one may end it. A lone stuffy bedroom might be better served by a portable unit. Water dripping from a pipe has to be stopped before mold is worth treating. Swapping a gray filter and leaving registers uncovered helps between visits.',
+        body: 'The spend makes sense for a household member with allergies or asthma, a basement whose mustiness reaches the kitchen, or dust you could write your name in a few days after dusting, and a shedding dog or cat, or January air that leaves knuckles split, adds to the case. Hold off if the only culprit is a choked filter, because a new one may end it, and a lone stuffy bedroom might be better served by a portable unit. Water dripping from a pipe has to be stopped before mold is worth treating, or the mold simply comes back. Between visits, swapping a gray filter and leaving registers uncovered helps.',
       },
       {
         title: 'Humidity and Filtration for Homes in Golf Manor',
@@ -48,7 +48,7 @@ export const golfManor: LocationServiceCopy = {
       },
       {
         q: 'What are the signs of poor indoor air in an older house?',
-        a: 'Allergies that flare indoors, air that smells stale or musty, dust that returns quickly after cleaning, condensation on windows and dry, scratchy air in winter. In a basement house from the 1950s, a musty smell on the first floor usually traces back down the stairs.',
+        a: 'The usual signs are allergies that flare indoors, air that smells stale or musty, dust that returns quickly after cleaning, condensation on windows and dry, scratchy air in winter. In a basement house from the 1950s, a musty smell on the first floor usually traces back down the stairs.',
       },
       {
         q: 'How often should I change the furnace filter?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'In Columbia-Tusculum, what fails depends on which side of the age split your house is on. Census figures show about four in ten homes in the core of the neighborhood built before 1940 and about one in five built in 2000 or later. The older group can still carry galvanized supply pipe and cast-iron drains, while a newer house more often has a failed fitting or a frozen line. Most households own. We pin down the failure and agree a written flat rate before anything is cut or dug.',
+    'In Columbia-Tusculum, what fails depends on which side of the age split your house is on. Census figures show about four in ten homes in the core of the neighborhood built before 1940 and about one in five built in 2000 or later. The older group can still carry galvanized supply pipe and cast-iron drains, while a newer house more often has a failed fitting or a frozen line. Most households own their homes, so we work with you directly, pin down the failure and agree a written flat rate before anything is cut or dug.',
   emergencyParagraph:
-    'Water from a split pipe runs into walls, floors and the rooms below until the main valve is closed. Afterward, mold in damp framing is hardest on anyone with asthma. Lines in outside walls and unheated spaces freeze when the cold settles in for days. We reach most burst pipes in Columbia-Tusculum on the same day, weekends included.',
+    'Water from a split pipe runs into walls, floors and the rooms below until the main valve is closed, and the damp it leaves in the framing can turn to mold that is hardest on anyone with asthma. The risk climbs when the cold settles in for days, because lines in outside walls and unheated spaces freeze. We reach most burst pipes in Columbia-Tusculum on the same day, weekends included.',
   commonIntro:
     'Across the old and new houses of Columbia-Tusculum, pipe damage tends to show up in one of these four ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Columbia-Tusculum',
-        body: 'In Columbia-Tusculum, the causes line up with the age of the house. Older houses have had decades for galvanized supply pipe to rust shut and for cast-iron drains to thin at the hubs, and an old drain line can crack where roots have worked in. Newer houses mostly fail at fittings and valves, or where a line in an exterior wall froze. When Cincinnati’s January low settles near its 23°F average, that cold finds any uninsulated pipe. Caustic drain cleaner on an old line adds wear of its own. Since every cause needs a different fix, we confirm yours first.',
+        body: 'In Columbia-Tusculum, the causes line up with the age of the house. Older houses have had decades for galvanized supply pipe to rust shut and for cast-iron drains to thin at the hubs, and an old drain line can crack where roots have worked in. Caustic drain cleaner poured into those old lines adds wear of its own. Newer houses mostly fail at fittings and valves, or where a line in an exterior wall froze, because when Cincinnati’s January low settles near its 23°F average, that cold finds any uninsulated pipe. Since every cause needs a different fix, we confirm yours first.',
       },
       {
         title: 'Pipe Repair or Replacement in Columbia-Tusculum',
@@ -54,7 +54,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         q: 'How long do pipes last in the older houses of Columbia-Tusculum?',
-        a: 'Copper often lasts 50 to 80 years, cast iron drain lines commonly reach 50 to 75 years and clay 50 to 60 years, while older galvanized steel falls well short and PVC can outlast all of them. In a house from before 1940, original galvanized pipe is the first thing we check.',
+        a: 'Copper often lasts 50 to 80 years, cast iron drain lines commonly reach 50 to 75 years and clay 50 to 60 years, while older galvanized steel falls well short and PVC can outlast all of them. Because galvanized gives out first, it is the pipe to worry about in a house from before 1940, and original galvanized pipe is the first thing we check.',
       },
     ],
   },

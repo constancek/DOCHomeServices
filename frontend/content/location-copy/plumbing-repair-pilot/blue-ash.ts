@@ -4,7 +4,7 @@ export const blueAsh: LocationServiceCopy = {
   localParagraph:
     'In Blue Ash, plumbing repair is usually about worn fixtures and fittings rather than the pipe itself. Census figures put the median house at 1981, and the 1980s saw more building than any other decade, so plenty of bathrooms still run their original shower valves, fill valves and braided supply hoses. Over a quarter of homes are in apartment buildings of five or more units, where a drip can travel between floors. Our plumber pins down the culprit, and you approve a fixed figure before work begins.',
   emergencyParagraph:
-    'A washer hose that bursts its braid or a toilet tube that lets go can flood a floor and soak the ceiling under it, and each hour adds to the bill. Close the stop behind the fixture or the main, and keep an older parent off slick tile. Most calls get a plumber that day.',
+    'A washer hose that bursts its braid or a toilet tube that lets go can flood a floor and soak the ceiling under it, and each hour adds to the bill. The first move is to close the stop behind the fixture or the main, and while the floor is wet, keep an older parent off slick tile. Most calls get a plumber that day.',
   commonIntro:
     'Houses from the 1970s and 1980s and the apartment buildings around Blue Ash usually give these warnings first.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Blue Ash',
-        body: 'A thin bathroom basin usually has grit in its aerator, which we clear before anything else. When every fixture drops together, we test the water service into the house. A basin that backs up again and again is packed at the trap or further along, and we find out which. Balancing the shower valve ends the hot and cold lurches because it removes their cause.',
+        body: 'A thin bathroom basin usually has grit in its aerator, which we clear before anything else. If every fixture drops together instead, the trouble is upstream, so we test the water service into the house. A basin that backs up again and again is packed at the trap or further along the drain, and we find out which before clearing it. Shower swings get the same treatment, since balancing the valve ends the hot and cold lurches by removing their cause.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Plumbing Repair',

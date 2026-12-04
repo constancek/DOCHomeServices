@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'College Hill runs along Hamilton Avenue and joined Cincinnati in stages between 1911 and 1923, so its pipes come from several building booms. By Census count, about a third of the homes in the neighborhood’s core date to 1939 or earlier and roughly another third to the three decades after, which means steel water lines and iron drains turn up often in basements. Owners and renters split about evenly. You get a fixed, written quote before we saw through anything.',
+    'College Hill runs along Hamilton Avenue and joined Cincinnati in stages between 1911 and 1923, so its pipes come from several building booms. By Census count, about a third of the homes in the neighborhood’s core date to 1939 or earlier and roughly another third to the three decades after, which means steel water lines and iron drains turn up often in basements. Owners and renters split about evenly, and whoever books, you get a fixed, written quote before we saw through anything.',
   emergencyParagraph:
-    'Water from a ruptured line won’t quit until the main is closed. Afterward, mold in damp wallboard hits people with asthma hardest. Cincinnati’s January low averages about 23°F, enough to burst a pipe hugging an exterior wall. We get to most burst pipes in College Hill on the day they happen, including weekends.',
+    'Water from a ruptured line won’t quit until the main is closed, and once wallboard stays damp, the mold that follows hits people with asthma hardest. The usual trigger is cold, since Cincinnati’s January low averages about 23°F, enough to burst a pipe hugging an exterior wall. We get to most burst pipes in College Hill on the day they happen, including weekends.',
   commonIntro:
     'From early-1900s houses to postwar homes and apartment blocks, College Hill sees these four pipe complaints most.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const collegeHill: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in College Hill and the sink pipe is leaking. What now?',
-      a: 'Close the valve under the sink, put a pan beneath the drip and email your landlord or manager with a photo so there’s a record. Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep the plumbing fixtures they furnish working and safe. We fix pipes, not leases, and the owner arranges the visit.',
+      a: 'Close the valve under the sink, put a pan beneath the drip and email your landlord or manager with a photo so there’s a record. The repair is theirs to arrange, since Ohio’s ORC 5321.04 (A)(4) obliges a landlord to keep the plumbing fixtures they furnish working and safe. We fix pipes, not leases, so the owner books the visit and we take it from there.',
     },
   ],
   overrides: {

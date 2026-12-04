@@ -4,7 +4,7 @@ export const edgewood: LocationServiceCopy = {
   localParagraph:
     'Edgewood is mostly 1960s and 1970s houses, so pipe repair here tends to be small and exact. Census figures put the median house at 1976, more than half were built in those two decades, and nearly every home is a detached, owner-occupied house. Copper from that period usually has plenty of service left, so the usual job is one fitting, one valve or one line that froze. Where a basement is finished, a slow leak can hide behind the drywall. You approve a written price before work starts.',
   emergencyParagraph:
-    'If a pipe bursts in your house in Edgewood, close the main valve before anything else. Water that soaks into carpet pad or drywall becomes mold quickly, and that’s hardest on anyone with asthma. A night near 23°F can split an outdoor spigot inside the wall. Our plumbers reach most of those calls the same day, weekends included.',
+    'If a pipe bursts in your house in Edgewood, close the main valve before anything else, because water that soaks into carpet pad or drywall becomes mold quickly, and that’s hardest on anyone with asthma. Winter adds its own version of this, since a night near 23°F can split an outdoor spigot inside the wall. Our plumbers reach most of those calls the same day, weekends included.',
   commonIntro:
     'Across the post-1960 houses that make up most of Edgewood, a pipe problem usually looks like one of these:',
   localFaqs: [
@@ -42,7 +42,7 @@ export const edgewood: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Edgewood Choose Us for Pipe Repair',
     whyParagraph:
-      'Licensed plumbers find the leak before any drywall comes out, explain whether one section needs fixing or the run should go, and set the price in writing first. Burst pipes get same-day help, weekends included.',
+      'Licensed plumbers find the leak before any drywall comes out, explain whether one section needs fixing or the whole run should go, and set the price in writing first. When a pipe bursts, you get same-day help, weekends included.',
     sharedFaqs: [
       {
         q: 'Should a pinhole leak in copper pipe in Edgewood be repaired or replaced?',

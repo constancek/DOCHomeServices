@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'Pleasant Plain was laid out in 1852, and Census figures put about three in four of its 67 homes before 1940, nearly all of them single houses. Farmhouse rooms like these were wired for a bare bulb or one light, so the ceiling box is usually small and nailed to a joist with no thought of a fan. About a third are rented. We take the old light down to see what holds it, tell you if a loose bracket is the whole problem, and quote the job first.',
+    'Pleasant Plain was laid out in 1852, and Census figures put about three in four of its 67 homes before 1940, nearly all of them single houses, with about a third rented. Farmhouse rooms like these were wired for a bare bulb or one light, so the ceiling box is usually small and nailed to a joist with no thought of a fan. We take the old light down to see what holds it, tell you if a loose bracket is the whole problem, and quote the job first.',
   commonIntro:
     'Old village houses with original ceiling boxes and a few rentals bring on the four fan problems we see most often in Pleasant Plain.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const pleasantPlain: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Pleasant Plain. Can I have a fan put in?',
-      a: 'Talk to the owner of the house first, since they sign off and set up the visit with us. Ohio’s ORC 5321.04 (A)(4) makes a landlord responsible for keeping a fan they provided sound. We hang fans and stay out of rental agreements. Popping a new cell into the remote is something a tenant can handle.',
+      a: 'Talk to the owner of the house first, since they sign off and set up the visit with us. Ohio’s ORC 5321.04 (A)(4) makes a landlord responsible for keeping a fan they provided sound, so the decision and the booking sit with them. We hang fans and stay out of rental agreements. Small upkeep is different, and popping a new cell into the remote is something a tenant can handle.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const pleasantPlain: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Pleasant Plain',
-        body: 'Most houses in the village predate 1940, and their rooms are modest in size with ordinary flat ceilings. A small upstairs bedroom under the eaves suits a flush-mounted fan with a short sweep, and a sloped ceiling under the roofline needs an angled mount and down rod. A front room used for gathering can take wider blades. Plenty of these farmhouse rooms got one bulb dead center, so picking a fan that carries a light kit keeps them bright. A front porch facing the road needs a model rated for wet weather. Between lookalikes, take the bigger airflow rating.',
+        body: 'Most houses in the village predate 1940, and their rooms are modest in size with ordinary flat ceilings. A small upstairs bedroom under the eaves suits a flush-mounted fan with a short sweep, and a sloped ceiling under the roofline needs an angled mount and down rod. A front room used for gathering can take wider blades. Plenty of these farmhouse rooms got one bulb dead center, so picking a fan that carries a light kit keeps them bright. A front porch facing the road needs a model rated for wet weather. When two fans look alike on paper, take the one with the bigger airflow rating.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Pleasant Plain',
@@ -35,12 +35,12 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         title: 'Running a Ceiling Fan in Winter in Pleasant Plain',
-        body: 'Electric and fuel oil heat are both common in the village, and tall old farmhouse rooms let warmth climb out of reach. Flip the slider to reverse and leave the speed low. Heat stuck by the plaster gets coaxed down along the walls, chairs feel a bit warmer, and the furnace eases up slightly. On a solid mount, a fan is safe spinning either way.',
+        body: 'Electric and fuel oil heat are both common in the village, and tall old farmhouse rooms let that warmth climb out of reach. A ceiling fan brings it back: flip the slider to reverse and leave the speed low. Heat stuck by the plaster gets coaxed down along the walls, chairs feel a bit warmer, and the furnace eases up slightly. On a solid mount, a fan is safe spinning either way, so the same fan serves both seasons.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Plain Choose Us for Ceiling Fans',
     whyParagraph:
-      'Licensed electricians learn what that old box is nailed to and how it’s spliced first. If clip weights fix the wobble, we say so. Bigger jobs are anchored, connected and trued to code for a price agreed first.',
+      'Licensed electricians first learn what that old box is nailed to and how it’s spliced, since that decides what the ceiling can carry. If clip weights fix the wobble, we say so. Bigger jobs are anchored, connected and trued to code for a price agreed first.',
     sharedFaqs: [
       {
         q: 'What decides the cost of a ceiling fan in Pleasant Plain?',
@@ -48,7 +48,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'Can a fan go on a sloped or high ceiling in Pleasant Plain?',
-        a: 'Yes. Under a roofline slope we use an angled hanger and a down rod cut for that pitch, then tie the box into framing that can carry something heavy and always moving. We bring ladders that reach and sort all three details before the fan is lifted.',
+        a: 'Yes. Under a roofline slope we use an angled hanger and a down rod cut for that pitch, and we tie the box into framing that can carry something heavy and always moving. For a high ceiling we bring ladders that reach, and the hanger, rod and framing are all settled before the fan is lifted.',
       },
       {
         q: 'Why has my ceiling fan started making noise?',

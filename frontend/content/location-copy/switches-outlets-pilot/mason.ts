@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mason: LocationServiceCopy = {
   localParagraph:
-    'Half of Mason’s housing went up between 1990 and 2009, Census figures show, so the typical outlet job is adding, not fixing. Owners want GFCI protection in a basement finished after closing, USB ports along a kitchen island, or a circuit feeding a spare-bedroom office. The 232 houses older than 1940 were wired for a handful of outlets per room. Our electrician tests the device, its circuit and the panel before quoting, tells you if a tripped GFCI was the whole story, and you sign off on the price first.',
+    'Half of Mason’s housing went up between 1990 and 2009, Census figures show, so the typical outlet job is adding, not fixing. Owners want GFCI protection in a basement finished after closing, USB ports along a kitchen island, or a circuit feeding a spare-bedroom office. The exception is the 232 houses older than 1940, which were wired for a handful of outlets per room and so start from a thinner layout. In either case, our electrician tests the device, its circuit and the panel before quoting, tells you if a tripped GFCI was the whole story, and you sign off on the price first.',
   emergencyParagraph:
-    'A hot or blackened faceplate, an outlet that sparks, a switch that bites you or a breaker that snaps off again after a reset needs an electrician that day. Kill that circuit only if the panel is dry and easy to reach. Smoke means everyone goes outside and someone calls 911. Mason gets same-day visits on most calls, weekends included.',
+    'A hot or blackened faceplate, an outlet that sparks, a switch that bites you or a breaker that snaps off again after a reset needs an electrician that day. While you wait, kill that circuit only if the panel is dry and easy to reach, and if there is smoke, everyone goes outside and someone calls 911. Mason gets same-day visits on most calls, weekends included.',
   commonIntro: 'Four requests fill most of our calendar in Mason.',
   localFaqs: [
     {
@@ -32,11 +32,11 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Mason',
-        body: 'Three checks solve a surprising share of dead outlets in Mason. One GFCI in the garage or a bathroom often guards a whole string of outlets, so find it and push reset. Next, open the breaker box and look for one handle resting off-center from its neighbors. Last, flip any wall switch close by, since lamp outlets are often switched. Once power is back, skip the visit. A USB receptacle or smart switch counts as an upgrade you choose, never a repair. Heat, buzzing, scorch marks or sparks at a device, or a breaker that refuses to hold, are where you stop and phone us.',
+        body: 'Three checks solve a surprising share of dead outlets in Mason. One GFCI in the garage or a bathroom often guards a whole string of outlets, so find it and push reset. Next, open the breaker box and look for one handle resting off-center from its neighbors. Last, flip any wall switch close by, since lamp outlets are often switched. Once power is back, skip the visit. Putting in a USB receptacle or smart switch won\'t revive a dead outlet either, since that counts as an upgrade you choose, never a repair. Heat, buzzing, scorch marks or sparks at a device, or a breaker that refuses to hold, are where you stop and phone us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Mason',
-        body: 'Adding outlets starts at the breaker box in Mason, because new receptacles are only as sound as the circuit behind them. If the panel lacks room or a run of wire has seen better days, the quote lists Electrical Panel Replacement or Home Rewiring as a separate line and you pick. All of it meets code. Mason’s Engineering & Building Department handles most city permits, and where your job needs one, we file it and schedule the inspection.',
+        body: 'Adding outlets starts at the breaker box in Mason, because new receptacles are only as sound as the circuit behind them. If the panel lacks room or a run of wire has seen better days, the quote lists Electrical Panel Replacement or Home Rewiring as a separate line and you pick. Whatever you choose is done to code, and the paperwork is ours as well: Mason’s Engineering & Building Department handles most city permits, and where your job needs one, we file it and schedule the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Switches and Outlets',

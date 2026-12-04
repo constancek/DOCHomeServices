@@ -12,7 +12,7 @@ export const silverton: LocationServiceCopy = {
     },
     {
       q: 'Can you light the shared basement of my small apartment building in Silverton?',
-      a: 'Yes. A shared laundry-and-locker basement here is often lit by a scattering of porcelain sockets, and we can redo the whole room under one flat quote. Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order. We do wiring, not leases.',
+      a: 'Yes. A shared laundry-and-locker basement here is often lit by a scattering of porcelain sockets, and we can redo the whole room under one flat quote. Keeping that room lit is the owner’s duty, because Ohio’s ORC 5321.04 (A)(4) has landlords keep the electrical fixtures they supply in good and safe working order. We do wiring, not leases.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Silverton',
-        body: 'In a finished basement in Silverton, recessed housings tucked up into the ceiling are what keep a modest ceiling from closing in, and the light lands evenly from wall to wall. Lay-in LED panels drop straight into an acoustic tile grid. LED holds steady brightness, runs cheaper than old incandescent and fluorescent bulbs, outlasts them by a wide margin and gives off little warmth below grade, so it belongs in a recessed plan. Our visit opens with how the family really uses the room. Then come headroom and layout, marked positions, cable routes, mounting, a brightness test after dark and a code check.',
+        body: 'In a finished basement in Silverton, recessed housings tucked up into the ceiling are what keep a modest ceiling from closing in, and the light lands evenly from wall to wall. Where the ceiling is an acoustic tile grid, lay-in LED panels drop straight into it. LED holds steady brightness, runs cheaper than old incandescent and fluorescent bulbs, outlasts them by a wide margin and gives off little warmth below grade, so it belongs in a recessed plan. Our visit opens with how the family really uses the room, and the rest follows from that: headroom and layout, marked positions, cable routes, mounting, a brightness test after dark and a code check.',
       },
       {
         title: 'Basement Lighting Layouts in Silverton',

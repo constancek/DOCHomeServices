@@ -31,11 +31,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'It’s money well spent for a family with allergies or asthma, a basement that smells musty, a dog or cat in the house, or winter air so dry it cracks lips. Dust that’s back a day after cleaning is another reason. It’s money wasted when an old, clogged filter is the cause; a fresh one may be all you need. A portable unit can cover one stuffy room. Where mold traces to an active leak, the leak has to be repaired before anything else. Owners can help by changing a dirty filter, running bath and kitchen exhausts, and not covering the vents.',
+        body: 'Air equipment is money well spent for a family with allergies or asthma, a basement that smells musty, a dog or cat in the house, or winter air so dry it cracks lips, and dust that’s back a day after cleaning is one more reason. The spend is wasted when an old, clogged filter is the real cause, because a fresh one may be all you need, and a portable unit can cover one stuffy room. Where mold traces to an active leak, the leak has to be repaired before anything else. Owners can help between visits by changing a dirty filter, running bath and kitchen exhausts and keeping the vents uncovered.',
       },
       {
         title: 'Humidity and Filtration for Homes in Terrace Park',
-        body: 'Summers along the Little Miami are as humid as anywhere in the Ohio Valley, and a 1950s basement soaks it up; a dehumidifier on the HVAC system keeps it dry and helps stop mold. Winters run dry with the furnace going, which a humidifier fixes. A media filter or whole-home purifier treats every room the ducts reach, removing pet dander and odors.',
+        body: 'Summers along the Little Miami are as humid as anywhere in the Ohio Valley, and a 1950s basement soaks that moisture up, so a dehumidifier on the HVAC system keeps it dry and helps stop mold. With the furnace going in winter, the air runs dry instead, and a humidifier fixes that. Through both seasons, a media filter or whole-home purifier treats every room the ducts reach, removing pet dander and odors.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Indoor Air Quality',
@@ -48,11 +48,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         q: 'What are signs that a home has poor air?',
-        a: 'Allergies that act up indoors, a stale or musty smell, and dust that builds up again fast. Fogging or dripping windows in cold weather mean the air is too moist. Dry skin, static and a scratchy throat through the heating season mean it’s too dry.',
+        a: 'The common signs are allergies that act up indoors, a stale or musty smell, and dust that builds up again fast. Moisture can go wrong in either direction: fogging or dripping windows in cold weather mean the air is too moist, while dry skin, static and a scratchy throat through the heating season mean it’s too dry.',
       },
       {
         q: 'How often should a furnace filter be swapped out?',
-        a: 'When it looks dirty, so check it rather than waiting for a date. Pets, an older house and heavy summer and winter use make it load up faster. A filter that’s turned dark grey and matted needs replacing; one that still looks clean can wait.',
+        a: 'When it looks dirty, so check it rather than waiting for a date. Pets, an older house and heavy summer and winter use all make it load up faster. A filter that’s turned dark gray and matted needs replacing, while one that still looks clean can wait.',
       },
     ],
   },

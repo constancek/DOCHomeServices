@@ -27,15 +27,15 @@ export const norwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Norwood',
-        body: 'Most houses in this city are close in age but not in shape, so each layout traces the front it’s given. A tall gable gets a single true line up each slope and across its peak. On a two-family, one balanced pattern spans both porches, and stacked railings can carry lit garland. We can frame the windows, and a big street-side tree or the shrubs by the stoop can glow as well. Warm white or multi-color is up to you, along with what stands out most. We hang commercial-grade sets that keep their color through an Ohio winter, unlike bargain sets.',
+        body: 'Most houses in this city are close in age but not in shape, so each layout traces the front it’s given. A tall gable gets a single true line up each slope and across its peak. On a two-family, one balanced pattern spans both porches, and stacked railings can carry lit garland. We can frame the windows, and a big street-side tree or the shrubs by the stoop can glow as well. Warm white or multi-color is up to you, along with what stands out most, and whichever you pick, we hang commercial-grade sets that keep their color through an Ohio winter where bargain sets fade.',
       },
       {
         title: 'Safe Holiday Light Installation in Norwood',
-        body: 'Ladders against a tall, steep roof in freezing weather are where decorating gets risky, so our crew handles that part. Once ice settles across the shingles, no one should be up there, and that makes an early booking worth it. NOAA counts about 100 nights a year at or below freezing around Cincinnati, and our schedule gets tight from November. A visit to the house comes first, followed by the design and a price for the owner to approve. On install day, every clip is set to hold against wind and snow.',
+        body: 'Ladders against a tall, steep roof in freezing weather are where decorating gets risky, so our crew handles that part. NOAA counts about 100 nights a year at or below freezing around Cincinnati, and once ice settles across the shingles, no one should be up there, which makes an early booking worth it, especially since our schedule gets tight from November. A visit to the house comes first, followed by the design and a price for the owner to approve, and on install day every clip is set to hold against wind and snow.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Norwood',
-        body: 'Century-old houses here often have just one outside outlet, so we map the load over more than one circuit first. Every exterior run has GFCI protection and sealed, weather-rated plugs. A GFCI that trips each time it rains is worth a call back to us. A strand with a cracked socket should come unplugged. We fix anything that fails mid-season, and the takedown is on our calendar from the start.',
+        body: 'Century-old houses here often have just one outside outlet, so we map the load over more than one circuit first, and every exterior run has GFCI protection and sealed, weather-rated plugs. Once the lights are up, a GFCI that trips each time it rains is worth a call back to us, and a strand with a cracked socket should come unplugged until we get there. We fix anything that fails mid-season, and the takedown is on our calendar from the start.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Holiday Lighting',

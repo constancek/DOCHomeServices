@@ -35,7 +35,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Mount Auburn',
-        body: 'Residents stay put. We finish a flat or a floor before moving up or down, and the water stays on apart from short pauses while each new run is connected. A repipe takes a few days to a week depending on home size, and a big house split into several flats sits toward the week. The owner gets a progress note after each stage, and stairwells are cleaned as we go.',
+        body: 'Residents stay put while we work, because we finish a flat or a floor before moving up or down, and the water stays on apart from short pauses while each new run is connected. A repipe takes a few days to a week depending on home size, and a big house split into several flats sits toward the week. Through all of it, the owner gets a progress note after each stage, and stairwells are cleaned as we go.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Auburn Choose Us for Repiping',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'No two tune-ups look quite alike in Elsmere, because the housing covers decades. The median home dates to 1970 by Census figures, yet nearly a fifth went up in 2000 or later and a few hundred are mobile homes. Older houses usually had central air added after the fact, sometimes with an air handler in a crawlspace or basement corner; newer ones are a plain coil, drain and wiring service. The price is fixed before we start, and a sound AC gets an honest all-clear.',
+    'No two tune-ups look quite alike in Elsmere, because the housing covers decades. The median home dates to 1970 by Census figures, yet nearly a fifth went up in 2000 or later and a few hundred are mobile homes. In the older houses central air was usually added after the fact, sometimes with an air handler tucked in a crawlspace or basement corner, so part of the visit is reaching it; newer ones are a plain coil, drain and wiring service. Whichever kind you have, the price is fixed before we start, and a sound AC gets an honest all-clear.',
   commonIntro:
     'Owners in Elsmere tend to call for AC maintenance after spotting one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'A yearly service is a good buy when nobody knows the AC’s history, when you’ve just bought the place, when water shows up near the indoor unit, when a new buzz or rattle starts, or when one end of the house runs warm. It’s not a good buy for a system we serviced within the last year that still runs right, or for one that has already stopped cooling; that’s an AC Repair call. If we’ve already recommended replacing it, save the money for AC Installation & Replacement. Yourself, keep the filter fresh, the grass trimmed back and the vents uncovered.',
+        body: 'A yearly service is a good buy when nobody knows the AC’s history, when you’ve just bought the place, when water shows up near the indoor unit, when a new buzz or rattle starts, or when one end of the house runs warm. It’s not a good buy for a system we serviced within the last year that still runs right, or for one that has already stopped cooling; that’s an AC Repair call. If we’ve already recommended replacing it, save the money for AC Installation & Replacement. Between visits, the upkeep that falls to you is simple: keep the filter fresh, the grass trimmed back and the vents uncovered.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Elsmere',
-        body: 'About half the homes here heat with electricity, a figure that counts heat pumps along with electric furnaces and baseboard, so heat pumps are common. A heat pump cools and heats, and it gets a spring service plus a fall service that checks the reversing valve and defrost controls. A central air conditioner beside a gas furnace only needs the spring one.',
+        body: 'About half the homes here heat with electricity, a figure that counts heat pumps along with electric furnaces and baseboard, so heat pumps are common. Because a heat pump both cools and heats, it gets a spring service plus a fall service that checks the reversing valve and defrost controls. A central air conditioner paired with a gas furnace only needs the spring one.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Book AC Maintenance With Us',

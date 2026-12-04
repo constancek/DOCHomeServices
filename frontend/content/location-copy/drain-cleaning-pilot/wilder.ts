@@ -29,7 +29,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Wilder',
-        body: 'Across Wilder, kitchen drains do most of the clogging, because cooking grease cools inside the pipe and food waste from the disposal sticks to it. Bathrooms add hair woven with soap film, and toilets catch wipes. In a multi-unit building every unit’s branch feeds a common stack and then the main, so a blockage low in the stack shows up in someone else’s home first. Slow drains in several units at once mean the trouble is deep. For a single sluggish sink, clear the strainer and plunge. A full cleaning takes out the buildup and the sour smell trapped debris gives off.',
+        body: 'Across Wilder, kitchen drains do most of the clogging, because cooking grease cools inside the pipe and food waste from the disposal sticks to it. Bathrooms add hair woven with soap film, and toilets catch wipes. In a multi-unit building every unit’s branch feeds a common stack and then the main, so a blockage low in the stack shows up in someone else’s home first, and slow drains in several units at once mean the trouble is deep. A single sluggish sink is worth a try with the strainer cleared and a plunger. When that fails, a full cleaning takes out the buildup and the sour smell trapped debris gives off.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Wilder',

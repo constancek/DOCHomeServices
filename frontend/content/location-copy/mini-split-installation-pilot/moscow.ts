@@ -31,11 +31,11 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Moscow',
-        body: 'In a house this old, several rooms usually need cooling, so a multi-zone condenser feeding a head in each bedroom is common, and a single room gets its own head and condenser. Room loads are calculated one by one, because an oversized head cools fast, quits and leaves the air sticky. Heads mount high, out of the way of curtains and old window trim. Near the river we lift the condenser onto a raised bracket wherever the wall allows, and the copper runs down the siding in a cover. Each system takes a dedicated breaker, older panels may need work, and the permit is on us.',
+        body: 'In a house this old, several rooms usually need cooling, so a multi-zone condenser feeding a head in each bedroom is common, and a single room gets its own head and condenser. Room loads are calculated one by one, because an oversized head cools fast, quits and leaves the air sticky. Heads mount high, out of the way of curtains and old window trim. Outside, near the river we lift the condenser onto a raised bracket wherever the wall allows, and the copper runs down the siding in a cover. Each system takes a dedicated breaker, older panels may need work, and the permit is on us.',
       },
       {
         title: 'Financing a Mini-Split in Moscow',
-        body: 'Ductless work in Moscow can go on a financing plan. Credit approval is instant, and an early payoff costs nothing extra. Your signature on the flat price comes before the first tool comes out, and that signed price is the amount financed. Cooling a whole old house at once is a bigger job, and spreading it out beats sweating through another summer while you save.',
+        body: 'Ductless work in Moscow can go on a financing plan, with instant credit approval and no extra cost for paying it off early. Your signature on the flat price comes before the first tool comes out, and that signed price is the amount financed. Financing helps most on the bigger jobs, such as cooling a whole old house at once, where spreading the cost out beats sweating through another summer while you save.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Mini-Split Installation',

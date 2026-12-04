@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'Mount Healthy, a small city that began as Mount Pleasant in 1817, sends us landlords and owners in about equal numbers. Roughly half its homes are rentals and the typical house was built in 1956, per Census figures, so one call is a tenant’s kitchen under water and the next is post-war plumbing that has worn out. Renters, let your landlord know right away and turn the little valve beneath the leaking fixture. Once the water stops, we put a fixed price in front of you.',
   emergencyParagraph:
-    'Sewage spreading where children play, or a split line raining into a finished room, gets dearer to fix by the hour. Cincinnati’s NOAA normals show about 100 freezing nights in an average year, and in this small city plenty of pipe hugs cold outside walls. Expect a plumber that day on most calls, Saturdays and Sundays too.',
+    'Sewage spreading where children play, or a split line raining into a finished room, gets dearer to fix by the hour, and winter makes the second one common. Cincinnati’s NOAA normals show about 100 freezing nights in an average year, and in this small city plenty of pipe hugs cold outside walls. When one of those lines gives way, expect a plumber that day on most calls, Saturdays and Sundays too.',
   commonIntro:
     'Post-war houses, a share of homes from before 1940 and a handful of big apartment complexes produce these calls.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Mount Healthy',
-        body: 'In a rental or an older house, a sewer backup tends to surface first in the lowest tub or shower, and a cluster of drains backing up together usually points to the main. Toilets that overflow or run on, a heater seeping at the tank and pressure falling off across the house make up the other usual calls. Heaters are repaired, replaced or installed new that day where we can manage it. The house gets safe and usable first, the permanent repair follows, and we tidy up when it is finished.',
+        body: 'In a rental or an older house, a sewer backup tends to surface first in the lowest tub or shower, and a cluster of drains backing up together usually points to the main. The other usual calls are toilets that overflow or run on, a heater seeping at the tank and pressure falling off across the house. Where we can manage it, heaters are repaired, replaced or installed new that day. Whatever the problem, the house gets safe and usable first, the permanent repair follows, and we tidy up when it is finished.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Mount Healthy',

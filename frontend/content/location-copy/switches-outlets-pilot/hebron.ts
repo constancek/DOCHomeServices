@@ -29,15 +29,15 @@ export const hebron: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Hebron',
-        body: 'Think of how a GFCI earns its keep. It tracks the current heading out to whatever is plugged in and the current coming back, and if some doesn’t return, it’s leaking, maybe through a person, so the device shuts off right away. Water doesn’t trigger it directly; water is only the commonest reason for the leak. Code requires GFCI protection in kitchens, bathrooms, garages, basements and outdoors. In Hebron, the gaps we find tend to be in basements finished after move-in, outdoor receptacles someone added later and the garage circuit feeding a freezer. USB receptacles are a convenience for counters, desks and bedsides.',
+        body: 'Think of how a GFCI earns its keep. It tracks the current heading out to whatever is plugged in and the current coming back, and if some doesn’t return, it’s leaking, maybe through a person, so the device shuts off right away. Water doesn’t trigger it directly; water is only the commonest reason for the leak. Code requires GFCI protection in kitchens, bathrooms, garages, basements and outdoors. In Hebron, the gaps we find tend to be in basements finished after move-in, outdoor receptacles someone added later and the garage circuit feeding a freezer. While we are closing those gaps, USB receptacles can go in too, a convenience for counters, desks and bedsides.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Hebron',
-        body: 'Subdivision builders like to hang the porch, patio and garage receptacles off one GFCI, sometimes tucked in a bathroom, so a dead outlet outside often traces back there. Hit reset. Next, swing open the panel door and scan for a handle that’s shifted. Living rooms and bedrooms here usually have one receptacle wired to the switch by the doorway, so flip it. If the power is back, skip the appointment. USB plates and smart switches are upgrades, never repairs. Warm or buzzing devices, scorching, sparks, or a breaker that pops again right after reset all mean you should call a licensed electrician.',
+        body: 'Subdivision builders like to hang the porch, patio and garage receptacles off one GFCI, sometimes tucked in a bathroom, so a dead outlet outside often traces back there, and hitting reset brings it back. If that does nothing, swing open the panel door and scan for a handle that’s shifted. Indoors, living rooms and bedrooms here usually have one receptacle wired to the switch by the doorway, so flip that switch before deciding the outlet failed. If the power is back, skip the appointment. USB plates and smart switches are upgrades, never repairs. Warm or buzzing devices, scorching, sparks, or a breaker that pops again right after reset are a different matter, and all of them mean you should call a licensed electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Hebron',
-        body: 'Basements, workshops and hot tubs eat panel space quickly, so capacity and circuit condition get tested before any receptacle is added. A panel with no spaces left earns its own line, Electrical Panel Replacement or Home Rewiring, priced next to the outlet work so you can weigh it. Code governs every device. When the job needs a permit, filing it and setting up the inspection are on us.',
+        body: 'Basements, workshops and hot tubs eat panel space quickly, so capacity and circuit condition get tested before any receptacle is added. A panel with no spaces left earns its own line, Electrical Panel Replacement or Home Rewiring, priced next to the outlet work so you can weigh it. Every device goes in to code, and when the job needs a permit, filing it and setting up the inspection are on us.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Switches and Outlets',
@@ -46,7 +46,7 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is outlet and switch work priced in Hebron?',
-        a: 'Testing comes before any number, then you see a single flat rate. Device count, GFCI or USB choices and any circuit or panel upgrade shape it. You sign off first. We charge no overtime, and financing helps with bigger projects such as a basement full of new receptacles.',
+        a: 'Testing comes before any number, and then you see a single flat rate shaped by the device count, GFCI or USB choices and any circuit or panel upgrade. You sign off on it first. We charge no overtime, and financing helps with bigger projects such as a basement full of new receptacles.',
       },
       {
         q: 'What does a GFCI outlet protect against?',

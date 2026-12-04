@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'Emergency calls from Miamitown usually start in an apartment, and the water rarely stays put, since a clogged stack or a split line upstairs soon finds the unit underneath. Roughly four in five households rent, according to the Census, and over half are one person living alone, often an older resident. So this page is written for owners and managers, and for tenants, who should alert management immediately and shut the valve at the fixture when water is spreading. We stop the flow and the owner approves a flat price.',
   emergencyParagraph:
-    'A burst line over a ground-floor unit, or sewage seeping where a neighbor’s children play, spreads every hour nobody stops it. NOAA’s Cincinnati record shows about 100 freezing nights in an ordinary year, enough to crack pipe in an unheated stairwell or along an outside wall in Miamitown. Most calls see a plumber the same day, weekends too.',
+    'A burst line over a ground-floor unit, or sewage seeping where a neighbor’s children play, spreads every hour nobody stops it. Winter makes the first kind more likely: NOAA’s Cincinnati record shows about 100 freezing nights in an ordinary year, enough to crack pipe in an unheated stairwell or along an outside wall in Miamitown. Most calls see a plumber the same day, weekends too.',
   commonIntro:
     'We hear these four most from the apartment buildings and older houses of Miamitown.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const miamitown: LocationServiceCopy = {
     },
     {
       q: 'What happens to plumbing when the Great Miami River floods Miamitown?',
-      a: 'When the river climbs high enough, water can enter buildings along Front Street and nearby riverfront streets. Drains can back up and water heaters can end up sitting in floodwater. Keep a heater that was under water switched off. We check drains, supply lines and heaters and repair what the water damaged.',
+      a: 'When the river climbs high enough, water can enter buildings along Front Street and nearby riverfront streets, and once it’s inside, drains can back up and water heaters can end up sitting in floodwater. Keep a heater that was under water switched off. Once the river drops, we check drains, supply lines and heaters and repair what the water damaged.',
     },
   ],
   overrides: {

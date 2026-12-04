@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'In Glendale, more than half the homes predate 1940, and the median sits at 1938 in Census figures. In the historic district, Italianate and Second Empire houses often carry a mast straight up through the roof, still riding on entrance cable and flashing from decades back. Nearly all are single detached houses with owners living in them. Before quoting, our electrician traces the service from the weatherhead down to the panel, and the figure we name is the figure you pay.',
+    'In Glendale, more than half the homes predate 1940, and the median sits at 1938 in Census figures. Nearly all are single detached houses with owners living in them. In the historic district, Italianate and Second Empire houses often carry a mast straight up through the roof, still riding on entrance cable and flashing from decades back, so before quoting, our electrician traces the service from the weatherhead down to the panel. The figure we name after that is the figure you pay.',
   emergencyParagraph:
     'Certain mast damage is urgent, such as a limb wrenching the pipe off the siding, crackling at the weatherhead or half the house going dark. Any wire down in the yard could still be live, so give it a wide berth and phone the utility. For the homeowner’s side, we usually come out that same day, Saturday or Sunday included.',
   commonIntro: 'On the older houses in and around the historic district of Glendale, these four signs are the ones to watch:',
@@ -32,11 +32,11 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Glendale',
-        body: 'The weak link in a storm is never the pole. A heavy limb resting on the service drop transfers its weight straight to the house end. Wind does it gradually. A tilted mast tears at its roof boot and works the drop’s hook loose, which lets water track inside, and the utility can’t restore power while it’s like that. Ask your own insurer about storm damage on your side, since that falls outside the utility. After a storm in Glendale, study the roofline from the curb. A plumb mast, a weatherhead tucked against the siding and a level meter box mean it rode things out.',
+        body: 'The weak link in a storm is never the pole. A heavy limb resting on the service drop transfers its weight straight to the house end, and wind does the same thing gradually. A tilted mast tears at its roof boot and works the drop’s hook loose, which lets water track inside, and the utility can’t restore power while it’s like that. Because that damage sits on your side, ask your own insurer about it, since it falls outside the utility. After a storm in Glendale, study the roofline from the curb: a plumb mast, a weatherhead tucked against the siding and a level meter box mean it rode things out.',
       },
       {
         title: 'The Utility’s Side and Yours in Glendale',
-        body: 'On a house in Glendale, responsibility divides at the wall. Pipe, weatherhead, riser, cable and meter box sit on the owner’s side of that line, and the utility looks after cutting the service off and putting it back. Between its two trips, we handle the electrical work, typically finished in a single day, and an inspector reviews it. Because power returns only after that review, we lodge the permit the moment you book.',
+        body: 'On a house in Glendale, responsibility divides at the wall. The pipe, weatherhead, riser, cable and meter box sit on the owner’s side of that line, while the utility looks after cutting the service off and putting it back. Between its two trips we handle the electrical work, typically finished in a single day, and an inspector reviews it. Power returns only after that review, so we lodge the permit the moment you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Mast Repair',
@@ -53,7 +53,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'Is storm damage the main reason service masts fail?',
-        a: 'Storms are the most common reason we’re called. Since the pole holds, a limb on the service drop bends the mast instead, and steady wind can do it over time. Once the roof seal gives, water runs down the conduit to the meter base, so a bent mast is worth fixing quickly.',
+        a: 'Storms are the most common reason we’re called. When a limb lands on the service drop, the pole usually holds, so the strain bends the mast instead, and steady wind can do the same over time. Once the roof seal gives, water runs down the conduit to the meter base, so a bent mast is worth fixing quickly.',
       },
     ],
   },

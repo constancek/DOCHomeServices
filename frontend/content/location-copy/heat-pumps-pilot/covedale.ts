@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Covedale heats mostly with gas, so the heat pumps we repair here usually sit beside a gas furnace as a dual fuel system. Census figures for the Green Township side put gas at 82.7% of homes and electricity at 13.9%. A third of those houses went up in the 1950s, nearly all of them single-family, so a heat pump here was added to ducts built for a furnace alone. We test the heat pump and the furnace together and give you the price before any work.',
   emergencyParagraph:
-    'NOAA normals put the average January low at CVG near 23F. A Covedale house that loses heat in that cold is hardest on infants, grandparents and anyone who is ill. We repair heat pumps, dual fuel controls and the air handling paired with them, and get to most calls the day they come in, weekends as well.',
+    'NOAA normals put the average January low at CVG near 23F, and when a house in Covedale loses heat in that cold, it is hardest on infants, grandparents and anyone who is ill. We repair heat pumps, dual fuel controls and the air handling paired with them, and get to most calls the day they come in, weekends as well.',
   commonIntro:
     'Covedale heat pump calls come almost entirely from single-family houses, most of them mid-century. Here’s what we see most often:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Before you book, check a few things. The thermostat needs to be on heat, and on a dual fuel thermostat make sure nobody switched it to furnace only. Put in a clean filter. Reset a tripped breaker once, for the outdoor unit or the furnace. Clear leaves or snow from the outdoor unit. Steam and light frost on the coil are a normal defrost cycle. If that gets the heat going, you don’t need us. Call when ice won’t clear, the auxiliary heat indicator stays lit, or the outdoor fan grinds or won’t turn. We explain the problem and give you a price to approve first.',
+        body: 'Before you book, check a few things. The thermostat needs to be on heat, and on a dual fuel thermostat make sure nobody switched it to furnace only. Put in a clean filter, then reset a tripped breaker once, whether it serves the outdoor unit or the furnace, and clear leaves or snow from the outdoor unit. Steam and light frost on the coil are a normal defrost cycle, not a fault. If that gets the heat going, you don’t need us. Call when ice won’t clear, the auxiliary heat indicator stays lit, or the outdoor fan grinds or won’t turn, and we’ll explain the problem and give you a price to approve first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Covedale?',
@@ -50,7 +50,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'Why is my Covedale heat pump blowing cool air in winter?',
-        a: 'Heat pump air feels milder than the gas furnace air most Covedale homes are used to, so some coolness at the vent is normal. If the air is cold, the outdoor unit is iced or not running, and the furnace hasn’t taken over, the system has a fault worth a call.',
+        a: 'Heat pump air feels milder than the gas furnace air most homes in Covedale are used to, so some coolness at the vent is normal. If the air is cold, the outdoor unit is iced or not running, and the furnace hasn’t taken over, the system has a fault worth a call.',
       },
     ],
   },

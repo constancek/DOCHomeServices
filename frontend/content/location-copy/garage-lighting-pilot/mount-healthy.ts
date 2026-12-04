@@ -35,7 +35,7 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mount Healthy',
-        body: 'Above the overhead door and beside the path to the back step, we mount sealed lamps built for weather, some on motion sensors, made for southwest Ohio winters. Workshops in this city tend to outgrow the lone circuit they began with. Once that happens, we run a dedicated line and quote it first, and outlets for saws can join the same trip, sparing you a repeat visit and permit. Wired fixtures usually need a permit, and we file it.',
+        body: 'Above the overhead door and beside the path to the back step, we mount sealed lamps built for southwest Ohio winters, some on motion sensors. Inside, workshops in this city tend to outgrow the lone circuit they began with, and once that happens, we run a dedicated line and quote it first. Outlets for saws can join the same trip, sparing you a repeat visit and permit. Wired fixtures usually need a permit, and we file it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Garage Lighting',

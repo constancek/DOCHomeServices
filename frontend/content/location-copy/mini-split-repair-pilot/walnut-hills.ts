@@ -4,7 +4,7 @@ export const walnutHills: LocationServiceCopy = {
   localParagraph:
     'In Walnut Hills, 48.3% of the housing was built in 1939 or earlier, Census figures show, and apartments far outnumber single houses. Nobody planned ducts for those walls, so ductless heads went in later, on third floors, in attic units and in rehabbed flats, with copper line sets strapped down brick to a bracket or a cramped back courtyard. With 78.6% of homes rented, an owner or manager usually makes the call. We trace the fault, explain it in plain terms, and lock the price before starting.',
   emergencyParagraph:
-    'Under an old roof, a top-floor flat runs hotter than the 86F normal July high the National Weather Service lists. If the head fails where an elderly tenant, an infant or anyone with breathing trouble sleeps, we get there that day on most calls, Saturday and Sunday included. Water heading toward the flat below means switch off its breaker.',
+    'Under an old roof, a top-floor flat runs hotter than the 86F normal July high the National Weather Service lists. If the head fails where an elderly tenant, an infant or anyone with breathing trouble sleeps, we get there that day on most calls, Saturday and Sunday included. If water from the head is heading toward the flat below, switch off its breaker.',
   commonIntro:
     'Most ductless repairs here happen in apartment buildings and pre-1940 houses, and they cluster around a few faults.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Several fixes need no technician. Try the remote with new batteries, set to cooling, heating or dehumidify, because a fan icon means air is only moving. A tripped breaker, or the condenser’s disconnect pulled out, shuts everything down. The screens behind the head’s front face slide out for a rinse and should dry before going back. Tenants should stop at that point and tell the landlord. Leaks from the head, ice on the copper during cooling, a light that blinks again after a reset, or an outdoor fan standing still all need us. We pull the code, quote for approval and check each head.',
+        body: 'Several fixes need no technician. The first is the remote, which needs new batteries and a setting of cooling, heating or dehumidify, because a fan icon means air is only moving. If nothing runs at all, look for a tripped breaker or a condenser disconnect that’s been pulled out, since either one shuts everything down. The screens behind the head’s front face slide out for a rinse and should dry before going back. Tenants should stop at that point and tell the landlord. Past those checks, leaks from the head, ice on the copper during cooling, a light that blinks again after a reset, or an outdoor fan standing still all need us, and we pull the code, quote for approval and check each head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Walnut Hills',

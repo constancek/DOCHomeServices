@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'Lockland’s housing is old. By Census figures, 47.9% of houses predate 1940 and the median one dates to 1944, so plaster, low attics and framing that never planned for a duct trunk are the rule. Rather than cut chases through finished ceilings, we mount a slim head inside and run copper out a single small opening to the condenser. Renters occupy 43.3% of homes, where the owner has the say. Your price is fixed before the drill comes out, and if ductless is the wrong buy, we say so.',
+    'Lockland’s housing is old. By Census figures, 47.9% of houses predate 1940 and the median one dates to 1944, so plaster, low attics and framing that never planned for a duct trunk are the rule. Rather than cut chases through finished ceilings, we mount a slim head inside and run copper out a single small opening to the condenser. Renters occupy 43.3% of homes, and in those the owner has the say on any install. Your price is fixed before the drill comes out, and if ductless is the wrong buy, we say so.',
   commonIntro:
     'In Lockland, most requests we get start with one of these four complaints, from an owner or from a tenant:',
   localFaqs: [

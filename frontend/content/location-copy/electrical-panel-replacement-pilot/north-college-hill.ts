@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
-    'By Census count, half the homes in North College Hill were built from 1940 through 1959, and another quarter are older. Postwar panels tend to run short on room for central air, an electric dryer and a modern kitchen, and some of the oldest houses still have fuses. More than four in ten homes are rented, so the caller is often a landlord. We go breaker by breaker, then the feeders and meter base, say when a repair is enough, and agree a price before the old panel is pulled.',
+    'By Census count, half the homes in North College Hill were built from 1940 through 1959, and another quarter are older. Postwar panels from that era tend to run short on room for central air, an electric dryer and a modern kitchen, and some of the oldest houses still have fuses. With more than four in ten homes rented, the caller is often a landlord weighing what the building needs. We go breaker by breaker, then check the feeders and meter base, say when a repair is enough, and agree a price before the old panel is pulled.',
   emergencyParagraph:
-    'A burnt smell, sparks, buzzing, a scorched or hot panel, or a breaker that won’t stay reset should get looked at that day, and most do, weekends included. Stay back from any panel a leak has soaked. Turn a breaker off only with dry hands and nothing warm nearby. If smoke appears, leave the house and call 911.',
+    'A burnt smell, sparks, buzzing, a scorched or hot panel, or a breaker that won’t stay reset should get looked at that day, and most do, weekends included. Until we arrive, stay back from any panel a leak has soaked, and turn a breaker off only with dry hands and nothing warm nearby. If smoke appears, leave the house and call 911.',
   commonIntro:
     'On the postwar streets of North College Hill, owners and landlords call us about panel problems like these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in North College Hill',
-        body: 'Most houses here were wired years before central air was common in the area. A new panel gives the air conditioner, an electric range and the rest of the appliances their own circuits, so breakers stop giving out on summer afternoons. Fuses come out of the oldest houses. Every circuit gets a typed label. Landlords see fewer dead-outlet calls between tenants, and owners eyeing a heat pump or a car charger get the space. When a house is listed, the buyer’s inspector checks the panel early, and a new one helps the sale move.',
+        body: 'Most houses in North College Hill were wired years before central air was common in the area. A new panel gives the air conditioner, an electric range and the rest of the appliances their own circuits, so breakers stop giving out on summer afternoons. In the oldest houses the fuses come out, and every circuit gets a typed label. Landlords see fewer dead-outlet calls between tenants, and owners eyeing a heat pump or a car charger get the space to add one. The panel matters again at sale time, since the buyer’s inspector checks it early, and a new one helps the sale move.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in North College Hill',
-        body: 'The check decides, not the year the house went up. Plenty of postwar panels here need only a worn breaker swapped, a loosened, overheated connection redone, or one bad circuit fixed. Fuses, a box with no slot for the next circuit, scorching or heat damage, or an old panel nobody stocks parts for is a replacement. We price both ways, and you decide. First, push the tripped breaker to off, then on, and watch it. Then reset any GFCI in the basement, a bathroom, the kitchen or outdoors, because a tripped one can shut down outlets elsewhere.',
+        body: 'The check decides, not the year the house went up. Plenty of postwar panels here need only a worn breaker swapped, a loosened, overheated connection redone, or one bad circuit fixed. Fuses, a box with no slot for the next circuit, scorching or heat damage, or an old panel nobody stocks parts for is a replacement. We price both ways, and you decide. Before you call, push the tripped breaker to off, then on, and watch whether it holds. Then reset any GFCI in the basement, a bathroom, the kitchen or outdoors, because a tripped one can shut down outlets elsewhere.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in North College Hill',
-        body: 'We size the panel for the house as it runs now plus what you’re planning, say a heat pump or a finished basement, rather than whatever the postwar panel was. Any work on the meter base or the line from the street shifts the scope, and it’s on the quote first. Duke Energy Ohio owns that meter and line, and its crew cuts and restores power. We take out the permit and set up the inspection.',
+        body: 'We size the panel for the house as it runs now plus what you’re planning, say a heat pump or a finished basement, rather than whatever the postwar panel was. Any work on the meter base or the line from the street shifts the scope, and it’s on the quote first. Because Duke Energy Ohio owns that meter and line, its crew cuts and restores power on the day, while our share of the paperwork is taking out the permit and setting up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Electrical Panel Replacement',

@@ -31,7 +31,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Wyoming',
-        body: 'We’d talk a handy owner in Wyoming out of running a spa line. The job opens the panel, adds a ground-fault breaker on its own circuit, sets a shutoff by the tub, bonds the metal and grounds the system, and then waits on Inspection Bureau, Inc., which takes electrical permits for the city. Spa water plus 240-volt current is why the code is so exacting there. A slip means breakers that won’t stay on, cooked pumps or control boards, or a person hurt. Our licensed crew sizes the breaker from the numbers, keeps hot and neutral apart and lands each ground tight.',
+        body: 'We’d talk a handy owner in Wyoming out of running a spa line, because the job is bigger than it looks. It opens the panel, adds a ground-fault breaker on its own circuit, sets a shutoff by the tub, bonds the metal and grounds the system, and then waits on Inspection Bureau, Inc., which takes electrical permits for the city. The code is that exacting because spa water sits next to 240-volt current, and a slip means breakers that won’t stay on, cooked pumps or control boards, or a person hurt. Our licensed crew avoids that by sizing the breaker from the numbers, keeping hot and neutral apart and landing each ground tight.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Wyoming',
@@ -40,7 +40,7 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'In Wyoming, our licensed electricians wire a spa as a safety job first. They look at the panel, then add the ground-fault circuit, shutoff and bonding, all to code, for a figure you okayed beforehand.',
+      'In Wyoming, our licensed electricians wire a spa as a safety job first. That starts with a look at the panel, and then they add the ground-fault circuit, shutoff and bonding, all to code, for a figure you okayed beforehand.',
     sharedFaqs: [
       {
         q: 'What goes into the price of hot tub wiring in Wyoming?',

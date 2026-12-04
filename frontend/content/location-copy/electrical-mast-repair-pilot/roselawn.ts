@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const roselawn: LocationServiceCopy = {
   localParagraph:
-    'Roselawn is a neighborhood of mid-century houses and small apartment buildings off Reading Road. About one in five homes dates from 1939 or earlier, nearly three in ten are in three- and four-unit buildings, and nearly two in three households rent, Census figures show. On a fourplex one mast can feed every unit, so a single storm-bent pipe may leave several families in the dark. Flashing and cable from the 1960s may still be the originals. We check every piece and agree a price with the owner first.',
+    'Roselawn is a neighborhood of mid-century houses and small apartment buildings off Reading Road. Census figures show that about one in five homes dates from 1939 or earlier, nearly three in ten are in three- and four-unit buildings, and nearly two in three households rent. That mix shapes mast work, because on a fourplex one mast can feed every unit, and a single storm-bent pipe may leave several families in the dark. Age matters as well, since flashing and cable from the 1960s may still be the originals. We check every piece and agree a price with the owner before any work starts.',
   emergencyParagraph:
     'Phone right away if a limb has wrenched the mast loose, the cap is crackling or one side of a fourplex has gone dark. Treat a wire on the lawn as energized, stay back and get Duke Energy Ohio on the line. We can usually start on damage at the house end before the day is over, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Roselawn',
-        body: 'Roselawn gets most of its mast trouble from storms. When a limb snaps onto the wires, the pole hardly flexes, being stout and set deep, and the whole tug lands on the pipe at your roofline. Gusts do it more slowly. That bend turns into a repair once it cracks the flashing around the pipe or works the drop’s bracket loose. Rain finds the gap, and the utility keeps the service dark until it’s put right. Owners send storm claims for their side to insurance, not to the utility. Afterward, check from the curb that the pipe is plumb and the meter box tight to the wall.',
+        body: 'Roselawn gets most of its mast trouble from storms. When a limb snaps onto the wires, the pole hardly flexes, being stout and set deep, so the whole tug lands on the pipe at your roofline, and gusts do the same damage more slowly. That bend turns into a repair once it cracks the flashing around the pipe or works the drop’s bracket loose, because rain finds the gap and the utility keeps the service dark until it’s put right. Owners send storm claims for their side to insurance, not to the utility. Once it’s fixed, check from the curb that the pipe is plumb and the meter box tight to the wall.',
       },
       {
         title: 'The Utility’s Side and Yours in Roselawn',
@@ -46,7 +46,7 @@ export const roselawn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a mast repair cost the owner of a building in Roselawn?',
-        a: 'One flat price comes after we’ve inspected the mast, cap, riser and meter box. Fixing the pipe that’s there is cheaper than raising a new one, and the run of cable, the flashing and the permit account for the rest. Nothing starts without the owner’s yes, and homeowners who qualify may finance.',
+        a: 'One flat price comes after we’ve inspected the mast, cap, riser and meter box, since what we find there sets most of the cost. Fixing the pipe that’s there is cheaper than raising a new one, and the run of cable, the flashing and the permit account for the rest of the figure. Nothing starts without the owner’s yes, and homeowners who qualify may finance the work.',
       },
       {
         q: 'How long will tenants in Roselawn be without power?',
@@ -54,7 +54,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Why does a storm bend the mast and not the pole?',
-        a: 'The pole is built to take the pull of the wires, and the mast on your roof isn’t. A branch on the drop or steady wind leans it, and the roof seal or drop anchor can work loose. Then rain gets down the cable into the meter base. That damage on the owner’s side goes to insurance, not the utility.',
+        a: 'The pole is built to take the pull of the wires, and the mast on your roof isn’t. A branch on the drop or steady wind leans it, and as it leans, the roof seal or drop anchor can work loose, letting rain run down the cable into the meter base. Because that damage sits on the owner’s side, it goes to insurance, not the utility.',
       },
     ],
   },

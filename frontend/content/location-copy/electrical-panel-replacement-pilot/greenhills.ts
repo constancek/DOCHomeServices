@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const greenhills: LocationServiceCopy = {
   localParagraph:
-    'In Greenhills, panel work starts with how the village was built. The first federal townhomes and the postwar houses that followed went up without basements, so the panel isn’t in a cellar, and we plan around where it sits. Census figures put the median home at 1955, long before central air, electric ranges and car chargers. About a third of homes are rented. We check the box, its breakers, the incoming wires and the meter socket, tell you if a fix will do, and fix the price before removing anything.',
+    'In Greenhills, panel work starts with how the village was built. The first federal townhomes and the postwar houses that followed went up without basements, so the panel isn’t in a cellar, and we plan around wherever it sits. Census figures put the median home at 1955, long before central air, electric ranges and car chargers, so the original panels were never sized for them. About a third of homes are rented, which can put the owner in the decision. We check the box, its breakers, the incoming wires and the meter socket, tell you if a fix will do, and fix the price before removing anything.',
   emergencyParagraph:
-    'Scorched odors, a humming or hot cabinet, dark streaks, sparks, and handles that refuse to latch all warrant a same-day visit. Water from a leak on the cabinet means don’t touch. Turn a breaker off only if everything near it is dry and cool. If smoke appears, get out and call 911. Same day on most calls, weekends included.',
+    'Scorched odors, a humming or hot cabinet, dark streaks, sparks, and handles that refuse to latch all warrant a same-day visit. If water from a leak is on the cabinet, don’t touch it, and turn a breaker off only if everything near it is dry and cool. If smoke appears, get out and call 911. We reach most of these calls the same day, weekends included.',
   commonIntro:
     'In the townhomes and postwar houses of Greenhills, these are the panel problems we run into most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Greenhills',
-        body: 'Townhomes from the 1930s and the veterans’ houses from the 1950s in Greenhills were wired for a fraction of what families plug in now. A new panel gives the central air, an electric range or a car charger room on breakers of their own, so a hair dryer no longer kills the kitchen. Any fuses left come out. Every breaker gets a written label, which helps in a row unit where nobody remembers what the old scrawls meant. Buyers here look hard at older houses, and their inspectors always open the panel.',
+        body: 'Townhomes from the 1930s and the veterans’ houses from the 1950s in Greenhills were wired for a fraction of what families plug in now. A new panel gives the central air, an electric range or a car charger room on breakers of their own, so a hair dryer no longer kills the kitchen, and any fuses left in the house come out for good. Every breaker gets a written label, which helps in a row unit where nobody remembers what the old scrawls meant. That pays off at sale time too, because buyers here look hard at older houses and their inspectors always open the panel.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Greenhills',
@@ -37,12 +37,12 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Greenhills',
-        body: 'Load arithmetic sets capacity. We count today’s appliances, add whatever your family expects next, perhaps a charger for the car, and disregard the old cabinet’s rating. Corroded meter sockets or a frayed service drop enlarge the scope, and we flag that before pricing. Duke Energy Ohio controls the meter and sends a crew for the cutover. Village paperwork and inspection scheduling fall to us.',
+        body: 'Load arithmetic sets capacity. We count today’s appliances, add whatever your family expects next, perhaps a charger for the car, and disregard the old cabinet’s rating. Corroded meter sockets or a frayed service drop enlarge the scope, and we flag that before pricing. On cutover day Duke Energy Ohio sends a crew, because it controls the meter, while the village paperwork and inspection scheduling fall to us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Basementless houses and row units with tight utility corners make up much of our panel work in Greenhills. Each electrician holds a license, carries insurance and clears a background check, and pricing comes before tools.',
+      'Basementless houses and row units with tight utility corners make up much of our panel work in Greenhills, and every electrician we send into them holds a license, carries insurance and clears a background check. Pricing comes before tools.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace an electrical panel in Greenhills?',

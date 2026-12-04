@@ -4,7 +4,7 @@ export const covedale: LocationServiceCopy = {
   localParagraph:
     'Covedale is two places for a water heater job. The larger part sits in Green Township, where Census figures show 95.4% of homes are detached houses and the median one went up in 1959, so most tanks are in the basement of a 1950s or 1960s house and the owner is the one calling. The smaller part is inside Cincinnati, where houses are older and more of them are rented. On either side, we pin down the fault and price it before work begins.',
   emergencyParagraph:
-    'Spreading water is job one: shut the valve where cold water enters the tank, then its gas or power. A gas smell sends you outdoors, hands off switches and the pilot, to call the gas company. A carbon monoxide alarm means clear the house. Most calls get a same-day visit, weekends included, which matters with a baby home.',
+    'Stopping spreading water comes first: shut the valve where cold water enters the tank, then its gas or power. If you smell gas, go outdoors without touching switches or the pilot, and call the gas company from there. If a carbon monoxide alarm sounds, clear the house. Waiting on hot water is hardest with a baby at home, and most calls get a same-day visit, weekends included.',
   commonIntro:
     'In Covedale the heaters are mostly gas tanks in post-war basements, with older homes on the city side. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const covedale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Run through these before you call. A big family morning in a 1950s ranch can outpace the tank, which just needs a while to catch up. The control knob may have been nudged. A gas unit may have its supply handle closed, or a pilot that blew out; if the basement smells normal, relight it by the instructions printed on the heater. An electric unit may simply have a tripped circuit. Hot water back means you don’t need us. Water pooling on the floor, rust-colored hot water or a relief valve that keeps spitting means you do. We diagnose, explain and price it for your approval.',
+        body: 'Run through a few checks before you call. A big family morning in a 1950s ranch can outpace the tank, and it just needs a while to catch up. The control knob may have been nudged. On a gas unit, the supply handle may be closed or the pilot may have blown out; if the basement smells normal, relight it by the instructions printed on the heater. On an electric unit, the circuit may simply have tripped. If one of those brings the hot water back, you don’t need us. Water pooling on the floor, rust-colored hot water or a relief valve that keeps spitting means you do, and then we diagnose the heater, explain what failed and price the repair for your approval.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Covedale?',
-        body: 'Read the label on the heater, not the year on the deed. A house from 1959 might be on its third tank or its first, and only that label tells you which. Thermocouples, control valves, elements, thermostats, relief valves, anodes and dip tubes can each be replaced on a sound tank. Steel leaking from its own shell can’t. We price both paths when both apply, and you choose. On the city side the Department of Buildings & Inspections handles the permit; in the township it’s Hamilton County Public Health. Either way, we pull it.',
+        body: 'Read the label on the heater, not the year on the deed. A house from 1959 might be on its third tank or its first, and only that label tells you which. The tank’s condition then decides the path: thermocouples, control valves, elements, thermostats, relief valves, anodes and dip tubes can each be replaced on a sound tank, but steel leaking from its own shell can’t be saved. When both paths apply, we price each and you choose. The permit depends on which side of the line you live on, with the Department of Buildings & Inspections handling it on the city side and Hamilton County Public Health in the township. Either way, we pull it.',
       },
     ],
     whyTitle: 'Why Covedale Homeowners Call Us for Water Heater Repair',
@@ -46,7 +46,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater in Covedale?',
-        a: 'Repair it when one component has quit and no water is escaping the tank. The install date is on the label; don’t guess from the house. A tank body that leaks means replacement. When a repair is still on the table, we put both prices next to each other.',
+        a: 'Repair it when one component has quit and no water is escaping the tank, and judge by the install date on the label rather than by the age of the house. A tank body that leaks means replacement. When a repair is still on the table, we put both prices next to each other.',
       },
       {
         q: 'Why do I get no hot water, or only a few minutes of it?',

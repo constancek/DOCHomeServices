@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'Mariemont was laid out by John Nolen in the 1920s, and by Census figures the median home dates from 1945, with the 1940s and 1950s filling in most of the rest. Panels in houses that age are often cramped, so we open yours before saying where a protector fits. Many now run central air and modern kitchens, and a fair share of residents live in townhouses and apartments. You’ll hear it if strips would do, and the price comes first.',
+    'Mariemont was laid out by John Nolen in the 1920s, and by Census figures the median home dates from 1945, with the 1940s and 1950s filling in most of the rest. Panels in houses that age are often cramped, which matters more now that many run central air and modern kitchens, so we open yours before saying where a protector fits. A fair share of residents live in townhouses and apartments, and in any home, you’ll hear it if strips would do, with the price coming first.',
   commonIntro:
     'In Mariemont, where most homes predate 1960 and many now carry modern equipment, these signs usually start the conversation.',
   localFaqs: [

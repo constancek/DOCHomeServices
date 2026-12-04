@@ -35,7 +35,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Park Hills',
-        body: 'In Park Hills, tubs often sit on decks off the back of the house with the yard falling away below. The conduit and outdoor-rated fittings have to keep water out through freezing winters and wet springs, the shutoff goes in view of the tub but set back, and the metal around the spa is bonded. We handle the permit and inspection, and the tub stays empty until the work passes.',
+        body: 'In Park Hills, tubs often sit on decks off the back of the house with the yard falling away below, so the wiring is exposed to weather on every side. The conduit and outdoor-rated fittings have to keep water out through freezing winters and wet springs, the shutoff goes in view of the tub but set back, and the metal around the spa is bonded. We handle the permit and inspection, and the tub stays empty until the work passes.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Hot Tub Wiring',

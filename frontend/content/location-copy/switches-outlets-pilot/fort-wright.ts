@@ -4,7 +4,7 @@ export const fortWright: LocationServiceCopy = {
   localParagraph:
     'In Fort Wright, most houses date from the 1960s through the 90s; Census figures put the median at 1974. Builders then ran circuits for a console TV and a wall phone, not a charger on every nightstand, so the jobs are extra plugs, GFCIs for garages and patios, and switches that have worn out. Renters live in roughly three in ten. Our electricians meter outlet, circuit and panel ahead of any number, say so when a reset is all it takes, and hold to the price you approve.',
   emergencyParagraph:
-    'In Fort Wright, quit using a receptacle that runs hot, sparks, smokes or smells burnt. A zap from a switch, a plug that melted, or a breaker that kicks off once reset counts too. Most get an electrician that day, weekends included. Shut the breaker off only from a dry spot. With smoke or flame, clear out and ring 911.',
+    'In Fort Wright, quit using a receptacle that runs hot, sparks, smokes or smells burnt, and treat a zap from a switch, a plug that melted, or a breaker that kicks off once reset the same way. If you shut the breaker off, do it only from a dry spot, and with smoke or flame, clear out and ring 911. Most of these calls get an electrician that day, weekends included.',
   commonIntro: 'In Fort Wright, these four keep our electricians busiest:',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Fort Wright',
-        body: 'In houses in Fort Wright, garages and patios are where GFCIs are most often missing, though code wants them by kitchen counters and in baths and basements as well. The device keeps two numbers, current out and current back. If those part ways, some current has found its own route to ground, possibly through someone barefoot on a wet patio, and the receptacle trips fast. Moisture isn’t what it reads; moisture is just the usual way that route opens. Receptacles with USB ports fit kitchens and bedrooms where phones charge overnight.',
+        body: 'In houses in Fort Wright, garages and patios are where GFCIs are most often missing, though code wants them by kitchen counters and in baths and basements as well. The device keeps two numbers, current out and current back, and if those part ways, some current has found its own route to ground, possibly through someone barefoot on a wet patio, so the receptacle trips fast. Moisture isn’t what it reads; moisture is just the usual way that route opens. When receptacles are being replaced anyway, ones with USB ports fit kitchens and bedrooms where phones charge overnight.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Fort Wright',
-        body: 'A dead receptacle deserves three free checks. Look in the garage, a bath, the basement and outdoors for a tripped GFCI, because one can starve receptacles elsewhere, and push reset. Then scan the panel for a breaker knocked off. Then try each wall switch nearby, since one may feed that receptacle. Power back means you’re finished. A USB receptacle or a smart switch is about ease, not repair. A receptacle or switch that’s warm, buzzing, scorched or throwing sparks isn’t a weekend project, and a breaker that drops straight back after a reset isn’t either.',
+        body: 'A dead receptacle deserves three free checks. First look in the garage, a bath, the basement and outdoors for a tripped GFCI, because one can starve receptacles elsewhere, and push reset. If that isn’t it, scan the panel for a breaker knocked off, then try each wall switch nearby, since one may feed that receptacle. Power back means you’re finished. Swapping in a USB receptacle or a smart switch is about ease, not repair. A receptacle or switch that’s warm, buzzing, scorched or throwing sparks isn’t a weekend project, and a breaker that drops straight back after a reset isn’t either.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Fort Wright',

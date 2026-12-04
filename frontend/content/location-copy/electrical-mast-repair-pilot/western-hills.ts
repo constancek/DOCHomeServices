@@ -37,7 +37,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Western Hills',
-        body: 'Two parties own pieces of what hangs on your wall. The utility’s share is its overhead line, up to where it’s fastened, and the meter it reads. Yours is everything else there, from the cap on top through the pipe and its riser to the cable inside and the box the meter plugs into. A job here goes disconnect, our work in a single day, inspection, reconnect, which is why the permit is filed on the booking call.',
+        body: 'Two parties own pieces of what hangs on your wall. The utility’s share is its overhead line, up to where it’s fastened, and the meter it reads. Yours is everything else there, from the cap on top through the pipe and its riser to the cable inside and the box the meter plugs into. Repairs to your share run in a fixed order, disconnect, our work in a single day, inspection, then reconnect, and that inspection step is why the permit is filed on the booking call.',
       },
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Mast Repair',

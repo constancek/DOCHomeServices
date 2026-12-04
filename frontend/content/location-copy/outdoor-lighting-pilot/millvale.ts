@@ -31,7 +31,7 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Millvale',
-        body: 'Anything bolted to brick or siding, whether an entry sconce, a wall head above a rear door or a motion fixture overlooking parking, draws line voltage from the building’s own panel. Markers lining a walk or set into the stair walls on the hillside can go low-voltage instead, powered by a 12-volt transformer, which is kinder around constant foot traffic. Every piece needs a wet-location rating, because hardware built for indoors breaks down outside within a season or two. LED lamps spare a manager constant bulb runs. If a fixture that used to work goes dark, try a new bulb, its switch, the breaker and any tripped GFCI.',
+        body: 'Anything bolted to brick or siding, whether an entry sconce, a wall head above a rear door or a motion fixture overlooking parking, draws line voltage from the building’s own panel. Markers lining a walk or set into the stair walls on the hillside can go low-voltage instead, powered by a 12-volt transformer, which is kinder around constant foot traffic. Every piece needs a wet-location rating, because hardware built for indoors breaks down outside within a season or two. LED lamps spare a manager constant bulb runs, and when a fixture that used to work goes dark anyway, try a new bulb, its switch, the breaker and any tripped GFCI first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Millvale',
@@ -39,12 +39,12 @@ export const millvale: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Millvale',
-        body: 'Hillside wiring takes runoff, snow and January lows near 23°F, going by NOAA normals. Every run here is outdoor-rated, every splice gasketed and every circuit GFCI-guarded, with a breaker apiece for heavy loads. For City of Cincinnati addresses, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we take care of the filing wherever it applies. Trenching and indoor switches appear on the quote first.',
+        body: 'Hillside wiring takes runoff, snow and January lows near 23°F, going by NOAA normals, so every run here is outdoor-rated, every splice gasketed and every circuit GFCI-guarded, with a breaker apiece for heavy loads. For City of Cincinnati addresses, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we take care of the filing wherever it applies. Any trenching or indoor switches the job needs appear on the quote first, so the price you approve already covers them.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in Millvale Choose Us for Outdoor Lighting',
     whyParagraph:
-      'We map each fixture with owners and managers, install wet-rated hardware and outdoor cable that ride out freeze-thaw on a hillside, connect it to code and commit to the figure first. Every electrician is drug-tested.',
+      'We map each fixture with owners and managers, then install wet-rated hardware and outdoor cable that ride out freeze-thaw on a hillside, connected to code at a figure we commit to first. The electricians doing that work on your property have all been drug-tested.',
     sharedFaqs: [
       {
         q: 'How do you price outdoor lighting for a property in Millvale?',

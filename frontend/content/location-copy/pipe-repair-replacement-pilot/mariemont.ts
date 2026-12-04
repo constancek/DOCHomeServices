@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mariemont: LocationServiceCopy = {
   localParagraph:
-    'In Mariemont, pipe repair usually involves the village’s older houses. Work on the planned village began in 1923, and by Census figures the median home dates from 1945, so rust-choked steel water pipe and iron drains gone thin are frequent finds. Most homes are detached, though a fair share are attached houses and apartment buildings, where a leak can reach next door. About a quarter are rented. We trace the fault and put a flat price in writing before any cutting.',
+    'In Mariemont, pipe repair usually involves the village’s older houses. Work on the planned village began in 1923, and by Census figures the median home dates from 1945, so rust-choked steel water pipe and iron drains gone thin are frequent finds. Most homes are detached, though a fair share are attached houses and apartment buildings, where a leak can reach next door. About a quarter are rented. Whether an owner or a landlord calls, we trace the fault and put a flat price in writing before any cutting.',
   emergencyParagraph:
-    'Until the main valve is shut, a burst line keeps pouring water into walls and floors. Mold can grow in the soaked materials later, and anyone with asthma feels it most. In a deep cold spell, plumbing inside an exterior wall freezes first. A burst pipe in Mariemont usually gets a plumber the same day, weekends too.',
+    'Until the main valve is shut, a burst line keeps pouring water into walls and floors, so closing it comes before anything else. Later, mold can grow in the soaked materials, and anyone with asthma feels it most. Deep cold spells bring the most of these calls, because plumbing inside an exterior wall freezes first. A burst pipe in Mariemont usually gets a plumber the same day, weekends too.',
   commonIntro:
     'Throughout the village of Mariemont, older houses and apartment buildings alike tend to show failing pipe in these ways.',
   localFaqs: [

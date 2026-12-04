@@ -31,7 +31,7 @@ export const dayHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Day Heights',
-        body: 'Single-zone links one wall unit to one outside unit and suits a lone room or addition. Multi-zone feeds several wall units off one outside unit for a floor or the whole house. Each room gets its own heat-load figure for a Cincinnati summer, since a unit that’s oversized runs in quick bursts and leaves the air sticky. Wall units go high, with open space in front of them. The outside unit rests on a level pad with breathing room around it. Copper and drain pass through a modest hole under trim, and Clermont County gets the permit application from us.',
+        body: 'Single-zone links one wall unit to one outside unit and suits a lone room or addition, while multi-zone feeds several wall units off one outside unit for a floor or the whole house. Each room gets its own heat-load figure for a Cincinnati summer, since a unit that’s oversized runs in quick bursts and leaves the air sticky. Once sizing is settled, wall units go high with open space in front of them, and the outside unit rests on a level pad with breathing room around it. Copper and drain pass through a modest hole under trim, and Clermont County gets the permit application from us.',
       },
       {
         title: 'Financing a Mini-Split in Day Heights',
@@ -44,7 +44,7 @@ export const dayHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price set for a mini-split in Day Heights?',
-        a: 'We walk the house, then hand you a single flat figure to accept before work. It moves with the number of wall units, one zone or several, the copper run, any new breaker or panel work, and how the outside unit is mounted. Financing is on offer.',
+        a: 'We walk the house, then hand you a single flat figure to accept before work. It moves with the number of wall units, one zone or several, the copper run, any new breaker or panel work, and how the outside unit is mounted. If you’d rather not pay that figure all at once, financing is on offer.',
       },
       {
         q: 'How long will installing a mini-split take in Day Heights?',

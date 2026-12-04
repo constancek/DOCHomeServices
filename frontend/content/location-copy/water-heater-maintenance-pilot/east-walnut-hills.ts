@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'Around DeSales Corner, tune-ups split between two kinds of building. Census figures put 49.3% of homes in East Walnut Hills at 1939 or earlier; in those basements we find flue pipe from another era, a gas line due a look and a bottom drain we try gently first. The condo and apartment blocks keep heaters in closets over drip pans, with owners or an association setting the schedule, and 42.6% of homes are rented. Expect the flat figure before we begin, and honesty if a tank isn’t worth servicing.',
+    'Around DeSales Corner, tune-ups split between two kinds of building. Census figures put 49.3% of homes in East Walnut Hills at 1939 or earlier, and those basements hold flue pipe from another era, a gas line due a look and a bottom drain we try gently before trusting it. The condo and apartment blocks keep heaters in closets over drip pans, and 42.6% of homes are rented, so owners or an association set the schedule. Either way you hear the flat figure before we begin, and you hear it plainly if a tank isn’t worth servicing.',
   commonIntro:
     'In East Walnut Hills, these are what usually lead someone to book a first service:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in East Walnut Hills',
-        body: 'Visits in East Walnut Hills center on emptying the tank through its bottom drain and flushing until the hose runs clear. Minerals from the supply bed down on the tank floor, and the heater must warm everything through that bed, which you hear as popping. Inside hangs the anode, a length of metal there to rust first; when there’s little left, we put a price on a new one. The temperature and pressure valve is snapped open and let close, and its pipe inspected. Gas: flame, pilot, flue and fitting. Electric: elements and thermostats, metered. Condo closets get a pan check. Every repair is quoted first.',
+        body: 'Visits in East Walnut Hills center on emptying the tank through its bottom drain and flushing until the hose runs clear. Minerals from the supply bed down on the tank floor, and everything the heater warms has to go through that bed, which you hear as popping. The anode hangs inside, a length of metal there to rust first, and when little of it is left we price a new one. We snap the temperature and pressure valve open, let it close and inspect its pipe. Gas heaters get the flame, pilot, flue and fitting looked at; electric ones have elements and thermostats metered. Condo closet units get a pan check as well, and any repair is quoted first.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,12 +35,12 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in East Walnut Hills',
-        body: 'Tanks get emptied and the anode judged. Tankless heaters scale up inside, so a circulating pump pushes descaling solution through the heat exchanger and we clean the screen on the water intake. Gas service is widespread in East Walnut Hills, so expect flame and venting checks; electric units have elements and thermostats metered. If tankless appeals for later, ask, but a sound tank has no need of it.',
+        body: 'Tanks get emptied and the anode judged. Tankless heaters build scale inside, so a circulating pump pushes descaling solution through the heat exchanger and we clean the screen on the water intake. Since gas service is widespread in East Walnut Hills, expect flame and venting checks, and electric units have their elements and thermostats metered. Ask about tankless if it appeals for later, but a sound tank has no need of it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Walnut Hills Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most of what we maintain in East Walnut Hills is basement tanks in pre-war houses and closet heaters in condo buildings. Licensed, insured technicians, all background-checked, and a flat price you approve before work starts.',
+      'Most of what we maintain in East Walnut Hills is basement tanks in pre-war houses and closet heaters in condo buildings. Whichever it is, the work goes to licensed, insured, background-checked technicians, at a flat price you approve before they start.',
     sharedFaqs: [
       {
         q: 'What does a water heater tune-up cost in East Walnut Hills?',
@@ -48,7 +48,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         q: 'How often should I have the water heater maintained?',
-        a: 'Once a year. Popping or rumbling before the year is out is a reason to ring early, because silt has started building. Choose a month and keep to it; a tidy service history also helps when you come to sell.',
+        a: 'Once a year. Popping or rumbling before the year is up means silt has started building, so ring early. Pick a month and stick with it, and the tidy service history that results also helps when you come to sell.',
       },
       {
         q: 'Can I flush the water heater myself?',

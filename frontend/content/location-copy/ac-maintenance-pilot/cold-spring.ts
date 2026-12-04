@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const coldSpring: LocationServiceCopy = {
   localParagraph:
-    'Cold Spring has young housing, so a tune-up here is usually a quick one. By Census figures the median home dates to 1999 and 47.5% were built in 2000 or later, which means the ducts were laid out for central air from day one and most condensers sit on a pad with room to work. The visit is coils, filter, drain and wiring. Townhouse rows often have their condensers lined up a few feet apart. You get a fixed price first, and a system that needs nothing gets told so.',
+    'Cold Spring has young housing, so a tune-up here is usually a quick one. By Census figures the median home dates to 1999 and 47.5% were built in 2000 or later, which means the ducts were laid out for central air from day one and most condensers sit on a pad with room to work. Townhouse rows are the exception, with condensers often lined up a few feet apart, so we take care reaching each one. The visit covers coils, filter, drain and wiring. You get a fixed price first, and a system that needs nothing gets told so.',
   commonIntro:
     'For newer homes and townhouses in Cold Spring, spring bookings tend to start like this.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const coldSpring: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Cold Spring',
-        body: 'Because the equipment in Cold Spring is mostly original to the house, it’s easy to get at, and the time goes into cleaning and testing. The filter is checked and changed. Mulch and clippings get pulled back from the pad, and the condenser coil gets washed. Downstairs, we inspect the evaporator coil, flush the condensate drain and check the pan, which keeps a finished basement carpet dry. Gauges read the refrigerant; if it’s low there’s a leak, and that’s quoted as a repair. Capacitor, contactor and connections are metered, the blower and thermostat checked, and the system cools through a full cycle. Any fix waits for your go-ahead.',
+        body: 'Because the equipment in Cold Spring is mostly original to the house, it’s easy to get at, and the time goes into cleaning and testing. We start by checking and changing the filter. Outside, mulch and clippings get pulled back from the pad and the condenser coil gets washed. Downstairs, we inspect the evaporator coil, flush the condensate drain and check the pan, which keeps a finished basement carpet dry. Gauges then read the refrigerant, and if it’s low there’s a leak, which is quoted as a repair. Finally the capacitor, contactor and connections are metered, the blower and thermostat checked, and the system cools through a full cycle. Any fix we find waits for your go-ahead.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'An original system with no sticker on the cabinet is the classic case, followed by a house you bought over the winter, a condensate line that has backed up into the basement, a new rattle, or a bonus room over the garage that never catches up. Townhouse neighbors sharing a landscaper can book together. If a technician tuned yours last spring and it cools evenly, keep your money. Warm air or frosted copper is AC Repair territory. A unit we’ve already recommended replacing should go to AC Installation & Replacement instead. Window units don’t need a visit.',
+        body: 'An original system with no sticker on the cabinet is the classic case for a tune-up, followed by a house you bought over the winter, a condensate line that has backed up into the basement, a new rattle, or a bonus room over the garage that never catches up. Townhouse neighbors who share a landscaper can book together. If a technician tuned yours last spring and it cools evenly, keep your money. Some problems belong to other services: warm air or frosted copper is AC Repair territory, and a unit we’ve already recommended replacing should go to AC Installation & Replacement instead. Window units don’t need a visit.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Cold Spring',

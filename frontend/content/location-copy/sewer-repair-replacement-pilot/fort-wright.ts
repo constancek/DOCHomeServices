@@ -37,7 +37,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Fort Wright',
-        body: 'On a sloping lot, the moment to scope the lateral is right after the ground has moved, when guessing helps nobody. An older pipe merits a check every couple of years, and so does any house before purchase or after a backup that returns. Clay lines often last 50 to 60 years and cast iron 50 to 75 years. Cleanouts keep grease and soap residue from building up.',
+        body: 'On a sloping lot, the moment to scope the lateral is right after the ground has moved, when guessing helps nobody. Pipe age counts too, because clay lines often last 50 to 60 years and cast iron 50 to 75 years, so an older pipe merits a check every couple of years, and so does any house before purchase or after a backup that returns. Cleanouts in the gaps keep grease and soap residue from building up inside the line.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Sewer Repair',
@@ -46,7 +46,7 @@ export const fortWright: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What shows the main sewer lateral is damaged in Fort Wright?',
-        a: 'Problems in several fixtures at once. A toilet that gurgles while the washer drains, or water rising out of the basement floor drain, means the restriction lies past every fixture. On a hillside lot, that often points to a lateral that has shifted.',
+        a: 'The clearest sign is problems in several fixtures at once. A toilet that gurgles while the washer drains, or water rising out of the basement floor drain, means the restriction lies past every fixture, out in the lateral. On a hillside lot, that often points to a lateral that has shifted.',
       },
       {
         q: 'How do you put a price on sewer lateral repair in Fort Wright?',

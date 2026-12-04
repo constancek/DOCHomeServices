@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Moisture and whatever covers the ceiling settle most basement lighting jobs in Oakley. By the Census count, close to half the homes went up in 1939 or earlier, while much of what was built after 2000 is apartments. The older cellars along the side streets off Madison Road tend to have bare sockets on the joists, and houses from the 1950s more often have a later finish under ceiling tiles, wired off the original line. We look at both, then quote before starting.',
+    'Moisture and whatever covers the ceiling settle most basement lighting jobs in Oakley, and the housing here gives us plenty of both. By the Census count, close to half the homes went up in 1939 or earlier, while much of what was built after 2000 is apartments. The older cellars along the side streets off Madison Road tend to have bare sockets on the joists. Houses from the 1950s more often have a later finish under ceiling tiles, still wired off the original line. We look at both the ceiling and the wiring above it, then quote before starting.',
   commonIntro:
     'From older houses off Madison Road to newer townhomes, these four requests come up most in Oakley.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Oakley',
-        body: 'More basements in Oakley are becoming home offices, playrooms and spare bedrooms, and one row of ceiling lights can’t serve every corner of that. So we layer. Downlights give the base wash, a desk or craft table gets its own task light, and LED tape along a wall or shelf softens the edges. A TV wall can carry an accent of its own. Bare joists let cable run fast, a tile ceiling means lifting panels, and drywall may need small openings. Most of these jobs finish within a day.',
+        body: 'More basements in Oakley are becoming home offices, playrooms and spare bedrooms, and one row of ceiling lights can’t serve every corner of that. So we layer. Downlights give the base wash, a desk or craft table gets its own task light, and LED tape along a wall or shelf softens the edges. A TV wall can carry an accent of its own. How quickly the wiring goes in depends on the ceiling: bare joists let cable run fast, a tile ceiling means lifting panels, and drywall may need small openings. Even so, most of these jobs finish within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Oakley',
-        body: 'Basements near Duck Creek and anywhere else that takes on water get fixtures rated for damp locations, and the circuit may need GFCI protection. Added lights can overload a tired circuit, so we inspect the panel, add a dedicated run if the load calls for it and quote that up front. The city has Inspection Bureau, Inc. (IBI) review electrical work, and we pull that permit whenever a job calls for one.',
+        body: 'Basements near Duck Creek and anywhere else that takes on water get fixtures rated for damp locations, and the circuit may need GFCI protection. The panel matters as much as the fixtures, since added lights can overload a tired circuit, so we inspect it, add a dedicated run if the load calls for it and quote that up front. The city has Inspection Bureau, Inc. (IBI) review electrical work, and we pull that permit whenever a job calls for one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Oakley Choose Us for Basement Lighting',

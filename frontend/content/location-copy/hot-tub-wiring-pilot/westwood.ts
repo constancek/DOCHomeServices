@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westwood: LocationServiceCopy = {
   localParagraph:
-    'Westwood is the city’s biggest neighborhood, and Census figures show more than half its homes went up between 1940 and 1979, with about two in three rented. On a house with its own yard, a hot tub gets a 240-volt branch circuit protected by a GFCI, a means of shutting it off that’s within view of the tub but not within reach, and bonding. Mid-century panels are often full, so making space comes first. The owner approves a price, worked out from the tub’s ratings, before conduit is strapped.',
+    'Westwood is the city’s biggest neighborhood, and Census figures show more than half its homes went up between 1940 and 1979, with about two in three rented. On a house with its own yard, a hot tub gets a 240-volt branch circuit protected by a GFCI, a means of shutting it off that’s within view of the tub but not within reach, and bonding. That new circuit needs a slot, and mid-century panels are often full, so making space comes first. The owner approves a price, worked out from the tub’s ratings, before conduit is strapped.',
   commonIntro:
     'Along Harrison Avenue, Montana Avenue and the side streets off Werk Road, these are the spa calls we take most from Westwood:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Westwood',
-        body: 'In Westwood, most tubs end up on a patio, a deck, or a corner of a modest backyard. We run the outdoor wiring in weather-tight conduit with fittings that keep out rain, ice and humid air. The shutoff goes where the tub is in view, set back from the water. Bonding takes in the metal around the spa, and the install is inspected before anyone uses it.',
+        body: 'In Westwood, most tubs end up on a patio, a deck, or a corner of a modest backyard, so the wiring spends its life outdoors. We run it in weather-tight conduit with fittings that keep out rain, ice and humid air. The shutoff goes where the tub is in view, set back from the water, bonding takes in the metal around the spa, and the install is inspected before anyone uses it.',
       },
     ],
     whyTitle: 'Why Spa Buyers in Westwood Choose Us for Hot Tub Wiring',

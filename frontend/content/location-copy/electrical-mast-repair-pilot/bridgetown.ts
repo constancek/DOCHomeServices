@@ -33,7 +33,7 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Bridgetown',
-        body: 'Storms start most of our mast jobs in Bridgetown. A limb lying across the wires drags on the pipe at your roof, not the pole, which was put there to carry that load. Wind does it more slowly. What turns a lean into a problem is the roof penetration or the wire attachment working loose, because water gets in and the utility won’t reconnect. Storm damage to the homeowner’s side goes to your insurance, not the utility. After a windy night that brings limbs down, check from your driveway that the pipe still stands plumb.',
+        body: 'Storms start most of our mast jobs in Bridgetown. A limb lying across the wires pulls on the pipe at your roof, not the pole, which was put there to carry that load, and wind gets the same result more slowly. A lean turns into a problem once the roof penetration or the wire attachment works loose, because water gets in and the utility won’t reconnect. Storm damage to the homeowner’s side is billed to your insurance, not the utility. After a windy night brings limbs down, stand in your driveway and check that the pipe still stands plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in Bridgetown',

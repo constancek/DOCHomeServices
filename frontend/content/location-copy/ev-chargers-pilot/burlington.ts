@@ -31,7 +31,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Burlington',
-        body: 'Short trips around Burlington, with the car parked close to a dependable outlet, may never call for more than the trickle cord packed with the car. It’s slow on 120 volts, and for light use that’s rarely a problem, which we’ll tell you. Long commutes, heavy daily mileage or a second EV usually justify Level 2 on a 240-volt circuit of its own. Before booking, check whether anything else shares that outlet’s breaker. Keep extension cords out of it, and retire any receptacle that’s old, loose or warm. A car that lives on the street is hard to serve with a home charger.',
+        body: 'Short trips around Burlington, with the car parked close to a dependable outlet, may never call for more than the trickle cord packed with the car. It’s slow on 120 volts, and for light use that’s rarely a problem, which we’ll tell you. Long commutes, heavy daily mileage or a second EV usually justify Level 2 on a 240-volt circuit of its own, though a car that lives on the street is hard to serve with a home charger at all. If the cord is doing the job for now, check before booking whether anything else shares that outlet’s breaker, keep extension cords out of it, and retire any receptacle that’s old, loose or warm.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Burlington',

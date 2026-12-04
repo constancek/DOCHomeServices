@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southCumminsville: LocationServiceCopy = {
   localParagraph:
-    'Old and new sit side by side in South Cumminsville. Around Dreman Avenue, Census figures count nearly half the houses as pre-1940 and roughly one in six as built since 2010, and about seven in ten are owner-occupied. The old ones may have a breaker box without a slot to spare. The new ones generally have room, along with central air, a modern furnace and board-driven appliances. Either way the panel gets opened before any quote, we’ll tell you if strips suffice, and the price is settled beforehand.',
+    'Old and new sit side by side in South Cumminsville. Around Dreman Avenue, Census figures count nearly half the houses as pre-1940 and roughly one in six as built since 2010, and about seven in ten are owner-occupied. The old ones may have a breaker box without a slot to spare, while the new ones generally have room, along with central air, a modern furnace and board-driven appliances worth protecting. Because the two can look so different inside, the panel gets opened before any quote, we’ll tell you if strips suffice, and the price is settled beforehand.',
   commonIntro:
     'Old houses and new builds near Beekman Street give off different warnings, and these four are the ones owners mention most when they call us.',
   localFaqs: [
@@ -44,7 +44,7 @@ export const southCumminsville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much will surge protection cost for a house in South Cumminsville?',
-        a: 'A flat rate, set once we’ve opened your panel and seen how it’s arranged and where the device can go. Older boxes sometimes need more work than newer ones. You approve the number before we touch anything, and qualifying homeowners can finance the job.',
+        a: 'It’s a flat rate, set once we’ve opened your panel and seen how it’s arranged and where the device can go, because older boxes sometimes need more work than newer ones to take it. You approve the number before we touch anything, and qualifying homeowners can finance the job.',
       },
       {
         q: 'Will a panel surge protector shield every device in my house?',

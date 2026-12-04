@@ -31,11 +31,11 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Lockland',
-        body: 'We don’t sell a whole-house job on age. Testing might show only a handful of bad runs, a single bedroom, or a kitchen that wants circuits of its own, and grounded outlets can replace the two-slot ones as part of that smaller job. Where the original cable is everywhere or knob-and-tube keeps appearing room after room, you get two prices, partial and full, the full one including new breakers, a balanced load and a bigger panel if yours is out of room. First, push the reset on any GFCI in a bathroom, garage, kitchen or porch. A lone dead receptacle tends to be the receptacle itself.',
+        body: 'We don’t sell a whole-house job on age. Testing might show only a handful of bad runs, a single bedroom, or a kitchen that wants circuits of its own, and grounded outlets can replace the two-slot ones as part of that smaller job. Where the original cable is everywhere or knob-and-tube keeps appearing room after room, you get two prices, partial and full, the full one including new breakers, a balanced load and a bigger panel if yours is out of room. If a dead outlet is what sent you looking, push the reset on any GFCI in a bathroom, garage, kitchen or porch first, and keep in mind that a lone dead receptacle tends to be the receptacle itself.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Lockland',
-        body: 'Hardly any family moves out of a house in Lockland for this. The crew works a room or two per stretch, and someone tells you before each shutoff. Which walls and ceilings get opened is written into the scope you sign. We take care of the permit and get the work inspected before calling it finished. In apartment buildings, the owner passes our shutoff notices along to tenants.',
+        body: 'Hardly any family moves out of a house in Lockland for this, because the crew works a room or two per stretch and someone tells you before each shutoff. You also know ahead of time which walls and ceilings get opened, since that is written into the scope you sign. We take care of the permit and get the work inspected before calling it finished. In apartment buildings, the owner passes our shutoff notices along to tenants so nobody is caught without power.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for Home Rewiring',

@@ -52,7 +52,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         q: 'Why hire someone for holiday lights in College Hill?',
-        a: 'Two things, mostly. No one in your family climbs in December, and the display comes off in January with nobody thinking twice. We also work the circuits out with the layout, sharing the load and keeping every outdoor run GFCI protected.',
+        a: 'Two things, mostly. No one in your family has to climb a ladder in December, and the display comes off in January without anybody thinking twice about it. The other reason is the wiring behind the display: we work the circuits out along with the layout, sharing the load so the strands don\'t overwhelm one breaker, and we keep every outdoor run GFCI protected.',
       },
     ],
   },

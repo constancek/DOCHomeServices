@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortWright: LocationServiceCopy = {
   localParagraph:
-    'In Fort Wright, houses went up in steady stages; the Census median is 1974, with plenty from the 1950s and as many again from the 1980s and 90s. The older ranches leak air through dusty original ducts, while the newer houses are tight enough to trap stale air and humidity. About seven in ten households own. Our visit starts with a test, the price is settled before anything goes in, and we’ll tell you if a clean filter fixes it.',
+    'In Fort Wright, houses went up in steady stages; the Census median is 1974, with plenty from the 1950s and as many again from the 1980s and 90s. That spread leaves two opposite problems. The older ranches leak air through dusty original ducts, while the newer houses are tight enough to trap stale air and humidity. About seven in ten households own, so the person we test for is usually the person who decides on the fix. Our visit starts with a test to find which problem you have, the price is settled before anything goes in, and we’ll tell you if a clean filter fixes it.',
   commonIntro:
     'On the hillside streets and in the subdivisions off Kyles Lane, these are the signs that usually lead to a call.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'On a hillside lot with a walkout basement that smells of wet soil, in a house where a child coughs through winter, with heat that leaves hands rough by February, or with a cat on every bed, equipment is worth having. With nothing worse than a clogged filter, it isn’t; fit a new one and give it a week. A single close room often needs only a portable unit. If a pipe or gutter is still leaking, fix it before buying anything for mold. A gas smell or carbon monoxide alarm belongs with 911 or the gas company. Keep vents open and the bath fan running after showers.',
+        body: 'On a hillside lot with a walkout basement that smells of wet soil, in a house where a child coughs through winter, with heat that leaves hands rough by February, or with a cat on every bed, equipment is worth having. With nothing worse than a clogged filter, it isn’t; fit a new one and give it a week. A single close room often needs only a portable unit. If a pipe or gutter is still leaking, fix it before buying anything for mold, because the dampness will keep feeding it. A gas smell or carbon monoxide alarm is not an air quality job at all and belongs with 911 or the gas company. Day to day, keep vents open and the bath fan running after showers.',
       },
       {
         title: 'Humidity and Filtration for Homes in Fort Wright',
-        body: 'Summers in Kenton County are humid, and the furnace dries the air through winter, so the same house can feel muggy in August and parched in February. A dehumidifier on the HVAC system handles summer and the basement. A humidifier on the furnace brings winter air back to comfortable. A whole-home purifier or media filter takes allergens and airborne germs out of every room the ducts serve.',
+        body: 'Summers in Kenton County are humid, and the furnace dries the air through winter, so the same house can feel muggy in August and parched in February. Each season gets its own answer. A dehumidifier on the HVAC system pulls the summer dampness out of the living space and the basement, while a humidifier on the furnace brings winter air back to comfortable. Working alongside both all year, a whole-home purifier or media filter takes allergens and airborne germs out of every room the ducts serve.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Wright Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const fortWright: LocationServiceCopy = {
       },
       {
         q: 'How often does a home air filter need to be changed?',
-        a: 'Change it whenever it looks dirty. Homes with pets, or a system working hard through a hot summer or cold snap, fill a filter faster. Pull it out and look; if it’s grey and you can’t see light through it, it’s time.',
+        a: 'Change it whenever it looks dirty. Homes with pets, or a system working hard through a hot summer or cold snap, fill a filter faster. Pull it out and look; if it’s gray and you can’t see light through it, it’s time.',
       },
     ],
   },

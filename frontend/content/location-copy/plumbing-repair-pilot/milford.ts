@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const milford: LocationServiceCopy = {
   localParagraph:
-    'Our plumbers find two different kinds of work in Milford. Postwar houses near the Little Miami and the old Main Street still hold their first lavatory faucets, three-valve tub sets and gravity-fed toilets, and those parts have ground down. Then come the apartment complexes, which Census figures say contain about a third of all housing in the city, where a seep in one unit stains the next. Roughly half of households rent. Owners always approve one fixed figure before anything comes apart.',
+    'Our plumbers find two different kinds of work in Milford. Postwar houses near the Little Miami and the old Main Street still hold their first lavatory faucets, three-valve tub sets and gravity-fed toilets, and those parts have ground down. Then come the apartment complexes, which Census figures say contain about a third of all housing in the city, where a seep in one unit stains the next. Roughly half of households rent, so a repair often involves both a tenant and an owner, and in every case the owner approves one fixed figure before anything comes apart.',
   emergencyParagraph:
-    'An upstairs commode spilling over, or a vanity riser letting go, sends water through plaster below, and every passing hour makes the cleanup bigger. Close the main stop. Soaked floors are where grandparents slip. Exterior-wall lines are exposed after October 25, the customary first freeze in National Weather Service records. Most calls get same-day service, Saturdays and Sundays too.',
+    'An upstairs commode spilling over, or a vanity riser letting go, sends water through plaster below, and every passing hour makes the cleanup bigger. Close the main stop first, then keep people off the soaked floors, which are where grandparents slip. Freezing weather brings leaks of its own, since exterior-wall lines are exposed after October 25, the customary first freeze in National Weather Service records. Most calls get same-day service, Saturdays and Sundays too.',
   commonIntro:
     'Between the river-town houses and the apartment complexes of Milford, these complaints reach us most often:',
   localFaqs: [
@@ -54,7 +54,7 @@ export const milford: LocationServiceCopy = {
       },
       {
         q: 'Will your plumber rebuild a trickling toilet in Milford?',
-        a: 'Yes, and rebuilds cure most of them. Fresh flappers, ballcocks and wax seals handle the bulk of toilet calls here. Cracked china, a bowl that keeps leaking at its base or repeated failures make a new toilet sensible, installed only once you approve.',
+        a: 'Yes, and a rebuild cures most of them. Fresh flappers, ballcocks and wax seals handle the bulk of toilet calls here, so a new toilet is rarely the first answer. Cracked china, a bowl that keeps leaking at its base or repeated failures are what make replacement sensible, and even then it is installed only once you approve.',
       },
     ],
   },

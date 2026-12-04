@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covington: LocationServiceCopy = {
   localParagraph:
-    'Across Covington, the call we get is usually a tired fixture in an old house, or a drip that crosses from one flat into the next. By Census count the median home here dates to 1947, and close to half the housing stood by 1939, so faucet stems, tank parts and tub valves have been worked hard for generations. Nearly half the homes are rented. Owners and landlords book us, and tenants tell their landlord. Once we’ve traced the fault, you okay a set price before any wrench turns.',
+    'Across Covington, the call we get is usually a tired fixture in an old house, or a drip that crosses from one flat into the next. By Census count the median home here dates to 1947, and close to half the housing stood by 1939, so faucet stems, tank parts and tub valves have been worked hard for generations. Nearly half the homes are rented, so owners and landlords do the booking and tenants tell their landlord when something drips. Once we’ve traced the fault, you okay a set price before any wrench turns.',
   emergencyParagraph:
-    'A toilet spilling over upstairs in a house split into flats, or a sink supply line that lets go, sends water into the plaster ceiling underneath, and each hour it runs, the stain and soaked lath grow. Shut the house main. Grandparents can slip on a wet hallway. Most of these get handled that day, Saturdays and Sundays too.',
+    'A toilet spilling over upstairs in a house split into flats, or a sink supply line that lets go, sends water into the plaster ceiling underneath, and each hour it runs, the stain and soaked lath grow. Shut the house main right away, and keep grandparents off the wet hallway, where they can slip. Most of these get handled that day, Saturdays and Sundays too.',
   commonIntro:
     'Owners and landlords around Covington usually ring us about one of these four.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const covington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Covington Choose Us for Plumbing Repair',
     whyParagraph:
-      'Our licensed plumbers chase the reason a part gave out, then talk it through with you before touching anything. You okay a set price up front, one trip settles most jobs, and here we usually arrive that day.',
+      'Our licensed plumbers chase the reason a part gave out, then talk it through with you before touching anything. Once you okay a set price up front, one trip settles most jobs, and here in Covington, we usually arrive that day.',
     sharedFaqs: [
       {
         q: 'Which jobs count as plumbing repair in Covington?',

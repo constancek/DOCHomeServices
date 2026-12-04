@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northbrook: LocationServiceCopy = {
   localParagraph:
-    'Northbrook, an unincorporated part of Colerain Township, is mostly housing from the 1960s and 1970s, and Census figures put its median house at 1970. Copper of that age usually still has plenty of wall thickness, so our calls are about seeping solder joints, stop valves that no longer close and lines tucked behind finished walls where a slow drip spreads unseen. Nearly eight households in ten own their homes. You get a fixed written price before we cut.',
+    'Northbrook, an unincorporated part of Colerain Township, is mostly housing from the 1960s and 1970s, and Census figures put its median house at 1970. Copper of that age usually still has plenty of wall thickness, so our calls are about seeping solder joints, stop valves that no longer close and lines tucked behind finished walls where a slow drip spreads unseen. Nearly eight households in ten own their homes, so the person who calls us is usually the one deciding on the repair, and you get a fixed written price before we cut.',
   emergencyParagraph:
-    'Close the main as soon as a pipe bursts, because the line will keep flooding walls and floors until the supply is off. Wet drywall that sits for days invites mold, which hits asthma sufferers hardest. The average January low in Cincinnati is about 23°F. In Northbrook, most burst pipes get one of our plumbers that same day, weekends included.',
+    'Close the main as soon as a pipe bursts, because the line will keep flooding walls and floors until the supply is off. Wet drywall that sits for days invites mold, which hits asthma sufferers hardest. Bursts tend to follow the cold, and the average January low in Cincinnati is about 23°F. In Northbrook, most burst pipes get one of our plumbers that same day, weekends included.',
   commonIntro:
     'In houses around Northbrook from the 1960s and 1970s, pipe trouble usually surfaces in these four ways.',
   localFaqs: [

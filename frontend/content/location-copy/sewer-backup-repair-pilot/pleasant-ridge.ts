@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'Roots in old laterals cause most backups we clear in Pleasant Ridge. Pleasant Ridge was its own village until Cincinnati took it in during 1912. Census counts place just over half its homes at 1939 or earlier and roughly a fifth more in the twenty years after, an age when laterals were often clay or cast iron with joints roots probe. Roughly one home in seven is half of a two-family, sharing a lateral with the other unit. After the camera, you sign off on a written figure.',
+    'Roots in old laterals cause most backups we clear in Pleasant Ridge, which was its own village until Cincinnati took it in during 1912. Census counts place just over half its homes at 1939 or earlier and roughly a fifth more in the twenty years after, an age when laterals were often clay or cast iron with joints roots probe. Roughly one home in seven is half of a two-family, sharing a lateral with the other unit, so one backup can reach both households. After the camera, you sign off on a written figure.',
   emergencyParagraph:
-    'During a backup in Pleasant Ridge, the basement is off-limits to youngsters and animals. Ask everyone, including the other half of a double, to quit flushing. Shut the incoming valve if it’s still climbing and reachable without wading. MSD expects a report inside 48 hours. We usually have a plumber on the way the same day, weekends included.',
+    'During a backup in Pleasant Ridge, keep youngsters and animals out of the basement, and ask everyone, including the other half of a double, to quit flushing so nothing more goes down the line. If the water is still climbing and you can reach the incoming valve without wading, shut it. MSD expects a report inside 48 hours, so make that call early. We usually have a plumber on the way the same day, weekends included.',
   commonIntro:
     'Since every drain in a house empties into one pipe, sewer trouble in Pleasant Ridge tends to show up in more than one spot. These four come first.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const pleasantRidge: LocationServiceCopy = {
     },
     {
       q: 'I rent half of a two-family in Pleasant Ridge. Who fixes a backup?',
-      a: 'Your landlord, and in writing, so there’s a record. Go easy on water until it’s fixed. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the plumbing fixtures they supply working and safe. Tenancy questions aren’t ours; sewer pipe is. The owner of the double books the visit and agrees the figure.',
+      a: 'Your landlord fixes it, so report the backup in writing to keep a record, and go easy on water until it’s fixed. ORC 5321.04 (A)(4) obliges Ohio landlords to keep the plumbing fixtures they supply working and safe. Tenancy questions aren’t ours, but sewer pipe is, so the owner of the double books the visit and agrees the figure.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Backups in Pleasant Ridge',
-        body: 'In Pleasant Ridge, roots lead. Under houses from before 1940 they work into clay and cast-iron joints and weave a mat that snags paper and grease. Houses built in the 1940s and 1950s may have longer runs that can settle into a sag, where water and solids pool until the line shuts. With two households on one lateral in a two-family, grease builds faster. Old clay can crack or fall in, past any cable’s reach. Sometimes the city sewer is the blocked part. Each cause needs its own repair, so the lens goes first.',
+        body: 'In Pleasant Ridge, roots lead. Under houses from before 1940 they work into clay and cast-iron joints and weave a mat that snags paper and grease. Houses built in the 1940s and 1950s may have longer runs that can settle into a sag, where water and solids pool until the line shuts, and with two households on one lateral in a two-family, grease builds faster. Old clay can also crack or fall in, past any cable’s reach, and sometimes the blocked part is the city sewer rather than your line. Each cause needs its own repair, so the lens goes first.',
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Pleasant Ridge',
@@ -54,7 +54,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         q: 'Does fixing a sewer line in Pleasant Ridge mean digging up the yard?',
-        a: 'Not every time. Old pipe that’s intact can often be relined instead of excavated. A length that has caved or split is dug up and renewed. Which you’re facing is plain after the camera inspection, footage in hand, and when code requires a permit, we pull it.',
+        a: 'Not every time. Old pipe that’s intact can often be relined instead of excavated, while a length that has caved or split is dug up and renewed. Which one you’re facing is plain after the camera inspection, with the footage in hand, and when code requires a permit, we pull it.',
       },
     ],
   },

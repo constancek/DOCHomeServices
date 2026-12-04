@@ -31,11 +31,11 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Cherry Grove',
-        body: 'A low eave still means a ladder on cold, slick ground, and that part is ours. We come out, talk through what you have in mind, send a sketched plan and a flat figure, and install once you approve. A single day finishes most homes. Every fastener is matched to the gutter or trim it grips and stays tight until the takedown. Roof work stops when ice forms, and January lows here run around 23°F, so an early booking pays off. Our calendar fills from November.',
+        body: 'A low eave still means a ladder on cold, slick ground, and that part is ours. We come out, talk through what you have in mind, send a sketched plan and a flat figure, and install once you approve, with a single day finishing most homes. Every fastener is matched to the gutter or trim it grips and stays tight until the takedown. Roof work stops when ice forms, and January lows here run around 23°F, so with our calendar filling from November, an early booking pays off.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Cherry Grove',
-        body: 'An eave, a shrub row and a lit drive can add up to more than one exterior circuit should carry, so the load is shared between circuits. GFCI protects every outside run, with weather-rated connectors. If a set has a split socket or a warm plug, unplug it until we can swap it out. We look after the lights through December and book the takedown with the install.',
+        body: 'An eave, a shrub row and a lit drive can add up to more than one exterior circuit should carry, so we share the load between circuits and put GFCI protection and weather-rated connectors on every outside run. If a set develops a split socket or a warm plug during the season, unplug it until we can swap it out, since we look after the lights through December. The takedown gets booked at the same time as the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Cherry Grove Choose Us for Holiday Lighting',

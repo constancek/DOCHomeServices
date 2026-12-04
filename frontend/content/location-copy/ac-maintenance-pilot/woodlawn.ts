@@ -31,7 +31,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'An owner with a building nobody has serviced in a while will see the clearest return. So will a buyer with no records, a unit where water keeps collecting, one with a new rattle, and rooms that cool unevenly. It isn’t money well spent on a system tuned up within the past year that runs normally. A unit that no longer cools, or has iced lines, needs AC Repair. If we’ve said a system is beyond saving, that budget belongs to AC Installation & Replacement. Tenants help most by keeping vents uncovered and reporting problems early.',
+        body: 'A building nobody has serviced in a while gives its owner the clearest return from a tune-up. A buyer with no records, a unit where water keeps collecting, one with a new rattle and rooms that cool unevenly come next, because each one points to a fault the visit can find. A system tuned up within the past year that runs normally isn’t worth the money. Once a unit stops cooling or its lines ice over, it needs AC Repair, and if we’ve said a system is beyond saving, that budget belongs to AC Installation & Replacement. Tenants help most by keeping vents uncovered and reporting problems early.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Woodlawn',

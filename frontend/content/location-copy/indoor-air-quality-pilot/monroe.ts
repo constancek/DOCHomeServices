@@ -31,11 +31,11 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In a house this new, equipment is worth buying when the readings back up what you feel, such as a child’s asthma flaring at night, dog hair drifting into corners, or a sealed second floor that smells stale by dinner. Winter static and cracked knuckles point to a humidifier. It’s not worth buying when the filter is choked, since replacing it may settle things. One stuffy room can often get by with a portable purifier, and mold from a leak needs the leak fixed first. Between visits, run the exhaust fans long enough to clear steam, keep vents and returns open and swap dirty filters.',
+        body: 'In a house this new, equipment is worth buying when the readings back up what you feel, such as a child’s asthma flaring at night, dog hair drifting into corners, or a sealed second floor that smells stale by dinner, while winter static and cracked knuckles point to a humidifier. It’s not worth buying when the filter is choked, since replacing it may settle things. Smaller problems have smaller answers too: one stuffy room can often get by with a portable purifier, and mold from a leak needs the leak fixed first. Between visits, run the exhaust fans long enough to clear steam, keep vents and returns open and swap dirty filters.',
       },
       {
         title: 'Humidity and Filtration for Homes in Monroe',
-        body: 'Summers along the I-75 corridor turn muggy, and once the furnace or heat pump settles into winter, a tight house dries out within weeks. A dehumidifier tied into the ducts handles the humid stretch, and a humidifier puts moisture back through the cold season. Fit a whole-home purifier or media filter at the air handler and every ducted room shares the benefit, with airborne germs and pet dander eliminated as the air circulates.',
+        body: 'Summers along the I-75 corridor turn muggy, and once the furnace or heat pump settles into winter, a tight house dries out within weeks. A dehumidifier tied into the ducts handles the humid stretch, and a humidifier puts moisture back through the cold season, so the house holds a steadier level all year. The same ductwork that carries that moisture control can clean the air too: fit a whole-home purifier or media filter at the air handler and every ducted room shares the benefit, with airborne germs and pet dander eliminated as the air circulates.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         q: 'How do I know when the furnace filter is due?',
-        a: 'Pull it and hold it to a window; grey, clogged pleats mean it’s due. Pets or heavy heating and cooling bring that day sooner. If it fills unusually fast, mention it when we test, because it often points to a dust source somewhere in the house.',
+        a: 'Pull it and hold it to a window; gray, clogged pleats mean it’s due. Pets or heavy heating and cooling bring that day sooner. If it fills unusually fast, mention it when we test, because it often points to a dust source somewhere in the house.',
       },
     ],
   },

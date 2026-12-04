@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const melbourne: LocationServiceCopy = {
   localParagraph:
-    'Melbourne is a small river city. Census figures date the median home to 1958, and nearly a third were standing by 1939, so screw-in fuses and undersized first-generation breaker panels still hang in plenty of basements. Over half of households heat electrically, a heavy draw for equipment that old. Our electrician tests the fuse block or breakers, the conductors feeding them and the meter socket before quoting. A single failed piece is all it takes, at times, and you’ll hear that. Your price is locked before anything comes down.',
+    'Melbourne is a small river city. Census figures date the median home to 1958, and nearly a third were standing by 1939, so screw-in fuses and undersized first-generation breaker panels still hang in plenty of basements. Over half of households heat electrically, a heavy draw for equipment that old. Our electrician tests the fuse block or breakers, the conductors feeding them and the meter socket before quoting, because at times a single failed piece is all it takes, and if that’s the case you’ll hear it. Your price is locked before anything comes down.',
   emergencyParagraph:
-    'Ring us for a fuse box or panel that reeks of burning, runs hot, sizzles, throws sparks or shows soot, or a breaker that won’t stay on. Dripping water inside it means hands off. Only touch a switch if you are dry and it’s cool. With smoke, walk out and dial 911. Most calls are seen same day, weekends too.',
+    'Call us for a fuse box or panel that reeks of burning, runs hot, sizzles, throws sparks or shows soot, or a breaker that won’t stay on. While you wait, keep your hands off a panel with water dripping inside it, and only touch a switch if you are dry and the panel is cool. If there is smoke, walk out and dial 911. Most calls are seen same day, weekends too.',
   commonIntro:
     'Along KY 8 and the side streets of Melbourne, owners of older houses usually notice one of these first:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Melbourne',
-        body: 'Our findings settle it, not the age of the house. A single failed breaker, one charred or slack connection, or a lone faulty circuit gets repaired, and the existing panel stays. Fuses, a box with no spare positions for what you need, heat damage, or a unit so old its parts are gone gets replaced. Both prices come to you. Ahead of calling, try a tripped handle once to see if it holds, and press the button on any GFCI receptacle in the bathroom, kitchen, garage or porch, because one of those can deaden several outlets downstream.',
+        body: 'Our findings settle it, not the age of the house. A single failed breaker, one charred or slack connection, or a lone faulty circuit gets repaired, and the existing panel stays. Fuses, a box with no spare positions for what you need, heat damage, or a unit so old its parts are gone means replacement. Both prices come to you so you can compare. Ahead of calling, try a tripped handle once to see if it holds, and press the button on any GFCI receptacle in the bathroom, kitchen, garage or porch, because one of those can deaden several outlets downstream.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Melbourne',
-        body: 'Sizing follows what your household draws now plus anything ahead, like a heat pump or a new room, rather than whatever the old label said. Sometimes the meter socket or service conductors must change too, which grows the job. The utility removes and resets the meter for the changeover. We pull the permit and arrange the inspection. You’ll know all of that before agreeing to a price.',
+        body: 'Sizing follows what your household draws now plus anything ahead, like a heat pump or a new room, rather than whatever the old label said. Looking at the whole load sometimes shows that the meter socket or service conductors must change too, which grows the job. For the changeover itself, the utility removes and resets the meter, while we pull the permit and arrange the inspection. You’ll know all of that, and what it adds, before agreeing to a price.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Electrical Panel Replacement',
@@ -54,7 +54,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'Could I change out my own panel in Melbourne?',
-        a: 'We’d strongly advise against it. Service wires remain live with the main off, the utility has to disconnect at the meter, and the job needs a permit plus an inspection. A licensed electrician gets it done safely and passes it the first time.',
+        a: 'We’d strongly advise against it. The service wires remain live even with the main off, so the utility has to disconnect at the meter before anyone can work safely, and the job also needs a permit plus an inspection. A licensed electrician coordinates all of that, gets the work done safely and passes it the first time.',
       },
     ],
   },

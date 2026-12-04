@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const taylorMill: LocationServiceCopy = {
   localParagraph:
-    'Duke Energy Kentucky or Owen Electric, depending on the street, will leave a disconnected house in Taylor Mill without power until our licensed electricians have repaired the owner’s part of the service and, nearly always, an inspector has approved it. Four in five homes here are detached, per Census figures, and most went up in the 1940s and 1950s or in the 1980s and 1990s. The first group often keeps its original panel; the second gets cut more often after storm damage. Diagnosis comes before a written price.',
+    'Duke Energy Kentucky or Owen Electric, depending on the street, will leave a disconnected house in Taylor Mill without power until our licensed electricians have repaired the owner’s part of the service and, nearly always, an inspector has approved it. Four in five homes here are detached, per Census figures, and most went up in the 1940s and 1950s or in the 1980s and 1990s. The first group often keeps its original panel, while the second gets cut more often after storm damage. Whichever kind of house you have, we diagnose the problem before you see a written price.',
   emergencyParagraph:
-    'When the service is cut, the furnace or air conditioner goes off, the sump pump can’t run, and the cost of waiting climbs. Stay well clear of a meter box sagging from the siding. A line down means ringing 911 and the utility first. We get to most calls in Taylor Mill on the day, weekends too.',
+    'When the service is cut in Taylor Mill, the furnace or air conditioner goes off, the sump pump can’t run, and the cost of waiting climbs. Stay well clear of a meter box sagging from the siding, and if a line is down, ring 911 and the utility first. We get to most calls here on the day, weekends too.',
   commonIntro:
     'Across the old and new detached houses of Taylor Mill, the cause is usually one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Taylor Mill',
-        body: 'With the power gone, we walk the service from the roof edge to the basement. Up top that’s the riser, service head and entrance cable; lower down it’s the meter socket, then the panel, ground rods and bonding. The fault we find decides between riser work, a new socket or a panel, and the permit follows from that. Grounding or bonding below current code gets corrected while the failure is being fixed, since an inspector will check. Permit and inspection are lined up with the repair. Once the meter is back, circuits are powered one by one, the panel is labelled, and you get anything worth watching in writing.',
+        body: 'With the power gone, we walk the service from the roof edge to the basement. Up top that means the riser, service head and entrance cable; lower down it means the meter socket, then the panel, ground rods and bonding. The fault we find decides between riser work, a new socket or a panel, and the permit follows from that choice. While the failure is being fixed, any grounding or bonding below current code gets corrected too, since an inspector will check it, and the permit and inspection are lined up with the repair. Once the meter is back, circuits are powered one by one, the panel is labeled, and you get anything worth watching in writing.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Taylor Mill',
-        body: 'A utility crew tags a service when it finds a panel past trusting, a ground that was never made or conductors in the open. The tag is an order to keep it off, not a waiting period, and patching what you can see won’t remove it. It comes down once our licensed electrician corrects the fault and an inspector signs. Keep the tag and any door hanger for us. The meter box, riser and panel are the owner’s, but a pulled or locked meter is not to be touched. Kentucky law makes that a criminal offence, and on a faulted service it would send power into gear already found unsafe.',
+        body: 'A utility crew tags a service when it finds a panel past trusting, a ground that was never made or conductors in the open. The tag is an order to keep it off, not a waiting period, and patching what you can see won’t remove it; it comes down once our licensed electrician corrects the fault and an inspector signs. Keep the tag and any door hanger for us. The meter box, riser and panel are the owner’s, but a pulled or locked meter is not to be touched, because Kentucky law makes that a criminal offense, and on a faulted service it would send power into gear already found unsafe.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Taylor Mill',
-        body: 'Inherited 1950s houses that sat unpowered a long time need more caution than a home lived in last month, because the panel and ground may be decades behind current code. One quick inspection is enough for some. Others turn into a panel replacement, and we’ll tell you which after looking. A straight refit costs the same labour, permit and inspection as a correctly sized modern service, so the quote carries both.',
+        body: 'Inherited 1950s houses in Taylor Mill that sat unpowered a long time need more caution than a home lived in last month, because the panel and ground may be decades behind current code. For some, one quick inspection is enough, while others turn into a panel replacement, and we’ll tell you which after looking. A straight refit costs the same labor, permit and inspection as a correctly sized modern service, so the quote carries both.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         q: 'Can I cut the meter lock and reconnect the power myself?',
-        a: 'No. The lock and meter are the utility’s, and in Kentucky tampering with them is a criminal offence. If a fault caused the cut, you’d also be feeding power into the equipment that failed. Reconnection follows the inspection.',
+        a: 'No. The lock and meter are the utility’s, and in Kentucky tampering with them is a criminal offense. If a fault caused the cut, you’d also be feeding power into the equipment that failed, which is why reconnection waits for the inspection.',
       },
     ],
   },

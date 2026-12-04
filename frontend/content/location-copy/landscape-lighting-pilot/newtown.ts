@@ -35,7 +35,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Newtown',
-        body: 'Head count and wire length set the price, and we quote it flat after walking the lot. Nearly every system here hangs off a 12-volt transformer, which costs little to run and is safe to work near. We bury cable rated for the ground, seal each joint against river-damp soil and mount the transformer on a GFCI outlet clear of drifts, with headroom for more. For line-voltage or a new circuit, we pull the permit where one is needed.',
+        body: 'Nearly every system here hangs off a 12-volt transformer, which costs little to run and is safe to work near. We bury cable rated for the ground, seal each joint against river-damp soil and mount the transformer on a GFCI outlet clear of drifts, with headroom for more. The price comes down to head count and wire length, and we quote it flat after walking the lot. Line-voltage fixtures or a new circuit are a different job, and for those we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newtown Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         q: 'What keeps yard lighting working through winter in Newtown?',
-        a: 'NOAA puts the January low at CVG around 23°F, and soil near the river stays damp all season. Wet-location fixtures, cable built for burial and sealed joints come through fine. A transformer sitting where snow piles up, or a wire nut buried in mud, does not.',
+        a: 'Wet-location fixtures, cable built for burial and sealed joints come through winter fine, and here they have to. NOAA puts the January low at CVG around 23°F, and soil near the river stays damp all season. A transformer sitting where snow piles up, or a wire nut buried in mud, does not hold up to that.',
       },
     ],
   },

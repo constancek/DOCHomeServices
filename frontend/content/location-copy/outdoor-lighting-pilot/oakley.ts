@@ -35,7 +35,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Oakley',
-        body: 'Duck Creek overflowed during the July 2026 flash flood, so if a yard lamp or transformer here went under, leave it off until it has been tested. For new work, we pull outdoor-listed cable, seal every splice, add GFCI protection and give the load its own breaker when it needs one. Trenching and indoor switches are on the quote. Inspection Bureau, Inc. (IBI) inspects electrical permits in Oakley, and we file the permit when the job calls for one.',
+        body: 'Duck Creek overflowed during the July 2026 flash flood, so if a yard lamp or transformer here went under, leave it off until it has been tested, since water can leave the wiring unsafe even after it dries. For new work, we pull outdoor-listed cable, seal every splice, add GFCI protection and give the load its own breaker when it needs one, and any trenching and indoor switches are spelled out on the quote. When the job calls for a permit, we file it, and Inspection Bureau, Inc. (IBI) inspects electrical permits in Oakley.',
       },
     ],
     whyTitle: 'Why Homeowners in Oakley Choose Us for Outdoor Lighting',

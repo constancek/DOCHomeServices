@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Hebron is young and sits beside the airport. Census figures for its ZIP area place the median home at 2002, and better than eight in ten date from 1990 on. Pipe that new offers roots few joints, so backups here mostly come from cooking fat or a stretch that dropped as fresh fill settled. Detached houses are the rule. Sometimes the plug sits out in the public sewer, which the camera reveals. You approve a written flat price before anything is cut or dug.',
+    'Hebron is young and sits beside the airport. Census figures for its ZIP area place the median home at 2002, and better than eight in ten date from 1990 on. Detached houses are the rule, and pipe that new offers roots few joints, so backups here mostly come from cooking fat or a stretch that dropped as fresh fill settled. Sometimes the plug sits out in the public sewer instead, which the camera reveals. Wherever it turns out to be, you approve a written flat price before anything is cut or dug.',
   emergencyParagraph:
-    'When sewage belches out of a basement drain or tub in Hebron, the kids and pets go elsewhere. Each flush and rinse adds to it, so all drains rest for now. Shut the house valve if it keeps coming and you can reach it on dry floor. Most calls see a plumber that same day, Saturdays and Sundays included.',
+    'When sewage belches out of a basement drain or tub in Hebron, move the kids and pets elsewhere. Each flush and rinse adds to the mess, so let all the drains rest for now, and if it keeps coming and you can reach the house valve from a dry floor, shut it. Most calls see a plumber that same day, Saturdays and Sundays included.',
   commonIntro:
     'Since most homes in Hebron are young, a struggling sewer line tends to give away these clues.',
   localFaqs: [
@@ -41,12 +41,12 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Hebron',
-        body: 'A snake opens a channel through the fat plug, or through the solids resting in a dip, and leaves the cause behind. The lateral fills in again on the same schedule. Homeowners in Hebron who have paid for that same snaking twice are buying a diagnosis nobody ran. A camera look tells you what is really in your pipe and what the right fix is.',
+        body: 'A snake opens a channel through the fat plug, or through the solids resting in a dip, and leaves the cause behind, so the lateral fills in again on the same schedule. Homeowners in Hebron who have paid for that same snaking twice are really paying for a diagnosis nobody ran. A camera look tells you what is in your pipe and what the right fix is, which ends the cycle of repeat visits.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'Licensed plumbers show you the footage instead of guessing, tell you whose side of the boundary the problem sits on, and keep what must be renewed apart from what can simply be cleared. The flat price comes first.',
+      'Licensed plumbers show you the footage instead of guessing and tell you whose side of the boundary the problem sits on. With that settled, we keep what must be renewed apart from what can simply be cleared, and the flat price comes first, before any of it starts.',
     sharedFaqs: [
       {
         q: 'What should I do right now if sewage backs up in Hebron?',

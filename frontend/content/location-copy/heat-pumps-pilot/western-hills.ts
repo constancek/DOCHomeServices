@@ -33,11 +33,11 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'A thermostat bumped onto cool during a warm spell fools plenty of Western Hills owners, so check that first. A filter gone gray chokes airflow; put in a new one. Your panel carries separate breakers for the outside cabinet and for the indoor furnace or air handler, and one trip shuts the system down. Kick fallen leaves and plowed snow back from the cabinet. Wisps of steam and a frosted coil while the fan sits idle mean defrost, nothing more. If heat comes back, skip the call. Phone when ice hangs on for hours or the auxiliary heat lamp never dims. You hear the diagnosis and approve a price first.',
+        body: 'Plenty of Western Hills owners get fooled by a thermostat bumped onto cool during a warm spell, so check that first. Next look at the filter, because one gone gray chokes airflow, and put in a new one. Your panel carries separate breakers for the outside cabinet and for the indoor furnace or air handler, and a trip on either one shuts the system down. Outside, kick fallen leaves and plowed snow back from the cabinet. Wisps of steam and a frosted coil while the fan sits idle mean defrost, nothing more. If heat comes back after those checks, skip the call. Phone when ice hangs on for hours or the auxiliary heat lamp never dims, and you hear the diagnosis and approve a price first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Western Hills?',
-        body: 'Go by the heat pump’s own age, printed on the outdoor unit’s label, not the house’s. A house from around 1960 tells you nothing about a heat pump that may have gone in last year or twenty years ago. A bad capacitor or fan motor on a sound unit is a repair. A leak that keeps coming back, or a dead compressor on an older unit, is where we price both options side by side. The permit office depends on which side of the city line you live on, and we take care of it. A unit losing ground shows up as a higher electric bill.',
+        body: 'Go by the heat pump’s own age, printed on the outdoor unit’s label, not the house’s, because a house from around 1960 tells you nothing about a heat pump that may have gone in last year or twenty years ago. A bad capacitor or fan motor on a sound unit is a repair. A leak that keeps coming back, or a dead compressor on an older unit, is where we price both options side by side, and a higher electric bill is how a unit losing ground shows itself. If you replace, the permit office depends on which side of the city line you live on, and we take care of it.',
       },
     ],
     whyTitle: 'Why Western Hills Homeowners Call Us',
@@ -50,7 +50,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Western Hills heat pump?',
-        a: 'A single worn part on an otherwise healthy outdoor unit points to repair. A seized compressor, or refrigerant that keeps escaping from an aging system, points toward something new. Because so many Western Hills homes keep a gas furnace as backup, you stay warm while weighing it, and we write up both numbers.',
+        a: 'A single worn part on an otherwise healthy outdoor unit points to repair, while a seized compressor, or refrigerant that keeps escaping from an aging system, points toward something new. Because so many homes in Western Hills keep a gas furnace as backup, you stay warm while weighing it, and we write up both numbers so the comparison sits on paper in front of you.',
       },
       {
         q: 'Why does my Western Hills heat pump blow cool air?',

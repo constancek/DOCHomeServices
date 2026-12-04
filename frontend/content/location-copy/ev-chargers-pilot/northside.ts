@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northside: LocationServiceCopy = {
   localParagraph:
-    'In Northside, the panel answers the charger question before the car does. More than half the homes were standing by 1939, Census figures show, and a house from that era may run on a modest service with little headroom for a 240-volt line. Roughly half are detached houses, the straightforward jobs when the car sleeps beside the house. Our first visit is a look inside that panel and a load calculation. If the dealer cord is enough, you’ll hear it, and the price is settled before we drill anything.',
+    'In Northside, the panel answers the charger question before the car does. More than half the homes were standing by 1939, Census figures show, and a house from that era may run on a modest service with little headroom for a 240-volt line. Roughly half are detached houses, which are the straightforward jobs when the car sleeps beside the house. So our first visit is a look inside that panel and a load calculation. If the dealer cord is enough, you’ll hear it, and either way the price is settled before we drill anything.',
   commonIntro:
     'Four situations tend to put a charger on the list for a house in Northside.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Northside',
-        body: 'A 1920s house in Northside can pass and a 1960s one can fail, so the load calculation is what we trust. Your furnace, cooling, dryer and range all go into the sum with the charger. Spare capacity earns a dedicated circuit. A shortfall gets two quotes, one for a load-management device and one for a panel or service upgrade, and the pick is yours. Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection here, and we file it.',
+        body: 'A 1920s house in Northside can pass and a 1960s one can fail, so the load calculation is what we trust rather than the house’s age. Your furnace, cooling, dryer and range all go into the sum with the charger. If spare capacity remains, the charger earns a dedicated circuit. A shortfall gets two quotes, one for a load-management device and one for a panel or service upgrade, and the pick is yours. Whichever route you take, Inspection Bureau, Inc. (IBI) handles electrical permit review and inspection here, and we file it.',
       },
     ],
     whyTitle: 'Why Homeowners in Northside Choose Us for EV Charger Installation',
@@ -52,7 +52,7 @@ export const northside: LocationServiceCopy = {
       },
       {
         q: 'What makes a Level 2 charger more than a weekend project in Northside?',
-        a: 'The sizing is the hard part. The wire and breaker have to suit the charger, and the panel’s total load has to be worked out first. Then the permit and the inspection follow. An undersized run heats up inside a wall where you can’t see it, so a licensed electrician should handle it.',
+        a: 'The sizing is the hard part. The wire and breaker have to suit the charger, the panel’s total load has to be worked out before anything is added, and then the permit and the inspection follow. Get the sizing wrong and an undersized run heats up inside a wall where you can’t see it, so a licensed electrician should handle it.',
       },
     ],
   },

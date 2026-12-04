@@ -35,7 +35,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Wyoming',
-        body: 'Census figures put gas heat in 86.9% of homes in Wyoming, so most houses pair a gas furnace with a central air conditioner that only works through the summer. That pairing needs us once, in spring. The few heat pumps in town heat as well as cool, so they get a second visit in the fall, when we test the reversing valve and defrost controls. A ductless mini-split gets its heads and filters cleaned.',
+        body: 'Census figures put gas heat in 86.9% of homes in Wyoming, so most houses pair a gas furnace with a central air conditioner that only works through the summer. That pairing needs us once, in spring, before the cooling season starts. The few heat pumps in town heat as well as cool, so they get a second visit in the fall, when we test the reversing valve and defrost controls. Where a house has a ductless mini-split, its heads and filters get cleaned on the visit too.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Book AC Maintenance With Us',

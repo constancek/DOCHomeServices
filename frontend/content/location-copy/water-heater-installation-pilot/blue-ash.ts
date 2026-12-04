@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'Blue Ash grew fastest in the 1980s, and Census figures put the median year built at 1981. Heaters in houses that age tend to be in a garage, an unfinished end of the basement or a laundry room, vented the ordinary way, so replacing one is rarely a fight. Over a quarter of units sit in apartment complexes, closet installs mostly. And if all yours wants is a gas control or an element, that’s the job we quote.',
+    'Blue Ash grew fastest in the 1980s, and Census figures put the median year built at 1981. Heaters in houses that age tend to be in a garage, an unfinished end of the basement or a laundry room, vented the ordinary way, so replacing one is rarely a fight. Over a quarter of units sit in apartment complexes, where the heaters are mostly closet installs that need a different approach. Not every visit ends in a new tank, either: if all yours wants is a gas control or an element, that’s the job we quote.',
   emergencyParagraph:
-    'Water under the tank: turn the cold supply off at the top, then the gas cock or breaker. A gas smell or a carbon monoxide alarm sends the family out the door before anyone touches a switch or the pilot; call the gas company outside. Infants, grandparents and the sick suffer first. Same-day swaps on most calls, weekends too.',
+    'If you find water under the tank, turn the cold supply off at the top, then the gas cock or breaker. A gas smell or a carbon monoxide alarm sends the family out the door before anyone touches a switch or the pilot, and the call to the gas company is made from outside. Infants, grandparents and the sick suffer first when the hot water stops, so we make same-day swaps on most calls, weekends too.',
   commonIntro:
     'In Blue Ash, where most houses date from the 1970s and 1980s, these signs mean replacement rather than repair:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Blue Ash',
-        body: 'Bring us the household, not the tank’s sticker. Four people sharing two and a half baths on a school morning need a different heater from a retired couple. Blue Ash has plenty of gas service and plenty of all-electric houses; whichever yours is, it normally stays that way. Gas jobs get the flue and supply pipe tested. Permits are on us where required, and the old tank rides away on our truck. Tankless is worth a look in a few newer houses. A cheaper repair, if one exists, gets mentioned first.',
+        body: 'Bring us the household, not the tank’s sticker, because four people sharing two and a half baths on a school morning need a different heater from a retired couple. Blue Ash has plenty of gas service and plenty of all-electric houses, and whichever yours is, it normally stays that way, with the flue and supply pipe tested on gas jobs. Tankless is worth a look in a few newer houses. Permits are on us where required, and the old tank rides away on our truck. Before any of that, if a cheaper repair exists, it gets mentioned first.',
       },
       {
         title: 'Financing a New Water Heater in Blue Ash',
-        body: 'If now is a bad month for a water heater, finance it. An instant credit decision comes with approval, and nothing extra is charged for paying ahead of schedule. Your flat-rate price is signed off before we drain the old tank, so the replacement goes ahead today. Owners of apartment buildings in Blue Ash can bundle several units’ heaters into the same financing.',
+        body: 'If now is a bad month for a water heater, finance it. An instant credit decision comes with approval, and nothing extra is charged for paying ahead of schedule. Because your flat-rate price is signed off before we drain the old tank, the replacement can go ahead today while the payments wait. Owners of apartment buildings in Blue Ash can bundle several units’ heaters into the same financing.',
       },
     ],
     whyTitle: 'Why Homeowners in Blue Ash Choose Us for Water Heater Installation',
     whyParagraph:
-      'Two-car garages, laundry rooms and apartment closets make up most of our installation work in Blue Ash. Licensed, insured technicians, a flat-rate quote you sign before we start, nothing extra for overtime, and if it’s not right, you don’t pay.',
+      'Two-car garages, laundry rooms and apartment closets make up most of our installation work in Blue Ash. Our technicians are licensed and insured, you sign a flat-rate quote before we start, there’s nothing extra for overtime, and if it’s not right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How is a new water heater priced in Blue Ash?',
@@ -50,7 +50,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         q: 'Is it worth fixing the original water heater in a house in Blue Ash?',
-        a: 'Worth fixing: a heater a few years old with a dead element, igniter or thermocouple. Not worth it: a tank wet from its own shell, rusty water from the hot side, the third service call in a year, or a family that now runs it dry. We write up both prices on one visit.',
+        a: 'It’s worth fixing a heater a few years old with a dead element, igniter or thermocouple. It isn’t worth fixing a tank wet from its own shell, one giving rusty water from the hot side, one on its third service call in a year, or one a family now runs dry. We write up both prices on one visit, so you can compare them side by side.',
       },
       {
         q: 'What size water heater should a home in Blue Ash have?',

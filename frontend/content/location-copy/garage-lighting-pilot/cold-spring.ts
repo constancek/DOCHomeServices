@@ -52,7 +52,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'What garage fixtures make sense for a house in Cold Spring?',
-        a: 'Cold-start LED shop lights, since even an attached garage gets chilly here in winter. The integrated type has no bulb to change. Wipe dust off the lens every so often, and when one eventually fails, replace the whole fixture.',
+        a: 'Cold-start LED shop lights, since even an attached garage gets chilly here in winter. The integrated type has no bulb to change, so upkeep comes down to wiping dust off the lens every so often, and when one eventually fails, you replace the whole fixture.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bridgetown: LocationServiceCopy = {
   localParagraph:
-    'Along the streets off Bridgetown Road, a typical patio is a slab or low deck poured beside the kitchen of a postwar house, lit by one fixture at the back door and maybe served by a single outlet. Census figures put the median home at 1962, and roughly nine in ten are owner-occupied. Those owners want to flip burgers and linger at the picnic table past dark. We check that lone outlet, plan a better feed if needed and quote it before any lawn gets cut.',
+    'Along the streets off Bridgetown Road, a typical patio is a slab or low deck poured beside the kitchen of a postwar house, lit by one fixture at the back door and maybe served by a single outlet. Census figures put the median home at 1962, and roughly nine in ten are owner-occupied, so most of these patios belong to people who want to flip burgers and linger at the picnic table past dark. One back-door fixture won’t carry that kind of evening, so we check that lone outlet, plan a better feed if needed and quote it before any lawn gets cut.',
   commonIntro:
     'Around Bridgetown, owners of postwar houses tend to call us about one of these four backyard frustrations.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Bridgetown',
-        body: 'Most slabs around Bridgetown sit fully open to sky, so whatever we mount there needs a wet rating. A sconce by the door covers only the threshold. Add a lamp trained on the grill, café strands or a pendant above the picnic table, and low path markers where concrete meets grass, and the whole patio becomes usable. Under a pergola with a solid top or an aluminum awning, damp-rated fixtures are fine. Strands clip onto a tensioned guide wire for strain relief, never left dangling by cord alone. If an exterior outlet dies, try its GFCI button and the breaker, then check strands for a broken socket.',
+        body: 'Most slabs around Bridgetown sit fully open to sky, so whatever we mount there needs a wet rating. A sconce by the door covers only the threshold, which leaves most of the patio dark. Add a lamp trained on the grill, café strands or a pendant above the picnic table, and low path markers where concrete meets grass, and the whole patio becomes usable. Under a pergola with a solid top or an aluminum awning, damp-rated fixtures are fine. Strands clip onto a tensioned guide wire for strain relief, never left dangling by cord alone. Later on, if an exterior outlet dies, try its GFCI button and the breaker, then check strands for a broken socket.',
       },
       {
         title: 'Patio Lighting Layouts in Bridgetown',
@@ -35,12 +35,12 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Bridgetown',
-        body: 'When that lone outlet sits on the wrong wall or shares a kitchen circuit, a dedicated run to the patio makes sense, usually tucked under a sliver of turf or routed through a soffit, with the cost explained ahead of time. Indoor switching means a toggle at the back door. GFCI covers each run, and splices close inside sealed boxes. NOAA logs about 100 freezing nights yearly, which ruins taped joints.',
+        body: 'When that lone outlet sits on the wrong wall or shares a kitchen circuit, a dedicated run to the patio makes sense, usually tucked under a sliver of turf or routed through a soffit, with the cost explained ahead of time. Indoor switching puts a toggle at the back door. GFCI covers each run, and splices close inside sealed boxes rather than under tape, because NOAA logs about 100 freezing nights yearly and that ruins taped joints.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Patio Lighting',
     whyParagraph:
-      'Our licensed electricians plan backyard lighting around grilling, eating and lingering at the table. Every added run gets GFCI and outdoor-grade cable, lamps carry the correct exposure rating, and your price is settled ahead of work.',
+      'Our licensed electricians plan backyard lighting around how you use it: grilling, eating and lingering at the table. Because the wiring lives outdoors, every added run gets GFCI and outdoor-grade cable, lamps carry the correct exposure rating, and your price is settled ahead of work.',
     sharedFaqs: [
       {
         q: 'How do you work out the price for patio lights in Bridgetown?',
@@ -48,11 +48,11 @@ export const bridgetown: LocationServiceCopy = {
       },
       {
         q: 'How long will backyard patio lighting take in Bridgetown?',
-        a: 'Most patio installs are done in a single day. Bringing a fresh circuit outside can mean a modest soffit opening or a thin strip of lifted sod, and we spell that out at the estimate. Hanging lamps onto a working outdoor circuit is far quieter.',
+        a: 'Most patio installs are done in a single day. How disruptive that day is depends on the power source. Hanging lamps onto a working outdoor circuit is quiet work, while bringing a fresh circuit outside can mean a modest soffit opening or a thin strip of lifted sod, and we spell that out at the estimate.',
       },
       {
         q: 'How do you keep slab and grill lights safe during rain in Bridgetown?',
-        a: 'Each outdoor run has GFCI protection, which trips once moisture opens a leakage path. Open-sky fixtures are wet-rated, and anything under an awning or solid pergola is damp-rated. Every connection closes inside a sealed weatherproof box, and café strands hang from a tensioned guide wire.',
+        a: 'Protection starts at the circuit, since each outdoor run has GFCI protection, which trips once moisture opens a leakage path. The fixtures are then matched to how much rain reaches them: open-sky fixtures are wet-rated, and anything under an awning or solid pergola is damp-rated. Every connection closes inside a sealed weatherproof box, and café strands hang from a tensioned guide wire.',
       },
     ],
   },

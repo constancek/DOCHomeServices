@@ -35,7 +35,7 @@ export const forestPark: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Forest Park',
-        body: 'Ranches and split-levels in Forest Park often light a kitchen and living room with just one or two overhead fixtures. In the kitchen, a ceiling light for the room plus pendants over the counter puts light where you cook. In the living room, sconces either side of the main fixture take care of the dark corners. LED fixtures cut power use, run cool and rarely need new bulbs.',
+        body: 'Ranches and split-levels in Forest Park often light a kitchen and living room with just one or two overhead fixtures, which leaves counters and corners in shadow. In the kitchen, a ceiling light for the room plus pendants over the counter puts light where you cook. In the living room, sconces either side of the main fixture take care of the dark corners. We use LED fixtures for both rooms, since they cut power use, run cool and rarely need new bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Forest Park Choose Us for Light Fixtures',

@@ -31,7 +31,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Northgate',
-        body: 'A long eave keeps the ladder moving down the front, often over cold or soggy lawn, and that is the part we take from your family. NOAA normals record about 100 nights a year at or below freezing around Cincinnati, and once ice coats the shingles, roof work stops, so reserve early. November books up fast. We meet on site for a consultation and estimate, finalize the design together, then install with fasteners that hold through winter wind and snow. Most homes are finished in a single day.',
+        body: 'A long eave keeps the ladder moving down the front, often over cold or soggy lawn, and that is the part we take off your family’s hands. NOAA normals record about 100 nights a year at or below freezing around Cincinnati, and once ice coats the shingles, roof work stops, so reserve early, before November books up. We meet on site for a consultation and estimate, finalize the design together, then install with fasteners that hold through winter wind and snow. Most homes are finished in a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Northgate',

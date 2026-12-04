@@ -27,11 +27,11 @@ export const cherryGrove: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Whole-Home Surge Protection in Cherry Grove',
-        body: 'Owners occupy nearly every house in Cherry Grove, so when a surge kills a heat pump board or a fridge, the bill lands on you. A protector at the panel shunts the excess voltage into the ground before any branch circuit carries it. That keeps the heat pump or furnace and the air conditioner shielded, spares the appliances and electronics, keeps smart thermostats and cameras working, and lowers the odds of a power spike starting a fire. Storms get the blame, yet grid switching and big appliances cycling cause most surges, in small doses, again and again. Thunder becomes less of a worry.',
+        body: 'Owners occupy nearly every house in Cherry Grove, so when a surge kills a heat pump board or a fridge, the bill lands on you. A protector at the panel shunts the excess voltage into the ground before any branch circuit carries it. That keeps the heat pump or furnace and the air conditioner shielded, spares the appliances and electronics, keeps smart thermostats and cameras working, and lowers the odds of a power spike starting a fire. Storms get the blame, yet grid switching and big appliances cycling cause most surges, in small doses, again and again, so the protector is doing its job on clear days as well. With that running in the background, thunder becomes less of a worry.',
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Cherry Grove',
-        body: 'Some owners in Cherry Grove need to protect only a television and a desktop, and for them a couple of solid outlet strips are the answer, not us. The panel device pays off where a heat pump or furnace, central air, appliances with electronic controls and a lot of connected gear share the service, and the strips still sit behind the TV and computer. Before deciding, consider that lights flickering or breakers tripping often can trace back to a loose termination or a worn breaker, which we rule out first. One big surge can leave a strip with nothing left to give.',
+        body: 'Some owners in Cherry Grove need to protect only a television and a desktop, and for them a couple of solid outlet strips are the answer, not us. The panel device pays off where a heat pump or furnace, central air, appliances with electronic controls and a lot of connected gear share the service, and the strips still sit behind the TV and computer as a second layer, though one big surge can leave a strip with nothing left to give. Before deciding, consider that lights flickering or breakers tripping often trace back to a loose termination or a worn breaker, which we rule out first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Cherry Grove',
@@ -52,7 +52,7 @@ export const cherryGrove: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t a homeowner install a whole-home surge protector?',
-        a: 'The protector connects next to live parts inside the panel, and one wrong move can shock you, while a weak connection leaves it doing nothing without any warning. A licensed electrician fits it to code and the maker’s instructions and then tests it. Hooking up plug-in strips is the homeowner’s share of the job.',
+        a: 'Because the protector connects next to live parts inside the panel, one wrong move can shock you, and a weak connection leaves it doing nothing without any warning, so you would never know the house had lost its protection. A licensed electrician fits it to code and the maker’s instructions and then tests it before the panel cover goes back on. Hooking up plug-in strips at your devices is the part of the job that belongs to the homeowner.',
       },
     ],
   },

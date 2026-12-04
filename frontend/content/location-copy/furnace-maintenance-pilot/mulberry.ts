@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'Mulberry is newer than most of the Milford area. Census figures put the median home at 1988, and fewer than four in ten are detached houses; the rest are townhouses, condos and apartments. So the furnace or air handler usually stands in a closet or utility room, often original, and needs filter, blower, burner and safety checks rather than chimney work. Electricity is the lead heating fuel, a figure that counts heat pumps. You get a flat price first, and plain word if nothing is needed.',
+    'Mulberry is newer than most of the Milford area. Census figures put the median home at 1988, and fewer than four in ten are detached houses; the rest are townhouses, condos and apartments. So the furnace or air handler usually stands in a closet or utility room, often original, and needs filter, blower, burner and safety checks rather than chimney work. Electricity is the lead heating fuel here, a figure that counts heat pumps, so our checks follow whichever system the closet holds. You get a flat price first, and plain word if nothing is needed.',
   commonIntro:
     'Around the condos and townhouses of Mulberry, these are what usually prompt a tune-up:',
   localFaqs: [
@@ -27,11 +27,11 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Mulberry',
-        body: 'Expect the filter checked first and swapped if it’s dirty. From there the blower: wheel cleaned, motor checked. We put the thermostat through a heating call and test the controls, snug the electrical connections, and make the limit switch, flame sensor and pressure switch each do their job. A gas furnace also gets its burners lit and watched, the igniter inspected, the heat exchanger examined for cracks, and the vent followed to its exit. Closet installs here leave little room, so we check clearance around the cabinet as well. Last comes a complete heating cycle. Repairs carry a price before work, and only your yes starts them.',
+        body: 'Expect the filter checked first and swapped if it’s dirty. Next comes the blower, where we clean the wheel and check the motor. We put the thermostat through a heating call and test the controls, snug the electrical connections, and make the limit switch, flame sensor and pressure switch each do their job. A gas furnace also gets its burners lit and watched, the igniter inspected, the heat exchanger examined for cracks, and the vent followed to its exit. Closet installs here leave little room, so we check clearance around the cabinet as well. Last comes a complete heating cycle to prove the parts work together. If any of this turns up a repair, it carries a price before work, and only your yes starts it.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Good reasons to book: a furnace with no record anyone can find, a townhouse you just moved into, a burning smell that outlasts the season’s first days, a new rattle or squeal, or short cycling that wasn’t there before. Owners renting several units cut trips by booking them together. Poor reasons: a furnace tuned up last fall that runs well. Cold air from the vents is a Furnace Repair call. If we’ve already found the heat exchanger cracked, the tune-up money belongs in the replacement fund. Homes on a heat pump get heat pump service instead, and boilers have their own.',
+        body: 'A visit makes sense for a furnace with no record anyone can find, a townhouse you just moved into, a burning smell that outlasts the season’s first days, a new rattle or squeal, or short cycling that wasn’t there before. Owners renting several units cut trips by booking them together. A furnace tuned up last fall that runs well is a poor reason to book. Cold air from the vents is a Furnace Repair call rather than a tune-up, and if we’ve already found the heat exchanger cracked, the tune-up money belongs in the replacement fund. Homes on a heat pump get heat pump service instead, and boilers have their own.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Mulberry',
@@ -40,7 +40,7 @@ export const mulberry: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mulberry Book Furnace Maintenance With Us',
     whyParagraph:
-      'Closet furnaces in condos and townhouses fill much of our fall schedule in Mulberry. Each employee is background-checked and drug-tested, technicians are licensed and insured, and you approve the flat price. Fall short, and we make it right.',
+      'Closet furnaces in condos and townhouses fill much of our fall schedule in Mulberry. Each employee is background-checked and drug-tested, technicians are licensed and insured, and you approve the flat price, so if a visit ever falls short of what that price promised, we make it right.',
     sharedFaqs: [
       {
         q: 'How is furnace maintenance priced in Mulberry?',
@@ -48,7 +48,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'How often does a furnace in Mulberry need a tune-up?',
-        a: 'Once a year, aimed at early fall. The National Weather Service lists the normal first freeze around October 25. A September appointment means a part we flag can be swapped before the nights turn cold enough to need steady heat.',
+        a: 'Once a year, aimed at early fall, because the National Weather Service lists the normal first freeze around October 25. A September appointment leaves time to swap any part we flag before the nights turn cold enough to need steady heat.',
       },
       {
         q: 'Is there furnace maintenance I can do myself in Mulberry?',

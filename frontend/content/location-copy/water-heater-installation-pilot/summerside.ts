@@ -4,13 +4,13 @@ export const summerside: LocationServiceCopy = {
   localParagraph:
     'In Summerside, a new water heater usually takes the place of one in a house or condo put up between the 1960s and the 1990s. By Census figures, 34.5% of homes are in complexes of five-plus units, so plenty of tanks live in a small apartment closet, one per unit, with little clearance for the swap. Houses and townhouses tend to keep theirs in a basement, garage or utility room, which is a simpler job. Before quoting a new tank, we check whether a repair would do.',
   emergencyParagraph:
-    'If an apartment tank leaks, shut its cold inlet on top and cut the fuel or power. Gas smell in the hallway: leave, touch no light or pilot, call the gas company outdoors. Carbon monoxide detector sounding: nobody stays. Newborns, older parents and anyone ill feel it first; most tanks get swapped same day, weekends included.',
+    'If an apartment tank leaks, shut its cold inlet on top and cut the fuel or power. If there’s a gas smell in the hallway, leave without touching a light or pilot and call the gas company from outdoors, and if a carbon monoxide detector sounds, nobody stays. Newborns, older parents and anyone ill feel the loss of hot water first, so most tanks get swapped the same day, weekends included.',
   commonIntro:
     'In apartments and houses in Summerside, these signs mean a tank is close to done:',
   localFaqs: [
     {
       q: 'Is a dead water heater in a rented apartment in Summerside the landlord’s job?',
-      a: 'Yes, the owner’s or the management office’s. Under Ohio’s ORC 5321.04, landlords must keep the appliances they supply in good and safe working order and supply reasonable amounts of hot water. Put your request in writing. If the complex runs one big central heater, it’s wholly theirs. We install water heaters, not leases.',
+      a: 'Yes, the owner’s or the management office’s. Under Ohio’s ORC 5321.04, landlords must keep the appliances they supply in good and safe working order and supply reasonable amounts of hot water, so put your request to them in writing. If the complex runs one big central heater, it’s wholly theirs to handle. We install water heaters, not leases.',
     },
     {
       q: 'Does a water heater swap in Summerside need a permit?',
@@ -29,11 +29,11 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Summerside',
-        body: 'A new tank brings hot water back quicker and holds it steady, which a small apartment closet unit needs more than most. The install also gives you a new shutoff valve, a new relief valve and fresh connections, plus a checked or renewed vent on gas models. Fewer old fittings means less chance of a leak, and in a stacked building that protects the neighbor below as much as you. For the houses from the 1970s and 1980s, we size the heater for the people living there now.',
+        body: 'A new tank brings hot water back quicker and holds it steady, which a small apartment closet unit needs more than most. The install also gives you a new shutoff valve, a new relief valve and fresh connections, plus a checked or renewed vent on gas models. Fewer old fittings means less chance of a leak, and in a stacked building that protects the neighbor below as much as you. The houses from the 1970s and 1980s get the same care, with the heater sized for the people living there now rather than matched to the old tank.',
       },
       {
         title: 'Choosing the Right New Water Heater in Summerside',
-        body: 'Size comes from how many people live in the place and when they use hot water, so the old tank tells us little. A one-bedroom apartment and a three-bathroom house want very different heaters. Gas service is common in Summerside; whatever fuel the home has now, the new heater uses too. A gas model’s flue and supply line get looked over before it’s lit. Tankless can work in a house but rarely fits an apartment closet. We pull any permit needed and take the old tank with us when we leave.',
+        body: 'Size comes from how many people live in the place and when they use hot water, so the old tank tells us little; a one-bedroom apartment and a three-bathroom house want very different heaters. Gas service is common in Summerside, and whatever fuel the home has now, the new heater uses too, which is why a gas model’s flue and supply line get looked over before it’s lit. Tankless can work in a house but rarely fits an apartment closet. Once the right heater is in, we pull any permit needed and take the old tank with us when we leave.',
       },
       {
         title: 'Financing a New Water Heater in Summerside',
@@ -54,7 +54,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'How do I figure out the water heater size for my home?',
-        a: 'Think about your busiest hour. The number of people showering then, the bathrooms in use and any laundry running all add up. That sets the size. The tank you have now is only a clue, since the last owner’s household may have been different.',
+        a: 'Think about your busiest hour. The number of people showering then, the bathrooms in use and any laundry running all add up, and that total sets the size. The tank you have now is only a clue, since the last owner’s household may have been different.',
       },
     ],
   },

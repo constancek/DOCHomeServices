@@ -40,7 +40,7 @@ export const southFairmount: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in South Fairmount Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Damp cellars and dusty old ducts are most of what we see in South Fairmount, in houses and apartment blocks alike. Each technician holds a license and insurance, and each employee has passed a background check and drug test.',
+      'Damp cellars and dusty old ducts are most of what we see in South Fairmount, in houses and apartment blocks alike, and the people we send into them are vetted. Each technician holds a license and insurance, and each employee has passed a background check and drug test.',
     sharedFaqs: [
       {
         q: 'How much does indoor air quality work cost in South Fairmount?',
@@ -52,7 +52,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         q: 'How often should I change the furnace filter in my home?',
-        a: 'Go by how it looks, not by a date. A filter in a dusty old house, with a dog or cat, or behind a system that runs most of the summer and winter fills up quicker. Slide it out now and then; once it has turned grey and matted, put in a fresh one.',
+        a: 'Go by how it looks, not by a date, because how fast a filter fills depends on the house. One in a dusty old house, with a dog or cat, or behind a system that runs most of the summer and winter fills up quicker. Slide it out now and then, and once it has turned gray and matted, put in a fresh one.',
       },
     ],
   },

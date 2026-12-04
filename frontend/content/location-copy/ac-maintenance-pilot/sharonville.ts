@@ -12,7 +12,7 @@ export const sharonville: LocationServiceCopy = {
     },
     {
       q: 'I rent in Sharonville. Who arranges maintenance on the AC?',
-      a: 'If cooling was part of the rental, upkeep is the owner’s job. Ohio’s ORC 5321.04 (A)(4) makes landlords keep supplied air conditioning in good and safe working order. Email or write the office about weak cooling and keep the message. We service air conditioners, not leases, so management books us.',
+      a: 'If cooling was part of the rental, upkeep is the owner’s job, because Ohio’s ORC 5321.04 (A)(4) makes landlords keep supplied air conditioning in good and safe working order. When the cooling turns weak, email or write the office and keep a copy of the message as your record. Management then books us, since we service air conditioners, not leases.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Worth it means a system nobody has serviced, a home you’ve just bought, water by the air handler, a drain backing up, a new buzz, rooms that won’t even out, or a complex full of units needing one spring round. Not worth it means an AC we already saw within the year that runs normally. If cooling has stopped or ice is forming, book AC Repair. If we’ve called a system worn out, your money goes further through AC Installation & Replacement. Window units are outside what we do. Between visits, swap dirty filters and keep the pad clear. Once each year is our advice.',
+        body: 'A visit is worth it for a system nobody has serviced, a home you’ve just bought, water by the air handler, a drain backing up, a new buzz, rooms that won’t even out, or a complex full of units needing one spring round. It isn’t worth it for an AC we already saw within the year that runs normally. Some problems belong under another service: if cooling has stopped or ice is forming, book AC Repair, and if we’ve called a system worn out, your money goes further through AC Installation & Replacement. Window units are outside what we do. Between visits, swap dirty filters and keep the pad clear, and plan on a tune-up once each year, which is our advice.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Sharonville',

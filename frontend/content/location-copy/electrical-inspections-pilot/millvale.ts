@@ -27,16 +27,16 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Owners in Millvale tend to book us between tenants, after a burst pipe or storm leak reached wiring, or before putting in electric appliances that draw a lot. Flickering on several circuits or a breaker that keeps tripping points to a visit. A tripped GFCI is a different matter: press reset, then try the kitchen, bath and outdoor ones, since one can cut power to outlets down the line. If a single breaker resets and stays on, or a lamp plugs into a switched outlet, nothing is wrong. We test everything and leave a written report.',
+        body: 'Owners in Millvale tend to book us between tenants, after a burst pipe or storm leak reached wiring, or before putting in electric appliances that draw a lot, and flickering on several circuits or a breaker that keeps tripping also points to a visit. A tripped GFCI is a different matter: press reset, then try the kitchen, bath and outdoor ones, since one can cut power to outlets down the line. Likewise, if a single breaker resets and stays on, or a lamp plugs into a switched outlet, nothing is wrong. When we do come out, we test everything and leave a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Millvale?',
-        body: 'With housing this new, a full rewire is seldom the answer, but we go by what we find. Most findings are repairs: a loose connection, a worn receptacle, a bath or kitchen circuit missing GFCI protection. A panel that has failed or can’t carry the units’ loads gets replaced, and in buildings from the 1950s we check for older wiring before quoting anything bigger. Our visit is a safety inspection. The official one comes with permitted work, and we pull the permit and arrange it. The report goes to the owner, who decides what to fix and who fixes it.',
+        body: 'With housing this new, a full rewire is seldom the answer, but we go by what we find. Most findings are repairs: a loose connection, a worn receptacle, a bath or kitchen circuit missing GFCI protection. A panel that has failed or can’t carry the units’ loads gets replaced, and in buildings from the 1950s we check for older wiring before quoting anything bigger. Our visit is a safety inspection, not the official one; that comes with permitted work, and we pull the permit and arrange it. The report goes to the owner, who decides what to fix and who fixes it.',
       },
     ],
     whyTitle: 'Why Millvale Landlords and Managers Call Us',
     whyParagraph:
-      'Owners with several Millvale units need findings they can act on between tenants, not a vague list. Our electricians are licensed and insured, pass background checks and drug tests, and quote every fix at a flat rate.',
+      'Owners with several units in Millvale need findings they can act on between tenants, not a vague list. The electricians who write those findings are licensed and insured, pass background checks and drug tests, and quote every fix at a flat rate.',
     sharedFaqs: [
       {
         q: 'How is an electrical inspection priced in Millvale?',

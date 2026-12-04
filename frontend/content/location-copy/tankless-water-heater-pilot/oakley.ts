@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Oakley is a mix: Census figures put 47.7% of homes before 1940, while 12.5% are from 2000 on, many of them apartment buildings. A pre-war house in Oakley usually takes the tankless unit on its basement wall, with a heavier pipe brought over from the gas meter and a fresh sidewall vent, because the furnace flue isn’t shared. Newer apartments are closet installs, and the owner decides. Just over half of homes are rented. Price comes first, before we touch anything.',
+    'Oakley is a mix: Census figures put 47.7% of homes before 1940, while 12.5% are from 2000 on, many of them apartment buildings. A pre-war house in Oakley usually takes the tankless unit on its basement wall, with a heavier pipe brought over from the gas meter and a fresh sidewall vent, because the furnace flue isn’t shared. Newer apartments are closet installs, and with just over half of homes rented, the owner is often the one who decides. In either kind of building, the price comes first, before we touch anything.',
   emergencyParagraph:
-    'Water dripping off the heater: turn the handle on its cold feed, then the gas or the circuit. Rotten-egg smell: go, leave every switch alone, phone the gas company once out. Carbon monoxide alarm: same rule. Infants, older relatives and anyone unwell can’t go without hot water. Same day on most calls, weekends included.',
+    'If water is dripping off the heater, turn the handle on its cold feed, then shut the gas or the circuit. If you notice a rotten-egg smell, go, leave every switch alone, and phone the gas company once you’re out, and a carbon monoxide alarm calls for the same rule. Infants, older relatives and anyone unwell can’t go without hot water, so we come the same day on most calls, weekends included.',
   commonIntro:
     'Most tankless calls we take in Oakley begin with one of these:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Oakley',
-        body: 'Gas service is common in Oakley, so most switches here are gas. Instead of keeping a store of hot water, a tankless unit fires as water moves through, and a family taking showers one after another doesn’t wait for recovery. It mounts on a wall. What tells us if it fits: how many fixtures you run together, whether the gas meter can feed a bigger line and a vent can get outside, and panel headroom on electric. A small household with a working tank should keep it. Permits go through the City of Cincinnati Department of Buildings & Inspections, and financing comes with a fast credit answer.',
+        body: 'Gas service is common in Oakley, so most switches here are gas. Instead of keeping a store of hot water, a tankless unit fires as water moves through, so a family taking showers one after another doesn’t wait for recovery, and it mounts on a wall rather than standing on the floor. Whether it fits your house comes down to how many fixtures you run together, whether the gas meter can feed a bigger line and a vent can get outside, and panel headroom on electric. A small household with a working tank should keep it. Permits go through the City of Cincinnati Department of Buildings & Inspections, and financing comes with a fast credit answer.',
       },
       {
         title: 'Tankless Water Heater Repair in Oakley, and When You Don’t Need It',
-        body: 'Check the circuit breaker, and the gas handle, which should line up with the pipe. Gas tankless units also need electricity for the controls, so an outlet trip or a power cut shuts them off. Low pressure at the hot taps can mean a clogged strainer at the cold inlet; rinse it. A faucet turned on only a little might not fire the unit, and a short cold spell between showers is normal. Bring us in for a code that keeps returning, temperatures that won’t settle, a heater that quits mid-shower, ignition or flame sensor faults, scale, or a weep at the valves. We price repair against a new heater.',
+        body: 'Start with two quick checks: the circuit breaker, and the gas handle, which should line up with the pipe. Gas tankless units also need electricity for the controls, so an outlet trip or a power cut shuts them off too. If the hot taps run at low pressure, the strainer at the cold inlet may be clogged; rinse it. A faucet turned on only a little might not draw enough to fire the unit, and a short cold spell between showers is normal. Beyond those, bring us in for a code that keeps returning, temperatures that won’t settle, a heater that quits mid-shower, ignition or flame sensor faults, scale, or a weep at the valves, and we price repair against a new heater.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Oakley',
-        body: 'A year of use leaves mineral scale inside any heat exchanger. On the service visit we circulate descaling solution through it with a small pump on the unit’s service connections, then clean the cold inlet strainer and check flow and heat at a faucet. Gas models also get the flue pipe and condensate line inspected. A heater in a basement that once took on water also gets its controls tested.',
+        body: 'A year of use leaves mineral scale inside any heat exchanger, and the service visit is built around clearing it. We circulate descaling solution through the exchanger with a small pump on the unit’s service connections, then clean the cold inlet strainer and check flow and heat at a faucet. Gas models also get the flue pipe and condensate line inspected, and a heater in a basement in Oakley that once took on water gets its controls tested too.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Oakley Choose Us for Tankless Water Heaters',

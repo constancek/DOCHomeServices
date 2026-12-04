@@ -49,16 +49,16 @@ const helps = [
 
 const process = [
   { title: 'Initial System Inspection', text: 'We check the overall condition of your water heater (system age, current performance, and visible wear) and confirm the safety parts are installed correctly.' },
-  { title: 'Drain & Flush the Tank', text: 'Sediment buildup is a common problem. We flush the tank through the drain valve, running cold water through the system to push debris out so the unit heats more efficiently.' },
-  { title: 'Anode Rod Check', text: 'The anode rod protects the tank from rust and corrosion. We inspect it and recommend replacement if it is worn. A healthy rod helps extend the life of the tank.' },
-  { title: 'Final Testing & Optimization', text: 'After service we test the system: water temperature, pressure-relief valve function, and the burner or heating element, for steady, reliable hot water.' },
+  { title: 'Drain & Flush the Tank', text: 'Sediment buildup is a common problem, and it gets in the way of heating. We flush the tank through the drain valve, running cold water through the system to push the debris out, so the unit heats more efficiently once it is clear.' },
+  { title: 'Anode Rod Check', text: 'The anode rod protects the tank from rust and corrosion, and it wears down over the years as it does that job. We inspect it on every visit and recommend replacement if it is worn, because keeping a healthy rod in place helps extend the life of the tank.' },
+  { title: 'Final Testing & Optimization', text: 'Once the flush and anode check are done, we test the system as a whole. We check the water temperature, the pressure-relief valve function, and the burner or heating element, so the unit we leave behind delivers steady, reliable hot water.' },
 ];
 
 
 const faqs = [
   { q: 'What regular maintenance does a water heater need?', a: 'The essentials are an annual flush to clear sediment, an anode-rod inspection, a test of the temperature-and-pressure relief valve, and a check of the thermostat and burner or heating element.' },
   { q: 'How often should I have my water heater inspected or flushed?', a: 'Once a year is the standard recommendation, more often if you have hard water, which is common across the area and speeds up sediment buildup.' },
-  { q: 'What are the benefits of water heater maintenance?', a: 'Better efficiency and steadier temperatures, a longer system life, fewer surprise breakdowns, and lower energy bills, plus the safety check on the relief valve and discharge pipe.' },
+  { q: 'What are the benefits of water heater maintenance?', a: 'Maintenance gives you better efficiency and steadier temperatures, which over time adds up to a longer system life, fewer surprise breakdowns, and lower energy bills. Each visit also includes the safety check on the relief valve and discharge pipe.' },
   { q: 'How can I tell if my water heater needs servicing?', a: 'Running out of hot water faster, popping or rumbling noises, discolored water, higher bills, or simply not having had it serviced in over a year are all good reasons to book a tune-up.' },
   { q: 'What happens if I skip water heater maintenance?', a: 'Sediment keeps building up, efficiency drops, and the tank wears out faster, raising the risk of leaks and early failure. Skipping service can also void the manufacturer’s warranty.' },
 ];
@@ -117,9 +117,10 @@ export default function WaterHeaterMaintenancePage() {
             Water heater maintenance across {site.serviceArea} mostly comes down to sediment. Greater
             Cincinnati Water Works lists hardness at 126 to 140 mg/L, and the minerals in that water
             settle at the bottom of the tank, where they trap heat and make the burner or elements work
-            harder. A yearly visit flushes that out, checks the anode rod, and tests the temperature and
-            pressure relief valve. Anything that needs fixing gets a price first, and nothing is
-            replaced unless you say so.
+            harder. A yearly visit flushes that layer out before it hardens, and while the tank is
+            open to us we also check the anode rod and test the temperature and pressure relief
+            valve. If any of those checks turns up a part that needs fixing, you get a price for it
+            first, and nothing is replaced unless you say so.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
@@ -135,8 +136,9 @@ export default function WaterHeaterMaintenancePage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            Maintenance also helps ensure safety parts like the temperature-and-pressure relief valve
-            and discharge pipe work as they should.
+            Beyond efficiency and tank life, maintenance also helps ensure safety parts like the
+            temperature-and-pressure relief valve and discharge pipe work as they should, since those
+            are the parts that let a tank release pressure safely instead of building it up.
           </p>
         </MainWithSidebar>
       </section>
@@ -145,7 +147,7 @@ export default function WaterHeaterMaintenancePage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/wh-signs.webp)' }}
             role="img"
             aria-label="Technician inspecting a water heater"
@@ -181,8 +183,9 @@ export default function WaterHeaterMaintenancePage() {
               Comprehensive Water Heater Inspections
             </h2>
             <p className="mt-4 text-base leading-relaxed text-white/90">
-              Every tune-up includes a full inspection. Our technicians check the parts that most
-              often cause problems. During an inspection, we look at:
+              Every tune-up includes a full inspection, and our technicians spend that time on the
+              parts that most often cause problems on a water heater. During an inspection, we look
+              at:
             </p>
             <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
               {inspection.map((i) => (
@@ -197,7 +200,7 @@ export default function WaterHeaterMaintenancePage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician reviewing a water heater inspection with a homeowner"
@@ -228,8 +231,9 @@ export default function WaterHeaterMaintenancePage() {
         <div className="container-page max-w-4xl">
           <h2 className="section-title text-brand-700">Our Water Heater Tune-Up Process</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            We take a detailed, step-by-step approach to keep your water heater operating efficiently.
-            Here is how our tune-up process works:
+            Each tune-up follows the same steps in the same order, so nothing on your water
+            heater gets skipped and it keeps operating efficiently. Here is how our tune-up
+            process works:
           </p>
           <div className="mt-6 space-y-6">
             {process.map((p, i) => (
@@ -248,7 +252,7 @@ export default function WaterHeaterMaintenancePage() {
           {/* Why us */}
           <h2 className="mt-12 section-title text-brand-700">Why Choose {site.name} for a Tune-Up</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            A yearly tune-up mostly comes down to two jobs: flushing sediment and checking the anode rod before the tank starts to rust. Hard water across the area speeds up sediment buildup, and skipping service can void the manufacturer’s warranty.
+            A yearly tune-up mostly comes down to two jobs: flushing sediment and checking the anode rod before the tank starts to rust. Both matter more here than in many places, because hard water across the area speeds up sediment buildup and wears through that rod. Keeping the visits regular protects your coverage as well, since skipping service can void the manufacturer’s warranty.
           </p>
 
         </div>

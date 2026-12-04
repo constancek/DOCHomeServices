@@ -27,7 +27,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Rule out the simple causes first. Kitchen, bathroom, basement and outdoor outlets often hang off one GFCI, so when they all quit, find that one and reset it. A breaker that trips once and then holds isn’t a fault. A dead outlet might just be on a wall switch. You need us for a fuse box still in use, two-prong outlets in every room, cords snaking under rugs as wiring, flicker on several circuits, or an old house about to be bought, sold or handed to a new tenant.',
+        body: 'Rule out the simple causes first. Kitchen, bathroom, basement and outdoor outlets often hang off one GFCI, so when they all quit, find that one and reset it. A breaker that trips once and then holds isn’t a fault, and a dead outlet might just be on a wall switch. Past those checks, you need us for a fuse box still in use, two-prong outlets in every room, cords snaking under rugs as wiring, flicker on several circuits, or an old house about to be bought, sold or handed to a new tenant.',
       },
       {
         title: 'Inspection, Repair or Rewire in Camp Washington?',
@@ -36,7 +36,7 @@ export const campWashington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Camp Washington Owners and Landlords Call Us',
     whyParagraph:
-      'Camp Washington owners are often landlords keeping old houses rentable on a budget. We sort findings into urgent and can-wait, price each one flat, and leave the choice with you. Licensed, insured technicians.',
+      'Camp Washington owners are often landlords keeping old houses rentable on a budget, so our licensed, insured technicians sort findings into urgent and can-wait. Each item gets a flat price, and the choice of what to fix and when stays with you.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Camp Washington?',

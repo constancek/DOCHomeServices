@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const erlanger: LocationServiceCopy = {
   localParagraph:
-    'The call we get most from Erlanger is a main drain that has quit, so the tub fills with grey water when the washer drains or the lowest toilet bubbles over. Census figures show nearly six in ten homes built before 1980 and about three households in ten renting, many in mid-sized apartment buildings. Tenants should go to their manager first, and owners can ring us directly. Either way, we contain the mess, then fix a flat price before the repair begins.',
+    'The call we get most from Erlanger is a main drain that has quit, so the tub fills with gray water when the washer drains or the lowest toilet bubbles over. Census figures show nearly six in ten homes here were built before 1980, and about three households in ten rent, many in mid-sized apartment buildings, so who makes the call depends on whether you own. Tenants should go to their manager first, and owners can ring us directly. Either way, we contain the mess, then fix a flat price before the repair begins.',
   emergencyParagraph:
-    'Wastewater across a floor where toddlers crawl, or a split line soaking the ceiling of a finished room, costs more each hour. NOAA normals put the Cincinnati area at about 100 freezing nights a year, and pipe near an outside wall cracks on the worst of them. Most addresses in Erlanger get a plumber that day, Sundays no exception.',
+    'Wastewater across a floor where toddlers crawl, or a split line soaking the ceiling of a finished room, costs more each hour. Cold adds to the risk, since NOAA normals put the Cincinnati area at about 100 freezing nights a year, and pipe near an outside wall cracks on the worst of them. Most addresses in Erlanger get a plumber that day, Sundays no exception.',
   commonIntro:
     'Mid-century houses, apartment buildings and some mobile homes share Erlanger, and these four emergencies come up across all of them.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const erlanger: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in Erlanger and water is coming from the unit above. Who do I call?',
-      a: 'Tell the manager or the upstairs neighbour first so the water can be shut off at its source. Move what you can out of the way and keep clear of light fittings that are wet. Management can call us straight away, and we find the leak, stop it and agree a price with the owner.',
+      a: 'Tell the manager or the upstairs neighbor first so the water can be shut off at its source. While you wait, move what you can out of the way and keep clear of any light fixtures that are wet. Management can call us straight away, and we find the leak, stop it and agree a price with the owner.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Erlanger',
-        body: 'Blocked mains top our list in this city, and they show themselves as a run of fixtures gurgling and backing up, or grey water climbing into a tub. Clearing the line comes first, and a camera goes down if the clog keeps returning. Heaters in busy homes quit by dripping from the tank or delivering only cold water, so we repair, swap or install tank and tankless units within the day where possible. A toilet that floods its floor, or pressure that collapses across the house, is made safe quickly and then fixed properly.',
+        body: 'Blocked mains top our list in this city, and they show themselves as a run of fixtures gurgling and backing up, or gray water climbing into a tub. Clearing the line comes first, and a camera goes down if the clog keeps returning. Water heaters are the next big call: in busy homes they quit by dripping from the tank or delivering only cold water, so we repair, swap or install tank and tankless units within the day where possible. A toilet that floods its floor, or pressure that collapses across the house, is made safe quickly and then fixed properly.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Erlanger',
-        body: 'Turn off the house main. Most places here have it by the heater or on the incoming pipe behind the front wall, and apartment managers can close the riser. Tenants should close the valve at the fixture. Keep everyone away from dirty water, especially children and pets, and lift belongings out of the wet. If there is any smell of gas, leave and call the gas utility or 911 from outside. We’ll stay on the phone.',
+        body: 'Start by turning off the house main, which in most places here sits by the heater or on the incoming pipe behind the front wall; apartment managers can close the riser, and tenants should close the valve at the fixture. Once the water stops, keep everyone away from the dirty water, especially children and pets, and lift belongings out of the wet. Any smell of gas comes before all of that: leave and call the gas utility or 911 from outside. We’ll stay on the phone while you do it.',
       },
     ],
     whyTitle: 'Why Homeowners and Renters in Erlanger Call Us for Emergency Plumbing',

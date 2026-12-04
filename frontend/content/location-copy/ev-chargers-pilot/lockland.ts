@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'In Lockland, which grew beside the canal locks, close to half the housing was standing by 1939, Census figures show. Plenty of those houses still rely on whatever service the first owners had, which can leave little slack for a 240-volt line. About two in three homes stand on their own lot, so the charger usually mounts on the house. Our first visit is a panel look and a load calculation. If the cord in your trunk is plenty, you hear that, and the price is fixed before wiring begins.',
+    'In Lockland, which grew beside the canal locks, close to half the housing was standing by 1939, Census figures show. Plenty of those houses still rely on whatever service the first owners had, which can leave little slack for a 240-volt line. About two in three homes stand on their own lot, so the charger usually mounts on the house. With services that old, our first visit is a panel look and a load calculation. If the cord in your trunk is plenty, you hear that, and the price is fixed before wiring begins.',
   commonIntro:
     'In Lockland, century-old houses share the village with apartment blocks, and these four requests come up most:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Lockland',
-        body: 'Not everyone in Lockland needs a 240-volt line. If your week is a handful of short errands and the car sits near a sound outlet overnight, the slow cord that shipped with it can keep up, and we’ll say so. That cord trickles in only a few miles for each hour plugged in. Daily I-75 commutes or a second EV tip it toward Level 2 on a dedicated circuit. Make sure nothing else shares the cord’s outlet, keep extension cords out of it entirely, and retire any receptacle that feels loose or warm. A car parked at the curb usually can’t be served from the house.',
+        body: 'Not everyone in Lockland needs a 240-volt line. If your week is a handful of short errands and the car sits near a sound outlet overnight, the slow cord that shipped with it can keep up, and we’ll say so. That cord trickles in only a few miles for each hour plugged in, though, so daily I-75 commutes or a second EV tip it toward Level 2 on a dedicated circuit. If you stay on the cord, make sure nothing else shares its outlet, keep extension cords out of it entirely, and retire any receptacle that feels loose or warm. Either way, a car parked at the curb usually can’t be served from the house.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Lockland',
@@ -40,11 +40,11 @@ export const lockland: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Lockland Choose Us for EV Charger Installation',
     whyParagraph:
-      'Before any recommendation, a licensed electrician opens your panel and totals what the house already pulls. You get a blunt verdict on upgrade versus load control, then a code-built install at the number you signed.',
+      'Before any recommendation, a licensed electrician opens your panel and totals what the house already pulls. That total decides the blunt verdict you get on a panel upgrade versus load control, and the charger is then installed to code at the number you signed.',
     sharedFaqs: [
       {
         q: 'What decides the charger quote for a house in Lockland?',
-        a: 'The number moves with the unit you choose, the footage of wire between the breaker box and your parking spot, and whatever the panel itself needs. You get a single flat figure after we’ve opened the panel, and nothing is touched until you sign off. Payments can be financed.',
+        a: 'The number moves with the unit you choose, the footage of wire between the breaker box and your parking spot, and whatever the panel itself needs. You get a single flat figure after we’ve opened the panel, nothing is touched until you sign off, and that figure can be financed if you’d rather pay over time.',
       },
       {
         q: 'How long does a charger job usually run in Lockland?',

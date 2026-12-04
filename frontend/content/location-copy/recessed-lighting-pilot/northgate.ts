@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'In Northgate, getting recessed lights right is mostly about gaps between them, so nobody chops vegetables inside their own shadow. Census figures put the typical house here at 1969, with over half dating from the 1960s and 1970s, which usually means a drywall ceiling under an attic you can crawl and a lower level somebody finished decades after the builder left. Big apartment blocks sit off Springdale Road as well. Before one saw touches drywall, we pencil each spot overhead and you sign off on a fixed figure.',
+    'In Northgate, getting recessed lights right is mostly about gaps between them, so nobody chops vegetables inside their own shadow. Census figures put the typical house here at 1969, with over half dating from the 1960s and 1970s, which usually means a drywall ceiling under an attic you can crawl and a lower level somebody finished decades after the builder left. Big apartment blocks sit off Springdale Road as well, and whichever kind of ceiling we are under, before one saw touches drywall we pencil each spot overhead and you sign off on a fixed figure.',
   commonIntro:
     'Split between ranch kitchens, raised basements and a few big apartment complexes, Northgate keeps us busy with requests like these.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Northgate',
-        body: 'Spread cans too thin and you get stripes of gloom across the carpet. Crowd them and the room glares like a showroom. So we aim light at what you actually do there, which means the stove, the couch and the route from the back door to the fridge. First we study the joists and how the room gets used, then sketch positions, match a housing to that particular ceiling, run cable, mount every can and check brightness and safety with you standing there. You also get our honest count of fixtures for balanced light. Flicker today often clears with a fresh bulb or a dimmer meant for LED.',
+        body: 'Spread cans too thin and you get stripes of gloom across the carpet. Crowd them and the room glares like a showroom. So we aim light at what you actually do there, which means the stove, the couch and the route from the back door to the fridge. First we study the joists and how the room gets used, then sketch positions, match a housing to that particular ceiling, run cable, mount every can and check brightness and safety with you standing there. Along the way you get our honest count of fixtures for balanced light. If an existing can flickers today, that often clears with a fresh bulb or a dimmer meant for LED, with no new fixture involved.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Northgate',
-        body: 'Where attic insulation sits right on the drywall, housings rated to touch insulation are the only kind we put there. A fire-rated ceiling, over an attached garage or between apartments, never gets a casual hole; we work out a method first. Adding cans usually calls for a dedicated circuit, and a load check on the current one at the very least. Older cable stays shielded while fresh runs go through. Joists left bare during a basement build-out are quick going. Finished drywall takes slower, tidier access, and the quote says so.',
+        body: 'Where attic insulation sits right on the drywall, housings rated to touch insulation are the only kind we put there. A fire-rated ceiling, such as one over an attached garage or between apartments, never gets a casual hole either; we work out a method first. Power is the next question, because adding cans usually calls for a dedicated circuit, or a load check on the current one at the very least, and older cable stays shielded while the fresh runs go through. How fast all this goes depends on the ceiling. Joists left bare during a basement build-out are quick going, while finished drywall takes slower, tidier access, and the quote says so.',
       },
       {
         title: 'LED Recessed Lighting by Room in Northgate',
-        body: 'LED cans sip far less power than incandescent bulbs did, and swapping them becomes a rare chore. Over a ranch kitchen counter they give clear light for slicing and reading labels. Bathrooms get trims built for steam. A basement den stops feeling like a cave, a bedroom hallway gets easy to walk at night, and a small spot can graze brick or display shelving. The ceiling itself stays flat and uncluttered.',
+        body: 'LED cans sip far less power than incandescent bulbs did, and swapping them becomes a rare chore. Over a ranch kitchen counter they give clear light for slicing and reading labels, and in the bathroom they get trims built for steam. Downstairs, a basement den stops feeling like a cave, the bedroom hallway gets easy to walk at night, and a small spot can graze brick or display shelving. Through all of it, the ceiling itself stays flat and uncluttered.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Recessed Lighting',

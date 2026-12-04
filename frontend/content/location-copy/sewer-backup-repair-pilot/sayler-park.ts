@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const saylerPark: LocationServiceCopy = {
   localParagraph:
-    'Sayler Park, the city’s westernmost neighbourhood, packs a lot of old houses between steep hills and US 50. Census figures put half of its homes at 1939 or earlier, and roughly six in ten are detached houses, so most backups we see trace to a single lateral that has been underground for generations, with roots in its joints and a basement floor drain as the lowest way out. Some trace to the public sewer instead, and the camera settles that. You approve a written flat price before we touch anything.',
+    'Sayler Park, the city’s westernmost neighborhood, packs a lot of old houses between steep hills and US 50. Census figures put half of its homes at 1939 or earlier, and roughly six in ten are detached houses, so most backups we see trace to a single lateral that has been underground for generations, with roots in its joints and a basement floor drain as the lowest way out. Some trace to the public sewer instead, and the camera settles that. You approve a written flat price before we touch anything.',
   emergencyParagraph:
-    'Water spilling from the floor drain is sewage, so keep children and pets away. Hold off on flushing, bathing and laundry upstairs, since all of it finds the same low drain. If it keeps climbing and the shutoff is in reach, turn it. MSD expects backups reported within 48 hours. Most calls bring a plumber that day, weekends included.',
+    'Water spilling from the floor drain is sewage, so keep children and pets away from it. Hold off on flushing, bathing and laundry upstairs too, since all of it finds the same low drain and adds to the spill. If it keeps climbing and the shutoff is in reach, turn it. Note the time as well, because MSD expects backups reported within 48 hours. Most calls bring a plumber that day, weekends included.',
   commonIntro:
     'Older houses tend to give fair warning before a lateral shuts completely, and these are the warnings we hear about in Sayler Park.',
   localFaqs: [

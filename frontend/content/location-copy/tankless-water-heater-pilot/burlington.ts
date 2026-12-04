@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const burlington: LocationServiceCopy = {
   localParagraph:
-    'For all the old courthouse square, Burlington’s houses are young: Census figures give a median of 1998, and hardly any predate 1960. A detached house in one of the subdivisions here typically has an unfinished basement or garage wall where a tankless box can hang, with a side wall close by for the vent. Roughly a quarter of households rent, many in apartment buildings where closet heaters belong to the owner. Electric models get a panel check first. The price is settled before any work.',
+    'For all the old courthouse square, Burlington’s houses are young: Census figures give a median of 1998, and hardly any predate 1960. A detached house in one of the subdivisions here typically has an unfinished basement or garage wall where a tankless box can hang, with a side wall close by for the vent. Roughly a quarter of households rent, many in apartment buildings where closet heaters belong to the owner. If you lean toward an electric model, the panel gets checked first, and the price is settled before any work.',
   emergencyParagraph:
-    'Water dripping off the heater or its valves: shut the cold feed below it, then gas or breaker. Gas odor: walk out, leave lights and pilot be, call the gas company from the curb. A carbon monoxide alarm: everyone outdoors first. Infants, older family and anyone ill feel a cold tap fastest; most calls are reached that day, weekends included.',
+    'If water is dripping off the heater or its valves, shut the cold feed below it, then the gas or breaker. If you smell gas, walk out, leave the lights and pilot be, and call the gas company from the curb. If a carbon monoxide alarm goes off, everyone gets outdoors first. Infants, older family and anyone ill feel a cold tap fastest, so most calls are reached that day, weekends included.',
   commonIntro:
     'Across the subdivisions and apartment buildings of Burlington, tankless calls usually start like this:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Tankless Water Heater Repair in Burlington, and When You Don’t Need It',
-        body: 'Run through a short list before calling. Gas shutoff turned on, breaker not tripped. A gas model can’t ignite without house power, so check the GFCI, the cord and whether the neighborhood lost electricity. The cold inlet has a small screen that clogs; rinse it at a sink. Open the tap properly, since a dribble may not start the burner, and expect a moment of cold between showers. After that it’s us: error codes that return, outlet water drifting or bouncing, the heater stopping during a shower, ignition or flame sensor failure, scale, or moisture at the fittings. Repair and replacement get priced per unit.',
+        body: 'Run through a short list before calling. Make sure the gas shutoff is on and the breaker hasn’t tripped. A gas model can’t ignite without house power, so check the GFCI, the cord and whether the neighborhood lost electricity. The cold inlet has a small screen that clogs, and you can rinse it at a sink. Open the tap properly, since a dribble may not start the burner, and expect a moment of cold between showers. If the heater still misbehaves, that’s our part: error codes that return, outlet water drifting or bouncing, the heater stopping during a shower, ignition or flame sensor failure, scale, or moisture at the fittings. Repair and replacement get priced per unit.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Burlington',
@@ -42,7 +42,7 @@ export const burlington: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Burlington Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Our trucks are in Burlington weekly, from the newer subdivisions to the rentals near the county offices. Background-checked, drug-tested technicians, flat prices you approve, and a family business since 1993.',
+      'Our trucks are in Burlington weekly, from the newer subdivisions to the rentals near the county offices. The technicians on them are background-checked and drug-tested, you approve a flat price before work, and we have been a family business since 1993.',
     sharedFaqs: [
       {
         q: 'What does a tankless job cost in Burlington?',
@@ -50,7 +50,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         q: 'Should my house have a tankless water heater?',
-        a: 'When several taps and appliances run together often, and the gas line and vent or the panel can carry the load, tankless suits it. When the change needs a long new gas line and vent for slight benefit, or the tank still works fine, buy a tank.',
+        a: 'Tankless suits your house when several taps and appliances often run together and the gas line and vent, or the panel, can carry the load, because that steady demand is where it pays off. When the change needs a long new gas line and vent for slight benefit, or the tank still works fine, the cost outweighs the gain, so buy a tank.',
       },
       {
         q: 'Is there upkeep on a tankless unit?',

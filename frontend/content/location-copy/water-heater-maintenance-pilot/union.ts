@@ -31,20 +31,20 @@ export const union: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Union, most tanks are young enough that upkeep is money well spent: one that works but has never been drained, a house you just bought with nothing on file, a heater beginning to rumble, or several apartment tanks under one owner. It isn’t money well spent on a tank dripping from its own body, which needs replacing no matter how it’s flushed. Rusty hot water, or a tank near the finish, gets the same advice: keep the money for the new one. A handy owner can bleed a bucket off the drain valve between visits. We advise yearly.',
+        body: 'In Union, most tanks are young enough that upkeep is money well spent: one that works but has never been drained, a house you just bought with nothing on file, a heater beginning to rumble, or several apartment tanks under one owner. It isn’t money well spent on a tank dripping from its own body, which needs replacing no matter how it’s flushed. Rusty hot water, or a tank near the finish, gets the same advice: keep the money for the new one. A handy owner can bleed a bucket off the drain valve between visits, and for the visits themselves we advise once a year.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Union',
-        body: 'Tank heaters get a flush and an anode check. Tankless heaters get descaled, running a cleaning solution through the heat exchanger, and the inlet screen is cleaned. With gas heat common in Union, many tanks here have a burner and flue to check; electric units get elements and wiring tested. Tankless is something to weigh at replacement time, not a reason to replace early.',
+        body: 'Tank heaters get a flush and an anode check. Tankless heaters get descaled, running a cleaning solution through the heat exchanger, and the inlet screen is cleaned. With gas heat common in Union, many tanks here have a burner and flue to check, while electric units get elements and wiring tested. If switching to tankless appeals to you, it is something to weigh at replacement time, not a reason to retire a tank that is still being kept in shape.',
       },
     ],
     whyTitle: 'Why Homeowners in Union Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most of our work in Union is tanks in houses from the 2000s, caught early while they’re still worth looking after. Licensed, insured technicians who pass background checks and drug tests, and a price you agree to first.',
+      'Most of our work in Union is tanks in houses from the 2000s, caught early while they’re still worth looking after. The technicians who do it are licensed and insured and pass background checks and drug tests, and you agree to the price first.',
     sharedFaqs: [
       {
         q: 'How much does water heater maintenance cost in Union?',
-        a: 'One flat rate, given before we start. It turns on whether you have a tank or tankless unit, what fuel it burns, and how easy it is to get at. An open basement in Union is the quickest setup we see. Weekend visits carry no overtime, and nothing begins without your approval.',
+        a: 'You pay one flat rate, given before we start. It turns on whether you have a tank or tankless unit, what fuel it burns, and how easy it is to get at, and an open basement in Union is the quickest setup we see. Weekend visits carry no overtime, and nothing begins without your approval.',
       },
       {
         q: 'How often should my water heater be flushed?',

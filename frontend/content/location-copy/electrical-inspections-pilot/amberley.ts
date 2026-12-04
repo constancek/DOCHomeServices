@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Amberley Village is almost all owner-occupied single homes, mostly from the 1950s and 1960s. The median Amberley house dates to 1959 by Census figures; 41.1% went up in the 1940s and 1950s and another 35.5% from 1960 to 1979. Panels of that era were planned before central air, finished basements and EV chargers. Many owners book an inspection before a remodel, an addition or a sale. We check everything, write it up and price any repair before we touch it.',
+    'Amberley Village is almost all owner-occupied single homes, mostly from the 1950s and 1960s. The median house in Amberley dates to 1959 by Census figures; 41.1% went up in the 1940s and 1950s and another 35.5% from 1960 to 1979. Panels of that era were planned before central air, finished basements and EV chargers, which is why many owners book an inspection before a remodel, an addition or a sale. We check everything, write it up and price any repair before we touch it.',
   commonIntro:
     'Amberley homes are single houses from the postwar decades, and these findings come up most:',
   localFaqs: [
@@ -31,12 +31,12 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Amberley?',
-        body: 'Let the test results decide. Most Amberley findings are repairs: unlabeled or overloaded circuits, a connection working loose, a bathroom or garage without GFCI protection. A box that’s worn out or has no room for an addition becomes a panel replacement. Houses from the 1950s and 1960s seldom need rewiring, though the village’s prewar homes sometimes do, and in that case you see the rewire figure beside the smaller fixes. We file any permit and set up the inspection. The findings are yours, and so is the choice of electrician.',
+        body: 'Let the test results decide. Most Amberley findings are repairs: unlabeled or overloaded circuits, a connection working loose, a bathroom or garage without GFCI protection. A box that’s worn out or has no room for an addition becomes a panel replacement. Houses from the 1950s and 1960s seldom need rewiring, though the village’s prewar homes sometimes do, and in that case you see the rewire figure beside the smaller fixes so you can compare them. Whatever the work, we file any permit and set up the inspection. The findings are yours, and so is the choice of electrician.',
       },
     ],
     whyTitle: 'Why Amberley Homeowners Call Us',
     whyParagraph:
-      'Nearly every Amberley home is owner-occupied, so most calls come from people planning a project or a sale. We’ve been family owned since 1993, and our licensed, insured technicians quote a flat rate first.',
+      'Nearly every Amberley home is owner-occupied, so most calls come from people planning a project or a sale who want the findings in hand first. We’ve been family owned since 1993, and our licensed, insured technicians quote a flat rate before the inspection starts.',
     sharedFaqs: [
       {
         q: 'How much does an electrical inspection cost in Amberley?',
@@ -44,7 +44,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'What does the inspection cover?',
-        a: 'Main panel with each breaker or fuse, grounding and bonding, receptacles and switches, GFCI and AFCI coverage, exposed cable in basement, attic and garage, and the feed to smoke alarms. For an Amberley addition we also measure what capacity the service has left.',
+        a: 'It covers the main panel with each breaker or fuse, grounding and bonding, receptacles and switches, GFCI and AFCI coverage, exposed cable in the basement, attic and garage, and the feed to smoke alarms. When a house in Amberley is getting an addition, we also measure what capacity the service has left.',
       },
       {
         q: 'Do I have to use you for any repairs?',

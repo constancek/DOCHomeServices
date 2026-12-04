@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const ludlow: LocationServiceCopy = {
   localParagraph:
-    'Ludlow is an Ohio River town west of Covington where three in five homes were standing by 1939, and Census figures put the median year built at 1938. In houses that old, the first sign is often a tired trickle at every tap, from a supply line narrowing inside, along with faucet stems and shower valves patched over decades. About one in six homes shares a wall with a neighbor, and most are owner-occupied. A plumber finds the real cause and you okay a flat figure before work starts.',
+    'Ludlow is an Ohio River town west of Covington where three in five homes were standing by 1939, and Census figures put the median year built at 1938. In houses that old, the first sign is often a tired trickle at every tap, from a supply line narrowing inside, along with faucet stems and shower valves patched over decades. Most homes are owner-occupied, and about one in six shares a wall with a neighbor. Whatever the house, a plumber finds the real cause and you okay a flat figure before work starts.',
   emergencyParagraph:
-    'A burst toilet feed or an overflowing tub brings water through the ceiling below, and the bill climbs by the hour. Shut the main and help older relatives across wet floors. Outside-wall pipes are at risk after the first freeze, near October 25 per the National Weather Service. In Ludlow, most calls are covered the same day, weekends included.',
+    'A burst toilet feed or an overflowing tub brings water through the ceiling below, and the bill climbs by the hour, so shut the main first and then help older relatives across wet floors. Pipes on outside walls are at risk once the first freeze arrives, near October 25 per the National Weather Service. In Ludlow, most calls are covered the same day, weekends included.',
   commonIntro:
     'In the pre-war houses and attached homes of Ludlow, owners usually call about one of these:',
   localFaqs: [
     {
       q: 'Why is every faucet weak in my older house in Ludlow?',
-      a: 'When the sink, the tub and the outside spigot all run thin together in a house from before 1940, the line bringing water in is usually narrowing from the inside. One thin faucet on its own is more likely a clogged aerator. We compare flow at a few fixtures and then price the right repair.',
+      a: 'When the sink, the tub and the outside spigot all run thin together in a house from before 1940, the line bringing water in is usually narrowing from the inside. If only one faucet runs thin, the cause is more likely a clogged aerator at that tap. To tell the two apart, we compare flow at a few fixtures and then price the right repair.',
     },
     {
       q: 'My tenant reports a leak at my rental in Ludlow. What happens next?',
@@ -29,7 +29,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Ludlow',
-        body: 'Faucets, toilets and shower valves fill most of our days in Ludlow. A fixture in a house this old may have been rebuilt two or three times and now weeps around the stem or won’t close all the way. Outdated fixtures whose parts no longer fit are common here, and we swap them out when a rebuild won’t hold. Slow tubs and sinks come next, with washer hookups added long after the house went up. The truck carries the common parts, so most jobs close out in one stop, and we explain what gave out before leaving.',
+        body: 'Faucets, toilets and shower valves fill most of our days in Ludlow. A fixture in a house this old may have been rebuilt two or three times and now weeps around the stem or won’t close all the way. Outdated fixtures whose parts no longer fit are common here, and we swap them out when a rebuild won’t hold. After fixtures, the next most common calls are slow tubs and sinks, along with washer hookups that were added long after the house went up. The truck carries the common parts, so most jobs close out in one stop, and we explain what gave out before leaving.',
       },
       {
         title: 'Plumbing Leak Repair in Ludlow',
@@ -37,7 +37,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Ludlow',
-        body: 'One faucet running thin usually means a clogged aerator, and a rinse puts the flow back. Thin flow at every tap points to the line that feeds the house. A drain that clogs again soon after clearing may have a packed trap or something deeper along the drain. We figure out which before fixing anything, because a repair aimed at the real cause lasts, and a yearly look in an old house catches tired valves early.',
+        body: 'One faucet running thin usually means a clogged aerator, and a rinse puts the flow back. Thin flow at every tap points instead to the line that feeds the house. Drains sort out the same way: one that clogs again soon after clearing may have a packed trap or something deeper along the drain. We figure out which before fixing anything, because a repair aimed at the real cause lasts. In an old house in Ludlow, a yearly look also catches tired valves early, before they turn into the next thin tap or slow drain.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Plumbing Repair',

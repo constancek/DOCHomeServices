@@ -27,15 +27,15 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Summerside',
-        body: 'For most houses here the gain is headroom. Added circuits let a heat pump, a larger range or an induction cooktop run without tripping anything or heating the cable. Where testing finds aluminum branch wire, swapping it out ends the slow loosening that comes from aluminum expanding more than copper, and with it the hot connections. A rewire also brings the house to current code and lowers the fire risk, given how often faulty wiring is behind house fires. Day to day, the system is steadier, ready for smart devices and new lighting, and current wiring helps at resale.',
+        body: 'For most houses here the gain is headroom. Added circuits let a heat pump, a larger range or an induction cooktop run without tripping anything or heating the cable. Testing sometimes finds a second problem: aluminum branch wire, which loosens slowly at its connections because aluminum expands more than copper, and swapping it out ends those hot connections. A rewire also brings the house to current code and lowers the fire risk, given how often faulty wiring is behind house fires. Day to day, the system is steadier, ready for smart devices and new lighting, and current wiring helps at resale.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Summerside',
-        body: 'Few houses in Summerside need everything torn out. New lines for a kitchen, a handful of runs that fail our checks, one room gone dead, or properly grounded outlets where the old ones lacked it are all partial work. If aluminum appears in most rooms, we put a whole-house price next to the partial, which takes in new breakers, an evened-out load and a bigger panel when the old one can’t fit more circuits. You weigh both. Before you call, press reset on the GFCI outlets in the kitchen, baths, garage and outside, since one trip can black out a string of outlets.',
+        body: 'Few houses in Summerside need everything torn out. New lines for a kitchen, a handful of runs that fail our checks, one room gone dead, or properly grounded outlets where the old ones lacked it are all partial work. If aluminum appears in most rooms, we put a whole-house price next to the partial one, and that figure takes in new breakers, an evened-out load and a bigger panel when the old one can’t fit more circuits, so you can weigh both. Before you call about a dead room, press reset on the GFCI outlets in the kitchen, baths, garage and outside, since one trip can black out a string of outlets.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Summerside',
-        body: 'You keep living at home. The work moves area by area, you’re told before each outage, and the scope spells out the wall and ceiling openings. Summerside sits in unincorporated Union Township, so Clermont County Building Inspection reviews electrical work here. We submit the application and book the final inspection. For condos and apartments, the owner or association schedules residents.',
+        body: 'You keep living at home. The work moves area by area, you’re told before each outage, and the scope spells out the wall and ceiling openings. Because Summerside sits in unincorporated Union Township, Clermont County Building Inspection reviews electrical work here, and we submit the application and book the final inspection with them. For condos and apartments, the owner or association schedules residents.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Summerside Choose Us for Home Rewiring',

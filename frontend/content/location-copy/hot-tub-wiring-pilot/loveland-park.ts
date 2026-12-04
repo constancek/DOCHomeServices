@@ -35,7 +35,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Loveland Park',
-        body: 'Most tubs in Loveland Park sit on a deck or a back patio, whether the house dates from the 1940s or the 2000s. Conduit and fittings rated for outdoor use keep snowmelt, rain and summer storms away from the wiring. A shutoff goes where you can see it from the tub without it crowding the edge, and the metal near the spa is bonded. The inspector signs off before anyone climbs in.',
+        body: 'Most tubs in Loveland Park sit on a deck or a back patio, whether the house dates from the 1940s or the 2000s, so the wiring has to live outdoors. Conduit and fittings rated for outdoor use keep snowmelt, rain and summer storms away from it. A shutoff goes where you can see it from the tub without it crowding the edge, and the metal near the spa is bonded. The inspector signs off on all of it before anyone climbs in.',
       },
     ],
     whyTitle: 'Why Homeowners in Loveland Park Choose Us for Hot Tub Wiring',

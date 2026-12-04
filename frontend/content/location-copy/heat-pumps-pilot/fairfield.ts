@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'More Fairfield homes heat with electricity than gas, 53.4% by Census figures, though that count also takes in electric furnaces and baseboard heat. So a no-heat call here may be a heat pump in a 1960s or 1970s house, or one in an apartment building, where about a quarter of the city’s homes are. Older ductwork in those houses can starve a newer heat pump of air. We find the fault on both units and give you the price before we pick up a part.',
+    'More homes in Fairfield heat with electricity than gas, 53.4% by Census figures, though that count also takes in electric furnaces and baseboard heat. A no-heat call here may therefore be a heat pump in a 1960s or 1970s house, or one in an apartment building, where about a quarter of the city’s homes are. In those older houses the ductwork can turn out to be the real problem, because it may starve a newer heat pump of air. We find the fault on both units, indoors and out, and give you the price before we pick up a part.',
   emergencyParagraph:
-    'January lows near 23F are normal around Cincinnati, by NOAA’s count, and a Fairfield apartment or house cools off quickly when the heat pump quits. Babies, older relatives and anyone who is sick feel it first. We fix heat pumps and electric furnaces, typically the same day, with weekend visits too.',
+    'January lows near 23F are normal around Cincinnati, by NOAA’s count, and an apartment or house in Fairfield cools off quickly when the heat pump quits, with babies, older relatives and anyone who is sick feeling it first. We fix heat pumps and electric furnaces, typically the same day, with weekend visits too.',
   commonIntro:
     'Fairfield heat pump calls split between 1960s and 1970s houses with older ducts and apartments where the landlord owns the system. These four come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const fairfield: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'In a Fairfield split-level or apartment, a handful of quick looks settle many no-heat calls. A thermostat sitting on cool or off won’t make heat, so switch it. A filter you can’t see light through goes in the trash. The condenser and the air handler run on separate breakers; flip back whichever tripped. Kick away drifted snow or leaves from the condenser. A burst of vapor with the fan idle for a few minutes is the defrost cycle. Warm again means you can skip the call, though tenants should still report it. An aux heat light that never goes out, or ice that won’t melt off, means book us.',
+        body: 'In a Fairfield split-level or apartment, a handful of quick looks settle many no-heat calls. A thermostat sitting on cool or off won’t make heat, so switch it, and a filter you can’t see light through goes in the trash. The condenser and the air handler run on separate breakers, so flip back whichever tripped, then kick away drifted snow or leaves from the condenser. A burst of vapor with the fan idle for a few minutes is only the defrost cycle. Warm again means you can skip the call, though tenants should still report it. An aux heat light that never goes out, or ice that won’t melt off, means book us.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Fairfield?',
-        body: 'Fairfield’s median house dates to 1978, but the condenser outside could be its second or third, so check the label. A burned-out fan motor or capacitor on a recent unit gets repaired without much debate. Leaking refrigerant or a seized compressor on an older unit is the point where buying new deserves a look, and you get both figures in writing. If equipment sat in floodwater, don’t switch it back on; have it checked first. Rising electric bills in an ordinary month usually mean the backup heat is doing the heat pump’s job.',
+        body: 'Fairfield’s median house dates to 1978, but the condenser outside could be its second or third, so check the label before deciding anything. A burned-out fan motor or capacitor on a recent unit gets repaired without much debate. Leaking refrigerant or a seized compressor on an older unit is the point where buying new deserves a look, and you get both figures in writing. Your bills offer a clue as well, since rising electric bills in an ordinary month usually mean the backup heat is doing the heat pump’s job. If equipment sat in floodwater, don’t switch it back on; have it checked first.',
       },
     ],
     whyTitle: 'Why Fairfield Homeowners and Landlords Call Us',
@@ -50,7 +50,7 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         q: 'Why is my Fairfield heat pump blowing cool air?',
-        a: 'Over half of Fairfield homes heat with electricity, and people moving from a gas house notice heat pump air feels mild. That is normal operation. Truly cold air? Confirm the thermostat says heat. If it does and the condenser is iced over or stopped, something failed; owners call us, tenants call the landlord.',
+        a: 'Over half of Fairfield homes heat with electricity, and people moving from a gas house notice that heat pump air feels mild, which is normal operation. If the air is truly cold, first confirm the thermostat says heat. If it does and the condenser is iced over or stopped, something failed, and owners should call us while tenants call the landlord.',
       },
     ],
   },

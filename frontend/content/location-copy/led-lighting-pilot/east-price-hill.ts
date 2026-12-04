@@ -16,7 +16,7 @@ export const eastPriceHill: LocationServiceCopy = {
     },
     {
       q: 'Is outdoor LED lighting allowed on Warsaw Avenue in East Price Hill?',
-      a: 'Indoors it is plain electrical work. The sixteen buildings on the Warsaw Avenue stretch form a local historic district with exterior guidelines, so before mounting a new porch or sign light on one of them we check with the city first.',
+      a: 'Usually, with one step first. Indoors, LED lighting is plain electrical work. The sixteen buildings on the Warsaw Avenue stretch form a local historic district with exterior guidelines, though, so before mounting a new porch or sign light on one of them we check with the city first.',
     },
   ],
   overrides: {
@@ -35,16 +35,16 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in East Price Hill',
-        body: 'An old rotary dimmer was built to tame heavy filament bulbs, and LED lamps on it hum or wobble. Trading it for an LED-rated model is a short, ordinary job. Pre-war doubles often hide cramped switch boxes and brittle fixture leads, and some of that wants replacing before new lights go up. Ceiling cans and cabinet strips each take a fresh cable run, and a kitchen getting much more light may get its own circuit. City electrical permits go through Inspection Bureau, Inc. (IBI), and we take one out when the work requires it. You okay the wiring cost before anything is opened.',
+        body: 'An old rotary dimmer was built to tame heavy filament bulbs, which is why LED lamps on it hum or wobble, and trading it for an LED-rated model is a short, ordinary job. The wiring behind it can take more. Pre-war doubles often hide cramped switch boxes and brittle fixture leads, and some of that wants replacing before new lights go up. Ceiling cans and cabinet strips each take a fresh cable run, and a kitchen getting much more light may get its own circuit. City electrical permits go through Inspection Bureau, Inc. (IBI), and we take one out whenever the work requires it. Whatever the wiring turns out to need, you okay that cost before anything is opened.',
       },
       {
         title: 'LED Color Temperature by Room in East Price Hill',
-        body: 'Front parlors and bedrooms in the older doubles look their best under a warm 2700K, close to the glow people remember. A bathroom or kitchen counter calls for a cleaner 3000K, and a high-CRI lamp keeps dinner from turning a sad grey under it. Bluish light suits a cellar workbench, never the sitting room. A dimmer earns its place wherever the room winds down at night.',
+        body: 'Front parlors and bedrooms in the older doubles look their best under a warm 2700K, close to the glow people remember. A bathroom or kitchen counter calls for a cleaner 3000K, and a high-CRI lamp there keeps dinner from turning a sad gray. Bluish light suits a cellar workbench, never the sitting room, and wherever a room winds down at night, a dimmer earns its place.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for LED Lighting',
     whyParagraph:
-      'Before naming a price, a licensed electrician tests the socket, the toggle or dimmer and the circuit feeding them. LED-rated dimmers, ceiling cans and cabinet strips then go in to code, at the figure you agreed.',
+      'Before naming a price, a licensed electrician tests the socket, the toggle or dimmer and the circuit feeding them, so the quote reflects what the wiring can handle. LED-rated dimmers, ceiling cans and cabinet strips then go in to code, at the figure you agreed.',
     sharedFaqs: [
       {
         q: 'How do you price LED work for a house in East Price Hill?',

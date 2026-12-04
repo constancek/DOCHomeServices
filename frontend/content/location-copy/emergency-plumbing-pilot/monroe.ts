@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'In Monroe, the emergency we expect is a first-generation water heater or supply hose quitting in a busy household. Census figures put the median house at 2001, with more than half built since 2000, so original tanks, braided hoses and plastic fittings are reaching the age where they give out on a Sunday morning. Detached, owner-occupied houses make up most of the city, plus an older town core. We stop the water, pinpoint the failure and set a flat price before the repair.',
   emergencyParagraph:
-    'A tank emptying onto a finished floor, or sewage spreading where children play, gets worse with every hour. NOAA’s Cincinnati figures show about 100 freezing nights in a typical year, and even a newer house can lose a hose bib or an outside-wall line on one. Monroe gets a plumber the same day on most calls, Sundays included.',
+    'A tank emptying onto a finished floor, or sewage spreading where children play, gets worse with every hour. Cold snaps add to that list, because NOAA’s Cincinnati figures show about 100 freezing nights in a typical year, and even a newer house can lose a hose bib or an outside-wall line on one. Whatever the cause, Monroe gets a plumber the same day on most calls, Sundays included.',
   commonIntro:
     'Newer subdivisions throw different emergencies than old houses do, and these four lead the list in Monroe.',
   localFaqs: [

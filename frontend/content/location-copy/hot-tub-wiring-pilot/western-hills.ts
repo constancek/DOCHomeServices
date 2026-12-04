@@ -35,7 +35,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Western Hills',
-        body: 'Around Western Hills, a tub usually lands on a back patio, a deck, or a level patch of yard behind a brick or frame house. Conduit and fittings rated for the outdoors keep water out through freeze, thaw and August storms. The disconnect is mounted where the tub is in view but out of arm’s reach. All the metal near the spa is bonded together, and the work is inspected when it’s finished.',
+        body: 'Around Western Hills, a tub usually lands on a back patio, a deck, or a level patch of yard behind a brick or frame house, out in the weather all year. Conduit and fittings rated for the outdoors keep water out through freeze, thaw and August storms, and the disconnect is mounted where the tub is in view but out of arm’s reach. All the metal near the spa is bonded together, and the work is inspected when it’s finished.',
       },
     ],
     whyTitle: 'Why Neighbors in Western Hills Choose Us for Hot Tub Wiring',

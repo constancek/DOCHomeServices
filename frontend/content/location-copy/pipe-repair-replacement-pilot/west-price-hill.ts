@@ -4,7 +4,7 @@ export const westPriceHill: LocationServiceCopy = {
   localParagraph:
     'In West Price Hill, the pipe giving trouble is usually galvanized steel, since so much of the housing went up while plumbers were still threading it. Census figures place over a third of homes at 1939 or earlier and nearly half more between 1940 and 1969, and roughly six in ten are single detached houses. Half the households rent, which makes landlords regular callers, and tenants should send leaks their way. Before a trowel touches plaster, the person paying sees the bad section and okays a written flat figure.',
   emergencyParagraph:
-    'A split supply line can flood a lower floor, or a basement where there is one, until the main is closed. Leftover dampness breeds mold, and asthma sufferers take the worst of it. January lows near 23°F can freeze pipe along an outer wall. In West Price Hill, most ruptures get a plumber the same day, Saturdays and Sundays too.',
+    'A split supply line can flood a lower floor, or a basement where there is one, until the main is closed, and the dampness left behind breeds mold, with asthma sufferers taking the worst of it. Winter raises the odds, because January lows near 23°F can freeze pipe along an outer wall. In West Price Hill, most ruptures get a plumber the same day, Saturdays and Sundays too.',
   commonIntro:
     'In the older single houses and two-families of West Price Hill, a pipe on its way out tends to show one of these symptoms.',
   localFaqs: [

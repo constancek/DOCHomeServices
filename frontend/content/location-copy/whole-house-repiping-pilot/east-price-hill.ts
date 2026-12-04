@@ -31,7 +31,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in East Price Hill',
-        body: 'Inspection covers every unit, not only the apartment that called. Recurring leaks across floors, heavy scale on exposed runs, or galvanized from the meter onward make replacing the system the smarter long-run spend. If one riser or a single apartment branch is the culprit while the remainder holds up, we fix only that stretch. Vacant units between leases and planned rehabs offer the easiest window. Owners receive the scope and figure in writing before we start, and we pull the permit where code requires one.',
+        body: 'Inspection covers every unit, not only the apartment that called, because the pattern across the building decides the fix. Recurring leaks across floors, heavy scale on exposed runs, or galvanized from the meter onward make replacing the system the smarter long-run spend. If one riser or a single apartment branch is the culprit while the remainder holds up, we fix only that stretch. When a full repipe is the answer, vacant units between leases and planned rehabs offer the easiest window. Owners receive the scope and figure in writing before we start, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in East Price Hill',
@@ -52,7 +52,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         q: 'How does pricing work for repiping a building in East Price Hill?',
-        a: 'It reflects building size, how many fixtures draw water and whether the owner picks PEX or copper. We skip phone estimates. After walking the units, we put a figure in writing, wait for approval and can arrange financing if that helps cash flow.',
+        a: 'It reflects building size, how many fixtures draw water and whether the owner picks PEX or copper. Since those details only show up in person, we skip phone estimates. After walking the units, we put a figure in writing and wait for approval before starting, and we can arrange financing if that helps cash flow.',
       },
     ],
   },

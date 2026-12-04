@@ -31,11 +31,11 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Dayton',
-        body: 'Ladders and steep pitches belong to our crew, so nobody at home balances on a frozen roof. A walk-through comes first to judge the roofline, the side yards and the power, and then you approve a drawn plan and its price before anything gets hung. A typical house finishes in one working day. Each fastener is set to hold through winter gusts. Ice rules out safe roof work, and the first freeze usually shows up near October 25, per the National Weather Service, so reserve a date in early fall before November openings vanish.',
+        body: 'Ladders and steep pitches belong to our crew, so nobody at home balances on a frozen roof. A walk-through comes first to judge the roofline, the side yards and the power, and then you approve a drawn plan and its price before anything gets hung. A typical house finishes in one working day, with each fastener set to hold through winter gusts. Timing counts because ice rules out safe roof work, and the first freeze usually shows up near October 25, per the National Weather Service, so reserve a date in early fall before November openings vanish.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Dayton',
-        body: 'Older houses seldom offer many exterior outlets, so the load gets divided between circuits and each outside line is routed through GFCI protection. Plugs and splices carry wet-weather ratings. Unplug any strand with a cracked socket or a plug that feels warm, then give us a call. A missing or worn exterior outlet gets quoted before we fix it. Midseason repairs are ours, and removal is set at booking.',
+        body: 'Older houses seldom offer many exterior outlets, so the load gets divided between circuits, each outside line is routed through GFCI protection, and plugs and splices carry wet-weather ratings. Where an exterior outlet is missing or worn, we quote it before we fix it. During the season, unplug any strand with a cracked socket or a plug that feels warm, then give us a call, since midseason repairs are ours, and removal is set at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Dayton Choose Us for Holiday Lighting',

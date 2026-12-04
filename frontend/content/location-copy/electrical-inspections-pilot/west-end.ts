@@ -31,12 +31,12 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in the West End?',
-        body: 'Test results settle it, and a 1991 townhome can need more than an 1870s rowhouse that was redone. Scorched lugs, a breaker past its life or an unprotected kitchen counter get fixed individually. An undersized or deteriorating unit panel gets swapped, permitted through IBI for the city. When cloth or knob-and-tube runs still serve most rooms of a Betts-Longworth house, we show rewire pricing alongside piecemeal fixes. Duke Energy owns the meter and the line to the house; our work starts at the meter base. The report is yours.',
+        body: 'Test results settle it, and a 1991 townhome can need more than an 1870s rowhouse that was redone. Scorched lugs, a breaker past its life or an unprotected kitchen counter get fixed individually, while an undersized or deteriorating unit panel gets swapped, permitted through IBI for the city. When cloth or knob-and-tube runs still serve most rooms of a Betts-Longworth house, we show rewire pricing alongside piecemeal fixes so you can compare. Duke Energy owns the meter and the line to the house, so our work starts at the meter base. Whatever we find, the report is yours.',
       },
     ],
     whyTitle: 'Why West End Owners and Landlords Call Us',
     whyParagraph:
-      'From Betts-Longworth rowhouses to apartment buildings near TQL Stadium, we know West End housing. Licensed, insured electricians, background checks and drug tests, and a flat price approved before work. Family owned since 1993.',
+      'From Betts-Longworth rowhouses to apartment buildings near TQL Stadium, we know West End housing, and the electricians we send there are licensed, insured, background-checked and drug-tested. Every job carries a flat price approved before work, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in the West End?',

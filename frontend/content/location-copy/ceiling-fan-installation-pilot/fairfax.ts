@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Most fan jobs in Fairfax are decided above the plaster, by whatever box the last electrician left. Census figures date the typical house in the village to 1942, and nearly half stood before 1940, so we usually find a shallow pan that held one globe and was never asked to carry a spinning motor. Many bedrooms here never got a fan at all. We open that pan before quoting, say so when a snug screw or reweighted blade settles it, and fix the price before anything comes down.',
+    'Most fan jobs in Fairfax are decided above the plaster, by whatever box the last electrician left. Census figures date the typical house in the village to 1942, and nearly half stood before 1940, so we usually find a shallow pan that held one globe and was never asked to carry a spinning motor. Many bedrooms here never got a fan at all, so the first one is going up on that same old pan. We open it before quoting, say so when a snug screw or reweighted blade settles it, and fix the price before anything comes down.',
   commonIntro:
     'Houses in Fairfax that kept their original ceilings send us four complaints again and again, and each one traces back to how the fan was hung.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Fairfax',
-        body: 'Try the cheap fixes first in Fairfax. Snug every blade screw and the bracket bolts, clip on the weight kit packed with most fans, and put a fresh battery in the remote. Tug the pull chain through its speeds, confirm the wall switch is up, and set the slide switch on the housing for the season. Leave it to us when the ceiling holds a globe pan, when the room needs a new cable or switch, when the fan hangs over a tall stairwell, or when it hums, smells hot or dims other lights. Recessed Lighting and Lighting Fixture Installation can ride along on the same visit.',
+        body: 'Try the cheap fixes first in Fairfax. Snug every blade screw and the bracket bolts, clip on the weight kit packed with most fans, and put a fresh battery in the remote. Tug the pull chain through its speeds, confirm the wall switch is up, and set the slide switch on the housing for the season. Leave it to us when the ceiling holds a globe pan, when the room needs a new cable or switch, when the fan hangs over a tall stairwell, or when it hums, smells hot or dims other lights. While we are up the ladder, Recessed Lighting and Lighting Fixture Installation can ride along on the same visit.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Fairfax',
-        body: 'In Fairfax, winter shows up first near the old window frames of a 1940s house, while the heat drifts up and parks at the ceiling. Reverse the blades with the slide switch and run the fan slow. Air rolls down the walls instead of across you, the room evens out, and the furnace cycles a bit less. A fan anchored to framing and balanced right is safe to run in January as well as July.',
+        body: 'In Fairfax, winter shows up first near the old window frames of a 1940s house, while the heat drifts up and parks at the ceiling. A fan can bring that warmth back down: reverse the blades with the slide switch and run it slow. Air rolls down the walls instead of across you, the room evens out, and the furnace cycles a bit less. A fan anchored to framing and balanced right is safe to run in January as well as July.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Ceiling Fans',

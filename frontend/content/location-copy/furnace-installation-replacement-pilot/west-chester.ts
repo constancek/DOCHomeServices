@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westChester: LocationServiceCopy = {
   localParagraph:
-    'Most furnaces we replace in West Chester Township sit in basements or utility rooms of houses from the 1970s, 1980s and 1990s, and Census figures land the median year built at 1988. Flue and ductwork are already there, though an addition or finished lower level can outgrow the original duct runs. Gas fuels 56% of homes; electricity, at 42.3%, covers heat pumps and baseboard too, so the system gets identified before any number is written. That number is set before work, and when a repair will do, we say it.',
+    'Most furnaces we replace in West Chester Township sit in basements or utility rooms of houses from the 1970s, 1980s and 1990s, and Census figures land the median year built at 1988. Flue and ductwork are already there, though an addition or finished lower level can outgrow the original duct runs. Gas fuels 56% of homes, while electricity, at 42.3%, covers heat pumps and baseboard too, so the system gets identified before any number is written. That number is set before work, and when a repair will do, we say it.',
   emergencyParagraph:
-    'Infants, the ill and older parents can’t ride out January near 23F. Smelling gas means leaving at once without touching a switch and calling the gas utility outdoors. When CO alarms go off, everybody heads out. Cracked heat exchangers stay shut off. If the correct unit is stocked, we usually replace it that day, weekends too, or lay out options.',
+    'Infants, the ill and older parents can’t ride out January near 23F. If you smell gas, leave at once without touching a switch and call the gas utility from outdoors, and when CO alarms go off, everybody heads out. A cracked heat exchanger means the furnace stays shut off. If the correct unit is stocked, we usually replace it that day, weekends too, or lay out your options.',
   commonIntro:
     'Across West Chester Township, in 1970s and 1980s streets, 1990s subdivisions and condo buildings, these are the usual signs:',
   localFaqs: [
@@ -46,11 +46,11 @@ export const westChester: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I budget for a new furnace in West Chester?',
-        a: 'We can’t give a number without seeing it, but you’ll get one flat price on site, approved before any work. Gas versus electric, the capacity the house needs, venting or duct changes and how cramped the space is all move it. Condo closets take extra care. Financing is offered.',
+        a: 'We can’t give a number without seeing it, but you’ll get one flat price on site, approved before any work. Gas versus electric, the capacity the house needs, venting or duct changes and how cramped the space is all move it, and a furnace tucked into a condo closet takes extra care to fit. Once you have the price, financing is offered to spread it out.',
       },
       {
         q: 'Is it smarter to fix or replace an aging furnace in West Chester?',
-        a: 'Fix it when the furnace is fairly young and one component failed. Replace it when the heat exchanger has cracked, the repair calls keep coming, parts are discontinued, or certain rooms never warm. Owners wary of a midwinter failure often choose fall. Expect both prices.',
+        a: 'Fix it when the furnace is fairly young and one component failed. Replace it when the heat exchanger has cracked, the repair calls keep coming, parts are discontinued, or certain rooms never warm. Owners wary of a midwinter failure often choose to replace in fall, and whichever way you lean, expect both prices.',
       },
       {
         q: 'Can a dead furnace in West Chester be replaced on the same day?',

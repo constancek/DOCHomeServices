@@ -27,7 +27,7 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Northgate',
-        body: 'Strands and hanging lights suit the roomy back yards in Northgate, provided each run clips to aircraft cable with strain relief at both anchors and a solid post at the far end, so neither the gutter nor the cord takes any strain. A pair of lanterns can replace the original back-door lamp. Decks take riser lights on the stairs and slim strips under the rail. An accent lamp aimed up a maple or across a flower bed lends the yard some depth. Open-air fixtures need a wet rating, and those beneath a roof need damp at minimum.',
+        body: 'Strands and hanging lights suit the roomy back yards in Northgate, provided each run clips to aircraft cable with strain relief at both anchors and a solid post at the far end, so neither the gutter nor the cord takes any strain. Closer to the house, a pair of lanterns can replace the original back-door lamp, and decks take riser lights on the stairs and slim strips under the rail. Out in the yard, an accent lamp aimed up a maple or across a flower bed lends some depth. Whatever goes up, open-air fixtures need a wet rating, and those beneath a roof need damp at minimum.',
       },
       {
         title: 'Patio Lighting Layouts in Northgate',

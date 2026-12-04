@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'New cabinets and counters in North Avondale often go in under the same lonely ceiling fixture the kitchen had decades ago, so relighting a remodelled kitchen is a common first call, and it turns on the box, the ground and whether new spots get wired. Census records give the area a median build year of 1938, which means lath and plaster, early boxes and ungrounded runs above Rose Hill and Clinton Springs. Plenty of residents live in apartment buildings. We open the ceiling, then commit to a price.',
+    'New cabinets and counters in North Avondale often go in under the same lonely ceiling fixture the kitchen had decades ago, so relighting a remodeled kitchen is a common first call, and it turns on the box, the ground and whether new spots get wired. Census records give the area a median build year of 1938, which means lath and plaster, early boxes and ungrounded runs above Rose Hill and Clinton Springs. Plenty of residents also live in apartment buildings rather than houses. Whichever you have, we open the ceiling, then commit to a price.',
   commonIntro:
     'Large pre-war houses off Rose Hill and Clinton Springs, two-families and apartment buildings near Reading Road set most of our lighting work in North Avondale.',
   localFaqs: [
@@ -16,7 +16,7 @@ export const northAvondale: LocationServiceCopy = {
     },
     {
       q: 'I rent an apartment in North Avondale. Can I get a light replaced?',
-      a: 'Your landlord or property manager approves and schedules it. ORC 5321.04(A)(4) requires Ohio landlords to keep the electrical fixtures they furnish in good and safe working order. Leases are not our department, wiring is. Putting in a new bulb is still yours.',
+      a: 'Your landlord or property manager approves and schedules it. ORC 5321.04(A)(4) requires Ohio landlords to keep the electrical fixtures they furnish in good and safe working order, so a failed light in your apartment is theirs to replace. Leases are not our department, wiring is. Putting in a new bulb is still yours.',
     },
   ],
   overrides: {
@@ -35,11 +35,11 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in North Avondale',
-        body: 'Any heavy fixture or chandelier needs a box rated for its weight, and a fixture with a fan needs a fan-rated box. Lath and plaster hide what is up there, so we open the box before quoting. Many ceilings in this part of the city carry no ground wire, and some fixtures cannot be connected until one is added. Lighting a spot that was never wired, such as pendants above a new island, takes new cable, a switch where one is needed and a permit in most places here.',
+        body: 'Any heavy fixture or chandelier needs a box rated for its weight, and a fixture with a fan needs a fan-rated box. Lath and plaster hide what is actually up there, so we open the box before quoting rather than guess. That same look tells us about grounding: many ceilings in this part of the city carry no ground wire, and some fixtures cannot be connected until one is added. Lighting a spot that was never wired at all, such as pendants above a new island, is a bigger job, since it takes new cable, a switch where one is needed and a permit in most places here.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in North Avondale',
-        body: 'Nearly every new fixture runs on LED, with steady light, lighter electric use, less heat at the box and long gaps between bulb changes. Big rooms in these houses look best with layers, a ceiling fixture plus sconces or lamps. A dining chandelier should light the table. A remodelled kitchen pairs overhead light with island pendants, and a long upper hall wants several small fixtures.',
+        body: 'Nearly every new fixture runs on LED, with steady light, lighter electric use, less heat at the box and long gaps between bulb changes. The bigger question in these houses is placement, because big rooms look best with layers, a ceiling fixture plus sconces or lamps. In the dining room, a chandelier should light the table. A remodeled kitchen pairs overhead light with island pendants, and a long upper hall wants several small fixtures rather than one.',
       },
     ],
     whyTitle: 'Why Owners of Older Houses in North Avondale Choose Us for Light Fixtures',
@@ -56,7 +56,7 @@ export const northAvondale: LocationServiceCopy = {
       },
       {
         q: 'Can older fixtures in North Avondale be fitted with LED bulbs?',
-        a: 'Most modern fixtures take LED bulbs, and many older ones can too. LED gives strong, steady light while drawing less power, runs cooler, which is easier on old cloth wire, and lasts far longer between changes. Lighting a big house then costs less over time.',
+        a: 'Most modern fixtures take LED bulbs, and many older ones can too. LED gives strong, steady light while drawing less power, runs cooler, which is easier on old cloth wire, and lasts far longer between changes. Added up across a big house, those savings mean lighting it costs less over time.',
       },
     ],
   },

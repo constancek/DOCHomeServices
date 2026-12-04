@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lowerPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Down at the foot of the hill, Lower Price Hill is a neighborhood of landlords, doubles and small walk-ups, and outdoor lighting here is usually booked by whoever owns the building. Census figures put the median building at 1938, and about eight households in ten rent. Along State, Eighth and Storrs, that means sconces on old fronts, stair lights at shared doors and rear lights over tiny back yards, often wired decades ago. Single-house owners call too. We walk it, test the circuit and price it before drilling.',
+    'Down at the foot of the hill, Lower Price Hill is a neighborhood of landlords, doubles and small walk-ups, and outdoor lighting here is usually booked by whoever owns the building. Census figures put the median building at 1938, and about eight households in ten rent. Along State, Eighth and Storrs, that means sconces on old fronts, stair lights at shared doors and rear lights over tiny back yards, often wired decades ago. Owners of single houses call too, and whoever books it, we walk it, test the circuit and price it before drilling.',
   commonIntro:
     'Rented doubles, walk-ups and the houses tucked between them produce most of the lighting calls in Lower Price Hill. Four come up constantly.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Lower Price Hill',
-        body: 'On these buildings nearly every fixture is fastened to the wall rather than staked in a lawn. Entry sconces, stair lights over shared doors and motion heads at the rear run line-voltage, and each must be wet-location rated, because an indoor fixture hung outside gives out quickly. Where a building does have a strip of yard or a side walk, low-voltage path lights from a 12-volt transformer can fill it. LED keeps service visits rare. A tenant facing a dark entry can try a new bulb and check the timer or photocell, then tell the landlord.',
+        body: 'On these buildings nearly every fixture is fastened to the wall rather than staked in a lawn. Entry sconces, stair lights over shared doors and motion heads at the rear run line-voltage, and each must be wet-location rated, because an indoor fixture hung outside gives out quickly. Where a building does have a strip of yard or a side walk, low-voltage path lights from a 12-volt transformer can fill it. Because it’s all LED, service visits stay rare, and when an entry does go dark, a tenant can try a new bulb and check the timer or photocell, then tell the landlord.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Lower Price Hill',

@@ -35,7 +35,7 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in Columbia-Tusculum',
-        body: 'Most owners remain at home, while some book us between closing and moving day. Crews complete one zone, restore it, then move along, stopping water only briefly while fresh pipe connects. Expect a few days to a week depending on home size. Nobody has to move out. We pull permits whenever code requires them, send short evening updates and sweep up dust before leaving.',
+        body: 'Most owners remain at home, while some book us between closing and moving day. Nobody has to move out, because crews complete one zone, restore it, then move along, stopping water only briefly while fresh pipe connects. Expect a few days to a week depending on home size. We pull permits whenever code requires them, send short evening updates and sweep up dust before leaving.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Repiping',
@@ -48,11 +48,11 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         q: 'How long does a repipe take in Columbia-Tusculum, and will we have water?',
-        a: 'Smaller houses wrap up sooner and larger ones later. Faucets keep running through most hours, since supply stops only during short windows when fresh pipe joins existing fixtures. Someone warns you beforehand each time, so showers can happen first.',
+        a: 'Smaller houses wrap up sooner and larger ones later, so size sets most of the schedule. You keep water for most of it: faucets run through most hours, and supply stops only during short windows when fresh pipe joins existing fixtures. Someone warns you before each of those shutoffs, so showers can happen first.',
       },
       {
         q: 'What does a repipe cost in Columbia-Tusculum?',
-        a: 'Square footage, fixture count and PEX versus copper drive it. After our walk-through, you receive one figure on paper, and work waits for your signature. Phone guesses help nobody, so we skip them, and financing is available.',
+        a: 'Square footage, fixture count and the choice of PEX versus copper drive the cost of a repipe. After our walk-through, you receive one figure on paper, and work waits for your signature. Phone guesses help nobody when the price hinges on what we find in the walls, so we skip them, and financing is available once you have the written number.',
       },
     ],
   },

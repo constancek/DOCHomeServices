@@ -31,11 +31,11 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Delhi Hills',
-        body: 'Plenty of houses in Delhi Hills can get by without one. Someone whose valued electronics amount to a television and a computer can buy two quality strips and stop there. The panel protector is worth it once a heat pump or central air, an air handler, board-run kitchen gear and a scatter of smart gadgets share one service, while strips keep standing guard at the TV. If the flicker rides along with one appliance, or a breaker drops again and again, wiring or the panel may be at fault, which we check before suggesting any protector. Strips that once took a big hit can be quietly finished.',
+        body: 'Plenty of houses in Delhi Hills can get by without one. Someone whose valued electronics amount to a television and a computer can buy two quality strips and stop there. The panel protector is worth it once a heat pump or central air, an air handler, board-run kitchen gear and a scatter of smart gadgets share one service, while strips keep standing guard at the TV. Before suggesting either, we look at the symptoms, because if the flicker rides along with one appliance, or a breaker drops again and again, wiring or the panel may be at fault rather than surges. Strips age as well, and one that once took a big hit can be quietly finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Delhi Hills',
-        body: 'The protector has to sit in the right spot in the breaker box with room to connect. Where a 1970s box is full or failing, we’ll tell you, price the fix on its own and let you decide (see Electrical Panel Replacement). Everything goes in to code and the manufacturer’s instructions. In unincorporated Delhi Township, Inspection Bureau, Inc. (IBI) reviews electrical permits and inspects the work, and we handle both.',
+        body: 'The protector has to sit in the right spot in the breaker box with room to connect, so the box itself gets a look first. Where a 1970s box is full or failing, we’ll tell you, price that fix on its own and let you decide whether to do it (see Electrical Panel Replacement). Once the box is ready, everything goes in to code and the manufacturer’s instructions. In unincorporated Delhi Township, Inspection Bureau, Inc. (IBI) reviews electrical permits and inspects the work, and we handle both the permit and the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Surge Protection',

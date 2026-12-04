@@ -4,7 +4,7 @@ export const maineville: LocationServiceCopy = {
   localParagraph:
     'Maineville is a village of mostly newer houses: Census figures put 54.5% of them in 2000 or later, and the median home went up in 2004. That means many original water heaters from the building wave are due for a hard look, and some only need a part. Gas and electric are both common here, so we come ready for either. Apartments make up a share too, with the tank in a utility closet. We diagnose the problem and quote a flat price before work begins.',
   emergencyParagraph:
-    'For a leak, the cold supply valve sits above the tank: close it, then the gas or breaker. Smelling gas, get everyone out, leave switches alone and call the gas company outdoors. Carbon monoxide alarm: out first, questions later. A baby, a grandparent or a sick relative makes a dead tank urgent. Usually same day, weekends too.',
+    'For a leak, close the cold supply valve that sits above the tank, then shut off the gas or breaker. If you smell gas, get everyone out, leave switches alone and call the gas company from outdoors. A carbon monoxide alarm means getting out first and asking questions later. A baby, a grandparent or a sick relative in the house makes a dead tank urgent, and we usually come the same day, weekends too.',
   commonIntro:
     'Most Maineville homes date from 1980 on, with gas and electric water heaters both common. These problems come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in Maineville?',
-        body: 'Look at the install date on the water heater rather than the house. Many Maineville tanks went in when the subdivisions were built, and they’re reaching the point where leaks start. A sound tank with a failed thermocouple, element, anode rod or gas valve is worth repairing. A tank weeping from its shell is not, and we price a replacement next to the repair so you can compare the two. The permit for a replacement is part of our job, not yours. Tankless can come up if you ask, but we won’t push it.',
+        body: 'Look at the install date on the water heater rather than the house. Many tanks in Maineville went in when the subdivisions were built, and they’re reaching the point where leaks start. A sound tank with a failed thermocouple, element, anode rod or gas valve is worth repairing, but a tank weeping from its shell is not, and we price a replacement next to the repair so you can compare the two. If you choose replacement, the permit is part of our job, not yours. Tankless can come up if you ask, but we won’t push it.',
       },
     ],
     whyTitle: 'Why Maineville Homeowners Call Us for Water Heater Repair',
@@ -46,7 +46,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Maineville water heater?',
-        a: 'Fix it when the tank is dry and just one component failed. Replace it once the steel itself leaks. Plenty of Maineville heaters are the ones that came with houses built in the 2000s, so the label date is worth a look. You get prices for both and choose.',
+        a: 'Fix it when the tank is dry and just one component failed, and replace it once the steel itself leaks. Plenty of heaters in Maineville are the ones that came with houses built in the 2000s, so the label date is worth a look before you decide. You get prices for both and choose.',
       },
       {
         q: 'Why does the hot water run out early in my Maineville house?',

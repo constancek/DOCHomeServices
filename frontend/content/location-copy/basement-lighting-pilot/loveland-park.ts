@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'In the 1920s, Loveland Park was wooded river lots the Enquirer handed out with a newspaper subscription, and the basements still split along those lines. Under the oldest cottages, ceilings are short and a pull-chain socket or two is the whole lighting plan. Census figures set the median house at 1990, though, so most lower levels are tall poured boxes with bare joists begging for cable. Almost every home stands detached. A quick look at the framing overhead and the feeding circuit settles your price first.',
+    'In the 1920s, Loveland Park was wooded river lots the Enquirer handed out with a newspaper subscription, and the basements still split along those lines. Under the oldest cottages, ceilings are short and a pull-chain socket or two is the whole lighting plan. Census figures set the median house at 1990, though, so most lower levels are tall poured boxes with bare joists begging for cable, and almost every home stands detached. Whichever kind sits under yours, a quick look at the framing overhead and the feeding circuit settles your price first.',
   commonIntro:
     'In Loveland Park, our basement lighting visits usually begin with one of these:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const lovelandPark: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Loveland Park',
-        body: 'Lower levels in Loveland Park tend to juggle a playroom, a desk, exercise gear and the storage shelves, so a single switch of cans won’t cover it. We stack the lighting. A grid of recessed trims gives general light. A pendant or a short track run puts task light over the desk or the craft table. Low accent lights frame the TV wall, and LED tape under the shelving shows what’s stored. Getting the spacing right is what erases the dim patches. Open framing is fastest, ceiling tile means lifting panels, and drywall means fishing wire or opening a strip. Nearly every job is finished in one day.',
+        body: 'Lower levels in Loveland Park tend to juggle a playroom, a desk, exercise gear and the storage shelves, so a single switch of cans won’t cover it, and we stack the lighting instead. A grid of recessed trims gives general light, a pendant or a short track run puts task light over the desk or the craft table, low accent lights frame the TV wall, and LED tape under the shelving shows what’s stored. Getting the spacing right is what erases the dim patches. Open framing is fastest, ceiling tile means lifting panels, and drywall means fishing wire or opening a strip, but nearly every job is finished in one day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Loveland Park',

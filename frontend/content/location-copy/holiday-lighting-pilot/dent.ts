@@ -12,7 +12,7 @@ export const dent: LocationServiceCopy = {
     },
     {
       q: 'Does a condo or townhome association in Dent need to approve holiday lights?',
-      a: 'Most likely. An association often decides what may be clipped to shared roofs, gutters and siding, and each board writes its own rules. Get written approval first. Renters need their landlord’s consent in the same way. After that, we shape the display to fit what was approved.',
+      a: 'Most likely. An association often decides what may be clipped to shared roofs, gutters and siding, and each board writes its own rules, so get written approval before anything goes up. Renters in Dent need their landlord’s consent in the same way. Once you have the go-ahead, we shape the display to fit what was approved.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Dent',
-        body: 'A house built in the 1990s or later offers plenty for a design to follow, from peaks and eaves to tall front windows, porch posts and planting beds. Each layout grows out of that architecture first, then picks up the saplings, the shrubs and the path to the door. True lines and matched gaps on every gable keep the facade looking whole. You pick warm white or color and name what gets emphasis. A lit wreath or garland can frame the entry. We hang commercial-grade sets, because store packs usually fade and quit over a Midwest winter.',
+        body: 'A house built in the 1990s or later offers plenty for a design to follow, from peaks and eaves to tall front windows, porch posts and planting beds. Each layout grows out of that architecture first, then picks up the saplings, the shrubs and the path to the door. True lines and matched gaps on every gable keep the facade looking whole. You pick warm white or color, name what gets emphasis, and can have a lit wreath or garland frame the entry. We hang commercial-grade sets, because store packs usually fade and quit over a Midwest winter.',
       },
       {
         title: 'Safe Holiday Light Installation in Dent',
-        body: 'A tall roof in freezing weather is where the danger sits, and our crew handles it so your family doesn’t. First we walk the property to study rooflines, yard and power. You approve a drawn plan and its price, and after that we hang everything. Typical houses here finish within one working day. Fasteners hold through winter storms without scuffing siding or gutters. Ice on the roof ends safe climbing for the season, so reserve early in fall, because openings vanish fast through November and the late ones fall right when gutters start freezing.',
+        body: 'A tall roof in freezing weather is where the danger sits, and our crew handles it so your family doesn’t. First we walk the property to study rooflines, yard and power, then you approve a drawn plan and its price, and after that we hang everything, with fasteners that hold through winter storms without scuffing siding or gutters. Typical houses here finish within one working day. Ice on the roof ends safe climbing for the season, so reserve early in fall, because openings vanish fast through November and the late ones fall right when gutters start freezing.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Dent',
-        body: 'Large rooflines soak up a lot of light, so the draw is shared between circuits and each outside line runs through GFCI protection. Connections are rated for a January with a normal low around 23°F, per NOAA. Should a plug feel warm, unplug that strand and give us a call. We take care of repairs midseason, and removal is scheduled in the same booking as the install.',
+        body: 'Large rooflines soak up a lot of light, so the draw is shared between circuits and each outside line runs through GFCI protection. Connections are rated for a January with a normal low around 23°F, per NOAA. Should a plug feel warm anyway, unplug that strand and give us a call, because we take care of repairs midseason. When the season ends, removal is already set, since it is scheduled in the same booking as the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Holiday Lighting',

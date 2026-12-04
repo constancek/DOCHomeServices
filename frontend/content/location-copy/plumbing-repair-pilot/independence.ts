@@ -4,7 +4,7 @@ export const independence: LocationServiceCopy = {
   localParagraph:
     'Independence is mostly young houses, and young houses fail at the joints rather than the pipes. Half the homes here were built in 2000 or later according to Census counts, with 1999 as the median, and well over four in five are detached houses their owners live in. So a repair visit usually means a washer hose seeping behind the laundry closet, a shower mixer that can’t hold temperature or a toilet that never stops filling. We diagnose it, quote one fixed figure and wait for your okay.',
   emergencyParagraph:
-    'Once a washer hose bursts or a toilet floods an upstairs bath, water heads straight for the drywall ceiling underneath, and the damage compounds hourly. Twist the main shutoff closed. Steer elderly family members away from wet hardwood. Below freezing, lines inside exterior walls can split. Most visits here are same-day, including weekends.',
+    'Once a washer hose bursts or a toilet floods an upstairs bath, water heads straight for the drywall ceiling underneath and the damage compounds hourly, so twist the main shutoff closed right away. Water on hardwood makes it slick, so steer elderly family members away from the wet floor. Below freezing, lines inside exterior walls can split and cause the same flood. Most visits here are same-day, including weekends.',
   commonIntro:
     'In the newer subdivisions of Independence, a recognizable set of warning signs comes up:',
   localFaqs: [
@@ -41,7 +41,7 @@ export const independence: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Independence',
-        body: 'If a single faucet runs thin, rinse its aerator first. Pressure sagging everywhere in a house in Independence usually means a pressure-reducing valve is failing, which is work for us. A clog that keeps coming back lives either in the trap or farther down the line. We correct whichever it is, even out pressure among fixtures and schedule preventive checkups, so the problem doesn’t return next season.',
+        body: 'If a single faucet runs thin, rinse its aerator first. Pressure sagging everywhere in a house in Independence is a different matter: it usually means a pressure-reducing valve is failing, which is work for us. Clogs split the same way, since one that keeps coming back lives either in the trap or farther down the line. We correct whichever it is, even out pressure among fixtures and schedule preventive checkups, so the problem doesn’t return next season.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Choose Us for Plumbing Repair',

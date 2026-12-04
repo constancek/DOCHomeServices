@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const alexandria: LocationServiceCopy = {
   localParagraph:
-    'Most houses in Alexandria are young. Census figures put the median one at 1994, with over a third finished in 2000 or later, so the pipe to the street is usually PVC that won’t rust. What goes wrong is the bed beneath it, where loose fill sinks on this rolling ground and leaves a dip that traps waste, or a fitting never pushed fully home. Nine in ten homes are owner-occupied. You view the recording and agree to a written flat price before digging starts.',
+    'Most houses in Alexandria are young. Census figures put the median one at 1994, with over a third finished in 2000 or later, so the pipe to the street is usually PVC that won’t rust. What goes wrong is the bed beneath it, where loose fill sinks on this rolling ground and leaves a dip that traps waste, or a fitting that was never pushed fully home. With nine in ten homes owner-occupied, the person calling is usually the one paying for the fix, so the camera footage comes first. You view the recording and agree to a written flat price before digging starts.',
   emergencyParagraph:
-    'In Alexandria, sewage welling out of a lower-level drain is a health matter first. Toddlers, babies and anyone whose immune system is run down should stay out of that part of the house. Holding off on baths and flushes keeps the overflow from growing. Our plumbers get to most sewer calls on the day you phone, Saturday and Sunday included.',
+    'In Alexandria, sewage welling out of a lower-level drain is a health matter first, so toddlers, babies and anyone whose immune system is run down should stay out of that part of the house. Hold off on baths and flushes too, because every drain used upstairs feeds the overflow below. Our plumbers get to most sewer calls on the day you phone, Saturday and Sunday included.',
   commonIntro:
     'Plastic lines in newer houses fail in their own ways. Around Alexandria, these clues come up most:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Alexandria',
-        body: 'Film the lateral before buying any house in Alexandria, even a recent one, because a sunken stretch can’t be spotted from the lawn. A repeat backup is another reason, and older homes near downtown deserve a look every couple of years. Clay tends to manage 50 to 60 years and cast iron 50 to 75 years, while PVC goes much longer. Cleanouts stop grease and soap from settling where the pipe dips.',
+        body: 'Film the lateral before buying any house in Alexandria, even a recent one, because a sunken stretch can’t be spotted from the lawn. A repeat backup is another reason to run the camera, and older homes near downtown deserve a look every couple of years, since the pipe material sets how long the line lasts. Clay tends to manage 50 to 60 years and cast iron 50 to 75 years, while PVC goes much longer. Between inspections, cleanouts stop grease and soap from settling where the pipe dips.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Sewer Repair',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const villagesOfRollHill: LocationServiceCopy = {
   localParagraph:
-    'Here the first call goes to the management office, because the Villages of Roll Hill is essentially one complex on President Drive, the old Fay Apartments, and Census figures count more than eight homes in ten as rented. Two of every three residents are children, which makes lit walkways and parking a real concern after dark. The garages we wire nearby belong to the scattering of privately owned houses on this hilltop above the Mill Creek valley. For either, we look at the circuit and quote first.',
+    'Here the first call goes to the management office, because the Villages of Roll Hill is essentially one complex on President Drive, the old Fay Apartments, and Census figures count more than eight homes in ten as rented. Two of every three residents are children, which makes lit walkways and parking a real concern after dark, and that lighting is for management to arrange. The garages we wire nearby belong to the scattering of privately owned houses on this hilltop above the Mill Creek valley. For either, we look at the circuit and quote first.',
   commonIntro:
     'From the management office to the houses on the ridge, these are what people point out.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const villagesOfRollHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in the Villages of Roll Hill',
-        body: 'Since the renovation finished in 2012, management has had good reason to choose fixtures that rarely fail. LED shop and utility fixtures fit that, drawing less electricity than older lamps, giving off little heat and lasting long between swaps. Up on this hill, garage and exterior fixtures sit out in the cold, and the CVG station logs about 100 nights a year at or below freezing (NOAA normals), so we specify cold-rated units. For a homeowner nearby, we review how the garage gets used and what wiring is there, plan placement, then install and test to code.',
+        body: 'Since the renovation finished in 2012, management has had good reason to choose fixtures that rarely fail. LED shop and utility fixtures fit that, drawing less electricity than older lamps, giving off little heat and lasting long between swaps. Up on this hill, garage and exterior fixtures sit out in the cold, and the CVG station logs about 100 nights a year at or below freezing (NOAA normals), so we specify cold-rated units. A homeowner nearby gets the same approach: we review how the garage gets used and what wiring is there, plan placement, then install and test to code.',
       },
       {
         title: 'Garage Lighting Layouts in the Villages of Roll Hill',
-        body: 'An old detached garage near the complex usually has one bulb, and it lights the car roof while bench and shelves sit in the dark. Several fixtures spaced across the ceiling fix that, because light arrives from more than one side and stops casting your silhouette onto the work. For managers, the same logic covers any maintenance garage or storage room on the property, where tenants and staff trip over what they can’t see. A layout without dark pockets is safer for everyone. Most single-garage jobs take a few hours.',
+        body: 'An old detached garage near the complex usually has one bulb, and it lights the car roof while bench and shelves sit in the dark. Several fixtures spaced across the ceiling fix that, because light arrives from more than one side and stops casting your silhouette onto the work. For managers, the same logic covers any maintenance garage or storage room on the property, where tenants and staff trip over what they can’t see, so a layout without dark pockets is safer for everyone. Most single-garage jobs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in the Villages of Roll Hill',

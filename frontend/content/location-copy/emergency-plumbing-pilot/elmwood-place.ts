@@ -4,13 +4,13 @@ export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
     'Squeezed into about a third of a square mile, Elmwood Place has its old houses packed tight, and the emergency we meet most is tired supply pipe that cracks or leaves a house with barely a dribble at the taps. Census figures date six homes in ten to before 1940 and count a similar share of households as renters, plenty of them in doubles. This page serves landlords, owners and renters, who should ring their landlord before anything else. Our plumber halts the leak and names one price up front.',
   emergencyParagraph:
-    'Sewage creeping toward a bathroom that kids use, or a split line raining through a parlour ceiling, worsens fast. Pipe hugging an outer wall cracks when nights fall below freezing. Within the village, most callers have a plumber at the door that day, Saturdays and Sundays too.',
+    'Sewage creeping toward a bathroom that kids use, or a split line raining through a parlor ceiling, worsens fast. Winter adds burst pipes to the list, since pipe hugging an outer wall cracks when nights fall below freezing. Within the village, most callers have a plumber at the door that day, Saturdays and Sundays too.',
   commonIntro:
     'Closely packed old houses and doubles make up the village, and these four emergencies are the ones they throw most.',
   localFaqs: [
     {
       q: 'Why did the water pressure drop everywhere in my house in Elmwood Place?',
-      a: 'When every tap fades at once, the supply line feeding the house has usually cracked, clogged or failed at a joint, and on houses this old that is common. Ask a neighbour whether their water is normal, and close the main if water is showing anywhere. We find the weak spot and quote before touching it.',
+      a: 'When every tap fades at once, the supply line feeding the house has usually cracked, clogged or failed at a joint, which is common on houses this old. Ask a neighbor whether their water is normal, since that tells you whether the trouble is yours or the street’s, and close the main if water is showing anywhere. We find the weak spot and quote before touching it.',
     },
     {
       q: 'I rent a double in Elmwood Place. Who do I call when a pipe breaks?',

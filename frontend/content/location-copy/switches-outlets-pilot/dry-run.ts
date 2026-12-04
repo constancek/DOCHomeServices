@@ -4,7 +4,7 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'Dry Run is almost entirely owner-occupied single-family houses, and Census figures put the median build at 1986, with very few from before 1960. That makes most calls here about wear and wants rather than old wiring, such as a deck GFCI that won’t reset, a dimmer that hums, a finished basement that needs more outlets, or USB charging by the kitchen island. We look at the outlet, the circuit and the panel first, say if a reset or breaker sorted it out, and agree the price before work.',
   emergencyParagraph:
-    'A receptacle that’s hot, smoking, sparking or blackened, a melted plug, a shock off a switch, or a breaker that won’t latch after a reset can’t sit until Monday. Shut that breaker off with dry hands. If smoke appears, get out and then call 911. Most of those calls get us out that day, weekends included.',
+    'A receptacle that’s hot, smoking, sparking or blackened, a melted plug, a shock off a switch, or a breaker that won’t latch after a reset can’t sit until Monday. While you wait, shut that breaker off with dry hands, and if smoke appears, get out and then call 911. Most of those calls get us out that day, weekends included.',
   commonIntro: 'For houses in Dry Run, the calls we get usually fall into these four:',
   localFaqs: [
     {
@@ -36,7 +36,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Dry Run',
-        body: 'There may be room for an added circuit in a house in Dry Run, but we don’t promise one until the panel is metered and the cable checked. A full panel, or cable not fit for more load, appears on the estimate as Electrical Panel Replacement or Home Rewiring next to the receptacle work, and you decide. Installation follows code. Inspection Bureau, Inc. (IBI) covers electrical permits in Anderson Township, and we file one when the job needs it.',
+        body: 'There may be room for an added circuit in a house in Dry Run, but we don’t promise one until the panel is metered and the cable checked. A full panel, or cable not fit for more load, appears on the estimate as Electrical Panel Replacement or Home Rewiring next to the receptacle work, and you decide. Whatever you choose is installed to code, and since Inspection Bureau, Inc. (IBI) covers electrical permits in Anderson Township, we file one with them when the job needs it.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Switches and Outlets',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monroe: LocationServiceCopy = {
   localParagraph:
-    'In Monroe, plenty of our basement lighting work lands mid-project, while framing is up and drywall is still stacked in the garage. Census figures put the middle house at 2001, with more than half built since 2000, and most are detached homes their owners occupy. That means tall poured lower levels along the I-75 corridor, either bare joists ready for cable or builder finishes holding a handful of cans and no real plan. Houses near the 1817 town core sit lower. We check ceiling and circuit, then quote flat.',
+    'In Monroe, plenty of our basement lighting work lands mid-project, while framing is up and drywall is still stacked in the garage. Census figures put the middle house at 2001, with more than half built since 2000, and most are detached homes their owners occupy. That means tall poured lower levels along the I-75 corridor, either bare joists ready for cable or builder finishes holding a handful of cans and no real plan. Houses near the 1817 town core are the exception, with basements that sit lower. Whichever kind you have, we check ceiling and circuit, then quote flat.',
   commonIntro:
     'Basement lighting calls from both the Butler and Warren County sides of Monroe usually start like this.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Basement Lighting Layouts in Monroe',
-        body: 'Lower levels in Monroe often have room for several purposes, so we stack lighting in tiers. A recessed grid overhead lays down uniform brightness. Near a media wall, gentle accent fixtures keep glare off the screen, and a hobby table or desk earns its own focused lamp. LED tape along shelving or walls handles storage. A bare joist ceiling in newer houses wires quickest, whereas a drywalled one means working above it or opening sections. Most installs wrap up within a day, with spacing chosen so no shadowy patch remains.',
+        body: 'Lower levels in Monroe often have room for several purposes, so we stack lighting in tiers. A recessed grid overhead lays down uniform brightness. Near a media wall, gentle accent fixtures keep glare off the screen, and a hobby table or desk earns its own focused lamp, while LED tape along shelving or walls handles storage. How quickly those layers go in depends on the ceiling: a bare joist ceiling in newer houses wires quickest, whereas a drywalled one means working above it or opening sections. Either way, most installs wrap up within a day, with spacing chosen so no shadowy patch remains.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Monroe',
-        body: 'Even newer poured basements in Monroe can turn damp near a sump pit or floor drain, so fixtures there carry a damp rating, with GFCI protection where the circuit requires it. A builder circuit feeding a few cans may not support a full layout, so we review the panel, add a circuit if necessary and itemize costs first. We take care of permits wherever one applies.',
+        body: 'Even newer poured basements in Monroe can turn damp near a sump pit or floor drain, so fixtures there carry a damp rating, with GFCI protection where the circuit requires it. Capacity is the other thing we look at, because a builder circuit feeding a few cans may not support a full layout. We review the panel, add a circuit if necessary and itemize costs first, and wherever a permit applies, we take care of it as part of the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Basement Lighting',
@@ -44,7 +44,7 @@ export const monroe: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is lower-level lighting priced for a house in Monroe?',
-        a: 'Flat, quoted before we touch anything. Fixture count, layout, whether joists remain bare or drywall already covers them, and whether a new circuit is needed shape that figure. You approve it in writing, and qualifying homeowners can use financing.',
+        a: 'The price is flat and quoted before we touch anything. Fixture count, layout, whether joists remain bare or drywall already covers them, and whether a new circuit is needed shape that figure. You approve it in writing, and qualifying homeowners can use financing.',
       },
       {
         q: 'How long will installing lights in our basement in Monroe take?',

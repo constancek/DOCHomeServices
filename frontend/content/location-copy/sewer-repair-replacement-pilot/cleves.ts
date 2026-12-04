@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'Two generations of sewer pipe sit side by side in Cleves. Census figures put the median house at 1972, yet roughly a quarter predate 1940 and about one in five went up in 2000 or later. The early houses tend to drain through clay or iron that roots and rust have attacked, while the newer ones run on plastic, which fails by sagging or by a coupling slipping apart. More than eight in ten homes stand detached. Our camera tells you which kind you have before any price is agreed.',
+    'Two generations of sewer pipe sit side by side in Cleves. Census figures put the median house at 1972, yet roughly a quarter predate 1940 and about one in five went up in 2000 or later. The early houses tend to drain through clay or iron that roots and rust have attacked, while the newer ones run on plastic, which fails by sagging or by a coupling slipping apart. More than eight in ten homes stand detached, each with its own line to the street, and nothing in the yard says which generation of pipe lies under it. Our camera shows you which kind you have before any price is agreed.',
   emergencyParagraph:
     'Sewage on the basement floor of a home in Cleves is a hygiene emergency before it is a plumbing one. Usher young kids, and anybody with a fragile immune system, upstairs and away from it, then stop all washing and flushing. Our plumbers reach most sewer calls in the village that same day, with Saturdays and Sundays no exception.',
   commonIntro:
@@ -50,7 +50,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         q: 'What will sewer work in Cleves run me?',
-        a: 'That hinges on what failed and on whether one length or the whole lateral needs replacing, so a price over the phone would be invented. First comes the recording, then a written flat figure for you to approve. Bigger projects can go through financing, with a short application and flexible terms.',
+        a: 'That hinges on what failed and on whether one length or the whole lateral needs replacing, so a price over the phone would be invented. We start by recording the inside of the line, and once you have seen the damage for yourself we write up a flat figure for you to approve. Bigger projects can go through financing, with a short application and flexible terms.',
       },
       {
         q: 'Does a sound sewer line help when selling a house in Cleves?',

@@ -27,7 +27,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Amberley',
-        body: 'Postwar houses take two families of fixtures. Line-voltage lamps fasten to the siding at the stoop, the kitchen door or above the garage and share the house wiring, and that is also the place for a motion or security head. Garden lighting sits in the beds on a 12-volt transformer, feeding path lamps along the walk, low step lights and a well light tucked at the foot of a tree. Each needs a wet-location rating, because indoor fittings fail outdoors after a season or two. We install LED for its light draw. When something stops, check the bulb, the switch, the breaker and any tripped GFCI.',
+        body: 'Postwar houses take two families of fixtures. Line-voltage lamps fasten to the siding at the stoop, the kitchen door or above the garage and share the house wiring, and that is also the place for a motion or security head. Garden lighting sits in the beds on a 12-volt transformer, feeding path lamps along the walk, low step lights and a well light tucked at the foot of a tree. Each needs a wet-location rating, because indoor fittings fail outdoors after a season or two. We install LED for its light draw, and when something stops working, check the bulb, the switch, the breaker and any tripped GFCI first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Amberley',
@@ -52,7 +52,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         q: 'Why use low-voltage lights in the garden instead of house fixtures?',
-        a: 'Garden lighting aims down at paths, trees and beds instead of up the walls, with path lamps, uplights, well lights and step lights. A transformer steps the current down, so it costs less to run and is safer near flowerbeds and children. House-mounted fittings stay at the doors and garage.',
+        a: 'Low-voltage garden lighting is built for the yard: it aims down at paths, trees and beds instead of up the walls, using path lamps, uplights, well lights and step lights. A transformer steps the current down, so the system costs less to run and is safer near flowerbeds and children. House-mounted fittings still have their place, and they stay at the doors and garage.',
       },
     ],
   },

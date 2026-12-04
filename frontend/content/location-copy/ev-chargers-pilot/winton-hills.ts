@@ -35,7 +35,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Winton Hills',
-        body: 'In Winton Hills, a 1955 median says little about one building’s panel, and the load calculation says a lot. With room, the charger gets a dedicated circuit, typically on a 40 to 60 amp breaker depending on the unit. Without room, the owner chooses between a load controller and a bigger panel or service, priced together. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for the City of Cincinnati.',
+        body: 'In Winton Hills, a 1955 median says little about one building’s panel, and the load calculation says a lot. With room, the charger gets a dedicated circuit, typically on a 40 to 60 amp breaker depending on the unit. Without room, the owner chooses between a load controller and a bigger panel or service, and we price the two together so they can be compared side by side. Once the plan is set, the permit side is local: Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for the City of Cincinnati.',
       },
     ],
     whyTitle: 'Why Property Owners in Winton Hills Choose Us for EV Charger Installation',
@@ -48,7 +48,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         q: 'How long does a charger installation take in Winton Hills?',
-        a: 'Several hours for most jobs. An older double needing a load controller or a panel upgrade takes longer, as does a building whose panel sits far from the parking. Owner and tenant both get the timeline first, including any stretch without power.',
+        a: 'Most jobs take several hours. The work runs longer on an older double that needs a load controller or a panel upgrade, and on a building whose panel sits far from the parking, since the cable has a longer path to cover. Before we start, owner and tenant both get the timeline, including any stretch when the power will be off.',
       },
       {
         q: 'Can a landlord install an EV charger without an electrician in Winton Hills?',

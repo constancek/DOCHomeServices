@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfield: LocationServiceCopy = {
   localParagraph:
-    'Electric heat outnumbers gas in Fairfield, according to Census figures, and the middle house went up in 1978. Heat pumps and electric furnaces lean on circuit boards and blower motors, and a steady trickle of small surges wears them out. Roughly one home in four sits in an apartment building, and over a third of households rent. Breaker boxes from the 1970s are often full, which limits where a device goes. We start at the panel, say so if a good strip covers you, and quote before the job.',
+    'Electric heat outnumbers gas in Fairfield, according to Census figures, and the middle house went up in 1978. That matters for surges, because heat pumps and electric furnaces lean on circuit boards and blower motors, and a steady trickle of small surges wears them out. Roughly one home in four sits in an apartment building, and over a third of households rent. In houses of that age, breaker boxes from the 1970s are often full, which limits where a device goes, so we start at the panel, say so if a good strip covers you, and quote before the job.',
   commonIntro:
     'Heat pumps run in a great many houses and apartments here, and these are the warnings we hear about before surge damage gets costly.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const fairfield: LocationServiceCopy = {
     },
     {
       q: 'Can a tenant in Fairfield have a surge protector put in?',
-      a: 'Only once the landlord agrees, since it mounts in the panel, and the landlord schedules the visit. Ohio law (ORC 5321.04) requires landlords to keep supplied electrical fixtures in good and safe working order. We install surge protection, not leases. Strips for your own TV and computer need nobody’s say-so.',
+      a: 'Only once the landlord agrees, since the protector mounts in the panel and the landlord schedules the visit. Ohio law (ORC 5321.04) requires landlords to keep supplied electrical fixtures in good and safe working order, and the panel is one of those fixtures. We install surge protection, not leases, so that arrangement stays between you and the owner. Strips for your own TV and computer need nobody’s say-so.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const fairfield: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Fairfield',
-        body: 'In Fairfield, lots of renters never need an electrician for this. A pair of solid strips behind the television and the desk handles it, and we’ll say so. The panel unit pays off in a house with a heat pump, a furnace, electronic kitchen gear and a tangle of connected devices, while those strips stay put behind the delicate electronics. One thing to rule out first is that repeated tripping or dimming can be a loose connection or a worn box instead of surges, and we test for that. A strip that took one big hit may now be just an extension cord.',
+        body: 'In Fairfield, lots of renters never need an electrician for this. A pair of solid strips behind the television and the desk handles it, and we’ll say so. The panel unit pays off in a house with a heat pump, a furnace, electronic kitchen gear and a tangle of connected devices, while those strips stay put behind the delicate electronics. Before buying protection of either kind, rule out one thing: repeated tripping or dimming can be a loose connection or a worn box instead of surges, and we test for that. It also helps to know that a strip that took one big hit may now be just an extension cord.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Fairfield',
-        body: 'Before anything else we make sure your box has a free spot near the incoming service. If it’s crowded or worn out, Electrical Panel Replacement may need to happen first, and that’s your call. The install meets code and follows the maker’s instructions. The City of Fairfield Building & Zoning Division handles the electrical permit, our electricians are registered with the city, and we set up the inspection.',
+        body: 'Before anything else we make sure your box has a free spot near the incoming service. If it’s crowded or worn out, Electrical Panel Replacement may need to happen first, and that’s your call. Once there’s room, the install meets code and follows the maker’s instructions, and the paperwork comes with it: the City of Fairfield Building & Zoning Division handles the electrical permit, our electricians are registered with the city, and we set up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fairfield Choose Us for Surge Protection',

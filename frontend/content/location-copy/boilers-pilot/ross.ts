@@ -4,7 +4,7 @@ export const ross: LocationServiceCopy = {
   localParagraph:
     'Most homes in Ross went up after 1940; Census figures put the median at 1972, and just 3.1% are older. So forced air is the rule here, and our furnace repair page suits ducted homes better. The boilers we do service are in the few older houses and in homes that still burn fuel oil, which at 14.8% is unusually high for this part of Butler County. Oil-fired hot water boilers need burner, nozzle and pump work more often than gas. We pin down the fault and price it first.',
   emergencyParagraph:
-    'A Ross boiler that fails in January faces normal lows near 23F (NOAA, CVG station). A cold house is hardest on babies, older relatives and anyone ill, and radiator pipes left without heat through a long freeze can be at risk. Most no-heat calls in Ross get a same-day visit, weekends included.',
+    'A boiler in Ross that fails in January faces normal lows near 23F (NOAA, CVG station). A cold house is hardest on babies, older relatives and anyone ill, and radiator pipes left without heat through a long freeze can be at risk. Most no-heat calls in Ross get a same-day visit, weekends included.',
   commonIntro:
     'Boilers in Ross are mostly in older homes and houses on oil heat. What we get called for:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const ross: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Ross. Is the landlord responsible for the boiler?',
-      a: 'Yes, if the landlord supplied it. Ohio law (ORC 5321.04) requires landlords to keep supplied heating in good, safe working order and provide reasonable heat. Send your request in writing. We fix boilers, not leases, and whoever books the visit approves the price.',
+      a: 'Yes, if the landlord supplied it. Ohio law (ORC 5321.04) requires landlords to keep supplied heating in good, safe working order and provide reasonable heat, so send your request in writing and keep a copy. We fix boilers, not leases, and whoever books the visit approves the price.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Boiler Maintenance or Replacement in Ross?',
-        body: 'Look up the install date on the boiler itself; a 1960s house may be on its third boiler. Pumps, zone valves, igniters, burner parts and expansion tanks are repairs on any boiler. When the vessel, a section or the heat exchanger leaks, or repairs come back every winter, we quote replacement beside the repair so you can compare. Oil boilers in particular benefit from a yearly service before heating season. It runs about 60 to 90 minutes and covers pressure, the expansion tank, leaks, safety controls, the burner, flue and venting, and bleeding the radiators.',
+        body: 'Look up the install date on the boiler itself; a 1960s house may be on its third boiler. Pumps, zone valves, igniters, burner parts and expansion tanks are repairs on any boiler. When the vessel, a section or the heat exchanger leaks, or repairs come back every winter, we quote replacement beside the repair so you can compare. Whichever boiler stays in the house, oil boilers in particular benefit from a yearly service before heating season, which runs about 60 to 90 minutes and covers pressure, the expansion tank, leaks, safety controls, the burner, flue and venting, and bleeding the radiators.',
       },
     ],
     whyTitle: 'Why Ross Homeowners Call Us',
@@ -42,7 +42,7 @@ export const ross: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does boiler repair cost in Ross?',
-        a: 'The repair itself sets the price. Clearing an oil nozzle or replacing a circulator is routine; a cracked section is major. We diagnose first and give you a single flat-rate figure, and work starts only when you agree. If you’re not satisfied, we make it right, or you don’t pay.',
+        a: 'The repair itself sets the price: clearing an oil nozzle or replacing a circulator is routine, while a cracked section is major work. Because the range is that wide, we diagnose first and give you a single flat-rate figure, and work starts only when you agree. If you’re not satisfied afterward, we make it right, or you don’t pay.',
       },
       {
         q: 'Is it time to replace my Ross boiler?',
@@ -50,7 +50,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         q: 'Why do the baseboards at the end of my Ross house stay cold?',
-        a: 'On a hot water loop, the last rooms get the coolest water, so they show trouble first. Air in the loop is common; bleed it at the vents. Low pressure or a weak circulator pump can also leave the end of the loop cold. If bleeding and topping up don’t fix it, call us.',
+        a: 'On a hot water loop, the last rooms get the coolest water, so they show trouble first. Air in the loop is the common cause, and you can bleed it at the vents. Low pressure or a weak circulator pump can also leave the end of the loop cold, so if bleeding and topping up don’t fix it, call us.',
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'In Crescent Springs, almost half of housing sits in buildings of five or more units, most of it built after 1980, with a median of 1993 by Census figures. Panels that young usually have a spare slot. What they feed matters more, since most homes heat with electricity, putting the heating gear on the same wiring as the appliances and smart devices. About four in ten households rent and may need only strips. We open the box first, say when strips will do, and set the price before work begins.',
+    'In Crescent Springs, almost half of housing sits in buildings of five or more units, most of it built after 1980, with a median of 1993 by Census figures. Panels that young usually have a spare slot, so room in the box is rarely the question. What they feed matters more, since most homes heat with electricity, putting the heating gear on the same wiring as the appliances and smart devices. About four in ten households rent and may need only strips. We open the box first, say when strips will do, and set the price before work begins.',
   commonIntro:
     'In the apartments, condos and newer houses across Crescent Springs, these are the signs that usually bring the question up.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Crescent Springs',
-        body: 'Renters are a big share of households in Crescent Springs, and most of them can skip a panel unit and put two good strips at the TV and the desk. So can an owner with only a TV and a computer to protect. The box-mounted protector is for a home with a heat pump or central air, an air handler or furnace, appliances with control boards and many networked gadgets, and strips stay in use there. Before booking, know that frequent tripping or flicker often traces to a loose connection or a weak breaker, and we check that first. A strip that absorbed a hard jolt may be spent.',
+        body: 'Renters are a big share of households in Crescent Springs, and most of them can skip a panel unit and put two good strips at the TV and the desk. So can an owner with only a TV and a computer to protect. The box-mounted protector is for a home with a heat pump or central air, an air handler or furnace, appliances with control boards and many networked gadgets, and strips stay in use there alongside it. A strip that absorbed a hard jolt may be spent, so it is worth swapping any that took a hit. Before booking, know that frequent tripping or flicker often traces to a loose connection or a weak breaker, and we check that first.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Crescent Springs',
-        body: 'In Crescent Springs, newer panels usually have space, but we confirm the room and a placement that keeps the unit’s wiring short. If a box is full or failing, it gets fixed first, and the choice stays with you. In a condo, we confirm which panel serves your unit. Installation follows code and the maker’s instructions, and we pull the permit and arrange the inspection.',
+        body: 'In Crescent Springs, newer panels usually have space, but we still confirm the room and a placement that keeps the unit’s wiring short. If a box is full or failing, it gets fixed first, and the choice stays with you. A condo adds one more step, because several panels may sit in one building, so we confirm which one serves your unit before we start. Installation follows code and the maker’s instructions, and we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Crescent Springs Choose Us for Surge Protection',

@@ -27,7 +27,7 @@ export const indianHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Indian Hill',
-        body: 'Water comes out first. With a hose on the drain valve, the tank empties its sediment, the mineral layer that drops out of the water and leaves the burner or elements heating through a crust. Our technician unscrews the anode next, a sacrificial rod spent in place of the tank shell, and quotes a fresh one if it’s eaten down. Lifting the relief valve lever tests it; the discharge pipe gets followed to its end. Gas means burner, pilot, venting and fitting; electric means elements and thermostats. Older basements in Indian Hill also get their shutoff and supply lines handled gently. Every repair has a price before it happens.',
+        body: 'Water comes out first. With a hose on the drain valve, the tank empties its sediment, the mineral layer that drops out of the water and leaves the burner or elements heating through a crust. Our technician unscrews the anode next, a sacrificial rod spent in place of the tank shell, and quotes a fresh one if it’s eaten down. The relief valve gets tested by lifting its lever, and its discharge pipe gets followed to its end. After that the checks depend on fuel: a gas heater gets its burner, pilot, venting and fittings looked over, and an electric one its elements and thermostats. Older basements in Indian Hill also get their shutoff and supply lines handled gently, and every repair has a price before it happens.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const indianHill: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Indian Hill',
-        body: 'A tank gets its flush and an anode check. A tankless unit gets descaled, which means pumping a cleaning solution through the heat exchanger, plus a clean inlet filter. Gas is common in Indian Hill, though about a quarter of homes heat with electricity, and each fuel has its own checks. Weighing tankless for a big house is fine to raise at the visit; we’ll answer straight and drop it.',
+        body: 'A tank gets its flush and an anode check, while a tankless unit gets descaled, which means pumping a cleaning solution through the heat exchanger, plus a clean inlet filter. Fuel changes the checks as well: gas is common in Indian Hill, though about a quarter of homes heat with electricity, and each has its own list. If you’re weighing tankless for a big house, raise it at the visit, and we’ll give you a straight answer and leave it there.',
       },
     ],
     whyTitle: 'Why Homeowners in Indian Hill Book Water Heater Maintenance With Us',

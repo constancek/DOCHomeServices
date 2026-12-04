@@ -33,7 +33,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Fairfax',
-        body: 'Filming begins at the cleanout, and the monitor sits where you can see it. A cutting head on the cable chews through roots, while the jetter blasts creek silt and grease off the pipe walls. Then the camera travels the lateral again so we can judge the clay the blockage covered. Pipe past saving gets a fixed figure on paper before anyone breaks ground. Clay that is still sound can often be relined from within, and a snapped or separated length is cut out and renewed. The film also marks where your lateral joins the village’s side, and we hand over stills and a clip of the finished run.',
+        body: 'Filming begins at the cleanout, and the monitor sits where you can see it. Once the footage shows the blockage, a cutting head on the cable chews through roots, while the jetter blasts creek silt and grease off the pipe walls. Then the camera travels the lateral again so we can judge the clay the blockage covered. Pipe past saving gets a fixed figure on paper before anyone breaks ground. Clay that is still sound can often be relined from within, and a snapped or separated length is cut out and renewed. The film also marks where your lateral joins the village’s side, and we hand over stills and a clip of the finished run.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Fairfax',
@@ -42,7 +42,7 @@ export const fairfax: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fairfax Choose Us for Sewer Backup Repair',
     whyParagraph:
-      'You see the footage our licensed plumbers see, learn whether the fault is on your side of the lot line or the public side, and hear what needs replacing versus a cleaning. The flat price comes before work.',
+      'You see the footage our licensed plumbers see, learn whether the fault is on your side of the lot line or the public side, and hear what needs replacing versus a cleaning, all before the flat price is set and any work begins.',
     sharedFaqs: [
       {
         q: 'What should I do first when sewage comes up in my basement in Fairfax?',

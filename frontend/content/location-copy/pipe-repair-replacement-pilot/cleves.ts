@@ -4,7 +4,7 @@ export const cleves: LocationServiceCopy = {
   localParagraph:
     'Cleves sits between the Great Miami and Ohio rivers, and its houses span a long stretch of years. The Census counts about one in four built before 1940 and two in five since 1980, with a median of 1972. In the older group we find galvanized water pipe and cast-iron drains wearing thin; in the newer group the culprit is more often a crimp fitting or a frozen spigot. Most homes are owner-occupied detached houses. Our price is written down and agreed before a single cut.',
   emergencyParagraph:
-    'Close the main valve and the flooding stops, but not before. A burst soaks joists and drywall, and the mold that follows weighs heaviest on anyone with asthma. Hose spigots, and crawl-space pipe where a house has one, freeze first. Most burst pipes in Cleves see a plumber that same day, weekends as well.',
+    'Close the main valve and the flooding stops, but not before, and speed matters because a burst soaks joists and drywall, and the mold that follows weighs heaviest on anyone with asthma. In a cold snap, hose spigots, and crawl-space pipe where a house has one, freeze first. Most burst pipes in Cleves see a plumber that same day, weekends as well.',
   commonIntro:
     'Old house or new, a failing pipe in Cleves tends to give itself away like this.',
   localFaqs: [

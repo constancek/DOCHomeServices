@@ -37,11 +37,11 @@ export const southgate: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Southgate',
-        body: 'We feed a camera through the cleanout and show the owner or manager exactly what’s sitting in the line. Roots and debris yield to a cable machine, and heavy grease needs the jetter. Then the camera goes back in to confirm that the pipe past the blockage is intact. If the pipe has broken, the written flat-rate price comes before any ground opens. Sound pipe can often be lined, and a collapsed or separated length gets replaced. We report which side of the property line the fault falls on and file the footage.',
+        body: 'We feed a camera through the cleanout and show the owner or manager exactly what’s sitting in the line, because that picture decides the method. Roots and debris yield to a cable machine, and heavy grease needs the jetter. Then the camera goes back in to confirm that the pipe past the blockage is intact. If the pipe has broken, the written flat-rate price comes before any ground opens, and the fix depends on what’s left: sound pipe can often be lined, and a collapsed or separated length gets replaced. We report which side of the property line the fault falls on and file the footage.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Southgate',
-        body: 'A cable bores a small tunnel through roots or grease and leaves most of the mass hugging the pipe walls, while a sag stays sagged. That’s why the line shuts again on its old timetable. Building owners in Southgate who have bought repeat snaking on one line have been paying for symptoms, not answers. The camera shows what’s really in there.',
+        body: 'A cable bores a small tunnel through roots or grease and leaves most of the mass hugging the pipe walls, and a sag in the line stays sagged however often it is snaked, so the line shuts again on its old timetable. Building owners in Southgate who have bought repeat snaking on one line have been paying for symptoms, not answers. The camera shows what’s really in there, and that tells us which repair ends the cycle.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Southgate Choose Us for Sewer Backup Repair',
@@ -54,7 +54,7 @@ export const southgate: LocationServiceCopy = {
       },
       {
         q: 'What determines the price of sewer backup repair in Southgate?',
-        a: 'The cause, and whether the line needs clearing or a piece replaced. Jetting a shared apartment line full of grease costs far less than replacing a crushed section under a driveway. Since a phone quote would change at the door, we give one written flat price after the camera, approved before work. Qualifying homeowners can finance.',
+        a: 'The cause, and whether the line needs clearing or a piece replaced. Jetting a shared apartment line full of grease costs far less than replacing a crushed section under a driveway. Since a phone quote would change at the door, we give one written flat price after the camera, approved before work, and qualifying homeowners can finance it.',
       },
       {
         q: 'Will the yard in Southgate get dug up to repair a sewer line?',

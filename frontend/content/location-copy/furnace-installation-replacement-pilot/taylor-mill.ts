@@ -4,7 +4,7 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'In Taylor Mill, houses come in two batches: postwar homes from the 1940s and 1950s, which Census figures put at 31.4% of the stock, and a newer wave from 1980 to 1999. The postwar ones usually have the furnace in a basement on an old chimney flue, with ducts laid out for something else. Gas heats 41.5% of homes, and 6.8% still burn fuel oil, so fuel is the first question we settle. You approve the price before work starts, and if repair is the smarter move, we’ll tell you.',
   emergencyParagraph:
-    'January lows on the hill sit near 23F, hard on infants, grandparents and sick family with no heat. If you smell gas, leave without touching anything electric and call the gas company from the yard. A CO alarm sends everybody outside. A cracked exchanger keeps the furnace off. Units we carry usually go in that day, weekends too.',
+    'January lows on the hill sit near 23F, which is hard on infants, grandparents and sick family when the heat is out. If you smell gas, leave without touching anything electric and call the gas company from the yard, and if a CO alarm sounds, everybody goes outside. A cracked exchanger means the furnace stays off until it’s replaced. Units we carry usually go in that same day, weekends too.',
   commonIntro:
     'Between the postwar houses and the newer streets in Taylor Mill, these are the situations that usually end in a new furnace:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const taylorMill: LocationServiceCopy = {
     },
     {
       q: 'Which office handles a furnace permit for a house in Taylor Mill?',
-      a: 'The county’s Planning and Development Services office in Covington is Taylor Mill’s listed HVAC inspector, and the state wants a permit for every furnace swap. Our office files it, sets the inspection date and has a technician there when the inspector shows up. There’s nothing for you to chase.',
+      a: 'The county’s Planning and Development Services office in Covington is Taylor Mill’s listed HVAC inspector, and the state wants a permit for every furnace swap. Our office files that permit for you, sets the inspection date with Covington and has a technician at the house when the inspector shows up, so there’s nothing for you to chase.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Taylor Mill, and When a Repair Will Do',
-        body: 'The furnace decides this, not the street. Plenty of the 1990s houses here run a second-generation unit that just needs a flame sensor cleaned up or a blower motor swapped, and that’s the quote you’ll get, with no upsell attached. A new one is the right move when the heat exchanger has split, since combustion gas and carbon monoxide can slip into the ducts and the furnace has to stay off. Also when the repair tickets keep piling up, parts have been discontinued, or the back rooms of a postwar house stay cold however often it’s fixed. Plenty of owners would sooner replace in October. Both get priced.',
+        body: 'The furnace decides this, not the street. Plenty of the 1990s houses here run a second-generation unit that just needs a flame sensor cleaned up or a blower motor swapped, and that’s the quote you’ll get, with no upsell attached. A new one is the right move when the heat exchanger has split, since combustion gas and carbon monoxide can slip into the ducts and the furnace has to stay off. The same goes when repair tickets keep piling up, parts have been discontinued, or the back rooms of a postwar house stay cold however often it’s fixed. Plenty of owners in that spot would sooner replace in October than wait for a breakdown, and we price both routes.',
       },
       {
         title: 'Choosing the Right New Furnace in Taylor Mill',
-        body: 'Fuel comes first in Taylor Mill, since gas, electric and oil houses share the same streets. Gas stays gas; a house without a gas line stays electric or oil, or switches if service reaches it. Then we work out capacity by calculating how fast the house sheds heat on a Cincinnati winter night instead of trusting the old plate, because an oversized burner flicks on and off and heats in patches. A home with a boiler and radiators is a boiler job. We look over the venting, fuel line and ducts, file with the county and take the old furnace with us. You’ll notice warmth that holds steady.',
+        body: 'Fuel comes first in Taylor Mill, since gas, electric and oil houses share the same streets. Gas stays gas, and a house without a gas line stays electric or oil, or switches if service reaches it. A home with a boiler and radiators is a boiler job rather than a furnace one. Then we work out capacity by calculating how fast the house sheds heat on a Cincinnati winter night instead of trusting the old plate, because an oversized burner flicks on and off and heats in patches, while one sized to the house gives warmth you’ll notice holds steady. We look over the venting, fuel line and ducts, file with the county and take the old furnace with us.',
       },
       {
         title: 'Financing a New Furnace in Taylor Mill',
-        body: 'Homeowners in Taylor Mill can pay for a new furnace over time. The credit answer is immediate, and paying the loan down early costs no extra. Because the flat figure is signed before we start, a furnace that quits on a frozen night can be dealt with that week, savings or not. It helps most when moving off oil adds tank removal to the job.',
+        body: 'Homeowners in Taylor Mill can pay for a new furnace over time, with an immediate credit answer and no extra cost for paying the loan down early. Because the flat figure is signed before we start, a furnace that quits on a frozen night can be dealt with that week, savings or not. Financing helps most when moving off oil adds tank removal to the job.',
       },
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Furnace Installation',
@@ -46,7 +46,7 @@ export const taylorMill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is a new furnace in Taylor Mill?',
-        a: 'One flat number after a look at the house. Fuel type, the capacity the rooms need, the venting, ductwork and how easy the basement is to reach all shape it. Leaving oil adds the tank and lines coming out. Financing is offered, and weekend work carries no overtime.',
+        a: 'One flat number after a look at the house. Fuel type, the capacity the rooms need, the venting, ductwork and how easy the basement is to reach all shape it, and switching away from oil adds the work of taking the tank and lines out. Financing is offered, and weekend work carries no overtime.',
       },
       {
         q: 'When is it better to repair a furnace in Taylor Mill?',

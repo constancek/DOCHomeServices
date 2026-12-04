@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'Linwood was its own village on the Little Miami Railroad before the city took it in, and its plumbing shows that age. Roughly eight homes in ten went up in 1939 or earlier, Census figures say, and two-family houses make up close to a third of the mix. Just over half of households rent. Owners, renters and managers all call, and our plumber closes off the water first and quotes a firm price before the repair.',
+    'Linwood was its own village on the Little Miami Railroad before the city took it in, and its plumbing shows that age. Roughly eight homes in ten went up in 1939 or earlier, Census figures say, two-family houses make up close to a third of the mix, and just over half of households rent. That means owners, renters and managers all call us, and whoever does, our plumber closes off the water first and quotes a firm price before the repair.',
   emergencyParagraph:
-    'Picture a split pipe in the upper flat of a double, dripping through the lower tenant’s plaster and spreading by the hour. Sewage creeping into a tub where toddlers bathe is as pressing. Prewar pipe in a draughty outer wall gives way when nights drop below freezing. A plumber reaches most callers the same day, Saturdays and Sundays included.',
+    'Picture a split pipe in the upper flat of a double, dripping through the lower tenant’s plaster and spreading by the hour. Sewage creeping into a tub where toddlers bathe is just as pressing, and in winter, prewar pipe in a drafty outer wall gives way when nights drop below freezing. A plumber reaches most callers the same day, Saturdays and Sundays included.',
   commonIntro:
     'With prewar houses and two-family homes making up most of Linwood, these four calls reach us most often:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Linwood',
-        body: 'In a house this old, the main tends to sit near the floor beside the spot where the water service pokes through, so close it first. A downstairs renter who can’t get there should twist the small handle behind the toilet or below the sink, then ring the landlord. Nobody should flush meanwhile, and toddlers and pets belong well away from sewage. If you smell gas, step outdoors before phoning the gas utility or 911.',
+        body: 'In a house this old, the main tends to sit near the floor beside the spot where the water service pokes through, so close it first. A downstairs renter who can’t get there should twist the small handle behind the toilet or below the sink, then ring the landlord. With the water off, nobody should flush, and toddlers and pets belong well away from sewage. If you smell gas, step outdoors before phoning the gas utility or 911.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Linwood Call Us for Emergency Plumbing',
     whyParagraph:
-      'Each plumber is licensed and background-checked. We answer seven days a week, most callers in Linwood see someone the day they ring, the leak and its root cause both get dealt with, and the price is set first, weekends included.',
+      'Every plumber who comes to a house in Linwood is licensed and background-checked. We answer seven days a week, and most callers see someone the day they ring. Both the leak and its root cause get dealt with, and the price is set first, weekends included.',
     sharedFaqs: [
       {
         q: 'What plumbing problems should I treat as emergencies in Linwood?',

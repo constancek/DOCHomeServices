@@ -35,7 +35,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Northgate',
-        body: 'Cost tracks the fixture count and how far the cable travels, and we quote it flat once we’ve seen the yard. Most systems here run from a 12-volt transformer, cheap to run and safe to stand next to. We lay burial-rated cable sized for each leg and crimp and seal every joint, never trusting twist-ons in wet soil. Line-voltage fixtures or a new circuit go through Inspection Bureau, Inc. (IBI), and we pull that permit.',
+        body: 'Cost tracks the fixture count and how far the cable travels, and we quote it flat once we’ve seen the yard. Most systems here run from a 12-volt transformer, which is cheap to run and safe to stand next to. That low voltage still has to survive wet ground, so we lay burial-rated cable sized for each leg and crimp and seal every joint, never trusting twist-ons in wet soil. Line-voltage fixtures or a new circuit go through Inspection Bureau, Inc. (IBI), and we pull that permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Landscape Lighting',
@@ -52,7 +52,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'How does yard lighting in Northgate hold up through winter?',
-        a: 'The January low at CVG averages about 23°F, according to NOAA, and wet ground freezes and thaws for months. Sealed joints, burial-rated cable and wet-location fixtures handle it. An indoor connector buried in the ground, or a transformer sitting in a snowbank, does not.',
+        a: 'It holds up when every part is rated for the ground it sits in. The January low at CVG averages about 23°F, according to NOAA, and wet ground freezes and thaws for months, which sealed joints, burial-rated cable and wet-location fixtures handle. An indoor connector buried in the ground, or a transformer sitting in a snowbank, does not.',
       },
     ],
   },

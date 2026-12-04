@@ -4,12 +4,12 @@ export const westChester: LocationServiceCopy = {
   intro:
     'AC repair in West Chester Township usually means working on systems in homes built between the 1970s and late 1990s, where original ductwork now feeds newer outdoor units. We find the actual fault, fix it the same day on most calls, and give you the price before any work starts.',
   localParagraph:
-    'Most West Chester Township AC calls come from 1970s to 1990s subdivision houses where a newer outdoor unit runs on the original ductwork and line set. Census figures date the typical home to 1988, so many are on their second or third condenser, and the trouble often sits at the old joints and ducts rather than the new unit. West Chester is a township, so permits go through the township and Butler County, not a city hall. We find the fault and price it before work starts.',
+    'Most West Chester Township AC calls come from 1970s to 1990s subdivision houses where a newer outdoor unit runs on the original ductwork and line set. Census figures date the typical home to 1988, so many are on their second or third condenser, and the trouble often sits at the old joints and ducts rather than the new unit. Because West Chester is a township, any permit a repair needs goes through the township and Butler County, not a city hall. Either way, we find the fault and price it before work starts.',
   emergencyParagraph:
     'On the 21 days a year Cincinnati tops 90 degrees, by National Weather Service counts, a dead AC is hardest on older residents, infants and anyone sleeping upstairs in a two-story. We repair central air, heat pumps and condo closet air handlers, and handle most emergency calls the same day, weekends included.',
   relevance: [
-    'West Chester is a township in southeast Butler County, not a city, so AC replacement permits run through the township and Butler County rather than a city hall. Most homes were built between 1970 and 1999, and many of those are now on their second or third outdoor unit.',
-    'Duke Energy Ohio supplies the power. Many homes heat with electricity, which points to a lot of heat pumps, and about one home in five is a townhome or condo with a closet air handler. Permits involve the township’s Community Development Department and the Butler County Building & Zoning Department.',
+    'West Chester is a township in southeast Butler County, not a city, so AC replacement permits run through the township and Butler County rather than a city hall. That paperwork comes up often, because most homes were built between 1970 and 1999 and many of those are now on their second or third outdoor unit.',
+    'Duke Energy Ohio supplies the power here, and many homes heat with electricity, which points to a lot of heat pumps. About one home in five is a townhome or condo with a closet air handler. When a job needs a permit, it involves the township’s Community Development Department and the Butler County Building & Zoning Department.',
   ],
   commonIntro:
     'Many West Chester homes now run a replacement condenser on original ductwork and refrigerant lines. The calls we get most:',
@@ -27,13 +27,13 @@ export const westChester: LocationServiceCopy = {
     ctaLine: 'AC repair across West Chester Township, same day on most calls',
     introHeading: 'AC Repair in West Chester Township',
     introParagraphs: [
-      'In a West Chester home built between 1970 and 1999, trouble usually sits where old meets new. A replacement condenser gets tied to ductwork and a line set from the original build. That shows up as weak airflow upstairs, or a slow leak at an old joint draining a pre-2010 R-22 system.',
+      'In a West Chester home built between 1970 and 1999, trouble usually sits where old meets new, because a replacement condenser gets tied to ductwork and a line set from the original build. That mismatch shows up as weak airflow upstairs, or as a slow leak at an old joint draining a pre-2010 R-22 system.',
     ],
     sidebarSections: [
       {
         title: 'AC Systems We Repair in West Chester Homes',
         body: [
-          'Most West Chester homes cool with central air paired with a gas furnace. Many others heat with electricity, which usually means a heat pump that also does the cooling. We repair both, plus the closet air handlers in condos and townhomes.',
+          'Most West Chester homes cool with central air paired with a gas furnace, while many others heat with electricity, which usually means a heat pump that handles the cooling as well. We repair both setups, plus the closet air handlers in condos and townhomes.',
         ],
       },
       {
@@ -54,7 +54,7 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Start with the free fixes: swap the filter, put fresh batteries in the thermostat and reset the breaker once. In a West Chester condo, the filter often sits at the closet air handler. If cooling comes back, you don’t need us. Call when ice builds on the copper line or the outdoor unit hums while its fan sits still. The technician checks the air handler or the furnace and coil inside plus the outdoor unit, explains the cause in plain words and gives you a flat-rate price before work starts, then runs a full cooling cycle to test the repair.',
+        body: 'Start with the free fixes: swap the filter, put fresh batteries in the thermostat and reset the breaker once. In a condo in West Chester, the filter often sits at the closet air handler. If cooling comes back, you don’t need us. Call when ice builds on the copper line or the outdoor unit hums while its fan sits still, because a filter won’t cure either of those. The technician checks the air handler or the furnace and coil inside plus the outdoor unit, explains the cause in plain words and gives you a flat-rate price before work starts, then runs a full cooling cycle to test the repair.',
       },
       {
         title: 'Repair or Replace Your AC in West Chester?',
@@ -71,11 +71,11 @@ export const westChester: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my AC in West Chester?',
-        a: 'Read the date on the condenser, not the house. A system put in after 2010 with one failed part is usually worth repairing. An older R-22 unit with a leak or a dead compressor usually isn’t. Plenty of West Chester homes sit on each side of that line, so we price both when it’s close.',
+        a: 'Read the date on the condenser, not the house. A system put in after 2010 with one failed part is usually worth repairing. An older R-22 unit with a leak or a dead compressor usually isn’t. Plenty of homes in West Chester sit on each side of that line, so we price both when it’s close.',
       },
       {
         q: 'Why is my West Chester AC blowing warm air?',
-        a: 'Check the breaker, the filter and the thermostat mode first. If those are fine, the usual causes are a leak that has run the refrigerant low or a failed capacitor. A lot of West Chester homes heat with electricity, so a heat pump with its reversing valve stuck in heating is another one. We test before quoting.',
+        a: 'Check the breaker, the filter and the thermostat mode first. If those are fine, the usual causes are a leak that has run the refrigerant low or a failed capacitor. A lot of homes in West Chester heat with electricity, so a heat pump with its reversing valve stuck in heating is another one. We test before quoting.',
       },
     ],
   },

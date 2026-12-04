@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const woodlawn: LocationServiceCopy = {
   localParagraph:
-    'Electricity heats most Woodlawn homes, 56.4% by Census figures, and that share counts electric furnaces and baseboard as well as heat pumps. Many of them are in apartment buildings, since about half the village’s homes sit in buildings of five or more units and two-thirds of households rent. The housing is newer than people expect: the median home was built in 1987. So we repair heat pumps for owners, landlords and property managers alike, and we price the job before any work starts.',
+    'Electricity heats most Woodlawn homes, 56.4% by Census figures, and that share counts electric furnaces and baseboard as well as heat pumps. Many of those homes are in apartment buildings, since about half the village’s homes sit in buildings of five or more units and two-thirds of households rent. The housing is also newer than people expect, with the median home built in 1987. With owners, landlords and property managers all in the mix, we repair heat pumps for each of them, and we price the job before any work starts.',
   emergencyParagraph:
     'NOAA’s 1991-2020 records from CVG count roughly 100 freezing nights each year. When heat dies in a Woodlawn apartment during one, infants, older residents and sick family members feel the cold soonest. Our technicians fix outdoor units, electric air handlers and backup strips, frequently on the day you call, Saturdays and Sundays too.',
   commonIntro:
@@ -33,11 +33,11 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Plenty of no-heat calls in Woodlawn apartments turn out to be a thermostat left on cool after a mild spell, so check that first. A filter packed with dust can stop the airflow, so swap it. Look for two breakers, outdoor unit and air handler, and reset a tripped one once. Keep the outdoor unit clear of snow and leaves. A defrosting unit steams and frosts lightly while its fan pauses, which is normal. If heat comes back, skip the call. Call us when the ice stays or the emergency heat light won’t go off. We diagnose, explain and price before work.',
+        body: 'Plenty of no-heat calls from apartments in Woodlawn turn out to be a thermostat left on cool after a mild spell, so check that first. Next, swap a filter packed with dust, since it can stop the airflow. Look for two breakers, one for the outdoor unit and one for the air handler, and reset a tripped one once. Keep the outdoor unit clear of snow and leaves, and don’t worry when a defrosting unit steams and frosts lightly while its fan pauses, which is normal. If heat comes back, skip the call. Call us when the ice stays or the emergency heat light won’t go off, and we’ll diagnose, explain and price before work.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Woodlawn?',
-        body: 'Go by the heat pump’s age, not the building’s. Even in a Woodlawn complex from the 1980s, units get replaced at different times, so read the label on each outdoor unit. Swapping a worn capacitor or a burnt contactor keeps a healthy unit going for less. When an aging unit loses its compressor or keeps leaking, we write up both numbers, repair and new, and take care of the permit if you go new. In buildings heated only by electricity, a failing heat pump drives the Duke Energy bill up as the strips take over the load.',
+        body: 'Go by the heat pump’s age, not the building’s. Even in a complex in Woodlawn from the 1980s, units get replaced at different times, so read the label on each outdoor unit. Swapping a worn capacitor or a burnt contactor keeps a healthy unit going for less. When an aging unit loses its compressor or keeps leaking, we write up both numbers, repair and new, and take care of the permit if you go new. Waiting has a cost in buildings heated only by electricity, where a failing heat pump drives the Duke Energy bill up as the strips take over the load.',
       },
     ],
     whyTitle: 'Why Woodlawn Residents and Landlords Call Us',
@@ -46,7 +46,7 @@ export const woodlawn: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Woodlawn?',
-        a: 'We test before we price, because a contactor is a small job and a refrigerant leak or compressor is a big one. The owner or manager approves a flat price before anything is fixed. Weekend visits carry no overtime fee, and financing is available for larger repairs.',
+        a: 'We test before we price, because a contactor is a small job and a refrigerant leak or compressor is a big one, and a guess between them would give you the wrong number. Once the fault is found, the owner or manager approves a flat price before anything is fixed. Weekend visits carry no overtime fee, and for the larger repairs, like that compressor, financing is available.',
       },
       {
         q: 'Should I repair or replace my Woodlawn heat pump?',

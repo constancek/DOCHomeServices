@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const oakley: LocationServiceCopy = {
   localParagraph:
-    'Oakley water heaters come in two settings. Census figures show 47.7% of homes predate 1940, mostly houses with the tank in a basement next to old venting, and 12.5% went up since 2000, many in large apartment buildings where a unit’s heater is often in a closet. Just over half the homes are rented. Gas service is common. If your basement took water in the July 2026 flood, keep the heater off until it’s checked. We price the repair before we start.',
+    'Water heaters in Oakley tend to sit in one of two settings. Census figures show 47.7% of homes predate 1940, mostly houses with the tank in a basement next to old venting, while 12.5% went up since 2000, many in large apartment buildings where a unit’s heater is often tucked in a closet. Just over half the homes are rented, so the call often comes through an owner, and gas service is common in both kinds of building. If your basement took water in the July 2026 flood, keep the heater off until it’s checked, since floodwater may have reached the controls and burner. We price the repair before we start.',
   emergencyParagraph:
-    'A tank spilling water gets its cold inlet valve turned off first, then its gas supply or breaker. Smell gas and you walk straight out, hands off every switch, and ring Duke Energy from the yard. A carbon monoxide alarm means nobody stays inside. Infants and older relatives need hot water back soonest. Same day on most calls, weekends included.',
+    'A tank spilling water gets its cold inlet valve turned off first, then its gas supply or breaker. If you smell gas, walk straight out with hands off every switch and ring Duke Energy from the yard, and if a carbon monoxide alarm sounds, nobody stays inside. Infants and older relatives need hot water back soonest, and on most calls we get it back the same day, weekends included.',
   commonIntro:
     'Oakley water heater calls split between basements in pre-1940 houses and closets in newer apartments. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'Check a few things before calling. Several showers plus the dishwasher can use up a tank, and it recovers if you leave it alone. Someone may have turned the temperature dial. On an electric unit, the breaker may have tripped. On gas, the supply valve has to be open and the pilot lit; relight per the label only in a basement that doesn’t smell of gas. Water beneath the tank, brown or rotten-egg water, sediment rumbling or a relief valve discharging again is when you need us. We explain the fault and price it before any repair.',
+        body: 'Check a few things before calling. Several showers plus the dishwasher can use up a tank, and it recovers if you leave it alone. Someone may also have turned the temperature dial. On an electric unit, the breaker may have tripped; on gas, the supply valve has to be open and the pilot lit, and you should relight per the label only in a basement that doesn’t smell of gas. Water beneath the tank, brown or rotten-egg water, sediment rumbling or a relief valve discharging again is when you need us, and we explain the fault and price it before any repair.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Oakley?',
-        body: 'Date the heater by its label. Oakley’s old houses usually have heaters much younger than the walls around them, so the house tells you little. Gas valves, thermocouples, elements, thermostats, anode rods, dip tubes and relief valves are repairs. A tank leaking from the shell is a replacement, since no part stops that. We give you both prices and the choice. In an old basement, we also check the shutoff valve and vent on a replacement. Tankless is an option where it fits; we don’t push it.',
+        body: 'Date the heater by its label. Oakley’s old houses usually have heaters much younger than the walls around them, so the house tells you little. Gas valves, thermocouples, elements, thermostats, anode rods, dip tubes and relief valves are repairs, while a tank leaking from the shell is a replacement, since no part stops that. We give you both prices and the choice. If you go with a replacement in an old basement, we also check the shutoff valve and vent while we are there. Tankless is an option where it fits, but we don’t push it.',
       },
     ],
     whyTitle: 'Why Oakley Homeowners and Renters Call Us for Water Heater Repair',

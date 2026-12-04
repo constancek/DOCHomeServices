@@ -4,7 +4,7 @@ export const bondHill: LocationServiceCopy = {
   localParagraph:
     'Bond Hill’s housing is mostly prewar and wartime, and a good share of it is doubles and small apartment buildings. Census figures date 44.5% of homes to 1939 or earlier, and gas heats 70.7%, so the usual setup is a basement furnace with a cooling coil on top, with ducts that were laid out for the furnace. On Bella Vista Street, a local historic district, exterior changes may need city review, so we check first. Every repair is priced before it starts.',
   emergencyParagraph:
-    'Top-floor rooms in Bond Hill doubles and small apartment buildings turn stuffy once the cooling stops. The National Weather Service logs roughly 21 days a year at 90 degrees, and older residents living alone feel it soonest. We fix gas-furnace coil setups, heat pumps and electric air handlers, getting to most emergencies on the day of the call, weekends too.',
+    'Top-floor rooms in doubles and small apartment buildings in Bond Hill turn stuffy once the cooling stops, and the National Weather Service logs roughly 21 days a year at 90 degrees, when older residents living alone feel it soonest. Whatever the setup, a gas-furnace coil, a heat pump or an electric air handler, we fix it and get to most emergencies on the day of the call, weekends too.',
   commonIntro:
     'Bond Hill mixes prewar single-family houses with doubles, small apartment buildings and a band of homes built since 2000. These cooling faults turn up most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Two minutes of checking may spare a visit. Put the thermostat on cool, below the current room reading, and slide a fresh filter into the return grille. A tripped breaker gets one reset. If chilled air follows, you have your answer and no need of us. In a Bond Hill double, confirm that thermostat controls your side. Bring in a technician if a puddle forms beside the furnace or the condenser drones while its fan stays put. A breaker that keeps tripping says the same. We trace the cause, show you the worn part and agree a flat price, then read the supply temperature at a register.',
+        body: 'Two minutes of checking may spare a visit. Put the thermostat on cool, below the current room reading, slide a fresh filter into the return grille, and if a breaker has tripped, give it one reset. If chilled air follows, you have your answer and no need of us. In a Bond Hill double, also confirm that the thermostat you’re adjusting controls your side. When those checks don’t bring the cooling back, bring in a technician, especially if a puddle forms beside the furnace, the condenser drones while its fan stays put, or the breaker keeps tripping. We trace the cause, show you the worn part and agree a flat price, then read the supply temperature at a register to confirm the repair took.',
       },
       {
         title: 'Repair or Replace Your AC in Bond Hill?',
-        body: 'Age settles most of it. Equipment under roughly a dozen years old that lost one part, say a contactor, earns the repair. A seized compressor in an older condenser rarely does, nor does an R-22 system, since the EPA says no new R-22 has been produced or imported nationally since 2020. In a 1940s house the duct sizes matter as much as the equipment, so we measure airflow before suggesting a size. We also confirm which permits a replacement needs at your address. Until then, grime on the outdoor fins lengthens every run, and the Duke Energy Ohio meter keeps counting.',
+        body: 'Age settles most of it. Equipment under roughly a dozen years old that lost one part, say a contactor, earns the repair. A seized compressor in an older condenser rarely does, nor does an R-22 system, since the EPA says no new R-22 has been produced or imported nationally since 2020. If replacement is the answer, the duct sizes in a 1940s house matter as much as the equipment, so we measure airflow before suggesting a size and confirm which permits a replacement needs at your address. Until the work is done, grime on the outdoor fins lengthens every run, and the Duke Energy Ohio meter keeps counting.',
       },
     ],
     whyTitle: 'Why Bond Hill Homeowners Call Us',
     whyParagraph:
-      'Bond Hill calls come from owners of prewar houses and from tenants in doubles or four-unit buildings. Our licensed technicians pass background checks, explain the problem to whoever answers the door and set one flat price before any work.',
+      'Our calls in Bond Hill come from owners of prewar houses and from tenants in doubles or four-unit buildings. Our licensed technicians, who all pass background checks, explain the problem to whoever answers the door and set one flat price before any work.',
     sharedFaqs: [
       {
         q: 'How much does a Bond Hill AC repair run?',

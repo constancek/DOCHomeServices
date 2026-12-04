@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWalnutHills: LocationServiceCopy = {
   localParagraph:
-    'East Walnut Hills furnace work depends on the street. Nearly half the homes date from 1939 or earlier, mostly gas-heated houses near DeSales Corner and along Madison Road, while the larger condo and apartment buildings lean electric. Census figures put 37.1% of homes on electric heat overall. So one call is a gas burner in an old basement and the next is an electric furnace in a closet. Either way, you hear the cause and the price first.',
+    'In East Walnut Hills, furnace work depends on the street. Nearly half the homes date from 1939 or earlier, mostly gas-heated houses near DeSales Corner and along Madison Road, while the larger condo and apartment buildings lean electric. Census figures put 37.1% of homes on electric heat overall. So one call is a gas burner in an old basement and the next is an electric furnace in a closet. Either way, you hear the cause and the price first.',
   emergencyParagraph:
-    'The CVG weather station logs about 100 nights a year at or below 32F, and a house without heat cools quickly in that. If a newborn, a grandparent or anyone unwell lives with you, call early. We work on gas and electric furnaces in East Walnut Hills and get to most calls the same day, including weekends.',
+    'The CVG weather station logs about 100 nights a year at or below 32F, and a house without heat cools quickly in that kind of cold. If a newborn, a grandparent or anyone unwell lives with you, call early rather than waiting to see whether it comes back on. We work on gas and electric furnaces in East Walnut Hills and get to most calls the same day, including weekends.',
   commonIntro:
     'Heating in East Walnut Hills ranges from basement gas furnaces in older houses to electric units in mid-century buildings. Here’s what we see most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'A few checks can save you the visit. The thermostat should say heat and have working batteries. The breaker and the furnace’s own power switch should both be on, and a filter you can’t see light through needs changing. Make sure the blower door is shut tight, since a loose one stops most furnaces. If those don’t help, or the breaker trips again, we’ll come out. A gas smell means leave the house, touch no switches, and call the gas company from outdoors. A carbon monoxide alarm means everyone out, then call. On a visit we diagnose, explain, price, and test afterward.',
+        body: 'A few checks can save you the visit. The thermostat should say heat and have working batteries, the breaker and the furnace’s own power switch should both be on, and a filter you can’t see light through needs changing. Make sure the blower door is shut tight too, since a loose one stops most furnaces from starting. If those don’t help, or the breaker trips again, we’ll come out, diagnose the fault, explain it, price it, and test the furnace afterward. Some signs call for leaving rather than checking. A gas smell means leave the house, touch no switches, and call the gas company from outdoors, and a carbon monoxide alarm means everyone gets out before anyone calls.',
       },
       {
         title: 'Repair or Replace Your Furnace in East Walnut Hills?',
-        body: 'Base it on the furnace. A grand 1900s house might have a furnace only a few years old, and a cracked igniter or failed pressure switch on it should be repaired. A gas furnace with a cracked heat exchanger needs replacing, because that crack can send carbon monoxide into the living space. A replacement inside the city takes a permit from the City of Cincinnati Department of Buildings & Inspections, which we handle. Before a breakdown, the bill often tells you: if your Duke Energy Ohio charges climb in a mild month, the furnace is working harder than it should.',
+        body: 'Base the decision on the furnace, not the house. A grand 1900s house might have a furnace only a few years old, and a cracked igniter or failed pressure switch on it should be repaired. A gas furnace with a cracked heat exchanger needs replacing, because that crack can send carbon monoxide into the living space. If it comes to a replacement inside the city, that takes a permit from the City of Cincinnati Department of Buildings & Inspections, which we handle. You can often spot trouble before a breakdown, too: if your Duke Energy Ohio charges climb in a mild month, the furnace is working harder than it should.',
       },
     ],
     whyTitle: 'Why East Walnut Hills Homeowners Call Us',
@@ -50,7 +50,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         q: 'Why is my furnace in East Walnut Hills blowing cold air?',
-        a: 'Check the thermostat first: heat mode, and the fan on auto. A dirty filter can make a gas furnace overheat and shut the burner off while the blower keeps going. In an electric furnace, dead elements do the same thing. If a clean filter doesn’t fix it, call us.',
+        a: 'Check the thermostat first: heat mode, and the fan on auto. Next look at the filter, because a dirty one can make a gas furnace overheat and shut the burner off while the blower keeps going, which sends cold air through the vents. In an electric furnace, dead elements do the same thing. If a clean filter doesn’t fix it, call us.',
       },
     ],
   },

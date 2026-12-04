@@ -27,15 +27,15 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Indoor Air Quality Service Includes in Dayton',
-        body: 'We take readings before touching anything. Dust in the air, humidity floor by floor, and any water stains, sweating glass or musty spots get noted. Next we look over the filter, the exposed duct runs and the furnace or heat pump air handler. A house from before 1940 usually points us at the basement and the old ducts. A newer building more often points to weak fresh-air supply. Nothing gets sold on a hunch. Recommendations come straight from those readings, and each item has a price you agree to before we fit it.',
+        body: 'We take readings before touching anything. Dust in the air, humidity floor by floor, and any water stains, sweating glass or musty spots get noted, and then we look over the filter, the exposed duct runs and the furnace or heat pump air handler. The age of the building shapes what we expect: a house from before 1940 usually points us at the basement and the old ducts, while a newer building more often points to weak fresh-air supply. Nothing gets sold on a hunch, since recommendations come straight from those readings, and each item has a price you agree to before we fit it.',
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'An add-on makes sense if allergies or asthma live in the house, if the basement smells of damp, if pets shed, or if dust is back within days. Parched winter air and stale air in a sealed newer unit are reasons too. It doesn’t make sense when a filter clogged solid is the only fault, so change it first. A plug-in air cleaner may sort out one closed-up bedroom. Where a pipe or roof is still dripping, that repair has to come before any talk of mold. In between, change a grey filter, use exhaust fans, and keep the registers clear of rugs and furniture.',
+        body: 'An add-on makes sense if allergies or asthma live in the house, if the basement smells of damp, if pets shed, or if dust is back within days. Parched winter air and stale air in a sealed newer unit are reasons too. It doesn’t make sense when a filter clogged solid is the only fault, so change it first, and a plug-in air cleaner may sort out one closed-up bedroom. Where a pipe or roof is still dripping, that repair has to come before any talk of mold. For homes in between, everyday habits do the most: change a gray filter, use exhaust fans, and keep the registers clear of rugs and furniture.',
       },
       {
         title: 'Humidity and Filtration for Homes in Dayton',
-        body: 'Living by the river means muggy summers, and the furnace leaves winter air dry. Older houses here do well with a dehumidifier tied into the ductwork, which keeps the basement from smelling of the cellar and stops mold and mildew. For the heating months, a humidifier on the furnace puts moisture back. Fit a purifier or media cabinet at the air handler, and every ducted room gets air with fewer allergens.',
+        body: 'Living by the river means muggy summers, while the furnace leaves winter air dry, so older houses here need help in both directions. For the summer, they do well with a dehumidifier tied into the ductwork, which keeps the basement from smelling of the cellar and stops mold and mildew. For the heating months, a humidifier on the furnace puts that missing moisture back. Fit a purifier or media cabinet at the air handler as well, and every ducted room gets air with fewer allergens.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'How often do furnace filters need replacing?',
-        a: 'Replace one when it turns grey, and holding it up to a light shows how clogged it is. Pets, a full house and weeks of heating or cooling without a break clog it faster, so check more often then. A clogged filter is often the entire problem.',
+        a: 'Replace one when it turns gray, and holding it up to a light shows how clogged it is. Pets, a full house and weeks of heating or cooling without a break clog it faster, so check more often then. Staying on top of it pays off, because a clogged filter is often the entire problem behind stuffy or dusty air.',
       },
     ],
   },

@@ -8,7 +8,7 @@ export const covedale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does it matter if my house in Covedale is in the city or Green Township?',
-      a: 'Mostly for the age of the house. Homes on the city side of Covedale are often prewar, while the Green Township side is largely from the 1950s and 1960s. Older panels are more likely to need work first. We handle the permit and inspection on either side.',
+      a: 'Mostly because of the age of the house. Homes on the city side of Covedale are often prewar, while the Green Township side is largely from the 1950s and 1960s, and older panels are more likely to need work before a spa circuit goes in. On either side, we handle the permit and inspection.',
     },
     {
       q: 'Can you run a hot tub circuit to a patio well away from the house in Covedale?',

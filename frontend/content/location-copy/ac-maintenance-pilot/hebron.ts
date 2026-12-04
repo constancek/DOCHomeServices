@@ -35,7 +35,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Hebron',
-        body: 'In Hebron, heating fuel splits 61.7% gas and 35.1% electric, and in subdivisions built this recently the electric side often means a heat pump, though electric furnaces count there too. Heat pumps carry summer and winter, so they get a spring checkup and an autumn one on the reversing valve and defrost controls. Central air over a gas furnace stops at spring.',
+        body: 'In Hebron, heating fuel splits 61.7% gas and 35.1% electric, and in subdivisions built this recently the electric side often means a heat pump, though electric furnaces count there too. Heat pumps carry summer and winter, so they get a spring checkup and an autumn one on the reversing valve and defrost controls. Central air over a gas furnace only works through the summer, so its visit stops at spring.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Book AC Maintenance With Us',

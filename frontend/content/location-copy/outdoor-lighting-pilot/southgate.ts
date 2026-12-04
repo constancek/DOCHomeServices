@@ -27,15 +27,15 @@ export const southgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Southgate',
-        body: 'Anything screwed to the house runs on household current, so a porch globe, a side-entry sconce, a motion floodlight at the drive corner and deck lamps out back all count as line-voltage. Out in the grass, path, step and accent lamps draw from a 12-volt transformer, a gentler setup for children and dogs. Each outdoor piece has to be listed for wet locations, since indoor fixtures hung outside rust and short in a couple of Kentucky winters. LED is what we mount, for lower running costs. When an old globe quits, a fresh bulb, the wall switch, the breaker or a tripped GFCI deserves a look first.',
+        body: 'Anything screwed to the house runs on household current, so a porch globe, a side-entry sconce, a motion floodlight at the drive corner and deck lamps out back all count as line-voltage. Out in the grass, path, step and accent lamps draw from a 12-volt transformer, a gentler setup for children and dogs. Each outdoor piece has to be listed for wet locations, since indoor fixtures hung outside rust and short in a couple of Kentucky winters, and we mount LED to keep running costs down. When an old globe quits, a fresh bulb, the wall switch, the breaker or a tripped GFCI deserves a look first.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Southgate',
-        body: 'We map where feet travel after dark before placing a single lamp. Around here that means the hop from the parked car to the side entry, the porch stairs, the slim gap between neighbouring houses and, at many homes, a rear patio or compact deck. Lamps get angled downward along each route so the light lies flat and even, with no glare in your face coming home and no black hole at the last stair. Brighter doorways and corners let you see who is outside and help deter unwanted activity. Design, layout, mounting, wiring, testing and dimming follow in turn.',
+        body: 'We map where feet travel after dark before placing a single lamp. Around Southgate that means the hop from the parked car to the side entry, the porch stairs, the slim gap between neighboring houses and, at many homes, a rear patio or compact deck. Lamps get angled downward along each route so the light lies flat and even, with no glare in your face coming home and no black hole at the last stair. Brighter doorways and corners also let you see who is outside and help deter unwanted activity. Once the routes are mapped, design, layout, mounting, wiring, testing and dimming follow in turn.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Southgate',
-        body: 'Outside cable here faces rain, snow and repeated thawing, with NOAA counting close to 100 freezing nights a year at the nearby airport. We pull outdoor-listed cable into gasketed boxes, give every new outdoor receptacle GFCI and add a dedicated circuit only if the load needs it. Trenching and any indoor switch get priced up front. Kentucky permits are handled on our side wherever the job requires one.',
+        body: 'Outside cable here faces rain, snow and repeated thawing, with NOAA counting close to 100 freezing nights a year at the nearby airport, and that cycle wears down anything not built for it. So we pull outdoor-listed cable into gasketed boxes, give every new outdoor receptacle GFCI and add a dedicated circuit only if the load needs it. Any trenching and any indoor switch get priced up front, and Kentucky permits are handled on our side wherever the job requires one.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Southgate Choose Us for Outdoor Lighting',

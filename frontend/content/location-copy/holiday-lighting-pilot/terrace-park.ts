@@ -31,11 +31,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Terrace Park',
-        body: 'Our crew handles the ladders, whether they lean on a steep older roof or reach into a tall tree, so nobody in the family works up high in the cold. Roof work stops once there’s ice on it, and NOAA counts about 100 nights a year at or below freezing in the area, so the earlier the lights go up, the better. Bookings fill from November. You start with a visit and estimate, approve the design, and then we hang it, with every fastener set to grip through winter storms.',
+        body: 'Our crew handles the ladders, whether they lean on a steep older roof or reach into a tall tree, so nobody in the family works up high in the cold. Roof work stops once there’s ice on it, and NOAA counts about 100 nights a year at or below freezing in the area, so the earlier the lights go up, the better, and with bookings filling from November, an early call matters as much. You start with a visit and estimate, approve the design, and then we hang it, with every fastener set to grip through winter storms.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Terrace Park',
-        body: 'Trees, walk and roofline together draw more than one outdoor outlet should be asked to carry, so we share the load between circuits, keep GFCI protection on every exterior run and use weatherproof connections. Unplug any strand with a warm plug or a cracked socket and let us know. We repair anything that fails during the season, and the takedown is booked alongside the install.',
+        body: 'Trees, walk and roofline together draw more than one outdoor outlet should be asked to carry, so we share the load between circuits, keep GFCI protection on every exterior run and use weatherproof connections. If a strand develops a warm plug or a cracked socket during the season, unplug it and let us know, because we repair anything that fails while the lights are up. The takedown is booked alongside the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Terrace Park Choose Us for Holiday Lighting',

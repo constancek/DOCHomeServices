@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastWestwood: LocationServiceCopy = {
   localParagraph:
-    'If you’re running a generator in East Westwood because your building stayed dark after the storm, the fault is usually a pulled meter box, a bent mast or damaged entrance cable on the owner’s side. The typical home here dates from 1958, Census figures show, so many still have an older panel and original cable that a storm can stress past the visible break. Three in four homes are rented, and many sit in larger buildings. We photograph the damage and set the price before work.',
+    'If you’re running a generator in East Westwood because your building stayed dark after the storm, the fault is usually a pulled meter box, a bent mast or damaged entrance cable on the owner’s side. The typical home here dates from 1958, Census figures show, so many still have an older panel and original cable that a storm can stress past the visible break. Three in four homes are rented, and many sit in larger buildings, so the repair is often the owner’s to approve. We photograph the damage and set the price before work.',
   emergencyParagraph:
     'In East Westwood, a storm outage can knock out the furnace, the cooling and the sump pump at a stroke, sometimes mid-downpour. Whoever spots a fallen line reports it to 911 and Duke Energy Ohio before doing anything else. Calendars fill quickly by morning, but most buildings here still get an electrician of ours that day, weekends too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in East Westwood',
-        body: 'Every porch on the street is lit, the building across the way is lit, and your hallway is still black. That points to damage on equipment the building owner answers for. Duke Energy Ohio has the poles, the line coming in and the meter. From the meter box up to the weatherhead, mast included, plus the panel indoors, it all falls to the owner. Restoration crews won’t energise a damaged connection. We photograph the damage, make the repair, file with Inspections Bureau, Inc. (IBI), get it inspected and arrange the reconnect for the owner.',
+        body: 'Every porch on the street is lit, the building across the way is lit, and your hallway is still black. That pattern points to damage on equipment the building owner answers for. Duke Energy Ohio has the poles, the line coming in and the meter, but from the meter box up to the weatherhead, mast included, plus the panel indoors, it all falls to the owner, and restoration crews won’t energize a damaged connection on that side. So we photograph the damage, make the repair, file with Inspections Bureau, Inc. (IBI), get it inspected and arrange the reconnect for the owner.',
       },
       {
         title: 'Storm Safety Before the Repair in East Westwood',
-        body: 'Downed wires in East Westwood get treated as live, full stop. Children and pets stay indoors, and nobody shifts a branch that is lying across one. Your first two calls are 911 and the utility. If you are running a generator while you wait, park it in the open, well off from windows and doors, and run a separate cord to each appliance. Connected to an outlet or a panel that has no transfer switch, it pushes current onto the street wiring and could electrocute a lineworker. After two trips, the main breaker is left alone. Tell the owner or manager about the meter or mast before anyone clears branches.',
+        body: 'Downed wires in East Westwood get treated as live, full stop, so children and pets stay indoors and nobody shifts a branch that is lying across one. Your first two calls are 911 and the utility. If you are running a generator while you wait, park it in the open, well off from windows and doors, and run a separate cord to each appliance. Connected to an outlet or a panel that has no transfer switch, it pushes current onto the street wiring and could electrocute a lineworker. Inside the house, a main breaker that has tripped twice is left alone rather than forced a third time. Tell the owner or manager about any damage to the meter or mast before anyone clears branches.',
       },
       {
         title: 'Surge Damage After a Storm in East Westwood',
@@ -50,7 +50,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         q: 'What do insurers need from owners in East Westwood after storm damage?',
-        a: 'Insurers tend to ask for pictures taken before the repairs begin and an invoice broken into items. Storm damage on the owner’s side of the meter is handled by the building’s own insurer, and the utility won’t pick it up. Both come from us, and qualifying homeowners can use financing.',
+        a: 'Insurers tend to ask for pictures taken before the repairs begin and an invoice broken into items, and both come from us. That paperwork goes to the building’s own insurer, since storm damage on the owner’s side of the meter is handled there and the utility won’t pick it up. Qualifying homeowners can also use financing.',
       },
       {
         q: 'How soon will an electrician get to East Westwood after a storm?',

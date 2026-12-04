@@ -8,7 +8,7 @@ export const finneytown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'My house in Finneytown has some copper and some galvanized. Does it need a full repipe?',
-      a: 'That hinges on how much steel is left and how it looks inside. Patchwork networks turn up constantly in houses built during the 1950s. When remaining steel has scaled up or weeps at several joints, swapping everything is sensible. A single short leftover stretch can simply be replaced while the copper stays.',
+      a: 'That hinges on how much steel is left and how it looks inside, and patchwork networks like yours turn up constantly in houses built during the 1950s. When the remaining steel has scaled up or weeps at several joints, swapping everything is sensible, but a single short leftover stretch can simply be replaced while the copper stays.',
     },
     {
       q: 'Is an addition or a big remodel a good time to repipe in Finneytown?',
@@ -31,7 +31,7 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Finneytown',
-        body: 'Sorting steel from copper comes before any recommendation. Our plumber marks where original galvanized ends and newer repairs begin, then checks how much of the supply still relies on the old material. Complete replacement makes sense once those older pieces drip often, rust heavily or carry most of the load. Should a lone branch be the only weak spot, fixing it is better value, and we will say exactly that. Remodels and additions that bare the walls anyway save you a second disruption. Paperwork with your figure always precedes work, and we pull the permit where code requires one.',
+        body: 'Sorting steel from copper comes before any recommendation. Our plumber marks where original galvanized ends and newer repairs begin, then checks how much of the supply still relies on the old material. How large that share is decides the advice. Complete replacement makes sense once those older pieces drip often, rust heavily or carry most of the load, but should a lone branch be the only weak spot, fixing it is better value, and we will say exactly that. A remodel or addition that bares the walls anyway is a good moment for a repipe, since it saves you a second disruption. Paperwork with your figure always precedes work, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Finneytown',
@@ -48,11 +48,11 @@ export const finneytown: LocationServiceCopy = {
       },
       {
         q: 'How long will a repipe take in Finneytown, and will I have water?',
-        a: 'Expect a few days to a week depending on home size. Faucets keep working almost throughout. Supply goes off only briefly whenever a fresh run gets joined, and we give a heads-up beforehand so nobody gets caught mid-rinse.',
+        a: 'Expect a few days to a week depending on home size, and the faucets keep working almost throughout. Supply goes off only briefly whenever a fresh run gets joined, and we give a heads-up beforehand so nobody gets caught mid-rinse.',
       },
       {
         q: 'What does it cost to repipe a house in Finneytown?',
-        a: 'Square footage, how many fixtures draw water and PEX versus copper decide it. Our plumber inspects first, then writes up a figure that you approve before anything begins. Repiping is too variable for phone quotes. Financing can spread out payment if that helps.',
+        a: 'Square footage, how many fixtures draw water and PEX versus copper decide it. Those vary so much from one house to the next that repiping is too variable for phone quotes, so our plumber inspects first and then writes up a figure that you approve before anything begins. If paying it in one go is hard, financing can spread out payment.',
       },
     ],
   },

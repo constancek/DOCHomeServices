@@ -27,11 +27,11 @@ export const bromley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Bromley',
-        body: 'Along the river streets of Bromley, small garages suit shop-style LED fixtures over the bench and a ceiling-mounted light or LED panel above the car. They turn less electricity into much more light than an old bulb, give off little heat and stay put for years, so the stepladder gets a rest. A detached garage sits unheated through about 100 nights a year at or below freezing by NOAA normals, so every fixture we fit is cold-rated. A new bulb, a glance at the switch and a check of the breaker are worth trying first. We begin with how the garage is used and the wiring already in it.',
+        body: 'Along the river streets of Bromley, small garages suit shop-style LED fixtures over the bench and a ceiling-mounted light or LED panel above the car. They turn less electricity into much more light than an old bulb, give off little heat and stay put for years, so the stepladder gets a rest. A detached garage sits unheated through about 100 nights a year at or below freezing by NOAA normals, so every fixture we fit is cold-rated. Planning starts with how the garage is used and the wiring already in it. If an existing light goes out, though, a new bulb, a glance at the switch and a check of the breaker are worth trying first.',
       },
       {
         title: 'Garage Lighting Layouts in Bromley',
-        body: 'Even a little garage outgrows one bulb overhead, because standing at the bench means blocking your own light. A few fixtures spread across the ceiling, one above the work area and another toward the shelving, light the job from more than one side. Many owners in Bromley keep the mower, storage and weekend projects in the garage more than a car, so the fixtures go where those things sit. Better light shows up a rake handle or an extension cord on the floor before you trip on it. Expect a few hours for most of these jobs.',
+        body: 'Even a little garage outgrows one bulb overhead, because standing at the bench means blocking your own light. Spreading a few fixtures across the ceiling, one above the work area and another toward the shelving, lights the job from more than one side so your body no longer casts the shadow. Many owners in Bromley keep the mower, storage and weekend projects in the garage more than a car, so we place the fixtures where those things actually sit rather than where a car would park. The same spread of light shows up a rake handle or an extension cord on the floor before you trip on it. Expect a few hours for most of these jobs from start to finish.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Bromley',

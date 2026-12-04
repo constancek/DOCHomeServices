@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'One dark building in Mount Adams while the block around it has light again points to storm damage between the weatherhead and your breakers, not out on the pole. Half of the hill’s homes were finished by 1939, Census figures show, and plenty are two-family buildings. A roof mast on those often feeds cable and a panel nearly as old, so a branch yanking the drop can loosen things well below the crooked pipe. Our camera comes out first, and the figure is agreed before a fitting is undone.',
   emergencyParagraph:
-    'Once a storm knocks out a double, both units lose their furnace or cooling, and nothing empties the sump while water is sheeting down the slope. Wires on the ground go to 911 and Duke Energy Ohio ahead of us. Next morning the phones jam, though most households see one of our electricians before nightfall, Saturdays and Sundays too.',
+    'Once a storm knocks out a double, both units lose their furnace or cooling, and nothing empties the sump while water is sheeting down the slope. Any wires on the ground are a job for 911 and Duke Energy Ohio before they are one for us. The morning after, the phones jam, though most households still see one of our electricians before nightfall, Saturdays and Sundays too.',
   commonIntro:
     'Up and down the hill, with its two-family buildings and small walk-ups, the damage we get called about tends to look like this:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Mount Adams',
-        body: 'A cable draped over a railing or lying in the gutter may still carry current, so give it a wide berth and keep the kids inside. Branches tangled in it are not yours to pull away, and 911 hears about them before we do. Run a generator nowhere near a window or door, with cords going straight to the fridge or a lamp. Plugging it into a wall socket or the breaker box with no transfer switch energises the street and can kill the crew working on it. A main breaker that trips twice stays off. Ring us about the meter before raking up limbs.',
+        body: 'A cable draped over a railing or lying in the gutter may still carry current, so give it a wide berth and keep the kids inside. Branches tangled in it are not yours to pull away, and 911 hears about them before we do. If you run a generator, keep it nowhere near a window or door, with cords going straight to the fridge or a lamp, because plugging it into a wall socket or the breaker box with no transfer switch energizes the street and can kill the crew working on it. A main breaker that trips twice stays off. Ring us about the meter before raking up limbs.',
       },
       {
         title: 'Surge Damage After a Storm in Mount Adams',

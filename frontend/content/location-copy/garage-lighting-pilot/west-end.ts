@@ -27,7 +27,7 @@ export const westEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in the West End',
-        body: 'In an unheated back garage, we start with cold-rated LED fixtures that come on at full strength in a freeze. Shop-style lights go over the car or bench, and utility fixtures over shelving. LEDs draw much less electricity than the old bulb, stay cool and need replacing far less often, which a landlord with several properties appreciates. Garages gather dust quickly, so a quick wipe of the lens keeps the light up. We go from how the garage is used to the existing wiring, then placement, installation and a code test.',
+        body: 'In an unheated back garage, we start with cold-rated LED fixtures that come on at full strength in a freeze. Shop-style lights go over the car or bench, and utility fixtures over shelving. Beyond handling the cold, LEDs draw much less electricity than the old bulb, stay cool and need replacing far less often, which a landlord with several properties appreciates. Garages gather dust quickly, though, so a quick wipe of the lens keeps the light up. Our process runs from how the garage is used to the existing wiring, then placement, installation and a code test.',
       },
       {
         title: 'Garage Lighting Layouts in the West End',
@@ -35,7 +35,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in the West End',
-        body: 'A sealed fixture above the garage door and a motion light pointed down the alley make the walk from the car to the back steps easier after dark. A back garage here often draws from one old line out of the house, and a saw or new lights can overload it, so a dedicated circuit gets priced first. Receptacles for tools go in on that trip, under one permit. Inspection Bureau, Inc. (IBI) handles electrical permits here.',
+        body: 'A sealed fixture above the garage door and a motion light pointed down the alley make the walk from the car to the back steps easier after dark. Powering them is the harder part, since a back garage here often draws from one old line out of the house, and a saw or new lights can overload it, so a dedicated circuit gets priced first. Receptacles for tools go in on that same trip, under one permit, and Inspection Bureau, Inc. (IBI) handles electrical permits here.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the West End Choose Us for Garage Lighting',

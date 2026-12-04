@@ -12,7 +12,7 @@ export const wyoming: LocationServiceCopy = {
     },
     {
       q: 'We just bought an older house in Wyoming. Is a fall tune-up worth booking?',
-      a: 'Yes, if the sellers can’t show a service record. Almost a quarter of homes there predate 1940, and in those the furnace often vents through an old chimney. A first visit tells you how the furnace and flue stand before you lean on them all winter.',
+      a: 'Yes, if the sellers can’t show a service record. Almost a quarter of homes there predate 1940, and in those the furnace often vents through an old chimney, which is the part a new owner knows least about. A first visit tells you how the furnace and flue stand before you lean on them all winter.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const wyoming: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Wyoming',
-        body: 'In Wyoming, ranch or Victorian, the visit opens at the filter, replaced if matted. The blower motor is inspected and its wheel scraped free of the dust that chokes airflow to upstairs rooms. While the thermostat calls for heat we watch the control board and tighten terminals. Limit switch, flame sensor, pressure switch: we trip each to make sure it shuts the furnace down. The igniter lights the burners, we judge the flame, and the heat exchanger gets a crack inspection. In the Village houses, we trace the flue into the brick and check its pull. A full cycle, then quotes for anything worn, done only on your word.',
+        body: 'In Wyoming, ranch or Victorian, the visit opens at the filter, which gets replaced if matted. The blower motor is inspected and its wheel scraped free of the dust that chokes airflow to upstairs rooms. While the thermostat calls for heat we watch the control board and tighten terminals, then trip the limit switch, flame sensor and pressure switch one at a time to make sure each shuts the furnace down. The igniter lights the burners, we judge the flame, and the heat exchanger gets a crack inspection. In the Village houses, we also trace the flue into the brick and check its pull. The visit ends with a full heating cycle, followed by quotes for anything worn, and that work is done only on your word.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Wyoming, a tune-up is money well placed on a furnace with no paper trail, in a house you closed on this year, or when something new crops up: a squeal, a cabinet rattle, heat cycles cutting short, or burnt dust you still smell after the season’s first week. It’s money wasted if we serviced the furnace during the last year and nothing about it has changed. A furnace that’s gone cold needs Furnace Repair. If a cracked heat exchanger was found last time, save toward the replacement instead. Swapping filters, uncovering registers and changing thermostat batteries are all yours between visits. Yearly is enough.',
+        body: 'In Wyoming, a tune-up is money well placed on a furnace with no paper trail, in a house you closed on this year, or when something new crops up: a squeal, a cabinet rattle, heat cycles cutting short, or burnt dust you still smell after the season’s first week. It’s money wasted if we serviced the furnace during the last year and nothing about it has changed. Some problems sit outside a tune-up altogether: a furnace that’s gone cold needs Furnace Repair, and if a cracked heat exchanger was found last time, save toward the replacement instead. Between visits, swapping filters, uncovering registers and changing thermostat batteries are all yours, and a yearly tune-up is enough.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Wyoming',
@@ -40,11 +40,11 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Book Furnace Maintenance With Us',
     whyParagraph:
-      'Our fall in Wyoming is mostly ranches and Village houses with gas downstairs. Whoever rings your bell is licensed, insured and screened for background and drugs. Nothing starts until you’ve okayed a flat price.',
+      'Most of our fall furnace visits in Wyoming are to ranches and Village houses with the gas equipment downstairs. Whoever rings your bell is licensed, insured and screened for background and drugs, and nothing starts until you’ve okayed a flat price.',
     sharedFaqs: [
       {
         q: 'How much does furnace maintenance cost in Wyoming?',
-        a: 'One number, flat, before the toolbox opens. Fuel type, how tight the space around the furnace is, and what the inspection shows decide it. A worn part is quoted separately and stays put until you say go. Saturday and Sunday visits cost the same as weekdays.',
+        a: 'One flat number, given before the toolbox opens. Fuel type, how tight the space around the furnace is and what the inspection shows decide it. If we find a worn part, it’s quoted separately and stays put until you say go, and Saturday and Sunday visits cost the same as weekdays.',
       },
       {
         q: 'How often should a furnace be serviced, and when?',

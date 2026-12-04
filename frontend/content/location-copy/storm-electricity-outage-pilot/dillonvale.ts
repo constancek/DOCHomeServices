@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'In Dillonvale, half a house without power, or a whole one dark beside lit neighbours, nearly always traces to homeowner equipment. The place began as a 1940s subdivision by Dillon Builders, and by Census figures close to three quarters of homes date from 1940 to 1959, so original entrance cable and tired panels turn up often, and a storm tends to break more than you can see from the lawn. Pictures and a fixed price come before any work.',
+    'In Dillonvale, half a house without power, or a whole one dark beside lit neighbors, nearly always traces to homeowner equipment. The place began as a 1940s subdivision by Dillon Builders, and by Census figures close to three quarters of homes date from 1940 to 1959, so original entrance cable and tired panels turn up often, and a storm tends to break more than you can see from the lawn. Because so much of the damage is hidden, you get pictures of what we find and a fixed price before any work.',
   emergencyParagraph:
     'Most houses here heat with gas, yet the furnace still stops in an outage because its blower and controls are electric, and the sump quits mid-storm. A fallen line is for 911 first and the utility second. Bookings tighten up the morning after, but we still get to most callers before the day is done, weekends as well.',
   commonIntro:
@@ -29,11 +29,11 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Dillonvale',
-        body: 'Every house around yours in Dillonvale has lights again and you’re reading by flashlight. Then the storm broke something you own. Ownership on your side starts at the roof, with the weatherhead and riser, and runs through the meter box into the panel. Your utility gets its own lines working, then waits for your service to be rebuilt and inspected before reconnecting, so a ripped box or snapped mast stays dead in the meantime. We photograph what the storm did, rebuild it, deal with the permit and inspection, and pass the utility what it needs to switch you back on.',
+        body: 'Every house around yours in Dillonvale has lights again and you’re reading by flashlight, which usually means the storm broke something you own. Ownership on your side starts at the roof, with the weatherhead and riser, and runs through the meter box into the panel. Your utility gets its own lines working, then waits for your service to be rebuilt and inspected before reconnecting, so a ripped box or snapped mast stays dead in the meantime. We photograph what the storm did, rebuild it, deal with the permit and inspection, and pass the utility what it needs to switch you back on.',
       },
       {
         title: 'Storm Safety Before the Repair in Dillonvale',
-        body: 'Count every wire on the ground as live and keep a good distance, with the children and pets shut indoors. Branches tangled in it are the line crew’s business. Ring 911, and after that the utility. Should you fire up a portable generator, it lives outdoors, well away from doors and windows, feeding appliances through cords, and it is never patched into the house wiring without a transfer switch, because the backfeed can kill whoever is restoring the line. When the main breaker trips after a reset, it has told you enough; leave it off. Before the branches go to the curb, call us about the mast or meter.',
+        body: 'Count every wire on the ground as live and keep a good distance, with the children and pets shut indoors. Leave any branches tangled in it to the line crew, and ring 911 first, then the utility. Should you fire up a portable generator, it lives outdoors, well away from doors and windows, feeding appliances through cords, and it is never patched into the house wiring without a transfer switch, because the backfeed can kill whoever is restoring the line. When the main breaker trips again after a reset, it has told you enough, so leave it off. Before the branches go to the curb, call us about the mast or meter.',
       },
       {
         title: 'Surge Damage After a Storm in Dillonvale',
@@ -50,7 +50,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'What does my insurance company need after the storm hit my service?',
-        a: 'Expect an adjuster to want dated photographs and an itemised invoice for the work. A storm-damaged service on the homeowner’s side is claimed on your own policy, with no payment from the utility, and the insurer settles the amount. We take our pictures before anything is unbolted.',
+        a: 'Expect an adjuster to want dated photographs and an itemized invoice for the work. A storm-damaged service on the homeowner’s side is claimed on your own policy, with no payment from the utility, and the insurer settles the amount. Since those photos need to show the damage as the storm left it, we take our pictures before anything is unbolted.',
       },
       {
         q: 'How fast can you get to a storm-damaged house in Dillonvale?',

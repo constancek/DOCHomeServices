@@ -40,7 +40,7 @@ export const ludlow: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electrician checks what holds your box and how the circuit runs first. If snugging screws cures the wobble, you hear that. If not, we anchor, wire and balance to code for a price you approved.',
+      'Our licensed electrician first checks what holds your box and how the circuit runs, because that shows why the fan wobbles. If snugging screws cures it, you hear that. If not, we anchor, wire and balance to code for a price you approved.',
     sharedFaqs: [
       {
         q: 'How much is it to put a ceiling fan up in Ludlow?',
@@ -52,7 +52,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         q: 'Why is my old ceiling fan clicking or humming?',
-        a: 'The usual culprit is a loose mount or blades knocked out of balance, though a worn motor can hum too. We retighten everything, rebalance the blades and run the fan at each speed. If the motor itself is giving out, replacing the whole fan is the better buy, and we quote that first.',
+        a: 'The usual culprit is a loose mount or blades knocked out of balance, though a worn motor can hum too. We start with the simple fixes: retightening everything, rebalancing the blades and running the fan at each speed. If the motor itself is giving out, replacing the whole fan is the better buy, and we quote that first.',
       },
     ],
   },

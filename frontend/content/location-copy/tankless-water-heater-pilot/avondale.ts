@@ -4,7 +4,7 @@ export const avondale: LocationServiceCopy = {
   localParagraph:
     'Three in four homes in Avondale are rented, by Census figures, and a quarter sit in three- and four-unit buildings. That makes most tankless jobs here an owner’s project, unit by unit. About 43% of housing went up before 1940, where a gas model needs a bigger supply pipe and a separate vent rather than the shared chimney. Electric and gas heat split close to evenly, so we check the panel or the gas line first. The quote is fixed before work.',
   emergencyParagraph:
-    'A leak at the unit: close its cold-water valve, then shut the gas or power. A tenant who smells gas should get out, leave switches alone, and call Duke Energy from the street. Carbon monoxide alarm: everyone outside. Babies, older relatives and anyone ill feel a loss of hot water first. Same day on most calls, weekends included.',
+    'If the unit leaks, close its cold-water valve, then shut off the gas or power to it. A tenant who smells gas should get out, leave switches alone, and call Duke Energy from the street, and if a carbon monoxide alarm sounds, everyone goes outside. Babies, older relatives and anyone ill feel a loss of hot water first, so we reach most calls the same day, weekends included.',
   commonIntro:
     'Owners and tenants in Avondale usually reach out about tankless heaters for these reasons:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Avondale',
-        body: 'There’s no reservoir in a tankless heater; it warms water as it flows, so showers don’t wait for a refill, and the unit is wall-mounted to free floor space. In buildings with several units, what decides the switch is each apartment’s simultaneous use, the gas line capacity and vent options, or electric panel room. When an apartment has one tenant and a tank that works, a tank is cheaper and fine. The City of Cincinnati Department of Buildings & Inspections handles permits. Financing is available with an instant credit decision on approval, which helps owners spreading replacements across a building.',
+        body: 'There’s no reservoir in a tankless heater; it warms water as it flows, so showers don’t wait for a refill, and the unit is wall-mounted to free floor space. In buildings with several units, what decides the switch is each apartment’s simultaneous use, the gas line capacity and vent options, or electric panel room. When an apartment has one tenant and a tank that works, a tank is cheaper and fine. Where tankless does go in, the City of Cincinnati Department of Buildings & Inspections handles permits, and financing is available with an instant credit decision on approval, which helps owners spreading replacements across a building.',
       },
       {
         title: 'Tankless Water Heater Repair in Avondale, and When You Don’t Need It',
-        body: 'Look at the panel and the gas handle; a tripped breaker or a closed valve stops the unit. Gas models also go dark in a power cut or when the receptacle they plug into trips. Weak hot flow can come from a clogged strainer at the cold connection, which rinses clean. A faucet barely turned may not start the burner, and a short burst of cold between uses is expected. Get us out for error codes that repeat, lukewarm or fluctuating water, sudden shutoffs during a shower, ignition or flame sensor faults, scale buildup or water around the valves. The owner gets a repair price and a replacement price.',
+        body: 'Before calling, look at the panel and the gas handle, since a tripped breaker or a closed valve stops the unit. Gas models also go dark in a power cut or when the receptacle they plug into trips. Weak hot flow can come from a clogged strainer at the cold connection, which rinses clean. A faucet barely turned may not start the burner, and a short burst of cold between uses is expected. Past those simple checks, get us out for error codes that repeat, lukewarm or fluctuating water, sudden shutoffs during a shower, ignition or flame sensor faults, scale buildup or water around the valves, and the owner gets a repair price and a replacement price.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Avondale',
@@ -42,11 +42,11 @@ export const avondale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Homeowners in Avondale Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Multi-unit rentals and older houses are the bulk of our tankless work in Avondale. Licensed and insured, background-checked staff, upfront prices, and a guarantee: we make it right, or you don’t pay.',
+      'Multi-unit rentals and older houses are the bulk of our tankless work in Avondale. Our staff are licensed, insured and background-checked, prices come up front, and the guarantee is simple: we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does tankless installation or repair cost in Avondale?',
-        a: 'A flat price, given before any work. It’s set by gas versus electric, whether the gas line, venting or panel needs upgrading, and the mounting location. Units in pre-war houses with long vent routes cost more than ones near an outside wall.',
+        a: 'You get a flat price, given before any work. It’s set by gas versus electric, whether the gas line, venting or panel needs upgrading, and where the unit mounts. In Avondale, that last point often decides it, since units in pre-war houses with long vent routes cost more than ones near an outside wall.',
       },
       {
         q: 'Should I choose tankless or a tank?',

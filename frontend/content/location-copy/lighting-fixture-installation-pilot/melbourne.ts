@@ -35,7 +35,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Melbourne',
-        body: 'Switching an older house in Melbourne over to LED-ready fixtures trims what lighting costs, and those lamps stay cool and keep going for years. Dining rooms are best served by one chandelier hung over the table. Living rooms with a single center light improve once lamps or sconces join it. Long hallways need a fixture placed so both ends and any stairs are lit.',
+        body: 'Switching an older house in Melbourne over to LED-ready fixtures trims what lighting costs, and those lamps stay cool and keep going for years. Where each fixture goes matters just as much, room by room. Dining rooms are best served by one chandelier hung over the table, while living rooms with a single center light improve once lamps or sconces join it. Long hallways need a fixture placed so both ends and any stairs are lit.',
       },
     ],
     whyTitle: 'Why Homeowners in Melbourne Choose Us for Light Fixtures',

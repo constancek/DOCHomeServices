@@ -4,7 +4,7 @@ export const florence: LocationServiceCopy = {
   localParagraph:
     'Across Florence, renters slightly outnumber owners, so emergency calls here come from apartments and condos nearly as often as from detached houses. Census figures put about four in ten homes in multi-unit buildings and date the median home to 1972. A failed supply line or heater upstairs therefore tends to become a neighbor’s problem as well, dripping through a shared ceiling before anyone notices. This page is written for owners, landlords and tenants alike. Water gets shut off first, and the flat price is settled before the repair.',
   emergencyParagraph:
-    'Effluent seeping into a downstairs flat where a toddler naps, or a cracked line soaking a finished room underneath, grows costlier hour after hour. Cincinnati-area NOAA normals list about 100 freezing nights a year, and pipe hidden in an exterior wall can rupture on any one. Expect a plumber that same day on most calls, Sundays too, anywhere in Florence.',
+    'Effluent seeping into a downstairs flat where a toddler naps, or a cracked line soaking a finished room underneath, grows costlier hour after hour. Winter adds its own risk, since Cincinnati-area NOAA normals list about 100 freezing nights a year and pipe hidden in an exterior wall can rupture on any one of them. Expect a plumber that same day on most calls, Sundays too, anywhere in Florence.',
   commonIntro:
     'Between apartments, condos and older houses, these four emergencies lead our call log in Florence.',
   localFaqs: [
@@ -37,12 +37,12 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Florence',
-        body: 'Stop the water first. Houses usually hide the main near the meter, where service enters. Apartment and condo residents should twist shut the stop beneath the sink or behind the toilet, then ring the manager, who holds the building shutoff. Leave affected fixtures idle, and herd youngsters and pets clear of sewage. Catching a gas odor means leaving at once and calling the gas company or 911 from outdoors. We’ll coach you by phone.',
+        body: 'Stop the water first. In a house, the main usually hides near the meter, where service enters. Apartment and condo residents should twist shut the stop beneath the sink or behind the toilet, then ring the manager, who holds the building shutoff. Once the water is off, leave affected fixtures idle, and herd youngsters and pets clear of sewage. Catching a gas odor means leaving at once and calling the gas company or 911 from outdoors. We’ll coach you through each step by phone.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Florence Call Us for Emergency Plumbing',
     whyParagraph:
-      'Licensed, background-checked plumbers pick up seven days a week, reach most flats and houses here within hours and dam the water before anything else. One flat rate, unchanged on weekends, gets agreed before work, and we chase the real fault.',
+      'Licensed, background-checked plumbers pick up seven days a week, reach most flats and houses here within hours and dam the water before anything else. Once it’s stopped, we agree one flat rate with you, unchanged on weekends, and then chase down the real fault.',
     sharedFaqs: [
       {
         q: 'What counts as a plumbing emergency in Florence?',

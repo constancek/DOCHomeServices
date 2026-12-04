@@ -31,11 +31,11 @@ export const bondHill: LocationServiceCopy = {
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Bond Hill',
-        body: 'A new circuit isn’t a given for every EV in Bond Hill. If the car makes short hops around the neighborhood and sleeps near a working receptacle, the 120-volt trickle cord from the trunk may hold up fine, and you’ll hear that from us first. Long commutes, regular highway trips or a pair of EVs push most households toward Level 2 on its own 240-volt line. Ask what else that receptacle’s breaker feeds before calling. Pre-war wiring often hides tired outlets, so retire any that’s worn, loose or warm, and leave extension cords out entirely. Where the car only parks curbside, home charging rarely works.',
+        body: 'A new circuit isn’t a given for every EV in Bond Hill. If the car makes short hops around the neighborhood and sleeps near a working receptacle, the 120-volt trickle cord from the trunk may hold up fine, and you’ll hear that from us first. Long commutes, regular highway trips or a pair of EVs push most households toward Level 2 on its own 240-volt line. If you stay on the cord, ask what else that receptacle’s breaker feeds before calling, and since pre-war wiring often hides tired outlets, retire any that’s worn, loose or warm and leave extension cords out entirely. Where the car only parks curbside, home charging rarely works.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Bond Hill',
-        body: 'The year the house went up doesn’t decide this, and the arithmetic on the panel does. With headroom, the charger gets a circuit to itself. Without it, you’ll see two figures, a charging controller or a larger panel or service, and you choose. For the city, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits. On Bella Vista Street, we talk to the city before any charger goes on an outside wall.',
+        body: 'The year the house went up doesn’t decide this; the arithmetic on the panel does. With headroom, the charger gets a circuit to itself. Without it, you’ll see two figures, one for a charging controller and one for a larger panel or service, and you choose. For city addresses, Inspection Bureau, Inc. (IBI) reviews and inspects the electrical permit, and on Bella Vista Street we also talk to the city before any charger goes on an outside wall.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Bond Hill Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const bondHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why does one charger install cost more than another in Bond Hill?',
-        a: 'Mostly the distance. A long wire run from the panel to where you park costs more than a short one, and so does panel work, while the charger you pick sets the rest. We fold all of that into a flat figure after seeing the panel. Financing is available.',
+        a: 'Mostly the distance. A long wire run from the panel to where you park costs more than a short one, and so does any panel work, while the charger you pick sets the rest. We fold all of that into a flat figure after seeing the panel, and financing is available if you want to spread the cost.',
       },
       {
         q: 'Can a charger install be finished in one day in Bond Hill?',

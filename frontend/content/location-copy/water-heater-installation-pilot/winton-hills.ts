@@ -4,7 +4,7 @@ export const wintonHills: LocationServiceCopy = {
   localParagraph:
     'Census figures count 97.0% of homes in Winton Hills as rented, and CMHA owns most of them at Winton Terrace and Findlater Gardens, where tenants go through the housing authority’s work orders. The new heaters we install here are for private owners: two-family houses and small apartment buildings, usually with a tank per unit in a basement or a utility closet. A pilot that went out or a failed element may only need a repair, and we’ll say so. Owners approve the price before work.',
   emergencyParagraph:
-    'Leaking tank: turn the cold-water valve on top off, then the gas valve or breaker. Gas smell: get outside, don’t flip switches or relight, and call the gas company from the street. Carbon monoxide alarm: everybody out first. Private owners get same-day replacement on most calls, weekends included; babies, older relatives and ill tenants can’t wait.',
+    'If the tank is leaking, turn off the cold-water valve on top, then the gas valve or breaker. If you smell gas, get outside, don’t flip switches or relight anything, and call the gas company from the street. When a carbon monoxide alarm sounds, everybody gets out first. Babies, older relatives and ill tenants can’t wait for hot water, so private owners get same-day replacement on most calls, weekends included.',
   commonIntro:
     'For private owners in Winton Hills, these are the signs a unit’s tank should be replaced rather than patched again:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Winton Hills',
-        body: 'For owners of rentals in Winton Hills, a new heater mostly buys quiet: fewer tenant calls. Hot water comes back fast between showers and holds steady. The install swaps out the shutoff and relief valves, the water lines at the tank and, on gas units, the vent connector, so the next failure isn’t an original fitting. A sound tank cuts the odds of water running into the unit below or soaking a closet wall. And it’s sized for whoever lives in the unit now, not a household from years back.',
+        body: 'For owners of rentals in Winton Hills, a new heater mostly buys quiet, in the form of fewer tenant calls. Hot water comes back fast between showers and holds steady for the people living there. The install swaps out the shutoff and relief valves, the water lines at the tank and, on gas units, the vent connector, so the next failure isn’t an original fitting. A sound tank also cuts the odds of water running into the unit below or soaking a closet wall. And it’s sized for whoever lives in the unit now, not a household from years back.',
       },
       {
         title: 'Choosing the Right New Water Heater in Winton Hills',
-        body: 'Each heater gets sized to its own unit: the number of tenants, the bathrooms, and when the showers stack up. Keep the fuel the unit already has, gas or electric, after we check the gas line and vent or the electrical circuit. If a thermocouple or element is the only fault, we’ll repair rather than replace. Tankless is possible, though rarely sensible in a rental. Inside city limits the Department of Buildings & Inspections issues the permit; we pull it and carry the old tank out of the building.',
+        body: 'Each heater gets sized to its own unit, based on the number of tenants, the bathrooms, and when the showers stack up. We keep the fuel the unit already has, gas or electric, once we’ve checked the gas line and vent or the electrical circuit that will feed the new tank. Replacement isn’t automatic, though: if a thermocouple or element is the only fault, we’ll repair it rather than replace the heater. Tankless is possible, though rarely sensible in a rental. Inside city limits the Department of Buildings & Inspections issues the permit; we pull it and carry the old tank out of the building when the new one is in.',
       },
       {
         title: 'Financing a New Water Heater in Winton Hills',
-        body: 'Owners can finance new water heaters in Winton Hills. The credit answer is instant, and early payoff costs nothing extra. You sign off on the flat-rate price before work starts, so a tenant isn’t left with cold taps while the money gets sorted. A landlord replacing tanks across several units can finance the whole batch at once. CMHA tenants should use their work order instead.',
+        body: 'Owners can finance new water heaters in Winton Hills, with an instant credit answer and nothing extra for early payoff. You sign off on the flat-rate price before work starts, so a tenant isn’t left with cold taps while the money gets sorted. A landlord replacing tanks across several units can finance the whole batch at once. CMHA tenants are on a different path and should use their work order instead.',
       },
     ],
     whyTitle: 'Why Landlords and Property Managers in Winton Hills Choose Us for Water Heater Installation',
@@ -50,7 +50,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         q: 'Should a landlord repair or replace a water heater in Winton Hills?',
-        a: 'Repair a newer unit with one failed part. Replace the heater when the tank body leaks, the hot water comes out rusty, you’ve paid for repeat repairs, or the unit’s household has outgrown it. Check each label; tanks in one building often went in years apart.',
+        a: 'Repair a newer unit when one part has failed. Replace the heater when the tank body leaks, the hot water comes out rusty, you’ve paid for repeat repairs, or the unit’s household has outgrown it. Tanks in one building often went in years apart, so check each label and make the call heater by heater rather than for the whole building at once.',
       },
       {
         q: 'What size water heater does a rental unit need?',

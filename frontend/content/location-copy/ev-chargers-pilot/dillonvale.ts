@@ -35,7 +35,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Dillonvale',
-        body: 'Postwar doesn’t automatically mean maxed out; the load calculation decides. When the numbers clear, the charger gets a circuit of its own straight off the panel. When they don’t, you see a load-management price set beside a panel or service upgrade price, and you pick. We pull the electrical permit and stand by for the final inspection, so the charger is on record.',
+        body: 'Postwar doesn’t automatically mean maxed out, because the load calculation decides, not the age of the house. When the numbers clear, the charger gets a circuit of its own straight off the panel. When they don’t, you see a load-management price set beside a panel or service upgrade price, and you pick. Either way we pull the electrical permit and stand by for the final inspection, so the charger is on record.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for EV Charger Installation',
@@ -52,7 +52,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'Could I put in a Level 2 charger myself in Dillonvale?',
-        a: 'We wouldn’t recommend it. The circuit and breaker must suit the charger, the load calculation has to account for everything a 1950s panel already feeds, and the job needs a permit and inspection. That calls for a licensed electrician.',
+        a: 'We wouldn’t recommend it. The circuit and breaker must suit the charger, and the load calculation has to account for everything a 1950s panel already feeds, which can leave less room than the label suggests. On top of that, the job needs a permit and inspection, so it calls for a licensed electrician.',
       },
     ],
   },

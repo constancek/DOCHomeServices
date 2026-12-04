@@ -4,7 +4,7 @@ export const northBend: LocationServiceCopy = {
   localParagraph:
     'North Bend heats mostly with gas: Census figures put 80.2% of homes on a gas line. The houses come in two groups. About 28.8% date from before 1940, with the furnace down a basement stair, often venting up an old masonry chimney through ducts laid out for something older. Most of the rest went up after 1980, townhouses and condos included, and those are usually a plain swap with the venting already there. You see the price before work starts, and we’ll tell you if a repair will do.',
   emergencyParagraph:
-    'North Bend’s roughly 100 freezing nights a year (NOAA) are rough on babies and frail relatives. If there’s a gas odor, leave the switches alone and phone the gas company from the yard. If the CO alarm goes, everybody leaves. A cracked heat exchanger stays dead. Most calls get a stocked unit that day, weekends too, or you get options.',
+    'North Bend sees roughly 100 freezing nights a year (NOAA), and a furnace failure on one of them is rough on babies and frail relatives. If there’s a gas odor, leave the switches alone and phone the gas company from the yard. If the CO alarm goes, everybody leaves, and a furnace with a cracked heat exchanger stays off. Most calls get a stocked unit that day, weekends too, or you get options.',
   commonIntro:
     'In the river-town houses and newer townhouses of North Bend, a replacement usually follows one of these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const northBend: LocationServiceCopy = {
     },
     {
       q: 'Is the landlord responsible for a dead furnace in North Bend?',
-      a: 'In Ohio, yes. Under ORC 5321.04 the landlord must supply reasonable heat and keep the furnace safe and working. Send a written, dated notice and hold onto a copy. Our job is the furnace, not the lease, so the owner books the replacement and approves the cost.',
+      a: 'In Ohio, yes. Under ORC 5321.04 the landlord must supply reasonable heat and keep the furnace safe and working, so when it dies, send the landlord a written, dated notice and hold onto a copy. Our job is the furnace, not the lease, which means the owner books the replacement and approves the cost.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in North Bend, and When a Repair Will Do',
-        body: 'On a furnace call in North Bend, the deed date stays out of it; the furnace itself decides. A fairly new unit that dropped one part, maybe a flame sensor, maybe the control board, is a repair, and that’s the price we write. A cracked heat exchanger is the hard stop: carbon monoxide can get past the crack, so the furnace stays off and comes out. A unit back on the service list every few weeks, or one whose parts went out of production, is also done. Owners with townhouses here often schedule the swap in September rather than gamble on February. Two prices, your pick.',
+        body: 'On a furnace call in North Bend, the deed date stays out of it, and the furnace itself decides. A fairly new unit that dropped one part, maybe a flame sensor, maybe the control board, is a repair, and that’s the price we write. A cracked heat exchanger is the hard stop: carbon monoxide can get past the crack, so the furnace stays off and comes out. A unit back on the service list every few weeks, or one whose parts went out of production, is also done. Owners with townhouses here often schedule the swap in September rather than gamble on February. Whenever replacement is on the table, you get two prices and the pick is yours.',
       },
       {
         title: 'Choosing the Right New Furnace in North Bend',
-        body: 'An old furnace’s rating plate is a clue at best. We calculate the heat a house down by the river or up on the hill loses across a Cincinnati winter, then size to that figure, because a furnace that’s too big lights, quits and relights and leaves the bedrooms trailing. Most homes here are on gas, so gas it is; an all-electric townhouse keeps electric. Radiators point to a boiler, not new ductwork. Dual fuel comes up only if it fits. We look over the flue, the gas piping and the duct runs, cart off the old unit, and pull any permit the job requires.',
+        body: 'An old furnace’s rating plate is a clue at best. We calculate the heat a house down by the river or up on the hill loses across a Cincinnati winter, then size to that figure, because a furnace that’s too big lights, quits and relights and leaves the bedrooms trailing. Fuel follows the house, so with most homes here on gas, gas it is, an all-electric townhouse keeps electric, and radiators point to a boiler rather than new ductwork. Dual fuel comes up only if it fits. We look over the flue, the gas piping and the duct runs, cart off the old unit, and pull any permit the job requires.',
       },
       {
         title: 'Financing a New Furnace in North Bend',
-        body: 'Spreading the payments on a new furnace in North Bend is simple: the credit answer arrives the moment you’re approved, and an early payoff costs nothing more. You agree to the flat rate before we unhook the old unit, so a furnace that quit in a hard freeze gets replaced this week instead of after a season of saving. Landlords with a rented townhouse in the village can use it too.',
+        body: 'Spreading the payments on a new furnace in North Bend is simple: the credit answer arrives the moment you’re approved, and an early payoff costs nothing more. The price is settled up front as well, since you agree to the flat rate before we unhook the old unit. Put together, a furnace that quit in a hard freeze gets replaced this week instead of after a season of saving. Landlords with a rented townhouse in the village can use the same financing.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Furnace Installation',

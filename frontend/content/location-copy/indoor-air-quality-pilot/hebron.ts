@@ -12,7 +12,7 @@ export const hebron: LocationServiceCopy = {
     },
     {
       q: 'Can you add a humidifier to a heat pump system in Hebron?',
-      a: 'Yes. A humidifier mounts on the ductwork by the air handler and works with a heat pump or a gas furnace. About a third of homes here heat with electricity, and long winter heating leaves the rooms dry. We test humidity first and price the install before any work.',
+      a: 'Yes. A humidifier mounts on the ductwork by the air handler and works with a heat pump or a gas furnace. It earns its place here, since about a third of homes heat with electricity and long winter heating leaves the rooms dry. We test humidity first and price the install before any work.',
     },
   ],
   overrides: {
@@ -44,7 +44,7 @@ export const hebron: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to improve indoor air in Hebron?',
-        a: 'We charge a flat rate per fix and give it to you once the air test is finished. The equipment chosen and the heat pump or furnace it connects to decide the figure. A ventilation change on a tight newer house is priced the same way, before any work.',
+        a: 'We charge a flat rate per fix and give it to you once the air test is finished, since the test tells us what the house needs. The equipment chosen and the heat pump or furnace it connects to decide the figure. A ventilation change on a tight newer house is priced the same way, before any work.',
       },
       {
         q: 'What signs suggest the air in my house is poor?',

@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newtown: LocationServiceCopy = {
   localParagraph:
-    'The morning after a storm in Newtown, the houses still dark once the street is back usually have a torn meter box, bent mast or hurt panel on the owner’s side, and the ones that call first get fixed first. Census figures put the median home at 1989, but about one in five predates 1940, and those older places tend to have roof masts and early entrance cable. About one unit in eight is a townhouse or condo. Pictures and a firm price come before any work.',
+    'The morning after a storm in Newtown, the houses still dark once the street is back usually have a torn meter box, bent mast or hurt panel on the owner’s side, and the ones that call first get fixed first. Census figures put the median home at 1989, but about one in five predates 1940, and those older places tend to have roof masts and early entrance cable. About one unit in eight is a townhouse or condo. Whichever kind of home you have, pictures and a firm price come before any work.',
   emergencyParagraph:
-    'Once the storm cuts power in Newtown, the furnace or AC sits idle and the sump pump can’t keep the basement dry, possibly while rain is still drumming down. Leave a fallen wire to 911 and the utility. Next-morning phones ring nonstop, but we still reach most homes that same day, Saturday and Sunday alike.',
+    'Once the storm cuts power in Newtown, the furnace or AC sits idle and the sump pump can’t keep the basement dry, possibly while rain is still drumming down. If a wire has come down, keep away from it and leave it to 911 and the utility. Phones ring nonstop the next morning, but we still reach most homes that same day, Saturday and Sunday alike.',
   commonIntro:
     'Across Newtown, older houses, newer streets and townhouse rows give way in their own spots, and these four repairs keep coming back:',
   localFaqs: [
     {
       q: 'I own a townhouse in Newtown and the storm took out our meter bank, so who decides on the repair?',
-      a: 'Meter banks and anything bolted to the outside of a townhouse building usually belong to everyone, which means the association often has to say yes first. Send the board your photos and a list of the dark units. We document the bank, quote the association directly, and take care of permit and inspection after they sign off.',
+      a: 'Usually the association. Meter banks and anything bolted to the outside of a townhouse building usually belong to everyone, which means the board often has to say yes first. Send the board your photos and a list of the dark units. We document the bank, quote the association directly, and take care of permit and inspection after they sign off.',
     },
     {
       q: 'Can I keep the fridge running with a generator in Newtown until you arrive?',
@@ -33,7 +33,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Newtown',
-        body: 'Any line down in Newtown, in a yard or over a street, should be treated as energised until the utility says otherwise. Keep a big gap, call children and pets in, and don’t touch branches lying on it. Dial 911 and the utility before you think about an electrician. Run any generator outdoors and plug appliances into it directly, because feeding a socket or the panel with no transfer switch can kill a lineworker. If the main breaker snaps off again after one reset, quit trying. Then ring us about meter or mast damage before hauling limbs to the curb, since early callers get the early slots.',
+        body: 'Any line down in Newtown, in a yard or over a street, should be treated as energized until the utility says otherwise. Keep a big gap, call children and pets in, and don’t touch branches lying on it, then dial 911 and the utility before you think about an electrician. If you run a generator while the power is out, keep it outdoors and plug appliances into it directly, because feeding a socket or the panel with no transfer switch can kill a lineworker. If the main breaker snaps off again after one reset, quit trying. Then ring us about meter or mast damage before hauling limbs to the curb, since early callers get the early slots.',
       },
       {
         title: 'Surge Damage After a Storm in Newtown',
@@ -50,7 +50,7 @@ export const newtown: LocationServiceCopy = {
       },
       {
         q: 'What will the adjuster ask for after storm damage to my house in Newtown?',
-        a: 'Mostly two things, which are honest photos of the damage taken before anyone moved it and an itemised bill. Breakage on your side of the meter is handled through your own homeowner policy, and the utility plays no part. Our pictures come first and every part is listed. Qualifying homeowners can spread the cost with financing.',
+        a: 'Mostly two things, honest photos of the damage taken before anyone moved it and an itemized bill. Breakage on your side of the meter is handled through your own homeowner policy, and the utility plays no part. We supply both, since our pictures come first and every part is listed on the bill. Qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How quickly can an electrician reach Newtown after a big storm?',

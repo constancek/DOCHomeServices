@@ -31,11 +31,11 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Cold Spring',
-        body: 'Our plumber walks the entire supply system and asks about each leak you remember, then explains which approach pays off over the years. Polybutylene or similar outdated material, recurring drips or heavy corrosion justify replacing everything at once. One misbehaving branch inside otherwise sound plumbing gets fixed by itself, and with housing this recent, that verdict comes up often. Adding a bathroom or redoing a kitchen opens walls anyway, which makes it sensible timing for a repipe. You receive a signed price sheet before any cutting starts.',
+        body: 'Our plumber walks the entire supply system and asks about each leak you remember, then explains which approach pays off over the years. Polybutylene or similar outdated material, recurring drips or heavy corrosion justify replacing everything at once. One misbehaving branch inside otherwise sound plumbing gets fixed by itself, and with housing this recent, that verdict comes up often. Adding a bathroom or redoing a kitchen opens walls anyway, which makes it sensible timing for a repipe. Whichever way the verdict goes, you receive a signed price sheet before any cutting starts.',
       },
       {
         title: 'Living at Home During a Repipe in Cold Spring',
-        body: 'Families keep living there throughout. Crews finish one zone, restore it, then move along, stopping water only briefly while fresh pipe joins existing fixtures. Expect a few days to a week depending on home size. Attached homes sharing a wall with neighbors get extra care around noise and timing. Each evening brings a short update on progress, and floors get swept before the crew heads out.',
+        body: 'Families keep living there throughout the job. Crews finish one zone, restore it, then move along, so water stops only briefly while fresh pipe joins existing fixtures. Depending on home size, that zone-by-zone rhythm runs a few days to a week. Attached homes sharing a wall with neighbors get extra care around noise and timing, since the work can be heard next door. Each evening brings a short update on progress, and floors get swept before the crew heads out.',
       },
     ],
     whyTitle: 'Why Homeowners in Cold Spring Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const coldSpring: LocationServiceCopy = {
       },
       {
         q: 'What sets the cost of repiping a house in Cold Spring?',
-        a: 'Square footage, fixture count and your pick between PEX and copper drive it. Following the walk-through, we put one figure on paper, and work waits for your approval. Phone guesses help nobody, so we skip them, and financing is available.',
+        a: 'Square footage, fixture count and your pick between PEX and copper drive it. Because those change so much from one house to the next, phone guesses help nobody, so we skip them. Following the walk-through, we put one figure on paper, work waits for your approval, and financing is available.',
       },
     ],
   },

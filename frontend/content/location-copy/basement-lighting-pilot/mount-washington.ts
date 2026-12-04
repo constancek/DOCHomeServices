@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'Near the Art Deco water tower on Beechmont Avenue, basement lighting in Mount Washington usually means a home office, gym or playroom under a post-war house. Census counts put the bulk of the housing in the 1940s through the 1970s, and barely one home in nine is pre-war. Those basements were commonly finished later, often under a tile grid, and still run on the builder’s lighting circuit. Roughly four households in ten rent. We look above the grid, meter the circuit and give a firm number before opening anything.',
+    'Near the Art Deco water tower on Beechmont Avenue, basement lighting in Mount Washington usually means a home office, gym or playroom under a post-war house. Census counts put the bulk of the housing in the 1940s through the 1970s, and barely one home in nine is pre-war. Those basements were commonly finished later, often under a tile grid, and still run on the builder’s lighting circuit. Roughly four households in ten rent, so the owner is often the one who books the work. Either way, we look above the grid, meter the circuit and give a firm number before opening anything.',
   commonIntro:
     'In the post-war houses spread over the hills of Mount Washington, these requests come up most.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const mountWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Mount Washington',
-        body: 'Finished basements in Mount Washington get recessed lighting from us more often than anything else. The housings sit up in the ceiling for a tidy look and spread light evenly, so a post-war lower level stops feeling low and murky. We pair them with LED, which keeps steady output, costs less to run than what it replaces, outlasts it by a wide margin and gives off little heat in a closed room. First we hear how the space gets used, then check layout and height and plan each fixture’s spot. Cable, installation, a brightness test and a code check follow.',
+        body: 'Finished basements in Mount Washington get recessed lighting from us more often than anything else. The housings sit up in the ceiling for a tidy look and spread light evenly, so a post-war lower level stops feeling low and murky. We pair them with LED, which keeps steady output, costs less to run than what it replaces, outlasts it by a wide margin and gives off little heat in a closed room. First we hear how the space gets used, then check layout and height and plan each fixture’s spot, and only then do we run cable, install, test brightness and check the work against code.',
       },
       {
         title: 'Basement Lighting Layouts in Mount Washington',
-        body: 'Post-war basements here tend to juggle a desk in one corner, a treadmill or toy area in the middle and laundry near the stairs. Layering handles that. Cans give the whole ceiling even light, task fixtures cover the desk and workbench, accent light frames the TV wall, and LED runs under the storage shelving. A tile grid is easy to work in because the panels lift out. Drywall is slower since we work above it or open it. Most installs are done within a day.',
+        body: 'Post-war basements here tend to juggle a desk in one corner, a treadmill or toy area in the middle and laundry near the stairs, and one ceiling fixture can’t serve all three. Layering handles that. Cans give the whole ceiling even light, task fixtures cover the desk and workbench, accent light frames the TV wall, and LED runs under the storage shelving. How fast it goes in depends on the ceiling: a tile grid is easy to work in because the panels lift out, while drywall is slower since we work above it or open it. Most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Mount Washington',
@@ -52,7 +52,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         q: 'Does basement lighting raise home value in Mount Washington?',
-        a: 'Appraisers give lighting little weight. Buyers touring a finished lower level react more, since good light makes it feel like the house’s extra room instead of its storage. For an unfinished basement, light it for your own treadmill and toy bins, not for some future buyer.',
+        a: 'Not much on paper, since appraisers give lighting little weight. Buyers touring a finished lower level react more, because good light makes it feel like the house’s extra room instead of its storage. For an unfinished basement, light it for your own treadmill and toy bins rather than for some future buyer.',
       },
     ],
   },

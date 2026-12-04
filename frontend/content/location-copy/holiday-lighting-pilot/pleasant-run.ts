@@ -27,15 +27,15 @@ export const pleasantRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Pleasant Run',
-        body: 'Long, low houses reward a crisp eave line, though only when its bulbs sit evenly from the garage corner across to the bedroom wing. After that, the plan borrows from your yard. Foundation hedges get a neat, uniform wrap, a front tree glows along its trunk and limbs, and luminous edging guides visitors up the drive. A lit wreath and garland swag dress the front door. Warm white or full color is up to you, along with which features stand out most. Every design here uses commercial-grade bulbs, since cheap retail strands fade fast under a Midwest winter.',
+        body: 'Long, low houses reward a crisp eave line, though only when its bulbs sit evenly from the garage corner across to the bedroom wing. Beyond the roofline, the plan borrows from your yard: foundation hedges get a neat, uniform wrap, a front tree glows along its trunk and limbs, and luminous edging guides visitors up the drive, while a lit wreath and garland swag dress the front door. Warm white or full color is up to you, along with which features stand out most. Every design here uses commercial-grade bulbs, since cheap retail strands fade fast under a Midwest winter.',
       },
       {
         title: 'Safe Holiday Light Installation in Pleasant Run',
-        body: 'Low roofs fool people, yet frost on asphalt shingles turns even a ranch eave treacherous, and the National Weather Service sets the normal first freeze close to October 25. Early booking matters for that reason, plus the calendar fills from November. Our sequence runs from a yard visit with a written quote, to a design you approve, to installation. Crew members handle each ladder and roof step, so no relative ends up shivering on a rung. Clips get seated tight enough to hold through blizzards and gusts. Most homes are a single day.',
+        body: 'Low roofs fool people, yet frost on asphalt shingles turns even a ranch eave treacherous, and the National Weather Service sets the normal first freeze close to October 25. That early frost is one reason to book ahead; the other is that the calendar fills from November. Our sequence runs from a yard visit with a written quote, to a design you approve, to installation, with crew members handling each ladder and roof step so no relative ends up shivering on a rung. Clips get seated tight enough to hold through blizzards and gusts, and most homes take a single day.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Pleasant Run',
-        body: 'Eaves, hedges and drive edging get split over different breakers, keeping that garage receptacle calm. Exterior cords connect through GFCI-guarded outlets using sealed, snow-rated plugs. Whenever a section goes black, tap reset on the GFCI first, then glance at the breaker box. Pull any strand showing a split socket or a hot plug. A tech returns mid-season for failures, and January removal is fixed during your first phone call.',
+        body: 'Eaves, hedges and drive edging get split over different breakers, so the garage receptacle never carries the whole display, and exterior cords connect through GFCI-guarded outlets using sealed, snow-rated plugs. Whenever a section goes black, tap reset on the GFCI first, then glance at the breaker box, and pull any strand showing a split socket or a hot plug. For failures beyond that, a tech returns mid-season, and January removal is set during your first phone call.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Holiday Lighting',

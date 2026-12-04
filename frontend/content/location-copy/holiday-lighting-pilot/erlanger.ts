@@ -31,11 +31,11 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Erlanger',
-        body: 'Our crew climbs, so nobody in your household spends a cold Saturday on the gutters. First comes a walk-around and written estimate, next the layout you sign off on, then install day, and most homes are a single day start to finish. Every clip grips the gutter or shingle edge firmly enough to ride out a winter storm. The National Weather Service puts our normal first freeze near October 25. Once frost turns to ice on the shingles we stop going up, and the calendar fills from November, so an October call gets the best dates.',
+        body: 'Our crew climbs, so nobody in your household spends a cold Saturday on the gutters. First comes a walk-around and written estimate, next the layout you sign off on, then install day, and most homes are a single day start to finish. Every clip grips the gutter or shingle edge firmly enough to ride out a winter storm. Timing matters as much as the clips: the National Weather Service puts our normal first freeze near October 25, and once frost turns to ice on the shingles we stop going up. The calendar fills from November, so an October call gets the best dates.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Erlanger',
-        body: 'Roofline, hedges and drive all hanging off one exterior receptacle is how displays end up dark by suppertime. We split them over separate circuits, keep GFCI protection on each outdoor leg and seal every connection against the wet, including nights near the January low of about 23°F, per NOAA. Should a run quit before New Year, we return and sort it. Your takedown date is penciled in the moment you book.',
+        body: 'Roofline, hedges and drive all hanging off one exterior receptacle is how displays end up dark by suppertime, so we split them over separate circuits. Each outdoor leg keeps GFCI protection, and every connection is sealed against the wet, including nights near the January low of about 23°F, per NOAA. Should a run quit before New Year anyway, we return and sort it. Your takedown date is penciled in the moment you book, so coming down is already arranged.',
       },
     ],
     whyTitle: 'Why Homeowners in Erlanger Choose Us for Holiday Lighting',

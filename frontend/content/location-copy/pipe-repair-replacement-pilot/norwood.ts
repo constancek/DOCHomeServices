@@ -4,7 +4,7 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'Norwood is its own city, ringed on every side by Cincinnati, and its housing is some of the oldest around. Two-thirds of homes predate 1940 by Census figures, and roughly a quarter sit in two-, three- and four-unit buildings where one family’s bathroom is plumbed straight above another’s. That stacking means a drip upstairs becomes a stain downstairs. Just over half of households rent, so owners, landlords and tenants all reach us here. Nothing is cut open until you’ve seen the fault and okayed a fixed price on paper.',
   emergencyParagraph:
-    'If a line bursts upstairs in a two-family in Norwood, the flat below gets the water next. Close the shutoff and phone us. Sodden plaster can sprout mold, which people with asthma feel most. January nights near 23 degrees can split a pipe in an exterior wall. We reach most bursts the same day, weekends no exception.',
+    'If a line bursts upstairs in a two-family in Norwood, the flat below gets the water next, so close the shutoff and phone us. Sodden plaster can sprout mold, which people with asthma feel most, and in winter, January nights near 23 degrees can split a pipe in an exterior wall. We reach most bursts the same day, weekends no exception.',
   commonIntro:
     'Across the doubles and older single houses of Norwood, these four are the usual giveaways.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Norwood',
-        body: 'A failed joint, a single valve or one short corroded length gets fixed on its own, and sound pipe on either side is left in place. A length that has split, caved in or rusted clean through is replaced, and in a stacked building we stage the job so neighbours upstairs and down are without water as briefly as we can manage. Beneath a basement floor, a trenchless method can save digging if the drain’s route permits. Where steel is giving out all through a building, replumbing it is money better spent. A written figure comes before any cutting, and every joint is tested at the end.',
+        body: 'A failed joint, a single valve or one short corroded length gets fixed on its own, and sound pipe on either side is left in place. A length that has split, caved in or rusted clean through is replaced, and in a stacked building we stage the job so neighbors upstairs and down are without water as briefly as we can manage. Beneath a basement floor, a trenchless method can save digging if the drain’s route permits. Where steel is giving out all through a building, though, replumbing it is money better spent than chasing one failure after another. A written figure comes before any cutting, and every joint is tested at the end.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Norwood',

@@ -27,7 +27,7 @@ export const fortWright: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Fort Wright',
-        body: 'A garage or basement that’s hard to see in is what usually gets owners here started. LED handles that well because it gives steady, even light and wastes little energy as heat. Old bulbs glowed by cooking a thin wire, while an LED chip turns current into light almost directly. Rooms lit all evening cost less on the Duke Energy Kentucky bill, and lamps go years between changes up a ladder. On site we look at the space, choose fixture types and spots, plan the cable runs, mount everything, judge the brightness with you and check the work against code.',
+        body: 'A garage or basement that’s hard to see in is what usually gets owners here started, and LED handles that well because it gives steady, even light and wastes little energy as heat. Old bulbs glowed by cooking a thin wire, while an LED chip turns current into light almost directly. That difference shows up as rooms lit all evening costing less on the Duke Energy Kentucky bill, and as lamps going years between changes up a ladder. On site we look at the space, choose fixture types and spots, plan the cable runs, mount everything, judge the brightness with you and check the work against code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Fort Wright',

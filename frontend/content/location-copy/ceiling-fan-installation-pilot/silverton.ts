@@ -27,7 +27,7 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Silverton',
-        body: 'Houses in Silverton sit on narrow lots, so bedrooms run small and ceilings run ordinary. Those rooms want a compact fan snugged up flush, which keeps blades away from a raised arm. A long front-to-back living room can carry broader blades and a motor with a bigger airflow figure, since the air has farther to travel. A front stoop with a roof takes only a fan labeled for damp or wet spots. If one fixture lights a bedroom now, get a fan with a light kit and you keep the light. Fourplex owners often stick with one model across every unit.',
+        body: 'Houses in Silverton sit on narrow lots, so bedrooms run small and ceilings run ordinary. Those rooms want a compact fan snugged up flush, which keeps blades away from a raised arm. A long front-to-back living room can carry broader blades and a motor with a bigger airflow figure, since the air has farther to travel. A front stoop with a roof takes only a fan labeled for damp or wet spots. If one fixture lights a bedroom now, get a fan with a light kit and you keep the light. In the fourplexes, owners often stick with one model across every unit.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Silverton',
@@ -40,7 +40,7 @@ export const silverton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Owners in Silverton Choose Us for Ceiling Fans',
     whyParagraph:
-      'Every visit begins with a licensed electrician lowering the old fixture to inspect the box and wire. When a wobbly fan only needs weights, we tell you. Otherwise it gets anchored, wired and trued to code at your approved price.',
+      'Every visit begins with a licensed electrician lowering the old fixture to inspect the box and wire, because what sits up there decides the job. When a wobbly fan only needs weights, we tell you and leave it at that. Otherwise the fan gets anchored, wired and trued to code at the price you approved.',
     sharedFaqs: [
       {
         q: 'What does it cost to have a fan hung in Silverton?',

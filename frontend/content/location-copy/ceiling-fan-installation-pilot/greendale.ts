@@ -31,7 +31,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Greendale',
-        body: 'Blade irons and the ceiling bracket have screws that back out over the years, so snug every one. Most fans ship with a little bag of stick-on weights and a plastic clip, which is how you find the blade causing the wobble. Swap the coin battery in the remote. Make sure nobody left the pull chain on its off click or the wall switch down, and slide the motor’s direction toggle for the season. Past that, hand it over: a box not rated for fans, new cable or a new switch, a ceiling you can’t reach comfortably, or a fan humming, smelling hot or dimming bulbs elsewhere in the house.',
+        body: 'Blade irons and the ceiling bracket have screws that back out over the years, so snug every one before anything else. If the wobble stays, most fans ship with a little bag of stick-on weights and a plastic clip, which is how you find the blade causing it. For a fan that won’t start, swap the coin battery in the remote and make sure nobody left the pull chain on its off click or the wall switch down. While you’re up there, slide the motor’s direction toggle for the season. Past that, hand it over to us: a box not rated for fans, new cable or a new switch, a ceiling you can’t reach comfortably, or a fan humming, smelling hot or dimming bulbs elsewhere in the house.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Greendale',
@@ -48,7 +48,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         q: 'We have a sloped ceiling in the attic room, so is a fan safe up there?',
-        a: 'Yes, provided the down rod suits the pitch and drop, and the box is anchored for both the fan’s weight and its constant movement at that height. Our crew carries tall ladders for exactly this. Few of the 1950s houses here have rooms that high, but a finished attic or a newer great room might.',
+        a: 'Yes, provided the down rod suits the pitch and drop, and the box is anchored for both the fan’s weight and its constant movement at that height. Few of the 1950s houses here have rooms that high, but a finished attic or a newer great room might, and for those ceilings our crew carries tall ladders so the box can be reached and secured properly.',
       },
       {
         q: 'My ceiling fan has started to tick and hum, so what is wrong with it?',

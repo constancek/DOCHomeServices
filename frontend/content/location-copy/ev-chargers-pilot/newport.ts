@@ -27,15 +27,15 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Newport',
-        body: 'Owning the charger means owning the schedule. Your car rests plugged in overnight and sits full by morning, so nobody circles blocks looking for a public plug. Level 2 refills dramatically quicker than a household receptacle, giving more range per session and less downtime. Public stations usually cost more, and many utilities bill off-peak power at lower rates, which yours can confirm. Houses of this age make a professional install worth it, because a matched breaker, conductor and ground keep elderly wiring from overheating. Increasingly, buyers treat a charger as a plus, here in Newport as anywhere.',
+        body: 'Owning the charger means owning the schedule. Your car rests plugged in overnight and sits full by morning, so nobody circles blocks looking for a public plug. Level 2 refills dramatically quicker than a household receptacle, giving more range per session and less downtime. Home charging can also be the cheaper route, since public stations usually cost more and many utilities bill off-peak power at lower rates, which yours can confirm. Houses of this age make a professional install worth it, because a matched breaker, conductor and ground keep elderly wiring from overheating. And increasingly, buyers treat a charger as a plus, here in Newport as anywhere.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Newport',
-        body: 'In Newport, some drivers never outgrow the Level 1 cord packed with the car, which sips ordinary 120-volt current and charges slowly. Drive little, park beside a working receptacle, and try that first, and we’ll confirm whether it suffices. Learn whether that receptacle has a breaker to itself. Keep extension cords out of the arrangement entirely, plus any aged receptacle that wiggles or warms. A daily commute or second EV generally points to Level 2 on a dedicated 240-volt circuit. Street parking usually makes a home charger impractical, and we’ll say that up front.',
+        body: 'In Newport, some drivers never outgrow the Level 1 cord packed with the car, which sips ordinary 120-volt current and charges slowly. If you drive little and park beside a working receptacle, try that first, and we’ll confirm whether it suffices. Find out whether that receptacle has a breaker to itself, and keep extension cords out of the arrangement entirely, along with any aged receptacle that wiggles or warms. A daily commute or second EV generally points to Level 2 on a dedicated 240-volt circuit. Street parking usually makes a home charger impractical, and we’ll say that up front.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Newport',
-        body: 'The load calculation, rather than the house’s age, tells us what this panel tolerates. Capacity means a circuit of its own for the charger. Shortfall means side-by-side quotes for load management and for a panel or service upgrade, coordinated with Duke Energy Kentucky if the service itself changes, and you decide. The City of Newport Building Department issues electrical permits, and we apply and arrange the final inspection.',
+        body: 'The load calculation, rather than the house’s age, tells us what this panel tolerates. If it has capacity, the charger simply gets a circuit of its own. If it falls short, you get side-by-side quotes for load management and for a panel or service upgrade, coordinated with Duke Energy Kentucky if the service itself changes, and you decide between them. In both cases the City of Newport Building Department issues the electrical permit, and we apply for it and arrange the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for EV Charger Installation',
@@ -48,11 +48,11 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'How much of the day does a charger install take in Newport?',
-        a: 'Most installs fill several hours. Panel or service upgrades lengthen things, and so can a wait for historic district review. We hand over the schedule beforehand and warn you well before the power drops for the swap.',
+        a: 'Most installs fill several hours of the day. Panel or service upgrades lengthen things, and so can a wait for historic district review before work starts. We hand over the schedule beforehand and warn you well before the power drops for the swap, so nobody in the house is caught off guard.',
       },
       {
         q: 'Is a charger something I can install on my own in Newport?',
-        a: 'We’d steer you away. Circuit size must suit both charger and panel, the load math must hold up, and the city expects a permit plus inspection. Older wiring forgives very little. A licensed electrician performs each step and answers for it.',
+        a: 'We’d steer you away from it. The circuit size must suit both the charger and your panel, the load math must hold up, and the city expects a permit plus an inspection. In older houses in Newport, the wiring forgives very little if any of that is off, so a licensed electrician performs each step and answers for it.',
       },
     ],
   },

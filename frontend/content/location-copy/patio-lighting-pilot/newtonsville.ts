@@ -31,11 +31,11 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Layouts in Newtonsville',
-        body: 'On a large lot, the plan starts with the trip from the house to wherever you sit. We light that walk low, then aim brighter task light at the grill and the picnic table, and keep the chairs around the fire ring softer so the stars still show. Steps and the slab edge each get a small marker lamp. Fewer dark stretches between the house and the far corner of the yard come along with it. Yard lighting can tie into the same feed later.',
+        body: 'On a large lot, the plan starts with the trip from the house to wherever you sit. We light that walk low, then aim brighter task light at the grill and the picnic table, and keep the chairs around the fire ring softer so the stars still show. Steps and the slab edge each get a small marker lamp, so the dark stretches between the house and the far corner of the yard shrink as well. If you want the wider yard lit later, that lighting can tie into the same feed.',
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Newtonsville',
-        body: 'Most houses here lack any outdoor receptacle near the seating, so an underground feed is usually part of the job, trenched in conduit or run along the soffit, with its cost explained before we lift anything. GFCI protects it, outdoor-rated cable carries it, junctions sit in covered boxes, and Clermont County Building Inspection handles the permit, which we pull where one is needed. Fixtures face about 100 freezing nights a year, by NOAA’s count.',
+        body: 'Most houses here lack any outdoor receptacle near the seating, so an underground feed is usually part of the job, trenched in conduit or run along the soffit, with its cost explained before we lift anything. Because the fixtures face about 100 freezing nights a year, by NOAA’s count, that feed is built for weather: GFCI protects it, outdoor-rated cable carries it and junctions sit in covered boxes. Clermont County Building Inspection handles the permit, which we pull where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Patio Lighting',

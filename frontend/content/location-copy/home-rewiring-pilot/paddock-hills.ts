@@ -31,11 +31,11 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Paddock Hills',
-        body: 'A house’s age gets the conversation started, and testing ends it. A room or two of failing runs, or two-slot receptacles getting grounded replacements, makes a partial rewire. When first-generation wire fills the whole house, or knob-and-tube or aluminum turns up across it, the whole-home price is laid next to the partial for you to weigh. First, look for a tripped GFCI in a bath, kitchen or garage, since one can cut power to others. A breaker that resets and stays on may just have been overloaded, and a fuse box over healthy wire might need nothing beyond a panel replacement.',
+        body: 'A house’s age gets the conversation started, and testing ends it. Before you call, look for a tripped GFCI in a bath, kitchen or garage, since one can cut power to others, and keep in mind that a breaker that resets and stays on may just have been overloaded. Once we test, a room or two of failing runs, or two-slot receptacles getting grounded replacements, makes a partial rewire. When first-generation wire fills the whole house, or knob-and-tube or aluminum turns up across it, the whole-home price is laid next to the partial for you to weigh. And a fuse box over healthy wire might need nothing beyond a panel replacement.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Paddock Hills',
-        body: 'People rarely move out for this. We take the house in stages, call ahead of each outage and list in the signed scope every wall and ceiling to be opened. The neighborhood sits in Cincinnati, where IBI, Inspection Bureau, Inc., reviews and inspects electrical permits for the city. We file for the permit ourselves and stand with the inspector at the final walk-through.',
+        body: 'People rarely move out for this, because we take the house in stages, call ahead of each outage and list in the signed scope every wall and ceiling to be opened. The paperwork runs through the city: the neighborhood sits in Cincinnati, where IBI, Inspection Bureau, Inc., reviews and inspects electrical permits. We file for the permit ourselves and stand with the inspector at the final walk-through.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Paddock Hills Choose Us for Home Rewiring',

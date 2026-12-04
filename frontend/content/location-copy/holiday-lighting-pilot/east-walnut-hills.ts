@@ -35,7 +35,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in East Walnut Hills',
-        body: 'A fully lit porch and eave can ask more of a single exterior circuit than it ought to give, so we split the load and keep GFCI protection on each outdoor run. Connections are weather-rated for the months of freezing nights that follow. Should a GFCI trip, press its reset button before anything else. In-season problems bring us back, and the takedown is dated when you book.',
+        body: 'A fully lit porch and eave can ask more of a single exterior circuit than it ought to give, so we split the load and keep GFCI protection on each outdoor run, with connections weather-rated for the months of freezing nights that follow. If a string goes dark because a GFCI tripped, press its reset button before anything else. Problems the reset doesn’t fix during the season bring us back, and the takedown is dated when you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in East Walnut Hills Choose Us for Holiday Lighting',
@@ -52,7 +52,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         q: 'What does a pro bring to holiday lighting in East Walnut Hills?',
-        a: 'Your family never climbs a ladder against a tall house in December. Circuits and GFCI protection are planned with the layout, so the porch and roofline stay bright through the season. Then in January the whole display comes down without you having to set it up.',
+        a: 'Your family never climbs a ladder against a tall house in December. We plan circuits and GFCI protection with the layout, so the porch and roofline stay bright through the season, and in January the whole display comes down without you lifting a hand.',
       },
     ],
   },

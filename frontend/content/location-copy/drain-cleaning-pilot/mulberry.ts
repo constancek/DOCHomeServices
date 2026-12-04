@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mulberry: LocationServiceCopy = {
   localParagraph:
-    'East of I-275 in Mulberry, the plumbing is mostly young and sound, so our calls are about what households put into it, fat down the kitchen sink and hair down the tub, often in condos, townhomes and apartments tied to one shared waste line. Census figures give a median build year of 1988, and about four in ten homes sit in buildings of five or more units. Associations, landlords and owners book us, renters contact management, and the flat price gets your approval before work begins.',
+    'East of I-275 in Mulberry, the plumbing is mostly young and sound. Census figures give a median build year of 1988, and about four in ten homes sit in buildings of five or more units, so our calls are less about old pipe and more about what households put into it: fat down the kitchen sink and hair down the tub, often in condos, townhomes and apartments tied to one shared waste line. Associations, landlords and owners book us, renters contact management, and the flat price gets your approval before work begins.',
   emergencyParagraph:
-    'Waste water climbing out of a tub, a shower or a lower-level drain in Mulberry can sicken toddlers and anyone with an impaired immune system, and in a townhome it may soak into the drywall next door as well. Pause the dishwasher and the toilets. We clear most of these backups that same day, weekends included.',
+    'Waste water climbing out of a tub, a shower or a lower-level drain in Mulberry can sicken toddlers and anyone with an impaired immune system, and in a townhome it may soak into the drywall next door as well. Until the line is open, pause the dishwasher and the toilets, since whatever they send down has to come up somewhere. We clear most of these backups that same day, weekends included.',
   commonIntro:
     'Across the condos, townhomes and newer houses near the State Route 28 interchange in Mulberry, these four symptoms come up most.',
   localFaqs: [
@@ -29,15 +29,15 @@ export const mulberry: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Mulberry',
-        body: 'Pipe this new seldom fails on its own, so stoppages in Mulberry are almost always buildup. Frying oil, pasta starch and disposal slurry coat the inside of kitchen lines as they cool, and in a condo building that one line may take waste from several kitchens. Hair and soap film tighten tub and vanity drains, and toilets back up on whatever was flushed that should not have been. When a few fixtures lag at once, the main or the shared waste line is the blocked one. Lift the shower strainer, pull the hair and plunge. Our cleaning returns full flow and scrubs the coating out, so stoppages recur less.',
+        body: 'Pipe this new seldom fails on its own, so stoppages in Mulberry are almost always buildup. Frying oil, pasta starch and disposal slurry coat the inside of kitchen lines as they cool, and in a condo building that one line may take waste from several kitchens. Hair and soap film tighten tub and vanity drains, and toilets back up on whatever was flushed that should not have been. When a few fixtures lag at once, the main or the shared waste line is the blocked one. For a single slow shower, lift the strainer, pull the hair and plunge before calling. When we do come out, our cleaning returns full flow and scrubs the coating off the pipe walls, so stoppages recur less.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Mulberry',
-        body: 'Our first step is locating the stoppage, with a camera in the line whenever that is unclear, which matters when two or more units share pipe. A snake frees a blockage confined to one fixture. Greasy kitchen lines, stoppages that recur and mains get hydro jetting, high-pressure water that strips the pipe walls. If a blockage keeps coming back, roots or a broken, slumped section may be behind it, and the footage tells which; broken pipe is a repair with its own quote. We finish by testing the drains and offering an optional yearly cleaning.',
+        body: 'Our first step is locating the stoppage, with a camera in the line whenever that is unclear, which matters when two or more units share pipe. What we use next depends on what turns up. A snake frees a blockage confined to one fixture, while greasy kitchen lines, stoppages that recur and mains get hydro jetting, high-pressure water that strips the pipe walls. If a blockage keeps coming back, roots or a broken, slumped section may be behind it, and the footage tells which; broken pipe is a repair with its own quote. We finish by testing the drains and offering an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Mulberry',
-        body: 'Store-bought drain chemicals open only a sliver of a passage, and the stoppage closes back in. Poured into a shared waste line, they settle against pipe your neighbors rely on and corrode it over time. A mechanical cleaning removes the buildup itself instead of melting a hole, which is gentler on newer plumbing. Nothing harsh lingers in the line afterward.',
+        body: 'Store-bought drain chemicals open only a sliver of a passage, so the stoppage closes back in before long. The harm reaches past your own sink, too: poured into a shared waste line, they settle against pipe your neighbors rely on and corrode it over time. A mechanical cleaning removes the buildup itself instead of melting a hole, which is gentler on newer plumbing and leaves nothing harsh lingering in the line afterward.',
       },
     ],
     whyTitle: 'Why Owners and Associations in Mulberry Choose Us for Drain Cleaning',

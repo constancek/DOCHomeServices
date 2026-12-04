@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'Mount Auburn furnace calls split between two kinds of building. Census figures put 56.6% of homes at 1939 or earlier, mostly large 19th-century houses now divided into apartments, where one basement gas furnace may serve a single unit or several. The newer buildings, about a fifth of homes built since 2010, lean on electric heat. That mix means one street can need a gas valve and the next a blower motor. We diagnose the furnace, then give you a price to approve before any repair.',
+    'Furnace calls in Mount Auburn split between two kinds of building. Census figures put 56.6% of homes at 1939 or earlier, mostly large 19th-century houses now divided into apartments, where one basement gas furnace may serve a single unit or several. The newer buildings, about a fifth of homes built since 2010, lean on electric heat. That mix means one street can need a gas valve and the next a blower motor. We diagnose the furnace, then give you a price to approve before any repair.',
   emergencyParagraph:
     'When the heat goes out, check first on babies, older relatives and anyone sick in the house. NOAA normals at CVG average roughly 100 nights a year at freezing or below, and a cold house risks frozen pipes. Gas furnaces, electric furnaces and heat pumps in Mount Auburn get same-day repair on most calls, Saturdays and Sundays too.',
   commonIntro:
@@ -33,7 +33,7 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Furnace in Mount Auburn?',
-        body: 'Look at the furnace in the basement, not the age of the house above it. Many Mount Auburn houses date to the 1800s but have had several furnaces, and the current one may be young enough that a new igniter, pressure switch or blower motor is the sensible fix. A cracked heat exchanger is a carbon monoxide risk, so we won’t run that furnace, and the talk turns to replacement. A new furnace needs a mechanical permit through the city’s Department of Buildings & Inspections, which we file. Meanwhile, a Duke Energy Ohio gas bill that jumps in steady weather often means the furnace is short-cycling.',
+        body: 'Look at the furnace in the basement, not the age of the house above it. Many houses in Mount Auburn date to the 1800s but have had several furnaces, and the current one may be young enough that a new igniter, pressure switch or blower motor is the sensible fix. A cracked heat exchanger is a carbon monoxide risk, so we won’t run that furnace, and the talk turns to replacement. A new furnace needs a mechanical permit through the city’s Department of Buildings & Inspections, which we file. Until you decide, keep an eye on your Duke Energy Ohio gas bill, because one that jumps in steady weather often means the furnace is short-cycling.',
       },
     ],
     whyTitle: 'Why Mount Auburn Homeowners and Landlords Call Us',

@@ -4,7 +4,7 @@ export const terracePark: LocationServiceCopy = {
   localParagraph:
     'Census figures date a quarter of the houses in Terrace Park to 1939 or earlier, with the median at 1954. For a furnace, that means a basement, a flue running into a masonry chimney, and ducts stretched as additions went on. A high-efficiency unit leaves the chimney for PVC out a side wall and a condensate drain, which can strand the water heater in a flue that needs a liner. Owners here make their own call, and they get the price first, plus fair warning when repair will do.',
   emergencyParagraph:
-    'With close to 100 freezing nights a year (NOAA), a dead furnace can’t wait in Terrace Park. If you smell gas, get everyone outdoors without switching or relighting anything, then call the gas company. A CO alarm means you get out first. Grandparents and infants feel the cold soonest. We replace same day on most calls when stocked, weekends too.',
+    'With close to 100 freezing nights a year (NOAA), a dead furnace can’t wait in Terrace Park, and grandparents and infants feel the cold soonest. A gas smell outranks the cold, so get everyone outdoors without switching or relighting anything, then call the gas company, and a CO alarm also means you get out first. We replace same day on most calls when stocked, weekends too.',
   commonIntro:
     'Many older houses in Terrace Park have grown through additions, and their furnaces show it. Replacement usually follows one of these:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Terrace Park',
-        body: 'Capacity follows the house as it is today, porch enclosures and kitchen bump-outs counted, from a heat-loss figure for a Cincinnati winter. The tag on a furnace from decades back tells us little. Pick one too large and it flicks on and off, with a warm den and a chilly bedroom to show for it. Most homes in Terrace Park are on gas, which normally stays; all-electric houses stay electric unless gas is reachable. Radiators and a boiler mean a boiler. Flue, piping and ducts get looked at first, the county permit is on us, and the old cabinet leaves on our truck.',
+        body: 'Capacity follows the house as it is today, porch enclosures and kitchen bump-outs counted, from a heat-loss figure for a Cincinnati winter, since the tag on a furnace from decades back tells us little. Pick one too large and it flicks on and off, with a warm den and a chilly bedroom to show for it. Fuel usually carries over. Most homes in Terrace Park are on gas, which normally stays, all-electric houses stay electric unless gas is reachable, and radiators with a boiler mean a boiler. Before installing, we look at the flue, piping and ducts, the county permit is on us, and the old cabinet leaves on our truck.',
       },
       {
         title: 'Financing a New Furnace in Terrace Park',
@@ -50,11 +50,11 @@ export const terracePark: LocationServiceCopy = {
       },
       {
         q: 'Should my furnace in Terrace Park be repaired or replaced?',
-        a: 'Newer, with one dead part: repair. Cracked heat exchanger, a breakdown habit, parts that have to be hunted for, or rooms that stay cold: replace. We inspect it, write both prices up during the same visit, and leave the choice where it belongs, with the owner.',
+        a: 'Repair it if the furnace is newer and only one part has died. Replace it if the heat exchanger is cracked, it has a breakdown habit, parts have to be hunted for, or rooms stay cold. We inspect it, write both prices up during the same visit, and leave the choice where it belongs, with the owner.',
       },
       {
         q: 'Can you replace a furnace in Terrace Park on the day I call?',
-        a: 'Most calls, yes, weekends included, when the right furnace sits in our stock. Most replacements are done in a day. Oil units and odd sizes aren’t always on the truck, and then you hear it that day, the house is left safe, and the install takes the first open slot.',
+        a: 'Most calls, yes, weekends included, when the right furnace sits in our stock, and most replacements are done in a day. Oil units and odd sizes aren’t always on the truck. When yours is one of those, you hear it that day, we leave the house safe, and the install takes the first open slot.',
       },
     ],
   },

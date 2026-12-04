@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const silverton: LocationServiceCopy = {
   localParagraph:
-    'Silverton is a village of narrow lots laid out generations ago, so indoor lighting here usually means a post-war house squeezed onto one, or a unit in a building of three or four apartments. Census figures give a median build year of 1959, and 1,452 of the village’s 2,911 homes are detached houses. Those post-war houses often light each room from one center fixture and the kitchen from one spot. Renters outnumber owners, so landlords call us too. We open the box, show you what it holds and quote.',
+    'Silverton is a village of narrow lots laid out generations ago, so indoor lighting here usually means a post-war house squeezed onto one, or a unit in a building of three or four apartments. Census figures give a median build year of 1959, and 1,452 of the village’s 2,911 homes are detached houses. Those post-war houses often light each room from one center fixture and the kitchen from one spot. Renters outnumber owners, so landlords call us too, and for either one we open the box first, show you what it holds and then quote.',
   commonIntro:
     'Across the village, these four signs most often lead to a call about indoor lighting in Silverton.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const silverton: LocationServiceCopy = {
     },
     {
       q: 'I own a small apartment building in Silverton. Can you relight the units?',
-      a: 'Yes. We aim for steady light in each unit and on every shared landing, and we break the quote out by unit and hall so you can plan the spend. Ohio’s ORC 5321.04 makes a landlord keep supplied electrical fixtures safe and in working order. We install lights, not leases.',
+      a: 'Yes. We aim for steady light in each unit and on every shared landing, and we break the quote out by unit and hall so you can plan the spend. Keeping those fixtures right is also part of your duty as owner, since Ohio’s ORC 5321.04 makes a landlord keep supplied electrical fixtures safe and in working order. We install lights, not leases.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Silverton',
-        body: 'Rooms in Silverton get lit for what happens in them. On a narrow lot, side rooms often see little daylight, so they lean harder on their fixtures than rooms facing the street. Counters need light placed right above the work. A living room does best with soft light overhead and a lamp or sconce where you want the eye to land. Recessed lights spread even light in halls and kitchens, and bedrooms and baths get fixtures that suit the house. In small apartment buildings, stairs and halls come first. If a light quits, try a new bulb and check the switch and breaker.',
+        body: 'Rooms in Silverton get lit for what happens in them. On a narrow lot, side rooms often see little daylight, so they lean harder on their fixtures than rooms facing the street. In the kitchen, counters need light placed right above the work, while a living room does best with soft light overhead and a lamp or sconce where you want the eye to land. Recessed lights spread even light in halls and kitchens, and bedrooms and baths get fixtures that suit the house. In small apartment buildings, the stairs and halls come first, since every tenant depends on them. If a light quits, try a new bulb and check the switch and breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Silverton',
-        body: 'Many houses in Silverton date from the 1940s and 1950s. Ceiling boxes from that time can be missing a ground, which leaves some fixtures off the menu, and switch boxes from the same years frequently skipped the neutral, so plenty of smart switches won’t power up. We remedy both, and it pays to spot them before you shop. A room needing its own circuit or fresh cable gets explained and priced first. We study the room, plan the route, install, test and splice to current code, and we pull the permit through the village where one is needed.',
+        body: 'Many houses in Silverton date from the 1940s and 1950s, and their boxes shape what you can install. Ceiling boxes from that time can be missing a ground, which leaves some fixtures off the menu, and switch boxes from the same years frequently skipped the neutral, so plenty of smart switches won’t power up. We remedy both, but it pays to spot them before you shop. Bigger needs, such as a room needing its own circuit or fresh cable, get explained and priced first. After that we study the room, plan the route, install, test and splice to current code, and we pull the permit through the village where one is needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Silverton',

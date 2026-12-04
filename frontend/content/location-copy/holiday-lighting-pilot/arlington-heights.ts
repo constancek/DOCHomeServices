@@ -31,11 +31,11 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Arlington Heights',
-        body: 'Sharp pitches and slim side yards are why this belongs with our crew and not with you. We stop by for a consultation, draw the design, give you one price and install once you approve. Every clip and tie is anchored to survive winter storms, and nothing gets nailed into old painted trim. A single day covers most homes. NOAA puts the January low near 23°F, and an iced prewar roof means climbing stops, so reserve your date early in the fall. November fills fast, and late callers often miss out.',
+        body: 'Sharp pitches and slim side yards are why this belongs with our crew and not with you. We stop by for a consultation, draw the design, give you one price and install once you approve. Every clip and tie is anchored to survive winter storms, and nothing gets nailed into old painted trim. A single day covers most homes, but the date matters: NOAA puts the January low near 23°F, and an iced prewar roof means climbing stops, so reserve your date early in the fall. November fills fast, and late callers often miss out.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Arlington Heights',
-        body: 'Prewar houses often have one exterior plug on an aging circuit, so we spread the draw over several circuits and guard every run with GFCI. Joints are sealed against snow and thaw. When the porch outlet trips, reset it once and phone us if it trips again. A missing exterior receptacle can be added during the same visit, quoted first. Removal is booked along with the hanging.',
+        body: 'Prewar houses often have one exterior plug on an aging circuit, so we spread the draw over several circuits and guard every run with GFCI, with joints sealed against snow and thaw. If the porch outlet trips during the season, reset it once and phone us if it trips again. A missing exterior receptacle can be added during the same visit, quoted first, and removal is booked along with the hanging.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Holiday Lighting',

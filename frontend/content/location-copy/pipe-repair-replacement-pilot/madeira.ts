@@ -4,7 +4,7 @@ export const madeira: LocationServiceCopy = {
   localParagraph:
     'In Madeira, pipe repair usually means plumbing from the 1950s. That decade added more houses here than any other, by Census figures, and roughly half the housing predates 1960, so rust-choked steel water pipe and iron drains gone thin are frequent reasons for a call. Nine in ten homes are detached and owner-occupied, and a slow drip behind a wall or under a floor can run unnoticed for a long stretch. You approve a written flat price before we cut or dig.',
   emergencyParagraph:
-    'A burst supply line soaks walls and floors until somebody shuts the main. Once materials are wet, mold may follow, and it’s toughest on anyone with asthma. The first pipes to freeze in a cold snap are those running inside exterior walls. A burst pipe in Madeira usually gets a plumber that same day, weekends too.',
+    'A burst supply line soaks walls and floors until somebody shuts the main, and once materials are wet, mold may follow, which is toughest on anyone with asthma. In a cold snap, the pipes running inside exterior walls are the first to freeze. A burst pipe in Madeira usually gets a plumber that same day, weekends too.',
   commonIntro:
     'Midcentury houses make up much of Madeira, and their failing pipe usually shows itself like this.',
   localFaqs: [

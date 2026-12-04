@@ -4,7 +4,7 @@ export const southLebanon: LocationServiceCopy = {
   localParagraph:
     'South Lebanon is mostly new: Census figures put 65.9% of homes in 2000 or later, so many water heaters are original builder tanks reaching the age when they start to fail. The older core near the Little Miami has houses from before 1960, with basement heaters and older shutoff valves. Apartments and townhomes add closet installs, and gas and electric are both common. Whichever you have, we find the fault and give you a flat price before we start.',
   emergencyParagraph:
-    'Tank leaking: close the valve on the cold pipe over it, then the gas or breaker. Gas in the air means out, no light switches, and a call to the gas company. A carbon monoxide alarm empties the house first. Babies, aging parents and the sick fare worst without hot water. Same-day help is usual, weekends included.',
+    'If the tank is leaking, close the valve on the cold pipe over it, then shut off the gas or breaker. Gas in the air means getting out, touching no light switches and calling the gas company, and a carbon monoxide alarm empties the house first. Babies, aging parents and the sick fare worst without hot water, so same-day help is usual, weekends included.',
   commonIntro:
     'South Lebanon pairs a large stock of post-2000 subdivision homes with an older riverside core. These water heater problems come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const southLebanon: LocationServiceCopy = {
     },
     {
       q: 'I rent in South Lebanon. Who fixes a broken water heater?',
-      a: 'Normally the landlord. ORC 5321.04 is the Ohio law that has owners keep their supplied appliances safe and working and provide hot water in reasonable amounts. Put it in writing. If the building runs on one shared heater, management decides. We fix water heaters, not leases, and owners can book us.',
+      a: 'Normally the landlord. ORC 5321.04 is the Ohio law that has owners keep their supplied appliances safe and working and provide hot water in reasonable amounts, so put the problem to them in writing. If the building runs on one shared heater, management decides how it gets handled. We fix water heaters, not leases, and owners can book us.',
     },
   ],
   overrides: {
@@ -33,12 +33,12 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in South Lebanon?',
-        body: 'The age of the house won’t tell you much; the install date on the water heater’s label will. Many South Lebanon tanks arrived with houses built after 2000 and are getting near the end. If the steel is dry and just the gas valve, an element or the anode rod failed, it’s a repair. Water coming through the tank shell means a new heater. We quote both so you can weigh them, and we pull the permit where one is needed. Tankless is there if you want to ask about it; nobody will push it.',
+        body: 'The age of the house won’t tell you much, but the install date on the water heater’s label will. Many tanks in South Lebanon arrived with houses built after 2000 and are getting near the end. If the steel is dry and just the gas valve, an element or the anode rod failed, it’s a repair, while water coming through the tank shell means a new heater. We quote both so you can weigh them, and we pull the permit where one is needed. Tankless is there if you want to ask about it, though nobody will push it.',
       },
     ],
     whyTitle: 'Why South Lebanon Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'From subdivision tanks reaching their age to older riverside basements, we repair gas and electric water heaters across South Lebanon. Technicians are licensed and drug-tested, and the flat price is approved before work.',
+      'From subdivision tanks reaching their age to older riverside basements, we repair gas and electric water heaters across South Lebanon, and the technicians doing that work are licensed and drug-tested. The flat price is approved before work.',
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in South Lebanon?',

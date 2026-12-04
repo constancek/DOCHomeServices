@@ -31,7 +31,7 @@ export const corryville: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Corryville',
-        body: 'Tenants parking a car, owners storing tools and a landlord’s spare supplies all want light in different places. Instead of one brighter fixture, we spread several across the ceiling so the parking space, the shelves and any bench each get their own. Behind older houses in Corryville, that also lights the door into the yard and the floor where things get left, which cuts trips. A layout that lights the whole space means fewer complaints about a garage nobody can see in. Most installs take a few hours.',
+        body: 'Tenants parking a car, owners storing tools and a landlord’s spare supplies all want light in different places. Instead of one brighter fixture, we spread several across the ceiling so the parking space, the shelves and any bench each get their own. Behind older houses in Corryville, that also lights the door into the yard and the floor where things get left, which cuts trips. A layout that lights the whole space means fewer complaints about a garage nobody can see in, and spreading the fixtures out doesn’t turn it into a long job, since most installs take a few hours.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Corryville',

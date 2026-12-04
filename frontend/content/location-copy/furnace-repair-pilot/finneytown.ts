@@ -10,11 +10,11 @@ export const finneytown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who issues furnace permits in Finneytown?',
-      a: 'Hamilton County handles furnace and AC permits, per Springfield Township. Finneytown is unincorporated and has no government of its own, and the township doesn’t issue building permits itself. We file the permit before a replacement, so you don’t have to work out which office does what.',
+      a: 'Hamilton County handles furnace and AC permits there, per Springfield Township. Finneytown is unincorporated, with no government of its own, and the township doesn’t issue building permits itself, so the paperwork goes to the county office. We file that permit before a replacement, so you don’t have to work out which office does what.',
     },
     {
       q: 'My furnace smells like it’s burning. Is it safe to run?',
-      a: 'A dusty smell on the first chilly day of fall is normal and fades within an hour. Gas is different: get out without flipping switches or relighting anything, and phone the gas company once you’re outdoors. A carbon monoxide alarm means everyone leaves first. A hot electrical smell means shut it off and call us.',
+      a: 'A dusty smell on the first chilly day of fall is normal and fades within an hour, since that is dust burning off after months of sitting. Other smells mean something else. If it’s gas, get out without flipping switches or relighting anything, and phone the gas company once you’re outdoors. If a carbon monoxide alarm sounds, everyone leaves first. A hot electrical smell means shut the furnace off and call us.',
     },
   ],
   overrides: {
@@ -29,11 +29,11 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of no-heat calls in Finneytown end at the thermostat. Set it to heat, raise it a few degrees and swap the batteries. Check that the furnace switch, which often looks like a light switch on a wall or joist, is on, and the breaker too. Check the filter and press the blower door firmly shut. If heat comes back, you don’t need us. If you smell gas, leave every switch alone, relight nothing, get out and phone the gas company from the driveway. Call us when the burners light and drop out, or the furnace blows cold. We test it and work only once you’ve approved the price.',
+        body: 'Plenty of no-heat calls in Finneytown end at the thermostat, so set it to heat, raise it a few degrees and swap the batteries. Then check that the furnace switch, which often looks like a light switch on a wall or joist, is on, and the breaker too. A clogged filter or a blower door that isn’t pressed firmly shut can also keep the furnace from running, so check both. If heat comes back, you don’t need us. If you smell gas, leave every switch alone, relight nothing, get out and phone the gas company from the driveway. Call us when the burners light and drop out, or the furnace blows cold. We test it and work only once you’ve approved the price.',
       },
       {
         title: 'Repair or Replace Your Furnace in Finneytown?',
-        body: 'Read the label on the furnace, not the deed. A 1950s Finneytown house may be on its third furnace, and a newer one with a bad inducer motor or control board is usually worth repairing. If we find a cracked heat exchanger, the furnace stays off, because that crack can let carbon monoxide into the house, and replacement is the safe answer. We’ll also tell you if undersized ductwork is shortening the furnace’s life. Before it fails outright, a struggling furnace shows up as higher gas bills and longer run times in ordinary weather. Replacements need a permit, and we file it.',
+        body: 'Read the label on the furnace, not the deed. A 1950s house in Finneytown may be on its third furnace, and a newer one with a bad inducer motor or control board is usually worth repairing. If we find a cracked heat exchanger, the furnace stays off, because that crack can let carbon monoxide into the house, and replacement is the safe answer. We’ll also tell you if undersized ductwork is shortening the furnace’s life. Before it fails outright, a struggling furnace shows up as higher gas bills and longer run times in ordinary weather, and if it does come to a replacement, the permit is ours to file.',
       },
     ],
     whyTitle: 'Why Finneytown Homeowners Call Us for Furnace Repair',

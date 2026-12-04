@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'Deer Park is mostly 1940s and 1950s houses, plenty older, and Census figures set the median at 1947. So a new furnace here nearly always goes down a narrow basement stair onto ductwork drawn for the original heat. About eight homes in ten burn gas. Going high-efficiency trades the chimney for PVC out a side wall and a condensate drain, which can leave the water heater alone in a flue that needs lining. You approve the number before work, and hear it straight when a repair is enough.',
+    'Deer Park is mostly 1940s and 1950s houses, plenty older, and Census figures set the median at 1947. A new furnace here nearly always goes down a narrow basement stair and connects to ductwork drawn for the original heat. About eight homes in ten burn gas, and for those, going high-efficiency trades the chimney for PVC out a side wall plus a condensate drain. That change can leave the water heater alone in a flue that then needs lining, which belongs in the conversation before the old furnace comes out. You approve the number before work, and you hear it straight when a repair is enough.',
   emergencyParagraph:
-    'January lows near 23F (National Weather Service) are rough on babies and older relatives in a cold house. If you smell gas, don’t touch a switch on your way out, and ring the gas company from the porch. When the CO alarm sounds, everybody goes out. Most calls get same-day replacement when your size is stocked, weekends included.',
+    'January lows near 23F (National Weather Service) are rough on babies and older relatives in a cold house, so a furnace that quits in winter can’t wait. If you smell gas, head out without touching a switch and ring the gas company from the porch, and when the CO alarm sounds, everybody goes out. Once the house is safe, most calls get same-day replacement when your size is stocked, weekends included.',
   commonIntro:
     'Down in the older basements of Deer Park, one of these is usually what starts a replacement:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Deer Park',
-        body: 'We size it from how quickly your rooms bleed heat through a Cincinnati winter, ignoring the plate on the outgoing furnace. Overshoot and the burner lights, quits, lights again, and the front room roasts while the back bedroom lags. Gas service is the norm in Deer Park, so gas goes back in, while electric heat stays electric where no gas line exists. Homes on a boiler and radiators want a boiler, not a furnace. Flue, gas piping and ducts get inspected before the quote, the city permit is ours to file, and the old furnace rides out with us. Quieter cycles follow.',
+        body: 'We size it from how quickly your rooms bleed heat through a Cincinnati winter, ignoring the plate on the outgoing furnace. Overshoot and the burner lights, quits, lights again, and the front room roasts while the back bedroom lags. Gas service is the norm in Deer Park, so gas goes back in, while electric heat stays electric where no gas line exists. Homes on a boiler and radiators want a boiler, not a furnace. Flue, gas piping and ducts get inspected before the quote, the city permit is ours to file, and the old furnace rides out with us, leaving a furnace sized to the house that runs quieter cycles.',
       },
       {
         title: 'Financing a New Furnace in Deer Park',
@@ -42,7 +42,7 @@ export const deerPark: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Furnace Installation',
     whyParagraph:
-      'Owned by one family since 1993, we’ve hauled a lot of furnaces up and down basement stairs in Deer Park. Each tech holds a license and insurance and has passed background and drug screening. You okay the flat price first.',
+      'Owned by one family since 1993, we’ve hauled a lot of furnaces up and down basement stairs in Deer Park. The techs doing that hauling each hold a license and insurance and have passed background and drug screening, and you okay the flat price first.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace a furnace in Deer Park?',
@@ -50,11 +50,11 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         q: 'When should a furnace in Deer Park be repaired instead of replaced?',
-        a: 'When a newer furnace has a single component down, an igniter or flame sensor for example. A cracked heat exchanger, a streak of breakdowns, parts no supplier carries or rooms that won’t warm make replacing the smarter spend. You get both figures side by side.',
+        a: 'Repair it when a newer furnace has a single component down, an igniter or flame sensor for example. A cracked heat exchanger, a streak of breakdowns, parts no supplier carries or rooms that won’t warm make replacing the smarter spend, because repair money keeps going into a unit that is already failing. Either way, you get both figures side by side.',
       },
       {
         q: 'Can you replace my furnace in Deer Park on the same day?',
-        a: 'Most calls, yes, Saturdays and Sundays too, provided the size your house needs is on our shelf. Most replacements are done in a day, narrow stair and all. When it isn’t on hand, you learn at the first visit what can happen today, and the install gets booked at the first opening.',
+        a: 'Most calls, yes, Saturdays and Sundays too, provided the size your house needs is on our shelf. With the right furnace on hand, most replacements in Deer Park are done in a day, narrow stair and all. When it isn’t in stock, you learn at the first visit what can happen today, and the install gets booked at the first opening.',
       },
     ],
   },

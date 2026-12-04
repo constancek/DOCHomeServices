@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const amberley: LocationServiceCopy = {
   localParagraph:
-    'Amberley is a village of detached, owner-occupied houses, and most went up in the postwar decades. Census figures put the median house at 1959, with only about one in ten older than 1940. A lateral laid then is often clay or cast iron, and by now roots, corrosion and slow settling have had their turn at it. The pipe from foundation to street belongs to each owner. You see the video and sign off on a set written price before any excavation.',
+    'Amberley is a village of detached, owner-occupied houses, and most went up in the postwar decades. Census figures put the median house at 1959, with only about one in ten older than 1940. A lateral laid then is often clay or cast iron, and by now roots, corrosion and slow settling have had their turn at it. Since the pipe from foundation to street belongs to each owner, the repair decision is yours, and you see the video and sign off on a set written price before any excavation.',
   emergencyParagraph:
-    'Should sewage rise through a basement drain in Amberley, keep children, and anyone whose immune defenses are low, upstairs until the floor is cleaned and disinfected. Every flush adds to it, so let the water rest. One of our licensed plumbers arrives at most sewer calls that very day, weekends included.',
+    'Should sewage rise through a basement drain in Amberley, keep children, and anyone whose immune defenses are low, upstairs until the floor is cleaned and disinfected. Every flush sends more water down a line that is already backing up and adds to the spill, so let the water rest until the line is cleared. One of our licensed plumbers arrives at most sewer calls that very day, weekends included.',
   commonIntro:
     'A postwar lateral under a house in Amberley usually warns its owner in one of these ways:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const amberley: LocationServiceCopy = {
     },
     {
       q: 'How much of my yard in Amberley gets dug for a new sewer line?',
-      a: 'Often very little. When the camera shows the old pipe is a candidate, a new one can be pulled through it or a liner set inside, and the grass, drive and front walk mostly stay put. A crushed or badly offset length may still need a hole at that point. You see the plan and price first.',
+      a: 'Often very little. When the camera shows the old pipe is a candidate, a new one can be pulled through it or a liner set inside, and the grass, drive and front walk mostly stay put. A crushed or badly offset length may still need a hole at that point, but the digging stays at that spot. You see the plan and price first, before any ground is opened.',
     },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Amberley',
-        body: 'On a house this age in Amberley, filming the lateral every couple of years turns up roots and hairline cracks before they back up a basement. Do it before buying here too, and after any clog that returns. Clay typically gives 50 to 60 years and cast iron 50 to 75 years, so a pipe from the postwar years is due a look. Cleanouts between visits keep soap and kitchen grease off the walls of the pipe.',
+        body: 'On a house this age in Amberley, filming the lateral every couple of years turns up roots and hairline cracks before they back up a basement. The same camera look makes sense before buying here, and after any clog that keeps returning. Clay typically gives 50 to 60 years and cast iron 50 to 75 years, so a pipe laid in the postwar years is due a look either way. Between camera visits, cleanouts keep soap and kitchen grease off the walls of the pipe.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Sewer Repair',
@@ -46,11 +46,11 @@ export const amberley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do I know the main line, and not one drain, is failing in Amberley?',
-        a: 'Several fixtures misbehave at once. If the kitchen and two baths slow together, the basement toilet burbles as the washer empties, or water rises at the floor drain, the fault lies past any single trap. With a lateral from the postwar years, we check for roots first.',
+        a: 'Several fixtures misbehave at once. If the kitchen and two baths slow together, the basement toilet burbles as the washer empties, or water rises at the floor drain, the fault lies past any single trap and out in the main. When the lateral dates from the postwar years, roots are the first thing we look for once the camera goes in.',
       },
       {
         q: 'How do you arrive at a price for sewer work in Amberley?',
-        a: 'From the cause and the scope, a spot repair or a whole new lateral. Guessing by phone helps nobody. We film first, then give you a written flat price, and work waits for your approval. Larger jobs can be financed once you complete a quick application.',
+        a: 'From the cause and the scope, which can mean a spot repair or a whole new lateral, and since guessing by phone helps nobody, we film first. Then you get a written flat price, and work waits for your approval. Larger jobs can be financed once you complete a quick application.',
       },
       {
         q: 'Can roots really split the sewer pipe under an older house in Amberley?',

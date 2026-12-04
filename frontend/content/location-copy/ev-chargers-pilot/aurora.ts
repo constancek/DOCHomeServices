@@ -12,7 +12,7 @@ export const aurora: LocationServiceCopy = {
     },
     {
       q: 'What are my options when tenants want to charge EVs at my rental in Aurora?',
-      a: 'As the owner, you approve the project and book it. The panel feeding each unit and the building’s service decide how many chargers fit, and load management can let several share what’s there. Tenants need your written approval before anything goes in. We install chargers, not lease terms.',
+      a: 'As the owner, you approve the project and book it, and tenants need your written approval before anything goes in. How many chargers fit depends on the panel feeding each unit and the building’s service, though load management can let several share what’s there. We install chargers, not lease terms, so the arrangement with your tenants stays between you and them.',
     },
   ],
   overrides: {
@@ -44,7 +44,7 @@ export const aurora: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the cost of a home charger worked out in Aurora?',
-        a: 'We inspect the panel, then quote a flat rate that does not move. It follows the charger you choose, the distance the wire travels between panel and parking spot, and any panel work the house needs. Older houses here sometimes need the most panel work. You approve first, and financing is available.',
+        a: 'We inspect the panel first, then quote a flat rate that does not move. The figure follows the charger you choose, the distance the wire travels between panel and parking spot, and any panel work the house needs. That last piece varies the most, since older houses here sometimes need the most panel work. You approve the price before we start, and financing is available.',
       },
       {
         q: 'Is a charger installation usually finished the same day in Aurora?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const collegeHill: LocationServiceCopy = {
   localParagraph:
-    'In College Hill, plenty of repipes ride along with a kitchen or bath renovation inside one of the big older houses, since walls are opening regardless. Census numbers show roughly a third of homes predate 1940 and about another third went up during the following three decades, so supply plumbing ranges from original steel to patchwork copper added leak by leak. Around half the homes are rented. Our plumber traces every run first, then gives the owner one written figure to sign before cutting starts.',
+    'In College Hill, plenty of repipes ride along with a kitchen or bath renovation inside one of the big older houses, since walls are opening regardless. Census numbers show roughly a third of homes predate 1940 and about another third went up during the following three decades, so supply plumbing ranges from original steel to patchwork copper added leak by leak. Around half the homes are rented, which means the owner is often not the person living with the pipes. Either way, our plumber traces every run first, then gives the owner one written figure to sign before cutting starts.',
   commonIntro:
     'From big early-1900s houses to postwar ones around College Hill, worn supply plumbing typically shows these clues:',
   localFaqs: [
@@ -27,7 +27,7 @@ export const collegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in College Hill',
-        body: 'Owners around College Hill usually want two results from a repipe. Inside the oldest houses, clear water matters most, because corroding steel turns glasses brown or yellow, along with stopping drips that wander between rooms. Inside postwar houses, steadier flow tends to be the bigger payoff, since narrowed line struggles to supply a second bathroom while laundry runs. We swap the old network for PEX or copper made for long service. Landlords renting out houses here and owners planning to sell also gain from plumbing that reads as modern on any inspection report.',
+        body: 'Owners around College Hill usually want two results from a repipe. Inside the oldest houses, clear water matters most, because corroding steel turns glasses brown or yellow, and stopping drips that wander between rooms comes a close second. Inside postwar houses, steadier flow tends to be the bigger payoff, since narrowed line struggles to supply a second bathroom while laundry runs. In both, we swap the old network for PEX or copper made for long service. Landlords renting out houses here and owners planning to sell also gain from plumbing that reads as modern on any inspection report.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in College Hill',
@@ -35,7 +35,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in College Hill',
-        body: 'Families stay put throughout. Crews complete one zone, restore it, then move on, stopping water only briefly while fresh pipe meets existing fixtures. Expect a few days to a week depending on home size, with the big older houses here leaning toward the longer side. Each evening you hear what got done and what comes tomorrow, and floors get swept before we leave.',
+        body: 'Families stay put throughout the job. Crews complete one zone and restore it before moving to the next, so water stops only briefly while fresh pipe meets existing fixtures. Expect a few days to a week depending on home size, with the big older houses here leaning toward the longer side. Each evening you hear what got done and what comes tomorrow, and floors get swept before we leave.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in College Hill Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const collegeHill: LocationServiceCopy = {
       },
       {
         q: 'How is whole-house repiping priced in College Hill?',
-        a: 'House size, how many fixtures need lines and PEX versus copper drive it. Following our walk-through, you get one figure in writing, and work waits for your approval. We avoid phone guesses, and financing is available.',
+        a: 'It comes down to house size, how many fixtures need lines and whether you pick PEX or copper. After our walk-through you get one figure in writing, and work waits for your approval. We avoid phone guesses, since those details show up only in person, and financing is available.',
       },
     ],
   },

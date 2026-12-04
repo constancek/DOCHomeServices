@@ -4,7 +4,7 @@ export const crestviewHills: LocationServiceCopy = {
   localParagraph:
     'Crestview Hills leans electric for heat. Census figures put electric heat in 58.2% of homes, so more than half the no-heat calls we take here turn out to be electric furnaces or heat pumps, with gas furnaces making up the rest. Much of the housing dates from the 1980s and 1990s, and roughly one home in four is a condo or townhome, which tends to tuck the furnace into a hall closet or narrow utility room. Our technician tracks down the failure and quotes it before touching a tool.',
   emergencyParagraph:
-    'A Crestview Hills home without heat is hardest on infants, elderly parents and anybody recovering from illness. NOAA’s count at CVG shows roughly 100 nights each year dipping to freezing or lower, and unheated rooms leave plumbing exposed too. Gas units, electric furnaces and heat pumps all get same-day repair on most calls, Saturdays and Sundays included.',
+    'Losing heat in a Crestview Hills home is hardest on infants, elderly parents and anybody recovering from illness, and the weather here gives it plenty of chances to matter: NOAA’s count at CVG shows roughly 100 nights each year dipping to freezing or lower. Unheated rooms also leave plumbing exposed on those nights. We repair gas units, electric furnaces and heat pumps the same day on most calls, Saturdays and Sundays included.',
   commonIntro:
     'Electric heat edges out gas in Crestview Hills, and most of it sits in buildings from the 1980s and 1990s. The faults we get sent out for again and again:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const crestviewHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Before booking a Crestview Hills visit, rule out the simple causes. Switch the thermostat to heat mode and swap its batteries. Find the service switch by the furnace, often inside the condo closet, and flip it on. Reset a tripped breaker. Replace the filter if it looks gray. Then seat the front panel firmly, since a loose panel keeps lots of furnaces from starting. Heat back on means you can skip the visit. Phone us when that breaker trips again, the electric unit puts out lukewarm air, or gas burners keep cutting out. Gas odor? Leave every switch alone, walk outside, and ring the gas company from there.',
+        body: 'Before booking a visit in Crestview Hills, rule out the simple causes. Switch the thermostat to heat mode and swap its batteries, then find the service switch by the furnace, often inside the condo closet, and flip it on. Reset a tripped breaker and replace the filter if it looks gray. Finally, seat the front panel firmly, since a loose panel keeps lots of furnaces from starting. If the heat comes back on, you can skip the visit. Phone us when that breaker trips again, the electric unit puts out lukewarm air, or gas burners keep cutting out. If you smell gas, leave every switch alone, walk outside, and ring the gas company from there.',
       },
       {
         title: 'Repair or Replace Your Furnace in Crestview Hills?',

@@ -4,7 +4,7 @@ export const goshen: LocationServiceCopy = {
   localParagraph:
     'Goshen means two things on a mailing label, a small old crossroads village and the much larger, newer township around it. Township-wide, Census figures put the median house at 1983, and about one unit in seven is a mobile or manufactured home. Over half the homes heat with electricity, so a ductless head out here may be the room’s winter heat as well as its summer cooling. Whatever the house, we find what broke and you agree to a flat price first.',
   emergencyParagraph:
-    'When a mini-split is what keeps a manufactured home warm, losing it in January is serious, and NOAA normals put the month’s low near 23F. Infants, older family members and anyone sick feel it first. Water spilling from the head or a burning odor means kill the breaker. Expect a technician the same day on most calls, including weekends.',
+    'When a mini-split is what keeps a manufactured home warm, losing it in January is serious, since NOAA normals put the month’s low near 23F, and infants, older family members and anyone sick feel that cold first. If water is spilling from the head or you smell burning, kill the breaker before anything else so the unit stops running on the fault. Expect a technician the same day on most calls, including weekends.',
   commonIntro:
     'Around the township, these four ductless problems account for most of our calls:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A few owner checks come first. Remote batteries fade without warning, and a remote parked on fan only will never cool or heat, so pick cool, heat or dry. Look over the breaker panel and the outdoor disconnect box. Pop the head’s cover off, ease the mesh filters out, rinse and dry them. Rake leaves, clippings or snow away from the condenser. If a storm knocked the power out, rest the breaker in the off position briefly and restore it. If the room recovers, you’re done. A dripping head, ice on the copper, a code that returns or a still fan needs us.',
+        body: 'A few owner checks come first. Remote batteries fade without warning, and a remote parked on fan only will never cool or heat, so pick cool, heat or dry. Next, look over the breaker panel and the outdoor disconnect box. If power is reaching the unit, pop the head’s cover off, ease the mesh filters out, rinse and dry them, then rake leaves, clippings or snow away from the condenser. If a storm knocked the power out, rest the breaker in the off position briefly and restore it. If the room recovers after all that, you’re done. A dripping head, ice on the copper, a code that returns or a still fan points past those checks, and that needs us.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Goshen',

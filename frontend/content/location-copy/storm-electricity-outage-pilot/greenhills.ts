@@ -33,7 +33,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Storm Safety Before the Repair in Greenhills',
-        body: 'A wire can come down across a back lawn as easily as a street, and any you find should be presumed live. Give it a wide berth, keep the kids and the dog behind the front door, and don’t tug at any limb lying across it. 911 and Duke Energy Ohio take that call, never an electrician. A portable generator sits out in the open, nowhere near a window or door, running appliances from its own outlets. Tied to household wiring with no transfer switch, it pushes current back up the line toward the crews. Leave a twice-tripped main breaker alone, and ring us before raking.',
+        body: 'A wire can come down across a back lawn as easily as a street, and any you find should be presumed live. Give it a wide berth, keep the kids and the dog behind the front door, and don’t tug at any limb lying across it. That call goes to 911 and Duke Energy Ohio, never an electrician. Line crews face a second danger from generators hooked up the wrong way. A portable generator belongs out in the open, nowhere near a window or door, running appliances from its own outlets, because tied to household wiring with no transfer switch, it pushes current back up the line toward the crews. Inside, leave a main breaker that has tripped twice alone, and ring us before raking.',
       },
       {
         title: 'Surge Damage After a Storm in Greenhills',
@@ -42,7 +42,7 @@ export const greenhills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Call Us After a Storm',
     whyParagraph:
-      'Our licensed electricians treat a storm-darkened home as urgent. Pictures go to your insurer, the weatherhead, riser or meter socket gets rebuilt, the inspector sees it with us, and the price is fixed before any of it.',
+      'Our licensed electricians treat a storm-darkened home as urgent. We send pictures to your insurer, rebuild the weatherhead, riser or meter socket, and meet the inspector with you, and the price is fixed before any of it.',
     sharedFaqs: [
       {
         q: 'Why is my house still dark in Greenhills when the street has power back?',
@@ -50,7 +50,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'What paperwork does my insurer need after a storm in Greenhills?',
-        a: 'Adjusters look for photos of the damage and an itemised invoice. What breaks on the homeowner’s side is an insurance question, not a utility one. Our pictures are taken before anything gets disturbed, and the invoice breaks the repair down item by item. Qualifying homeowners may finance the job.',
+        a: 'Adjusters look for photos of the damage and an itemized invoice, and since what breaks on the homeowner’s side is an insurance question, not a utility one, that claim goes to your insurer. We take our pictures before anything gets disturbed, and the invoice breaks the repair down item by item. Qualifying homeowners may finance the job.',
       },
       {
         q: 'How fast can you get to Greenhills after a bad storm?',

@@ -31,7 +31,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'For owners in Mount Carmel, spending makes sense when someone in the family sneezes or wheezes through the day, when the basement gives off a mildew funk, when a dog sheds, or when tables need dusting again overnight. January air that sparks at every doorknob counts too. Spending is a mistake when the filter is simply plugged, since a new one may be the whole remedy, or when a single stuffy room could get by with a stand-alone purifier. Mold traced to a leak means patching the leak first. In between, swap grimy filters, run bath and range fans, and keep rugs and sofas off the vents.',
+        body: 'For owners in Mount Carmel, spending makes sense when someone in the family sneezes or wheezes through the day, when the basement gives off a mildew funk, when a dog sheds, or when tables need dusting again overnight. January air dry enough to spark at every doorknob counts too. Spending is a mistake when the filter is simply plugged, since a new one may be the whole remedy, or when a single stuffy room could get by with a stand-alone purifier. Likewise, mold traced to a leak means patching the leak before any equipment goes in. In between, swap grimy filters, run bath and range fans, and keep rugs and sofas off the vents.',
       },
       {
         title: 'Humidity and Filtration for Homes in Mount Carmel',
@@ -40,7 +40,7 @@ export const mountCarmel: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Mount Carmel, most of our air quality visits are to houses from the 1950s through the 1970s. Every technician we send holds a license and insurance, staff clear background and drug screening, and larger installs can be financed.',
+      'In Mount Carmel, most of our air quality visits are to houses from the 1950s through the 1970s. Every technician we send into those houses holds a license and insurance, our staff clear background and drug screening, and larger installs can be financed.',
     sharedFaqs: [
       {
         q: 'What will air purifiers and dehumidifiers cost in Mount Carmel?',

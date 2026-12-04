@@ -8,7 +8,7 @@ export const turpinHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is a fan possible in our two-story great room in Turpin Hills?',
-      a: 'Yes. We measure the drop, choose a rod that puts the blades where you’ll feel them, and fix a fan-rated box to the framing above the drywall. In Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical inspections, and where a permit is required, we pull it.',
+      a: 'Yes. We measure the drop, choose a rod that puts the blades where you’ll feel them, and fix a fan-rated box to the framing above the drywall. Hanging it that high still goes through the usual checks: in Anderson Township, Inspection Bureau, Inc. (IBI) handles electrical inspections, and where a permit is required, we pull it.',
     },
     {
       q: 'What fan works on a deck or screened porch in Turpin Hills?',
@@ -31,7 +31,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Turpin Hills',
-        body: 'Some of this you can handle with a screwdriver and a ladder. Go fan blade by fan blade, then the canopy bracket, snugging every screw. Next, use the balancing clip that ships with most fans to find the off blade and add a weight. A remote that quit may only need batteries. Check the pull chain position and the wall switch, and reverse the blades when summer ends. Call a licensed electrician for a box without a fan rating, a fresh circuit or switch, a tall or cathedral ceiling, or a fan that hums, gives off a hot smell or makes lights flicker. We install recessed lighting too.',
+        body: 'Some of this you can handle with a screwdriver and a ladder. Go fan blade by fan blade, then the canopy bracket, snugging every screw. If the wobble stays, use the balancing clip that ships with most fans to find the off blade and add a weight. A remote that quit may only need batteries, and it’s worth checking the pull chain position and the wall switch too. When summer ends, reverse the blades. Call a licensed electrician for a box without a fan rating, a fresh circuit or switch, a tall or cathedral ceiling, or a fan that hums, gives off a hot smell or makes lights flicker. While we’re up at the ceiling, we install recessed lighting too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Turpin Hills',
@@ -44,7 +44,7 @@ export const turpinHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does ceiling fan installation cost in Turpin Hills?',
-        a: 'Expect a flat rate, set after we’ve looked at the box. Swapping a box with no fan rating, working up a cathedral ceiling, adding a cable or switch, or hanging an outdoor model on the deck will each raise it. Qualifying homeowners can apply for financing.',
+        a: 'Expect a flat rate, set after we’ve looked at the electrical box the fan will hang from. That rate goes up if the box has no fan rating and has to be swapped, if we’re working up a cathedral ceiling, if a cable or switch needs adding, or if you’re hanging an outdoor model on the deck. Qualifying homeowners can apply for financing.',
       },
       {
         q: 'How do you make a fan on a vaulted ceiling safe?',

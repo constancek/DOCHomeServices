@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Landen was planned as one development around its man-made lake, so most emergency calls here come from houses of roughly the same age wearing out at roughly the same time. Census figures give a middle build year of 1985, with about seven in ten homes put up between 1980 and 1999, and nearly nine in ten are owner-occupied. Townhomes make up a real share alongside the detached houses. Our plumber shuts the leak down first, then you approve one flat price before any repair.',
+    'Landen was planned as one development around its man-made lake, so most emergency calls here come from houses of roughly the same age wearing out at roughly the same time. Census figures give a middle build year of 1985, with about seven in ten homes put up between 1980 and 1999, and nearly nine in ten are owner-occupied, though townhomes make up a real share alongside the detached houses. Whatever the building, our plumber shuts the leak down first, then you approve one flat price before any repair.',
   emergencyParagraph:
-    'Water escaping from a supply line upstairs in a townhome can reach the neighbour’s unit as well as your own, and the damage spreads until the valve is closed. Pipe inside a cold exterior wall or garage can split once the weather stays below freezing. On most calls a plumber reaches you the same day, Sundays included.',
+    'Water escaping from a supply line upstairs in a townhome can reach the neighbor’s unit as well as your own, and the damage spreads until the valve is closed. Winter brings its own risk, since pipe inside a cold exterior wall or garage can split once the weather stays below freezing. On most calls a plumber reaches you the same day, Sundays included.',
   commonIntro:
     'In houses and townhomes built mostly in the 1980s and 1990s, these four calls come in most from Landen:',
   localFaqs: [
     {
       q: 'If I live in a townhome in Landen, can a leak damage the unit next door?',
-      a: 'Yes. Attached units share walls and sometimes plumbing runs, so a break on your side can soak the neighbour’s drywall too. Close your main valve straight away, let the neighbours know, and call us. We find which side the leak is on, stop it and price the repair before starting.',
+      a: 'Yes. Attached units share walls and sometimes plumbing runs, so a break on your side can soak your neighbor’s drywall too. Close your main valve straight away, let the neighbors know, and call us. Water doesn’t always show up on the side it came from, so we find which side the leak is on, stop it and price the repair before starting.',
     },
     {
       q: 'Why are water heaters failing on so many houses at once in Landen?',
@@ -37,7 +37,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Landen',
-        body: 'Shut the main valve first, which in houses of this age is commonly in the utility room near the water heater or by the laundry. Stop using the fixtures on the leaking line, warn an attached neighbour if water could cross the wall, and keep children and pets away from any sewage. If you smell gas, leave the house and call the gas utility or 911 outside. We guide you through it on the phone.',
+        body: 'Shut the main valve first, which in houses of this age is commonly in the utility room near the water heater or by the laundry. Then stop using the fixtures on the leaking line, warn an attached neighbor if water could cross the wall, and keep children and pets away from any sewage. If you smell gas, leave the house and call the gas utility or 911 outside. We guide you through each of these steps on the phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Call Us for Emergency Plumbing',
@@ -50,7 +50,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         q: 'What should I do first after a pipe bursts in Landen?',
-        a: 'Turn the main valve off and keep away from the taps and toilets on that line. Lift rugs, electronics and furniture out of the wet area, and stay clear of any ceiling that’s sagging. Warn a neighbour if you share a wall. Then call, and we stop it and give the price before repairing.',
+        a: 'Turn the main valve off and keep away from the taps and toilets on that line. Lift rugs, electronics and furniture out of the wet area, and stay clear of any ceiling that’s sagging. Warn a neighbor if you share a wall, since the water may be heading their way too. Then call, and we stop it and give the price before repairing.',
       },
       {
         q: 'Do you charge more for nights or weekends in Landen?',

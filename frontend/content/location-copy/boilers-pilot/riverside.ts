@@ -29,11 +29,11 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Floor vents mean a furnace, not a boiler. For radiators, crack the bleed valve on any that are cold up top and close it at the first water. On a hot water boiler, a gauge that has slipped after bleeding needs a refill to its usual mark. The thermostat needs to call for heat and the boiler switch must be on. If warmth returns, the job is done without us. Pressure that won’t stay put, a leaking valve, banging pipes, a lockout code or a yellow flame mean a visit. For a gas smell, get out with the switches untouched and call the gas company from the street.',
+        body: 'Floor vents mean a furnace, not a boiler, so these steps are for radiators. Crack the bleed valve on any that are cold up top and close it at the first water. On a hot water boiler, bleeding can pull the gauge down, and one that has slipped needs a refill to its usual mark. The thermostat needs to call for heat and the boiler switch must be on. If warmth returns, the job is done without us. Pressure that won’t stay put, a leaking valve, banging pipes, a lockout code or a yellow flame mean a visit. For a gas smell, get out with the switches untouched and call the gas company from the street.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Riverside?',
-        body: 'A boiler in Riverside may be decades younger or older than the building around it, and the install date on its label is the one we trust. Parts wear: circulators, zone valves, igniters, expansion tanks, all replaceable on a boiler that holds water. A vessel or section that leaks, a failed heat exchanger, or a fresh breakdown each winter brings a replacement price onto the same page as the repair. Schedule the yearly service in early fall; it runs an hour to an hour and a half and covers pressure, tank, leaks, controls, burner and flue, with every radiator bled.',
+        body: 'A boiler in Riverside may be decades younger or older than the building around it, and the install date on its label is the one we trust. On a boiler that still holds water, the parts that wear, such as circulators, zone valves, igniters and expansion tanks, are all replaceable. A vessel or section that leaks, a failed heat exchanger, or a fresh breakdown each winter brings a replacement price onto the same page as the repair. For a boiler worth keeping, schedule the yearly service in early fall; it runs an hour to an hour and a half and covers pressure, tank, leaks, controls, burner and flue, with every radiator bled.',
       },
     ],
     whyTitle: 'Why Riverside Residents and Landlords Call Us',
@@ -42,11 +42,11 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does boiler repair cost in Riverside?',
-        a: 'Riverside repairs are priced by what we find. Air in the radiators or a lockout reset is minutes of work, while a failed pump or a leaking section takes parts and time. The flat-rate quote comes after diagnosis, you approve it first, and there is no overtime fee on weekends.',
+        a: 'Riverside repairs are priced by what we find, and the range is wide. Air in the radiators or a lockout reset is minutes of work, while a failed pump or a leaking section takes parts and time. Once the diagnosis is done, the flat-rate quote follows, you approve it first, and there is no overtime fee on weekends.',
       },
       {
         q: 'Repair or replace: what makes sense for a Riverside boiler?',
-        a: 'One bad part on a boiler that holds water is a repair, whether it’s the pump or a valve. A leaking vessel or heat exchanger, or repairs every winter, is when we price a new boiler beside the fix so you can weigh them. Financing is available.',
+        a: 'One bad part on a boiler that holds water is a repair, whether it’s the pump or a valve. A leaking vessel or heat exchanger, or repairs every winter, is when we price a new boiler beside the fix so you can weigh them, and if the new boiler wins, financing is available to spread the cost.',
       },
       {
         q: 'Why are some radiators cold in my Riverside home or apartment?',

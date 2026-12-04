@@ -31,7 +31,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in the West End',
-        body: 'A tall facade in the cold is where the danger sits, and our crew does that climbing. The order is a walk-through with the owner, a design and flat price for approval, then installation, and most homes are a single day. Every attachment is chosen for brick, wood or gutter and set to hold through winter storms. NOAA lists the normal January low near 23°F, and once ice forms up top, roof work is over for the season, so book early. Openings get scarce from November, and the takedown date is fixed in the same booking.',
+        body: 'A tall facade in the cold is where the danger sits, and our crew does that climbing. The order is a walk-through with the owner, a design and flat price for approval, then installation, and most homes are a single day. Every attachment is chosen for brick, wood or gutter and set to hold through winter storms. NOAA lists the normal January low near 23°F, and once ice forms up top, roof work is over for the season. Book early for that reason, since openings get scarce from November, and the takedown date is fixed in the same booking.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in the West End',

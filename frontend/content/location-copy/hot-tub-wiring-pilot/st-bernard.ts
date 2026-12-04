@@ -44,7 +44,7 @@ export const stBernard: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will hot tub wiring cost in St. Bernard?',
-        a: 'A flat rate, written up after we’ve looked inside the panel. Open spaces and capacity, the length of run out to the tub and any needed upgrade set the number. You sign off before work starts, and homeowners who qualify can use financing.',
+        a: 'A flat rate, written up after we’ve looked inside the panel, since what we find there drives the number. Open spaces and capacity, the length of run out to the tub and any needed upgrade set it. You sign off before work starts, and homeowners who qualify can use financing.',
       },
       {
         q: 'How many days does a hot tub install take in St. Bernard?',

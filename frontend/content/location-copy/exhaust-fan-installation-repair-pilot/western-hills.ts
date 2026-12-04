@@ -40,11 +40,11 @@ export const westernHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Western Hills Choose Us for Exhaust Fans',
     whyParagraph:
-      'Each quote starts with a licensed electrician reading your fan’s airflow and finding where its duct exits. If repairing it is smarter, we say so. A new fan goes in wired and vented to code, priced beforehand.',
+      'Each quote starts with a licensed electrician reading your fan’s airflow and finding where its duct exits, which tells us whether repairing it is smarter, and if it is, we say so. When it isn’t, a new fan goes in wired and vented to code, priced beforehand.',
     sharedFaqs: [
       {
         q: 'How do you price a new bathroom fan in Western Hills?',
-        a: 'Pricing is flat and comes after the airflow check, so you know the number before we lift a tool. What drives it is how reachable the wiring is, how far the duct must travel, which fan you settle on and whether the outside cap needs fixing or replacing. Qualifying homeowners may finance.',
+        a: 'Pricing is flat and comes after the airflow check, so you know the number before we lift a tool. The figure depends on how reachable the wiring is, how far the duct must travel, which fan you settle on and whether the outside cap needs fixing or replacing. For qualifying homeowners, financing is available on that flat price.',
       },
       {
         q: 'How long does an exhaust fan replacement take in Western Hills?',

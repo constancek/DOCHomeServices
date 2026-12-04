@@ -31,7 +31,7 @@ export const southFairmount: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in South Fairmount?',
-        body: 'Age alone doesn’t decide it; the findings do. Wire nuts that have worked loose, a breaker on its way out and wet-area outlets with no GFCI are separate small repairs. A fuse box, or a panel overloaded by today’s appliances, means a new panel. Where cloth or knob-and-tube cable still feeds most of a South Fairmount house, you get a rewire figure next to the piecemeal one. Our inspection is a safety review with a written report. Permitted work is then signed off by the City of Cincinnati Department of Buildings & Inspections, and we file for that permit and book the visit.',
+        body: 'Age alone doesn’t decide it; the findings do. Wire nuts that have worked loose, a breaker on its way out and wet-area outlets with no GFCI are separate small repairs. A fuse box, or a panel overloaded by today’s appliances, means a new panel. Where cloth or knob-and-tube cable still feeds most of a house in South Fairmount, you get a rewire figure next to the piecemeal one so you can weigh the two. Our inspection is a safety review with a written report, and any permitted work that follows is signed off by the City of Cincinnati Department of Buildings & Inspections; we file for that permit and book the visit.',
       },
     ],
     whyTitle: 'Why South Fairmount Homeowners and Landlords Call Us',

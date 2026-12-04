@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'Monroe’s water heater calls mostly come from subdivision homes built since 2000. Census figures put 53.3% of the housing in that era, so a lot of tanks from the building boom are wearing out together, while others simply want a new part. A heater in a garage or open basement in a house this age is easy to get at, which keeps the work simple. Describe what you’re seeing; we track down the cause and name a flat price before touching anything.',
   emergencyParagraph:
-    'A leak under the tank: close the cold line above it, then the gas cock or breaker. Smell gas: walk out, flip no lights, call the gas company outside. If a carbon monoxide alarm sounds, everyone out first. A newborn, a grandparent or anyone ill suffers most without hot water. Usually same day, weekends too.',
+    'If the tank leaks underneath, close the cold line above it, then the gas cock or breaker. If you smell gas, walk out without flipping any lights and call the gas company from outside. If a carbon monoxide alarm sounds, everyone gets out first. A newborn, a grandparent or anyone ill suffers most without hot water, and we usually get there the same day, weekends too.',
   commonIntro:
     'Monroe is mostly owner-occupied houses from the last 25 years, plus a share of older homes from before 1980. These water heater problems come up most:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'A lot of Monroe calls get solved before we’re booked. Showers, laundry and a dishwasher run together will empty a tank; it refills hot in a while. A storage bin pushed against the front can turn the dial down. Gas units need their supply cock open; electric ones need the breaker on. With no gas odor, the label explains how to relight a pilot. We’re needed for a puddle under the tank, a relief valve that keeps letting go, sulfur-smelling water, or an electric heater stuck on lukewarm. We diagnose, quote, then retest.',
+        body: 'A lot of Monroe calls get solved before we’re booked, because the cause turns out to be simple. Showers, laundry and a dishwasher run together will empty a tank, and it refills hot in a while. A storage bin pushed against the front can turn the dial down without anyone noticing. Gas units need their supply cock open, and electric ones need the breaker on. With no gas odor, the label explains how to relight a pilot. The signs that do need us are a puddle under the tank, a relief valve that keeps letting go, sulfur-smelling water, or an electric heater stuck on lukewarm. We diagnose the problem, quote the repair, then retest once it’s done.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Monroe?',
-        body: 'The date on the heater’s label matters more than the year your Monroe house went up. Many homes here still run the tank the builder installed, and some of those are close to done, but if the steel is still dry and only the gas valve, thermostat or dip tube failed, that’s a repair. Once water comes through the tank wall, it needs replacing, and we quote that beside any repair still possible so you can compare. We file the permit for any replacement. A tankless unit is an option to ask about, not something we push.',
+        body: 'The date on the heater’s label matters more than the year your Monroe house went up. Many homes here still run the tank the builder installed, and some of those are close to done, but if the steel is still dry and only the gas valve, thermostat or dip tube failed, that’s a repair. Once water comes through the tank wall, it needs replacing, and we quote that beside any repair still possible so you can compare. If you go with the replacement, we file the permit for it, and a tankless unit is an option to ask about at that point, not something we push.',
       },
     ],
     whyTitle: 'Why Monroe Homeowners Call Us for Water Heater Repair',
     whyParagraph:
-      'Monroe’s 2000s houses are reaching the age where water heaters give out, and we repair them gas or electric. Each technician carries a license and insurance and passes a drug test, and you okay the flat price first.',
+      'Monroe’s 2000s houses are reaching the age where water heaters give out, and we repair them gas or electric. The technician who comes carries a license and insurance and has passed a drug test, and you okay the flat price first.',
     sharedFaqs: [
       {
         q: 'What does water heater repair cost in Monroe?',
-        a: 'That hinges on which part failed and whether gas or electricity heats the water. A new thermocouple and a new gas valve aren’t the same job, and electric elements differ again. We diagnose before quoting a single flat price. Work begins only after your okay, and Saturday or Sunday visits carry no overtime fees.',
+        a: 'That hinges on which part failed and whether gas or electricity heats the water, since a new thermocouple and a new gas valve aren’t the same job, and electric elements differ again. We diagnose before quoting a single flat price, work begins only after your okay, and Saturday or Sunday visits carry no overtime fees.',
       },
       {
         q: 'Is my original Monroe water heater worth repairing?',

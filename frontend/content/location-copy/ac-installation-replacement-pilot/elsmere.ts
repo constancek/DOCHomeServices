@@ -4,7 +4,7 @@ export const elsmere: LocationServiceCopy = {
   localParagraph:
     'Census figures put the median build year in Elsmere at 1970, but the spread is wide, from houses older than 1940 to plenty built since 2000, plus 344 mobile homes. The older houses got central air after the fact, through ducts that are often too small; the newer ones have pad, ducts and wiring ready for a swap; manufactured homes need equipment made for them. With electric heat in about half the houses, a heat pump is worth pricing. The price comes first, and so does any cheaper fix.',
   emergencyParagraph:
-    'Without cooling, those hurt first are infants, grandparents and anyone ill or short on breath. The National Weather Service gives July a normal high of 86F. A burning smell or a breaker that won’t hold means the system stays off. Most units on our racks go in that day, weekends included; if we’re waiting on parts, you get our plan.',
+    'Without cooling, those hurt first are infants, grandparents and anyone ill or short on breath, and with the National Weather Service giving July a normal high of 86F, a dead system matters quickly. If you notice a burning smell or a breaker that won’t hold, the system stays off until we look. Most units on our racks go in that day, weekends included, and if we’re waiting on parts, you get our plan.',
   commonIntro:
     'From 1950s houses to newer builds and manufactured homes, these are the signs we see before replacing an AC.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         title: 'Financing a New AC in Elsmere',
-        body: 'Most people don’t keep a new air conditioner’s worth of cash sitting idle, which is why we offer financing. The credit decision comes the moment you’re approved, and there’s no penalty for clearing it early. The flat price is approved before anything is unbolted, so a heat wave isn’t something to wait out. Landlords with rentals in Elsmere can replace several units under one agreement.',
+        body: 'Most people don’t keep a new air conditioner’s worth of cash sitting idle, which is why we offer financing. The credit decision comes the moment you’re approved, and there’s no penalty for clearing it early. Since the flat price is approved before anything is unbolted, a heat wave isn’t something you have to wait out while you save. Landlords with rentals in Elsmere can replace several units under one agreement.',
       },
     ],
     whyTitle: 'Why Homeowners in Elsmere Choose Us for AC Installation',

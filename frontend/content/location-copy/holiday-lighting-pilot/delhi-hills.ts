@@ -27,11 +27,11 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Delhi Hills',
-        body: 'Houses here from around 1970 often pair a lengthy roofline with a yard of mature shade trees, so our plans balance the two. We start with the eaves in true lines and frame the front windows and door, then wrap trunks and shrubs and edge the walk or drive. Gaps stay matched across the whole facade, even where the lawn tilts. You settle on warm white or color and choose what draws the eye. A lit wreath or garland can mark the entry. Commercial-grade sets go up in place of store packs, which commonly die before New Year.',
+        body: 'Houses here from around 1970 often pair a lengthy roofline with a yard of mature shade trees, so our plans balance the two. We start with the eaves in true lines and frame the front windows and door, then wrap trunks and shrubs and edge the walk or drive, keeping the gaps matched across the whole facade even where the lawn tilts. You settle on warm white or color and choose what draws the eye, and a lit wreath or garland can mark the entry. Everything goes up on commercial-grade sets in place of store packs, which commonly die before New Year.',
       },
       {
         title: 'Safe Holiday Light Installation in Delhi Hills',
-        body: 'A tilted yard under a frozen roof is the risky mix, and our crew takes on both so your family stays on the ground. It starts with a walk around to judge grade, trees and power, and then you approve a drawn plan and price before we hang a thing. A typical house wraps up within one working day. Fasteners hold through winter gusts. Icy roofs end safe climbing, and the first freeze tends to arrive close to October 25, per the National Weather Service, so reserve in early fall before November dates fill.',
+        body: 'A tilted yard under a frozen roof is the risky mix, and our crew takes on both so your family stays on the ground. It starts with a walk around to judge grade, trees and power, and then you approve a drawn plan and price before we hang a thing. A typical house wraps up within one working day, with fasteners that hold through winter gusts. Timing matters because icy roofs end safe climbing, and the first freeze tends to arrive close to October 25, per the National Weather Service, so reserve in early fall before November dates fill.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Delhi Hills',

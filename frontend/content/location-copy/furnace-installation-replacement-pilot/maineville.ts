@@ -4,7 +4,7 @@ export const maineville: LocationServiceCopy = {
   localParagraph:
     'Families from Maine founded the village in 1815, yet Census figures put the median house at 2004. So most furnace jobs in Maineville are a like-for-like swap in a basement or utility room, flue and ducts already run, often pulling the original builder’s unit. Fuel splits nearly down the middle: 52.6% electricity, heat pumps and baseboard counted in, and 44.7% gas. In the apartment buildings, replacement is the owner’s call. You see a fixed figure before work, and if a repair covers it, we say so.',
   emergencyParagraph:
-    'About 100 freezing nights a year endanger babies, elderly relatives and the sick. If you smell gas, leave without hitting switches and ring the gas company outside. With a carbon monoxide alarm, get out first. No heat or a cracked heat exchanger means a same-day swap on most calls if stocked, weekends too. If not, we’ll lay out options.',
+    'About 100 freezing nights a year leave babies, elderly relatives and the sick at risk when the furnace dies. A gas smell means leaving without hitting switches and ringing the gas company from outside, and a carbon monoxide alarm means getting out first. Whether the furnace has simply stopped or the heat exchanger has cracked, we swap it the same day on most calls when stocked, weekends too, and lay out options when it isn’t.',
   commonIntro:
     'A lot of furnaces in Maineville are the ones the houses were built with. These are the signs they’re done:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Maineville',
-        body: 'We ignore the old label and size from the house, calculating how much heat it gives up during a Cincinnati winter. An oversized furnace kicks on, shuts off, kicks on again, and rooms drift apart in temperature. Gas houses get gas again; electric houses stay electric, with a heat pump available if you’d like one. Homes built this recently usually have the venting in place, though we still inspect it along with gas piping and ductwork. Permit filing falls to us, the old unit leaves with our crew, and the new one runs quieter and holds temperature better.',
+        body: 'The label on the old furnace doesn’t decide the size. We work from the house, calculating how much heat it gives up during a Cincinnati winter, since an oversized furnace kicks on, shuts off, kicks on again, and lets rooms drift apart in temperature. A gas house gets gas again, and an electric house stays electric, with a heat pump available if you’d like one. Homes built this recently usually have the venting in place, but we still inspect it along with gas piping and ductwork. We file the permit, our crew hauls off the old unit, and the new one runs quieter and holds temperature better.',
       },
       {
         title: 'Financing a New Furnace in Maineville',
@@ -46,11 +46,11 @@ export const maineville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a new furnace in Maineville?',
-        a: 'Fuel type, the heat your house actually needs, flue or vent work, duct changes and how easy the furnace is to reach. Houses built in the 2000s tend to keep that list short. After a look you get one flat figure, before work, and financing is available.',
+        a: 'The price rests on fuel type, the heat your house actually needs, flue or vent work, duct changes and how easy the furnace is to reach. In houses built in the 2000s, that list tends to stay short. We take a look and then give you one flat figure before any work, with financing available.',
       },
       {
         q: 'How do you decide on repair or replacement for a furnace in Maineville?',
-        a: 'Young furnace, one dead part: repair, and we’ll tell you. Cracked heat exchanger, service calls piling up, discontinued parts or bedrooms that never warm: replace. Both figures arrive on the same visit so you can weigh them side by side.',
+        a: 'If the furnace is young and only one part has died, we repair it and tell you so. Replacement is the call for a cracked heat exchanger, mounting service calls, discontinued parts or bedrooms that never warm. You get both figures during the same visit to compare side by side.',
       },
       {
         q: 'How quickly can a new furnace go in at a home in Maineville?',

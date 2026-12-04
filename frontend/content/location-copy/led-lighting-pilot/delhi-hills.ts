@@ -27,7 +27,7 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Delhi Hills',
-        body: 'On the ridge streets off Delhi Road, owners tend to come to LED when a paneled den looks tired after dark or a hallway globe swallows a lamp every couple of seasons. A diode lights up as current crosses a small chip, with no filament to warm, so it wastes almost nothing as heat and lamps rarely need changing. Our visit starts with a walk through each room. Then come fixture choices and spacing for even coverage, a connection plan, installation, a brightness check with you and code confirmation. Beforehand, a fresh lamp and a look at the breaker can rule out the simple causes.',
+        body: 'On the ridge streets off Delhi Road, owners tend to come to LED when a paneled den looks tired after dark or a hallway globe swallows a lamp every couple of seasons. A diode lights up as current crosses a small chip, with no filament to warm, so it wastes almost nothing as heat and lamps rarely need changing. Before booking, a fresh lamp and a look at the breaker can rule out the simple causes of a dark room. Our visit starts with a walk through each room and moves on to fixture choices and spacing for even coverage, a connection plan, installation, a brightness check with you and code confirmation.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Delhi Hills',
@@ -35,7 +35,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Delhi Hills',
-        body: 'A family room with wood paneling looks best in warm light, near 2700K, which keeps the wood from turning flat. Kitchens and bathrooms suit 3000K for clear, clean light at the counter and mirror. In the kitchen, high color rendering stops food looking grey. Strip accents on shelves usually match the warmer room light, and dimmers let you soften it later.',
+        body: 'A family room with wood paneling looks best in warm light, near 2700K, which keeps the wood from turning flat. Kitchens and bathrooms suit 3000K for clear, clean light at the counter and mirror, and in the kitchen, high color rendering also stops food looking gray. Strip accents on shelves usually match the warmer room light, and dimmers let you soften any of it later.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for LED Lighting',
@@ -52,7 +52,7 @@ export const delhiHills: LocationServiceCopy = {
       },
       {
         q: 'Which LED color temperature should go in a split-level?',
-        a: 'Upstairs bedrooms and the main living room feel homey at 2700K. The kitchen and baths come across cleaner at 3000K. Keep cooler lamps for the garage or a downstairs hobby bench. Over counters, high color rendering makes salads and roasts look like themselves, and dimmers suit rooms with more than one use.',
+        a: 'Upstairs bedrooms and the main living room feel homey at 2700K, while the kitchen and baths come across cleaner at 3000K. Keep cooler lamps for the garage or a downstairs hobby bench, where detail matters more than mood. Over counters, high color rendering makes salads and roasts look like themselves, and dimmers suit rooms with more than one use.',
       },
     ],
   },

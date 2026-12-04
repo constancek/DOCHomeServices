@@ -27,15 +27,15 @@ export const madeira: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in Madeira',
-        body: 'Steadier pressure is the change most owners in Madeira feel first. Galvanized from the 1950s narrows until the shower falters every time someone rinses dishes, and new lines matched to the house cure it. Water clears too, since PEX or copper does not shed rust. Owners who have paid for patch after patch stop writing those checks. With most homes owner-occupied, pipe built for the long run makes sense for the people living with it, and it adds property value when the house eventually sells.',
+        body: 'Steadier pressure is the change most owners in Madeira feel first. Galvanized from the 1950s narrows until the shower falters every time someone rinses dishes, and new lines matched to the house cure it. The water clears up too, since PEX or copper does not shed rust, and owners who have paid for patch after patch stop writing those checks. With most homes owner-occupied, pipe built for the long run makes sense for the people living with it, and it adds property value when the house eventually sells.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Madeira',
-        body: 'Our plumber reviews the full supply before recommending anything. Houses of this era usually turn up a mix, original galvanized here and copper from old repairs there. Frequent leaks, heavy scale or mostly outdated material point to full replacement as the better value over time. When one run is failing and the rest is sound, we fix that run alone. Owners adding a family room in Madeira or redoing a kitchen should repipe at the same time, since walls will already be open. You approve the written estimate before work begins.',
+        body: 'Our plumber reviews the full supply before recommending anything, because houses of this era usually turn up a mix: original galvanized in one place and copper from old repairs in another. What we find decides the advice. Frequent leaks, heavy scale or mostly outdated material point to full replacement as the better value over time, while a single failing run in an otherwise sound system gets fixed on its own. Timing matters too. Owners adding a family room in Madeira or redoing a kitchen should repipe at the same time, since the walls will already be open and the pipe behind them is easy to reach. Whichever way it goes, you approve the written estimate before work begins.',
       },
       {
         title: 'Living at Home During a Repipe in Madeira',
-        body: 'Families in Madeira stay home through a repipe. Our crew takes the house a section at a time and keeps water on as much as possible, with quick shutoffs while each new line joins in. A typical repipe takes a few days to a week depending on home size. We show up when promised, say what comes next and leave each area swept at the end of the afternoon.',
+        body: 'Families in Madeira stay home through a repipe. Our crew takes the house a section at a time and keeps water on as much as possible, with quick shutoffs while each new line joins in. A typical repipe takes a few days to a week depending on home size, and over those days we arrive when we said we would, tell you what the next stage involves and sweep each area clean at the end of the afternoon.',
       },
     ],
     whyTitle: 'Why Homeowners in Madeira Choose Us for Repiping',
@@ -52,7 +52,7 @@ export const madeira: LocationServiceCopy = {
       },
       {
         q: 'How do you price repiping in Madeira?',
-        a: 'We go by the house’s size, the number of fixtures and whether you pick PEX or copper. We don’t give numbers over the phone. Once our plumber has inspected, the estimate comes in writing, and work starts when you approve it. Financing is available.',
+        a: 'We go by the house’s size, the number of fixtures and whether you pick PEX or copper. None of that can be judged over the phone, so we don’t give numbers until our plumber has inspected; then the estimate comes in writing, and work starts when you approve it. Financing is available.',
       },
     ],
   },

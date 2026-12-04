@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAuburn: LocationServiceCopy = {
   localParagraph:
-    'In Mount Auburn, housing splits by age. By Census figures more than half its homes went up in 1939 or earlier, many now split into apartments, and those leak drafts, trap cellar damp and push dust through ducts squeezed in long after construction. Roughly one unit in five dates from 2010 or later, and those sealed-up buildings trap cooking odor and stale air. Renters report; owners decide. We read the air before any proposal, give a flat price up front, and say so when a new filter is enough.',
+    'In Mount Auburn, housing splits by age. By Census figures more than half its homes went up in 1939 or earlier, many now split into apartments, and those leak drafts, trap cellar damp and push dust through ducts squeezed in long after construction. Roughly one unit in five dates from 2010 or later, and those sealed-up buildings have the opposite trouble, holding in cooking odor and stale air. Renters report the problem to the owner, and the owner decides on the work. Either way, we read the air before any proposal, give a flat price up front, and say so when a new filter is enough.',
   commonIntro:
     'From converted Victorians to larger new buildings in Mount Auburn, the complaints we hear tend to run like this.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const mountAuburn: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Buying equipment makes sense in Mount Auburn for a home with asthma or allergies, a closet or cellar smelling of mildew, a cat, or dust back on the mantel by evening. Sealed newer units that hold stale air, and winter air dry enough to crack skin, make the case too. It’s a poor buy when the filter is merely clogged, since a fresh one may end it, or when one bedroom alone feels stuffy, where a portable unit serves. A leak feeding mold gets repaired before any equipment. Owners and tenants can swap dirty filters, run kitchen hoods and keep furniture off returns.',
+        body: 'Buying equipment makes sense in Mount Auburn for a home with asthma or allergies, a closet or cellar smelling of mildew, a cat, or dust back on the mantel by evening. Sealed newer units that hold stale air, and winter air dry enough to crack skin, make the case too. It’s a poor buy when the filter is merely clogged, since a fresh one may end it, or when one bedroom alone feels stuffy, where a portable unit serves. A leak feeding mold gets repaired before any equipment goes in, and in the meantime owners and tenants can swap dirty filters, run kitchen hoods and keep furniture off returns.',
       },
       {
         title: 'Humidity and Filtration for Homes in Mount Auburn',
-        body: 'Ohio Valley humidity soaks Mount Auburn through summer, and furnace heat parches it through winter. Drafty 1800s houses feel both sharply. A dehumidifier tied into the ductwork wrings out cellars and muggy weeks, and a humidifier at the furnace restores moisture once heating starts. A whole-home purifier or deep media filter reaches each duct-fed room, stripping out pet dander and stubborn, lingering odors.',
+        body: 'Ohio Valley humidity soaks Mount Auburn through summer, and furnace heat parches it through winter, swings that drafty 1800s houses feel sharply. A dehumidifier tied into the ductwork wrings out cellars and muggy weeks, and a humidifier at the furnace restores moisture once heating starts. Alongside both, a whole-home purifier or deep media filter reaches each duct-fed room, stripping out pet dander and stubborn, lingering odors.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Auburn Choose Us for Indoor Air Quality',

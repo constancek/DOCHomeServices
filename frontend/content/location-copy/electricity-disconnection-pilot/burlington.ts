@@ -4,7 +4,7 @@ export const burlington: LocationServiceCopy = {
   localParagraph:
     'Burlington is the Boone County seat, and its housing is recent, with half the homes built after 1998 by Census figures. A dead service here tends to follow a storm, a car meeting the meter box, or fresh wiring that didn’t pass inspection. Your utility, Duke Energy Kentucky or Owen Electric depending on the street, holds the reconnect until a licensed electrician repairs what you own and, in most cases, an inspector signs off. The cause gets found and priced in writing before work.',
   emergencyParagraph:
-    'Many homes here heat with electricity, so a cut service means no heat pump, no air conditioning and no sump pump at once. Stay clear of a meter box hanging off the siding. A line on the ground means calling 911 and your utility first. We get to most calls in Burlington on the same day, Saturdays and Sundays too.',
+    'Many homes here heat with electricity, so a cut service means no heat pump, no air conditioning and no sump pump at once. While you wait, stay clear of a meter box hanging off the siding, and if a line is on the ground, call 911 and your utility first. We get to most calls in Burlington on the same day, Saturdays and Sundays too.',
   commonIntro:
     'Across the newer subdivisions, townhouse rows and apartment buildings of Burlington, cut services usually trace to one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Burlington',
-        body: 'Boone County subdivisions this young rarely get tagged for worn-out gear. More often the tag traces to a failed inspection on a finished basement or addition, or to wiring done without a permit that no inspector ever saw. Either way, no power flows until a licensed electrician corrects it and an inspector passes the correction, and a quick patch won’t sway that. Hang on to the tag or hanger, which usually states the reason. Here the homeowner owns the meter box, mast, weatherhead, entrance cable and panel, while the utility simply cuts and restores service. A locked meter stays locked; Kentucky makes tampering with one a criminal offence.',
+        body: 'Boone County subdivisions this young rarely get tagged for worn-out gear. More often the tag traces to a failed inspection on a finished basement or addition, or to wiring done without a permit that no inspector ever saw. Either way, no power flows until a licensed electrician corrects it and an inspector passes the correction, and a quick patch won’t sway that. Hang on to the tag or hanger, since it usually states the reason and shows us where to start. Here the homeowner owns the meter box, mast, weatherhead, entrance cable and panel, while the utility simply cuts and restores service. A locked meter stays locked until then; Kentucky makes tampering with one a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Burlington',
-        body: 'Subdivision rentals turn over, and houses sit empty after a sale, so a dead service gets checked before it is energised even when the wiring is young. A short inspection often settles it. If the service must be replaced anyway, the labour, permit and inspection cost the same whether we rebuild it or size it for an addition or new load, so both get priced.',
+        body: 'Subdivision rentals turn over, and houses sit empty after a sale, so a dead service gets checked before it is energized even when the wiring is young, and a short inspection often settles it. If the service must be replaced anyway, the labor, permit and inspection cost the same whether we rebuild it as it was or size it for an addition or new load, so both get priced.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Burlington Choose Us for Disconnection Repair',

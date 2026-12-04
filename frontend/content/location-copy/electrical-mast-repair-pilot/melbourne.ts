@@ -10,7 +10,7 @@ export const melbourne: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'What should I check on an old house in Melbourne where the mast goes through the roof?',
-      a: 'From the attic, look at the boards around the pipe for dark rings or soft wood. Outside, look for orange streaks running down from the fittings. Either one means the boot or the cap seal is letting rain in. Any mast job we do includes reflashing that roof opening, so you aren’t left calling a roofer.',
+      a: 'From the attic, look at the boards around the pipe for dark rings or soft wood. Outside, look for orange streaks running down from the fittings. Either one means the boot or the cap seal is letting rain in where the mast passes through the roof. Because that opening is part of the problem, any mast job we do includes reflashing it, so you aren’t left calling a roofer.',
     },
     {
       q: 'Can rain at the meter box mean trouble inside my panel too?',
@@ -46,7 +46,7 @@ export const melbourne: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is mast repair priced on an older house in Melbourne?',
-        a: 'Our electrician goes over the service entrance, and you then get one fixed figure. Repair or replacement, the length of cable and flashing involved and the permit decide where it lands. Work waits for your yes, and homeowners who qualify can pay through financing.',
+        a: 'Our electrician goes over the service entrance first, and you then get one fixed figure. Where it lands depends on whether the job is a repair or a replacement, the length of cable and flashing involved, and the permit. Work waits for your yes, and homeowners who qualify can pay through financing.',
       },
       {
         q: 'How many visits does a mast replacement in Melbourne take?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Arlington Heights is a small village of old houses: almost two in three were built before 1940, per Census figures, and more homes are rented than owned. In a pre-war basement here, a tankless heater usually means running a heavier gas pipe to the wall it hangs on and adding a flue just for it, because the old chimney stays with the furnace. Electric models can outgrow an old panel. In rentals, switching is the owner’s call. Prices are set before work starts.',
+    'Arlington Heights is a small village of old houses: almost two in three were built before 1940, per Census figures, and more homes are rented than owned. In a pre-war basement here, a tankless heater usually means running a heavier gas pipe to the wall it hangs on and adding a flue just for it, because the old chimney stays with the furnace. An electric model skips that gas and flue work but can outgrow an old panel. In the many rentals here, switching is the owner’s call, and prices are set before work starts.',
   emergencyParagraph:
-    'Water leaking from the heater: shut its cold valve, then gas or power. Notice a gas smell, and you leave, flip nothing, relight nothing, then phone the gas utility from the curb. Carbon monoxide alarm: every resident out. A baby, an elderly neighbor or anyone sick shouldn’t go without hot water long. Same day on most calls, weekends included.',
+    'If water is leaking from the heater, shut its cold valve, then the gas or power. If you notice a gas smell, leave, flip nothing and relight nothing, then phone the gas utility from the curb, and if a carbon monoxide alarm sounds, every resident gets out. A baby, an elderly neighbor or anyone sick shouldn’t go without hot water long, so most calls get a visit the same day, weekends included.',
   commonIntro:
     'Tankless calls in Arlington Heights mostly come from these situations:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to a Tankless Water Heater in Arlington Heights',
-        body: 'Instead of keeping a tank of water hot around the clock, a tankless heater lights only while a tap runs, and it hangs on the wall, a real help in the tight basements and closets of Arlington Heights. In a house older than 1940, two items set most of the cost: piping enough gas to the heater and getting a flue outdoors. Then we tally how many fixtures overlap. Electric models live or die by panel headroom. We pull the permit where one is needed. Landlords can decide apartment by apartment, with financing and no prepayment penalties. A small household with a sound tank should keep it.',
+        body: 'Instead of keeping a tank of water hot around the clock, a tankless heater lights only while a tap runs, and it hangs on the wall, a real help in the tight basements and closets of Arlington Heights. In a house older than 1940, two items set most of the cost: piping enough gas to the heater and getting a flue outdoors. After that we tally how many fixtures overlap, and for electric models everything depends on panel headroom. We pull the permit where one is needed, and landlords can decide apartment by apartment, with financing and no prepayment penalties. A small household with a sound tank should keep it.',
       },
       {
         title: 'Tankless Water Heater Repair in Arlington Heights, and When You Don’t Need It',
-        body: 'Check the basics first: gas cock open, breaker on. Gas models need power as well, so a tripped GFCI outlet or an outage shuts them down. A blocked cold inlet screen can be rinsed. If the tap is barely on, the heater may not sense enough flow to fire, and a brief cold spell between showers is normal. What needs us: a code that won’t stay cleared, temperature that drifts or swings, a heater that quits mid-shower, failed ignition or a bad flame sensor, scale inside, or water at the connections. Repair or replace is judged on the heater; we quote both.',
+        body: 'Check the basics first, making sure the gas cock is open and the breaker is on. Gas models need power as well, so a tripped GFCI outlet or an outage shuts them down, and a blocked cold inlet screen can be rinsed. If the tap is barely on, the heater may not sense enough flow to fire, and a brief cold spell between showers is normal. We’re needed for a code that won’t stay cleared, temperature that drifts or swings, a heater that quits mid-shower, failed ignition or a bad flame sensor, scale inside, or water at the connections. Repair or replace is judged on the heater, and we quote both.',
       },
       {
         title: 'Tankless Water Heater Maintenance in Arlington Heights',
@@ -42,7 +42,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Arlington Heights is roughly half rentals and half owner-occupied, so we work with landlords and residents alike. Licensed and insured technicians, background checks and drug tests on every employee, and upfront flat-rate pricing.',
+      'Arlington Heights is roughly half rentals and half owner-occupied, so we work with landlords and residents alike. Every technician we send is licensed and insured, every employee has passed a background check and drug test, and the flat-rate price is set upfront.',
     sharedFaqs: [
       {
         q: 'What does a tankless water heater cost in Arlington Heights?',
@@ -54,7 +54,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         q: 'Do tankless units need regular maintenance?',
-        a: 'Plan one descale a year; scale grows inside every exchanger. Handy owners can rinse the cold-side screen in between. Leave the descaler pump and the gas connections to us, because a fitting that isn’t snug on the gas side is a real hazard.',
+        a: 'Plan one descale a year, since scale grows inside every exchanger. Handy owners can rinse the cold-side screen in between visits. Leave the descaler pump and the gas connections to us, because a fitting that isn’t snug on the gas side is a real hazard.',
       },
     ],
   },

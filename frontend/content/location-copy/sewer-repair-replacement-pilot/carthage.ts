@@ -33,7 +33,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Carthage',
-        body: 'Say the recording turns up one split joint, or a lone stretch packed with roots. Then a short excavation and a new piece of pipe usually settle it. When clay or old iron has given out at three or four places along the run, owners are better served by a whole new pipe. If the old route will take it, we pull replacement pipe through or line the inside instead of trenching, though a fallen-in section still gets dug. You sign off on a price before any soil moves, and the camera rides through once more afterward. The City’s Department of Buildings & Inspections handles the plumbing permit.',
+        body: 'Say the recording turns up one split joint, or a lone stretch packed with roots. Then a short excavation and a new piece of pipe usually settle it. When clay or old iron has given out at three or four places along the run, owners are better served by a whole new pipe. If the old route will take it, we pull replacement pipe through or line the inside instead of trenching, though a fallen-in section still gets dug. You sign off on a price before any soil moves, and the camera rides through once more afterward to confirm the work. Any plumbing permit the job needs comes from the City’s Department of Buildings & Inspections.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Carthage',

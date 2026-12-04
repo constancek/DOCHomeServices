@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Replacing a water heater in Pendleton usually means working inside a building more than 80 years old. Census figures show 80.4% of units here date from 1939 or earlier, and 76.9% sit in buildings with two or more units, so the tank is often in a cramped basement under a rowhouse or a closet inside a converted apartment. Old gas lines, stiff shutoffs and narrow stairs all shape the job. Condos built since 2010 are simpler swaps. We see the space first and quote a flat price.',
+    'Replacing a water heater in Pendleton usually means working inside a building more than 80 years old. Census figures show 80.4% of units here date from 1939 or earlier, and 76.9% sit in buildings with two or more units, so the tank is often in a cramped basement under a rowhouse or a closet inside a converted apartment. Old gas lines, stiff shutoffs and narrow stairs all shape the job. Condos built since 2010 are simpler swaps. In either kind of building we see the space first, because the carry and the connections set the work, and then quote a flat price.',
   emergencyParagraph:
-    'Upstairs leaks travel: twist the cold supply handle above the tank shut, then the burner gas or breaker. Gas you can smell means walking out, switches and pilot untouched, and calling the utility from the street. A carbon monoxide alarm clears the apartment first. Infants and frail tenants suffer most. The new heater usually goes in that day, weekends too.',
+    'Upstairs leaks travel, so twist the cold supply handle above the tank shut, then close the burner gas or switch off the breaker. If you can smell gas, walk out with the switches and pilot untouched and call the utility from the street. A carbon monoxide alarm means clearing the apartment first. Infants and frail tenants suffer most without hot water, and the new heater usually goes in that day, weekends too.',
   commonIntro:
     'In Pendleton’s rowhouses and apartment buildings, these are the signs that usually mean a new heater:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Pendleton',
-        body: 'Tenants notice a new heater first in the morning, when it catches up after back-to-back showers and the temperature quits wandering. In Pendleton, most tanks live in old basements or tight closets, and swapping one out brings a new shutoff, a new relief valve and fresh connections to the old pipes. The vent connection gets redone to fit the new unit. Lower leak risk matters more here than in most places, since a failed tank on an upper floor can soak the apartment below. Capacity also gets set by the headcount in the unit today.',
+        body: 'Tenants notice a new heater first in the morning, when it catches up after back-to-back showers and the temperature quits wandering. In Pendleton, most tanks live in old basements or tight closets, and swapping one out brings a new shutoff, a new relief valve and fresh connections to the old pipes, while the vent connection gets redone to fit the new unit. Lower leak risk matters more here than in most places, since a failed tank on an upper floor can soak the apartment below. The new tank’s capacity is set by the headcount in the unit today.',
       },
       {
         title: 'Choosing the Right New Water Heater in Pendleton',
-        body: 'Pick the size by who lives there and how many bathrooms share the tank. A single tenant needs far less than a rowhouse full of people. Gas service is common here, and a gas tank in a basement usually stays gas, as long as the vent and gas line check out. A closet unit may be electric because that’s what fits. Tankless comes up now and then on a full rehab, and it only works where the gas line and venting can take it. Sometimes a new thermocouple or element is all you need, and we’ll tell you. The old heater leaves with us.',
+        body: 'Pick the size by who lives there and how many bathrooms share the tank, since a single tenant needs far less than a rowhouse full of people. Fuel usually follows what’s already in place. Gas service is common here, and a gas tank in a basement usually stays gas as long as the vent and gas line check out, while a closet unit may be electric because that’s what fits. Tankless comes up now and then on a full rehab, and it only works where the gas line and venting can take it. Sometimes a new thermocouple or element is all you need, and we’ll tell you, and when a replacement is the answer, the old heater leaves with us.',
       },
       {
         title: 'Financing a New Water Heater in Pendleton',
@@ -42,7 +42,7 @@ export const pendleton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Landlords and Residents in Pendleton Choose Us for Water Heater Installation',
     whyParagraph:
-      'We carry heaters down narrow basement stairs and into apartment closets across Pendleton, and we quote a flat price before we start. Licensed, insured, background-checked technicians, no overtime fees, and a satisfaction guarantee.',
+      'We carry heaters down narrow basement stairs and into apartment closets across Pendleton, and we quote a flat price before we start. Our technicians are licensed, insured and background-checked, we charge no overtime fees, and the work comes with a satisfaction guarantee.',
     sharedFaqs: [
       {
         q: 'How is a new water heater priced in Pendleton?',

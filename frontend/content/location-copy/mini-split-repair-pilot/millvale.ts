@@ -4,7 +4,7 @@ export const millvale: LocationServiceCopy = {
   localParagraph:
     'Census figures show most homes in Millvale are rented, and much of the housing is public-housing townhomes from the 1950s, many of them recently renovated. Tenants report a broken mini-split to the landlord or the housing management office rather than calling us, and the owner or manager books the work. The ductless units we repair here are mostly in those townhomes and in small apartment buildings, with condensers on pads or wall brackets. Whoever owns the unit hears what failed and the flat rate first.',
   emergencyParagraph:
-    'The National Weather Service tallies roughly 21 days a year at 90F or hotter, and an upstairs townhome bedroom traps that heat. A grandparent, a newborn or a child with asthma is most exposed. When the head spills water or gives off a scorched smell, cut its breaker and tell management. Most booked calls are seen that day, weekends too.',
+    'The National Weather Service tallies roughly 21 days a year at 90F or hotter, and an upstairs townhome bedroom traps that heat, leaving a grandparent, a newborn or a child with asthma most exposed. When the head spills water or gives off a scorched smell, cut its breaker and tell management. Most booked calls are seen that day, weekends too.',
   commonIntro:
     'Nearly all of this work is in rented homes, so these are the faults tenants report and managers send us out for.',
   localFaqs: [
@@ -50,7 +50,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'Why is the mini-split in my rental dripping or blowing warm air?',
-        a: 'Drips mostly trace to a blocked condensate line, or to filters grimy enough that the coil frosts over and then sheds water. Air at room temperature tends to start with the remote sitting on fan or those same grimy filters. Past that, refrigerant has escaped or a component quit. Frosted copper means switch off and call management.',
+        a: 'Drips mostly trace to a blocked condensate line, or to filters grimy enough that the coil frosts over and then sheds water. Air at room temperature tends to start with the remote sitting on fan or those same grimy filters. If neither explains it, refrigerant has escaped or a component quit, and that takes a technician. Frosted copper means switch the unit off and call management.',
       },
     ],
   },

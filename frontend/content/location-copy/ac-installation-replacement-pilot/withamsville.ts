@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'In Withamsville, a good share of new AC jobs land on a landlord’s desk. Census numbers show 41.4% of housing in complexes of five units or more, with renters a slight majority. Houses fall into two camps, postwar places from the 1940s and 1950s, where cooling was retrofitted later through narrow ductwork, and 1980s or 1990s builds that take a straight swap. Electricity heats most homes here, so a heat pump is often what we replace. Should a fix cover it, our quote says that, priced in advance.',
+    'In Withamsville, a good share of new AC jobs land on a landlord’s desk. Census numbers show 41.4% of housing in complexes of five units or more, with renters a slight majority. The houses fall into two camps: postwar places from the 1940s and 1950s, where cooling was retrofitted later through narrow ductwork, and 1980s or 1990s builds that take a straight swap. Electricity heats most homes here, so the system we replace is often a heat pump. Not every struggling unit has to go, though, and if a fix would cover it, our quote says that, priced in advance.',
   emergencyParagraph:
-    'Withamsville sees July highs near 86F on National Weather Service normals, and an upstairs apartment without cooling turns stuffy by midafternoon. Grandparents, small children and people with lung or heart conditions suffer most. Shut the system off if a breaker keeps tripping. We can usually swap the unit the same day if we stock it, Saturdays and Sundays included.',
+    'Withamsville sees July highs near 86F on National Weather Service normals, and an upstairs apartment without cooling turns stuffy by midafternoon, which grandparents, small children and people with lung or heart conditions feel most. If a breaker keeps tripping, shut the system off rather than resetting it again. We can usually swap the unit the same day if we stock it, Saturdays and Sundays included.',
   commonIntro:
     'Across apartments and houses near Ohio Pike, here is what tends to tell us a replacement beats one more fix in Withamsville:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const withamsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Withamsville, and When a Repair Will Do',
-        body: 'Ignore how old the complex or house is and look at the equipment. One tired part on a recent unit, say a capacitor, a contactor, a condenser fan motor or a fitting with a slow leak, means we repair and say so up front. Replacement earns its place once the compressor is finished, the coil has sprung a refrigerant leak, breakdowns become routine, or the manufacturer stopped making its parts. Bedrooms that never cool despite fixes belong on that list as well. Landlords often prefer swapping units in April over fielding tenant complaints in July. You see repair and replacement quotes together.',
+        body: 'Ignore how old the complex or house is and look at the equipment. One tired part on a recent unit, say a capacitor, a contactor, a condenser fan motor or a fitting with a slow leak, means we repair and say so up front. Replacement earns its place once the compressor is finished, the coil has sprung a refrigerant leak, breakdowns become routine, the manufacturer stopped making its parts, or bedrooms never cool despite fixes. Timing plays a part as well, and landlords often prefer swapping units in April over fielding tenant complaints in July. You see repair and replacement quotes together.',
       },
       {
         title: 'Choosing the Right New AC in Withamsville',
-        body: 'Sizing comes from a load calculation for your actual rooms, windows and insulation under Cincinnati sun, and the old equipment’s rating doesn’t enter into it. Oversize a system and it shuts off before wringing moisture from the air. Since so many homes here heat electrically, a worn heat pump generally gets replaced by another one paired with its air handler; gas houses get a condenser matched to coil and furnace. We inspect duct sizing and seal leaks, set a level pad, and confirm the electrical panel can carry the load. Clermont County paperwork and refrigerant recovery are included.',
+        body: 'Sizing comes from a load calculation for your actual rooms, windows and insulation under Cincinnati sun, and the old equipment’s rating doesn’t enter into it, because an oversized system shuts off before wringing moisture from the air. So many homes here heat electrically that the equipment follows the fuel, and a worn heat pump generally gets replaced by another one paired with its air handler, while gas houses get a condenser matched to coil and furnace. We inspect duct sizing and seal leaks, set a level pad, and confirm the electrical panel can carry the load. Clermont County paperwork and refrigerant recovery are included.',
       },
       {
         title: 'Financing a New AC in Withamsville',
-        body: 'Homeowners and landlords here can spread out what a new system costs. Approval returns an instant credit decision, and settling early never costs extra. Since you approve a flat price ahead of the install, a unit that dies mid heat wave can go in this week instead of waiting on a savings account. Owners with apartments to refit can finance a whole building’s units as one project.',
+        body: 'Homeowners and landlords here can spread out what a new system costs. Once you apply, the credit decision comes back instantly, and settling early never costs extra. Since you approve a flat price ahead of the install, a unit that dies mid heat wave can go in this week instead of waiting on a savings account. The same works at a larger scale, as owners with apartments to refit can finance a whole building’s units as one project.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for AC Installation',

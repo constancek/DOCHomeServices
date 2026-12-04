@@ -27,11 +27,11 @@ export const beckettRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Beckett Ridge',
-        body: 'A multi-gabled house gives a design lots of edges to follow. We outline the main peaks and the eaves in true lines, frame the tall foyer and the windows flanking it, and light the beds and trees out front so the yard joins the scheme. Door wreaths and lit garland suit the entry and any porch rail. Along a townhome row, every unit gets identical color and spacing. Choose warm white or a multi-color mix and decide where the emphasis goes. Our commercial-grade sets keep their color all season, while bargain strands dim and quit.',
+        body: 'A multi-gabled house gives a design lots of edges to follow. We outline the main peaks and the eaves in true lines, frame the tall foyer and the windows flanking it, and light the beds and trees out front so the yard joins the scheme. At the entry, door wreaths and lit garland suit the door and any porch rail. Along a townhome row, every unit gets identical color and spacing so the row reads as one display. You choose warm white or a multi-color mix and decide where the emphasis goes. Our commercial-grade sets keep their color all season, while bargain strands dim and quit.',
       },
       {
         title: 'Safe Holiday Light Installation in Beckett Ridge',
-        body: 'Several peaks mean working high on a pitch, which belongs with our crew and not with a chilly Saturday at home. A site visit and estimate come first, then the sketch, then installation after you approve. Each clip is anchored to hold through ice and January wind without lifting shingles or bending gutters. A single day covers most homes. NOAA puts the January low near 23°F, and an iced roof stops the climbing, so reserve early in the fall. November slots vanish fast once the first cold snap arrives.',
+        body: 'Several peaks mean working high on a pitch, which belongs with our crew and not with a chilly Saturday at home. A site visit and estimate come first, then the sketch, then installation after you approve. Each clip is anchored to hold through ice and January wind without lifting shingles or bending gutters, and a single day covers most homes. The harder part is timing. NOAA puts the January low near 23°F, and an iced roof stops the climbing, so reserve early in the fall, because November slots vanish fast once the first cold snap arrives.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Beckett Ridge',
@@ -48,11 +48,11 @@ export const beckettRidge: LocationServiceCopy = {
       },
       {
         q: 'When is the right time to reserve holiday lights in Beckett Ridge?',
-        a: 'Early fall. November fills fast, and nobody belongs on a roof once ice forms. A single day covers most homes, and we set the removal date during that same booking, so January is already handled.',
+        a: 'Early fall, because November fills fast and nobody belongs on a roof once ice forms. A single day covers most homes, and we set the removal date during that same booking, so January is already handled before the first light goes up.',
       },
       {
         q: 'In Beckett Ridge, why do families hand holiday lights to professionals?',
-        a: 'Nobody has to climb a ladder in December, and the display disappears in January with no one arranging it. Load and GFCI protection get worked out alongside the design, so a big multi-gabled display runs without tripping.',
+        a: 'Mostly so nobody has to climb a ladder in December, and so the display disappears in January without anyone arranging it. There is a technical reason as well: load and GFCI protection get worked out alongside the design, so a big multi-gabled display runs without tripping.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const mountCarmel: LocationServiceCopy = {
   localParagraph:
     'Swapping a water heater in Mount Carmel usually starts on the basement stairs. The median home here dates from 1973, and 60.1% went up between 1940 and 1979, going by Census figures, so the old tank often comes with stiff shutoffs, aging gas fittings and a vent connector worth renewing. Apartments are the other half of the work: 26.5% of homes sit in complexes of five-plus units, each apartment with its own closet tank. When one part would fix yours, we say so first.',
   emergencyParagraph:
-    'Water escaping the tank: the cold-water valve on top, then the gas valve or breaker. A gas odor calls for leaving, no switches, no relighting, and phoning the gas company from outdoors. A carbon monoxide alarm calls for everyone out. With a baby, an elderly parent or someone sick, most tanks are replaced same day, weekends too.',
+    'If water is escaping the tank, close the cold-water valve on top, then the gas valve or breaker. A gas odor calls for leaving, touching no switches, relighting nothing and phoning the gas company from outdoors, and a carbon monoxide alarm calls for everyone out. A house with a baby, an elderly parent or someone sick can’t wait long for hot water, and most tanks are replaced same day, weekends too.',
   commonIntro:
     'From 1960s basements to apartment closets in Mount Carmel, these are the tells that a tank has run its course:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const mountCarmel: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Mount Carmel',
-        body: 'Faster reheating is the part you’ll notice first: the third shower of the morning stays as warm as the first. What you won’t see matters as much in a house from the 1950s to the 1970s. Corroded valves come out and new ones go in, the relief valve is fresh, the water lines are new, and the vent gets checked or rebuilt. Fewer old joints means fewer chances to drip onto a finished basement floor or into the unit downstairs. And the tank fits the people living there now.',
+        body: 'Faster reheating is the part you’ll notice first: the third shower of the morning stays as warm as the first. What you won’t see matters as much in a house from the 1950s to the 1970s. Corroded valves come out and new ones go in, the relief valve is fresh, the water lines are new, and the vent gets checked or rebuilt. Fewer old joints means fewer chances to drip onto a finished basement floor or into the unit downstairs. On top of all that, the new tank is chosen to fit the people living there now.',
       },
       {
         title: 'Choosing the Right New Water Heater in Mount Carmel',
-        body: 'Sizing starts with a conversation, not the sticker on the old heater: who lives there, how many baths, when everyone gets ready. Gas service is common in Mount Carmel, so many jobs stay gas; electric houses stay electric. Before a gas unit is lit, we test the line and look over the vent, since older fittings here often need swapping. A tankless heater suits only some houses and almost never an apartment closet. Permits are handled where required, and the old tank leaves on our truck.',
+        body: 'Sizing starts with a conversation, not the sticker on the old heater: who lives there, how many baths, when everyone gets ready. The fuel usually stays put, and since gas service is common in Mount Carmel, many jobs stay gas while electric houses stay electric. Before a gas unit is lit, we test the line and look over the vent, since older fittings here often need swapping. A tankless heater suits only some houses and almost never an apartment closet. Permits are handled where required, and the old tank leaves on our truck.',
       },
       {
         title: 'Financing a New Water Heater in Mount Carmel',

@@ -31,11 +31,11 @@ export const moscow: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Moscow',
-        body: 'Climbing a tall old roof in December is the part we handle so nobody at home has to. The work starts with a visit and an estimate, moves to a design you approve, then the install, and most homes are a single day. Every clip and tie is fastened to stay put through snow and ice until the takedown. NOAA puts the January low near 23°F, which leaves ice on steep shingles, and ice ends safe roof work, so book early. Our calendar fills from November.',
+        body: 'Climbing a tall old roof in December is the part we handle so nobody at home has to. The work starts with a visit and an estimate, moves to a design you approve, then the install, and most homes are a single day. Every clip and tie is fastened to stay put through snow and ice until the takedown. Those steep shingles are also why the booking date matters, because NOAA puts the January low near 23°F, which leaves ice on them, and ice ends safe roof work, so book early, as our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Moscow',
-        body: 'Old houses often have few working outside outlets, so the load is shared across circuits and every outdoor run sits behind GFCI. Connectors are weather-rated. A missing receptacle can be added on the same visit, priced first. If the lights stop, the GFCI reset and the breaker are the first places to check. We come back for in-season fixes and book the takedown with the install.',
+        body: 'Old houses often have few working outside outlets, so we share the load across circuits, put every outdoor run behind GFCI and use weather-rated connectors. Where a receptacle is missing, we can add one on the same visit, priced first. If the lights stop during the season, the GFCI reset and the breaker are the first places to check, and if neither brings them back, we come back for in-season fixes. The takedown is booked with the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Moscow Choose Us for Holiday Lighting',

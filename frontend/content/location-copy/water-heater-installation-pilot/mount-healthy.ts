@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountHealthy: LocationServiceCopy = {
   localParagraph:
-    'Half the homes in Mount Healthy are rented, by Census figures 50.3%, so a dead water heater is often the landlord’s call. Apartment buildings put tanks in tight closets, usually one per unit, and a few large complexes hold hundreds of homes between them. The houses date mostly from before 1960, with the heater in a basement and older shutoffs and venting. A failed thermostat or thermocouple gets repaired, not replaced. When a new tank is needed, the price is agreed before we start.',
+    'Half the homes in Mount Healthy are rented, by Census figures 50.3%, so a dead water heater is often the landlord’s call. Apartment buildings put tanks in tight closets, usually one per unit, and a few large complexes hold hundreds of homes between them. The houses date mostly from before 1960, with the heater in a basement and older shutoffs and venting. Not every dead heater means a new tank, though: a failed thermostat or thermocouple gets repaired, not replaced. When a new tank is needed, the price is agreed before we start.',
   emergencyParagraph:
-    'Water escaping the tank: shut the cold inlet up top, then the gas shutoff or breaker. In a building, tell the manager, since it can reach the unit below. Gas smell: leave, no switches, ring the gas company outdoors. Carbon monoxide alarm: out. Babies, older people and anyone unwell are hit hardest. Most replacements are same day, weekends too.',
+    'If water is escaping the tank, shut the cold inlet up top, then the gas shutoff or the breaker. In a building, tell the manager too, since the water can reach the unit below. If you smell gas, leave without touching any switches and ring the gas company from outdoors. When a carbon monoxide alarm sounds, everyone goes out, because babies, older people and anyone unwell are hit hardest. Most replacements are same day, weekends too.',
   commonIntro:
     'In Mount Healthy we work for landlords and homeowners about equally. These signs usually mean a tank should be replaced:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const mountHealthy: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Mount Healthy',
-        body: 'A one-bedroom apartment and a four-bedroom house on the same street in Mount Healthy need completely different heaters, so we size by occupants and bathrooms rather than by the old label. Gas service is common in the city, and where a closet tank is electric, it stays electric. The flue and gas piping get checked, the closet or stairway gets measured, the permit gets pulled where one is needed, and the old tank leaves on our truck. Tankless rarely fits a closet. A failed part alone gets fixed.',
+        body: 'A one-bedroom apartment and a four-bedroom house on the same street in Mount Healthy need completely different heaters, so we size by occupants and bathrooms rather than by the old label. Gas service is common in the city, and where a closet tank is electric, it stays electric. The flue and gas piping get checked, the closet or stairway gets measured, the permit gets pulled where one is needed, and the old tank leaves on our truck. Tankless rarely fits a closet, so most of these stay tank heaters, and if only one part has failed, we fix that part instead.',
       },
       {
         title: 'Financing a New Water Heater in Mount Healthy',
-        body: 'Owners replacing tanks in several units can spread the cost, and so can someone in a single house. The credit answer is instant, and paying the balance off early brings no penalty. One flat price, signed off before the old tank is drained, means the tenant has hot water again today. Ask when you book and we’ll bring the details with the written quote.',
+        body: 'Owners replacing tanks in several units can spread the cost, and so can someone in a single house. The credit answer is instant, and paying the balance off early brings no penalty. Because the price is one flat figure, signed off before the old tank is drained, the tenant has hot water again today rather than waiting on the paperwork. Ask when you book and we’ll bring the details with the written quote.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Mount Healthy Choose Us for Water Heater Installation',
     whyParagraph:
-      'We replace apartment closet tanks and basement heaters all over Mount Healthy. Licensed technicians who pass background checks and drug tests, flat prices approved first, and no overtime fees, even on weekends.',
+      'We replace apartment closet tanks and basement heaters all over Mount Healthy. The technicians we send are licensed and pass background checks and drug tests, you approve a flat price before work begins, and there are no overtime fees, even on weekends.',
     sharedFaqs: [
       {
         q: 'How much does it cost to put in a new water heater in Mount Healthy?',
-        a: 'It’s set by the tank type, the fuel, the venting and the access. An upstairs closet unit takes different work than a basement tank with an open path to the door. We quote a single flat price on site, and nothing begins until it’s approved.',
+        a: 'It’s set by the tank type, the fuel, the venting and the access, because each one changes how much work the swap takes. An upstairs closet unit takes different work than a basement tank with an open path to the door. Once we’ve seen yours, we quote a single flat price on site, and nothing begins until it’s approved.',
       },
       {
         q: 'Should a water heater in Mount Healthy be repaired or replaced?',

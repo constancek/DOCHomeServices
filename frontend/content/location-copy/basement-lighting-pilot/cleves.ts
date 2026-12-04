@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const cleves: LocationServiceCopy = {
   localParagraph:
-    'For a basement in Cleves, the job turns on what is overhead and how often water finds the floor. Census figures count 976 detached houses among 1,144 homes, with the median built in 1972, so the village mixes older block cellars near Miami Avenue with poured foundations from recent decades, many still showing raw joists. About three households in four own. Floodwater from the Great Miami has reached Route 50 before, which shapes fixture choice. We look up, test the circuit, and quote a single figure before cable moves.',
+    'For a basement in Cleves, the job turns on what is overhead and how often water finds the floor. Census figures count 976 detached houses among 1,144 homes, with the median built in 1972, so the village mixes older block cellars near Miami Avenue with poured foundations from recent decades, many still showing raw joists. About three households in four own their home. Water matters as much as the ceiling, since floodwater from the Great Miami has reached Route 50 before, and that shapes fixture choice. We look up, test the circuit, and quote a single figure before cable moves.',
   commonIntro:
     'Between the old cellars and the newer poured basements in Cleves, these four requests lead the list.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const cleves: LocationServiceCopy = {
     },
     {
       q: 'Can a renter in Cleves get new basement lights put in?',
-      a: 'Only with the landlord on board, because new fixtures, circuits or ceiling work belong to the owner, who books it. Ohio Revised Code 5321.04(A)(4) requires an owner to keep supplied electrical fixtures safe and in good working order. We do wiring, not lease disputes. Swapping a bulb stays with the tenant.',
+      a: 'Only with the landlord on board, because new fixtures, circuits or ceiling work belong to the owner, who books it. Ohio Revised Code 5321.04(A)(4) requires an owner to keep supplied electrical fixtures safe and in good working order, so the basement lights already sit with them. We do wiring, not lease disputes. Swapping a bulb stays with the tenant.',
     },
   ],
   overrides: {

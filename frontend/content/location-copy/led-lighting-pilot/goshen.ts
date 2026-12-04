@@ -27,7 +27,7 @@ export const goshen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Goshen',
-        body: 'People in Goshen usually turn to LED because they are tired of dim corners, short-lived bulbs or a shop they can’t see in after dark. An LED gives off light straight from a semiconductor instead of heating a filament until it glows, so far less of the power ends up as heat. The lamps draw less electricity and keep going for years, which pays off in rooms lit through long evenings. We begin with the room and how you use it, then suggest fittings and spots, plan the connections, install and check brightness. If a light quits, try a fresh bulb and look at the switch and the breaker.',
+        body: 'People in Goshen usually turn to LED because they are tired of dim corners, short-lived bulbs or a shop they can’t see in after dark. An LED gives off light straight from a semiconductor instead of heating a filament until it glows, so far less of the power ends up as heat. The lamps draw less electricity and keep going for years, which pays off in rooms lit through long evenings. We begin with the room and how you use it, then suggest fittings and spots, plan the connections, install and check brightness. Once the new lights are in, if one quits, try a fresh bulb and look at the switch and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Goshen',

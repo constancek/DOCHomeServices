@@ -18,7 +18,7 @@ export const evendale: LocationServiceCopy = {
     },
     {
       q: 'Who books drain cleaning for a rented house in Evendale?',
-      a: 'The owner does. Nearly every house in the village is owner-occupied, but a renter should report the stoppage to the landlord in writing. ORC 5321.04 (A)(4) obliges Ohio landlords to keep supplied plumbing fixtures in good, safe working order. The lease stays between you and the owner.',
+      a: 'The owner does. Nearly every house in the village is owner-occupied, but where one is rented, the renter should report the stoppage to the landlord in writing, because ORC 5321.04 (A)(4) obliges Ohio landlords to keep supplied plumbing fixtures in good, safe working order. The lease stays between you and the owner.',
     },
   ],
   overrides: {
@@ -33,11 +33,11 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Evendale',
-        body: 'In Evendale, kitchen sinks stop up more than any other drain, loaded with fat, scraps and disposal grindings. Bathroom sinks and showers follow, as hair and soap narrow the pipe. Toilets plug when the pipe past them slows. For a slow shower, clean the strainer and try a plunger. Trouble at several fixtures at once means the stoppage is in the sewer every drain empties into, often where roots have found the lateral. A full cleaning restores flow, removes the residue behind repeat stoppages and ends the odor trapped debris gives off.',
+        body: 'In Evendale, kitchen sinks stop up more than any other drain, loaded with fat, scraps and disposal grindings. Bathroom sinks and showers follow, as hair and soap narrow the pipe, and toilets plug when the pipe past them slows. For a single slow shower, clean the strainer and try a plunger first. Trouble at several fixtures at once is a different matter, because it means the stoppage is in the sewer every drain empties into, often where roots have found the lateral. A full cleaning restores flow, removes the residue behind repeat stoppages and ends the odor trapped debris gives off.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Evendale',
-        body: 'We size up the drain first, and when the stoppage is in the sewer or keeps returning, a camera goes down the pipe. A cable clears a blockage in one spot. Hydro jetting turns pressurized water on the pipe walls, and it’s our tool for grease, recurring stoppages and laterals. If the video shows roots or a cracked, dipping section, the fix is a repair, and you’ll see the footage. Once water runs freely, we test the drains, share tips for keeping fat and hair out and offer an optional yearly cleaning.',
+        body: 'We size up the drain first, and when the stoppage is in the sewer or keeps returning, a camera goes down the pipe so we know what we’re clearing. The tool follows from what we find. A cable clears a blockage in one spot, while hydro jetting turns pressurized water on the pipe walls, and it’s our tool for grease, recurring stoppages and laterals. If the video shows roots or a cracked, dipping section, the fix is a repair rather than another cleaning, and you’ll see the footage yourself. Once water runs freely, we test the drains, share tips for keeping fat and hair out and offer an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Evendale',
@@ -46,11 +46,11 @@ export const evendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Evendale Choose Us for Drain Cleaning',
     whyParagraph:
-      'Before a tool comes off the truck near Reading Road, our licensed plumbers look at the pipe on video. They take out the entire stoppage, finish most jobs the same day and quote a flat price you okay up front.',
+      'Before a tool comes off the truck near Reading Road, our licensed plumbers look at the pipe on video, so they know what they’re clearing and where it sits. With that known, you okay a flat price up front, and they take out the entire stoppage and finish most jobs the same day.',
     sharedFaqs: [
       {
         q: 'How much does drain cleaning cost in Evendale?',
-        a: 'The fixture involved, the depth of the blockage and the equipment, whether a cable, a jetter or a video camera, all move the figure. A root-packed lateral is more work than a kitchen branch. Homeowners who qualify can finance, and the flat figure gets your okay before anyone starts.',
+        a: 'The fixture involved, the depth of the blockage and the equipment it takes, whether a cable, a jetter or a video camera, all move the figure. A root-packed lateral in Evendale, for instance, is more work than a kitchen branch and is priced that way. Whatever the job turns out to be, the flat figure gets your okay before anyone starts, and homeowners who qualify can finance it.',
       },
       {
         q: 'How often should a house in Evendale have its drains cleaned?',

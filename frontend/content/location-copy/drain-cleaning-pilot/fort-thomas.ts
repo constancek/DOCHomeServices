@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Fort Thomas is an older city, and its drains show their age. Census figures put the median house at 1955, with about a third built by 1940 and roughly six in ten before 1960. That means plenty of iron stacks, basement floor drains and laterals running under trees that have had generations to spread. Around seven in ten homes are detached houses, and under three in ten households rent. Before the cable goes down, you see and approve one flat price.',
+    'Fort Thomas is an older city, and its drains show their age. Census figures put the median house at 1955, with about a third built by 1940 and roughly six in ten before 1960. That means plenty of iron stacks, basement floor drains and laterals running under trees that have had generations to spread. Around seven in ten homes are detached houses and under three in ten households rent, so in most cases the person calling us owns the drain. Before the cable goes down, you see and approve one flat price.',
   emergencyParagraph:
-    'Sewage pushed up through a basement floor drain or into a bathtub is a germ hazard, worst for small children and anyone with low immunity. Leave the toilets, washer and dishwasher idle. Every hour, drywall and flooring take on more. Our crews have most backups flowing again the same day, weekends included.',
+    'Sewage pushed up through a basement floor drain or into a bathtub is a germ hazard, worst for small children and anyone with low immunity. Until the line is clear, leave the toilets, washer and dishwasher idle, since whatever they send down comes straight back up, and every hour drywall and flooring take on more. Our crews have most backups flowing again the same day, weekends included.',
   commonIntro:
     'Houses that have stood in Fort Thomas since before the war send out the same few drain warnings, and these are the ones we hear most.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Fort Thomas',
-        body: 'More kitchen drains clog in Fort Thomas than any other kind, as grease, food scraps and disposal sludge settle into the rough walls of older pipe. Upstairs, hair and soap slow the tub and shower. A single clogged toilet is usually just that. When the toilet, the tub and the basement floor drain all slow together, the blockage is in the main line. On one slow drain, pick the hair out of the strainer and try a plunger. Our cleaning clears the full blockage and scrapes off the buildup, with no harsh chemicals left in old pipe.',
+        body: 'More kitchen drains clog in Fort Thomas than any other kind, as grease, food scraps and disposal sludge settle into the rough walls of older pipe, while upstairs, hair and soap slow the tub and shower. Where the trouble shows tells you how deep it sits. A single clogged toilet is usually just that, but when the toilet, the tub and the basement floor drain all slow together, the blockage is in the main line. On one slow drain, pick the hair out of the strainer and try a plunger first. When we clean a line, we clear the full blockage and scrape off the buildup, with no harsh chemicals left in old pipe.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Fort Thomas',
-        body: 'Assessment comes first, and in older houses the camera often goes down early so we know what we’re working with. A snake knocks out a single clog lodged near a fixture. Hydro jetting, water at high pressure aimed at the pipe walls, removes grease, repeat clogs and the buildup inside main lines. Roots or a broken, sagging piece of lateral on screen mean repair, and you watch it with us. We run every fixture before leaving, then hand over prevention tips and the option of a yearly cleaning.',
+        body: 'Assessment comes first, and in older houses the camera often goes down early so we know what we’re working with, because what it shows decides the tool. A snake knocks out a single clog lodged near a fixture, while hydro jetting, water at high pressure aimed at the pipe walls, removes grease, repeat clogs and the buildup inside main lines. Roots or a broken, sagging piece of lateral on screen mean repair, and you watch the footage with us so the reason is plain. We run every fixture before leaving, then hand over prevention tips and the option of a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Fort Thomas',
@@ -46,7 +46,7 @@ export const fortThomas: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Drain Cleaning',
     whyParagraph:
-      'Before any tool comes off the truck, our licensed plumbers send a camera down your line. They clear the whole clog, reach most calls the same day and agree a flat rate with you up front.',
+      'Before any tool comes off the truck, our licensed plumbers send a camera down your line so they know exactly what they are clearing. They clear the whole clog, reach most calls the same day and agree a flat rate with you up front.',
     sharedFaqs: [
       {
         q: 'What does drain cleaning run in Fort Thomas?',

@@ -12,7 +12,7 @@ export const hydePark: LocationServiceCopy = {
     },
     {
       q: 'I rent a flat in Hyde Park. Who can add a lamp by my back door?',
-      a: 'Only the owner can sign off on a new lamp, circuit or garden light, and the owner schedules us. Swapping a dead bulb stays with you. Ohio’s ORC 5321.04 obliges landlords to keep supplied electrical fixtures in good and safe working order. Leases sit outside our trade, so put the request to your landlord on paper and keep a copy.',
+      a: 'Only the owner can sign off on a new lamp, circuit or garden light, and the owner schedules us. Ohio’s ORC 5321.04 obliges landlords to keep supplied electrical fixtures in good and safe working order, though swapping a dead bulb stays with you. Leases sit outside our trade, so put the request to your landlord on paper and keep a copy.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Hyde Park',
-        body: 'Jobs here fall into two camps. Fixtures fastened to the house run on line voltage, and on these streets that usually means the porch ceiling lamp, a lantern beside the side entrance and a motion head above the alley garage. Garden work runs low-voltage from a 12-volt transformer, feeding markers along the front walk, small lamps set into old stone stairs and uplights under the big shade trees. Rain-exposed fixtures need a wet-location listing, since an indoor-rated piece mounted outside corrodes within a couple of seasons. We hang only LED. When a porch lamp quits, start with a fresh bulb and the reset button on a tripped GFCI receptacle.',
+        body: 'Jobs here fall into two camps. Fixtures fastened to the house run on line voltage, and on these streets that usually means the porch ceiling lamp, a lantern beside the side entrance and a motion head above the alley garage. Garden work runs low-voltage from a 12-volt transformer, feeding markers along the front walk, small lamps set into old stone stairs and uplights under the big shade trees. Rain-exposed fixtures need a wet-location listing, since an indoor-rated piece mounted outside corrodes within a couple of seasons, and every fixture we hang is LED. If a porch lamp quits, start with a fresh bulb and the reset button on a tripped GFCI receptacle.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Hyde Park',

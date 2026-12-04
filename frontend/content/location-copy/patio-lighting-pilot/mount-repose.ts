@@ -35,7 +35,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Mount Repose',
-        body: 'If the house offers just one receptacle, usually beside the back door, we bring a dedicated circuit out through the rim joist or a soffit, or a shallow line beneath the sod to a detached slab, with its switch indoors. GFCI guards each outdoor circuit, and every splice lives in a gasketed weatherproof box. NOAA’s January low near 23°F cracks cheap tape, so we never rely on it. You hear the run’s price first.',
+        body: 'If the house offers just one receptacle, usually beside the back door, we bring a dedicated circuit out through the rim joist or a soffit, or run a shallow line beneath the sod to a detached slab, with its switch indoors. GFCI guards each outdoor circuit, and every splice lives in a gasketed weatherproof box instead of a wrap of tape, because NOAA’s January low near 23°F cracks cheap tape and we never rely on it. You hear the price of the run before we start.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Repose Choose Us for Patio Lighting',
@@ -48,7 +48,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         q: 'Will the yard get torn up during a patio lighting job in Mount Repose?',
-        a: 'Hardly. Most patio installs are done in a single day. Mounting fixtures on a circuit that already reaches the boards is tidy work. Running a new line might mean slicing a thin strip of sod or opening a soffit panel, and you hear about that before it happens.',
+        a: 'Hardly, and most patio installs are done in a single day. Mounting fixtures on a circuit that already reaches the boards is tidy work with no digging at all. Running a new line might mean slicing a thin strip of sod or opening a soffit panel, and you hear about that before it happens.',
       },
       {
         q: 'How is an outdoor kitchen kept electrically safe in Mount Repose?',

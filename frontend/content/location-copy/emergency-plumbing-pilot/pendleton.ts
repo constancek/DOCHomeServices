@@ -4,7 +4,7 @@ export const pendleton: LocationServiceCopy = {
   localParagraph:
     'Wedged between Liberty Street, Sycamore Street and Central Parkway, the triangle called Pendleton is old housing almost end to end, with roughly four out of five units standing since 1939 or before, Census tallies say. Rowhouses and modest apartment blocks dominate, so a clogged stack can send sewage into a ground-floor unit while upstairs neighbors keep draining into it. Around six households in ten rent, and tenants should alert management and close the fixture valve if water spreads. We contain the damage, then settle a flat rate before repairs.',
   emergencyParagraph:
-    'Waste welling into a bottom-floor tub where a toddler bathes, or a split line dripping through a finished ceiling, spreads hour by hour toward the unit next door. NOAA puts the Cincinnati average near about 100 freezing nights, and stairwell pipe takes the brunt. Our plumbers reach most of the neighborhood the same day, Sundays included.',
+    'Waste welling into a bottom-floor tub where a toddler bathes, or a split line dripping through a finished ceiling, spreads hour by hour toward the unit next door. Winter brings its own trouble, since NOAA puts the Cincinnati average at about 100 freezing nights and stairwell pipe takes the brunt of them. Our plumbers reach most of the neighborhood the same day, Sundays included.',
   commonIntro:
     'Shared drain stacks and old stairwell piping leave this neighborhood with four recurring emergencies:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const pendleton: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Pendleton',
-        body: 'Shared drain stacks cause most sewage backups we expect here. Buildup in the main appears first at the ground-floor tub or toilet while upstairs units keep sending water down. Sometimes the culprit is grease or wipes from several kitchens and bathrooms meeting in one pipe. We auger the stack and inspect it on camera if it returns. A heater seeping from its shell, or one that has gone stone cold, gets mended or exchanged the same visit when a unit is available. Toilets refilling endlessly and weak flow on every floor are triaged identically, with livable conditions restored before any lasting rebuild.',
+        body: 'Shared drain stacks cause most of the sewage backups we expect here. Buildup in the main shows up first at the ground-floor tub or toilet, because upstairs units keep sending water down a pipe that can no longer carry it away. Sometimes the culprit is grease or wipes from several kitchens and bathrooms meeting in that one pipe, so we auger the stack and inspect it on camera if it returns. Not every emergency in these buildings is a drain, though. A heater seeping from its shell, or one that has gone stone cold, gets mended or exchanged the same visit when a unit is available. Toilets refilling endlessly and weak flow on every floor are triaged the same way, with livable conditions restored before any lasting rebuild.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Pendleton',
-        body: 'Reaching the building shutoff, normally down at street level by the incoming service, is ideal. Failing that, twist off the little valve feeding the leaking fixture and ring the manager. Neighbors should hold their water use while waste is rising, and little ones and animals stay out of that room. Any gas smell means leaving the building first and calling the gas utility or 911 from outside. We can help by phone.',
+        body: 'Reaching the building shutoff, normally down at street level by the incoming service, is ideal. Failing that, twist off the little valve feeding the leaking fixture and ring the manager. While waste is rising, neighbors should hold their water use so they don’t add to it, and little ones and animals stay out of that room. Any gas smell means leaving the building first and calling the gas utility or 911 from outside. If any of these steps is unclear in the moment, we can help by phone.',
       },
     ],
     whyTitle: 'Why Owners and Residents in Pendleton Call Us for Emergency Plumbing',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Half the housing in Springdale dates from the Sixties and Seventies, and Census figures put the median home at 1971. A lateral from those years often snakes a long way out to the street beneath big shade, so roots and joints nudged out of line are our first suspects. A quarter of homes sit in apartment buildings and four in ten households rent, so landlords use this page too, while tenants should go through management. Footage first, then a figure you approve, then the shovel.',
+    'Half the housing in Springdale dates from the Sixties and Seventies, and Census figures put the median home at 1971. A lateral from those years often snakes a long way out to the street beneath big shade, so roots and joints nudged out of line are our first suspects. A quarter of homes sit in apartment buildings and four in ten households rent, so landlords use this page too, while tenants should go through management. Whoever books, the order stays the same: camera footage first, then a figure you approve, then the shovel.',
   emergencyParagraph:
     'In Springdale, a lateral that has caved or clogged solid can leave raw sewage pooling in the basement. Small children and people with weakened immunity belong elsewhere in the house until it is cleaned, and the taps should stay off. Most sewer calls in Springdale get a plumber at the door the same day, weekends as well.',
   commonIntro:
@@ -29,15 +29,15 @@ export const springdale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Sewer Line Damage in Springdale',
-        body: 'Roots top the list of causes in houses from the Sixties and Seventies in Springdale. Clay and cast-iron laterals from those years have joints that have shifted over half a century, and roots work through each gap, then thicken until the pipe cracks. Older iron also scales inside, snagging fat and tissue as its wall roughens. Long-term settling can leave a dip where waste pools and clogs again soon after clearing. When a weakened stretch finally fails, it caves in. The camera identifies which of these we face before we suggest a repair, since each is handled differently.',
+        body: 'Roots top the list of causes in houses from the Sixties and Seventies in Springdale. Clay and cast-iron laterals from those years have joints that have shifted over half a century, and roots work through each gap, then thicken until the pipe cracks. Older iron has its own problem, scaling inside so that its roughened wall snags fat and tissue. Long-term settling can leave a dip where waste pools and clogs again soon after clearing, and when a weakened stretch finally fails, it caves in. Because each of these is handled differently, the camera identifies which one we face before we suggest a repair.',
       },
       {
         title: 'Sewer Line Repair or Replacement in Springdale',
-        body: 'A targeted repair suits a lone cracked joint or one length that roots have taken over. A lateral scaled or broken in several places is usually better replaced. On a longer run, trenchless replacement or relining, where the line qualifies, avoids trenching across the front yard and drive. A caved-in section may still need opening up at that spot. You approve the quoted figure before excavation, permits are on us where code demands them, and a final camera pass confirms the finished line flows freely end to end.',
+        body: 'A targeted repair suits a lone cracked joint or one length that roots have taken over. When the lateral is scaled or broken in several places, replacing it is usually the better choice, since patches would keep chasing the next failure. On a longer run, trenchless replacement or relining, where the line qualifies, avoids trenching across the front yard and drive, though a caved-in section may still need opening up at that spot. Whichever method fits, you approve the quoted figure before excavation, permits are on us where code demands them, and a final camera pass confirms the finished line flows freely end to end.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Springdale',
-        body: 'Houses this age benefit from a camera inspection every couple of years, particularly once roots have been cut out before. Film the line before buying here and after any repeat backup too. Iron drain pipe commonly runs 50 to 75 years before failing and clay 50 to 60 years, and an early-Seventies lateral is already in that window. Regular cleanouts stop fat and soap narrowing the pipe.',
+        body: 'Houses this age benefit from a camera inspection every couple of years, particularly once roots have been cut out before, because a joint that let roots in once tends to let them back. Filming the line before buying here and after any repeat backup makes sense for the same reason. Iron drain pipe commonly runs 50 to 75 years before failing and clay 50 to 60 years, so an early-Seventies lateral is already in that window. Between inspections, regular cleanouts stop fat and soap from narrowing the pipe.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Springdale Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'What determines the cost of sewer repair in Springdale?',
-        a: 'Two things set it, what broke and how much of the lateral is affected. Trimming roots and resetting a joint is a far lighter job than replacing a long run under the lawn, so a phone figure would be fiction. Once the footage is in, the price goes on paper for you to sign, and a short application opens financing.',
+        a: 'Two things set it, namely what broke and how much of the lateral is affected. Trimming roots and resetting a joint is a far lighter job than replacing a long run under the lawn, so a phone figure would be fiction. Once the footage is in, the price goes on paper for you to sign, and if it comes in higher than you planned for, a short application opens financing.',
       },
       {
         q: 'Can roots split the sewer line under a yard in Springdale?',

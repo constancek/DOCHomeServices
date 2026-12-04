@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bellevue: LocationServiceCopy = {
   localParagraph:
-    'Bellevue has some of the oldest houses on the Kentucky side. Census figures show 1,900 of its 2,983 homes were built in 1939 or earlier, and most are owner-occupied. Houses that old leak air at windows and floors, their basements stay damp, and the ductwork added later carries dust through the rooms. Gas heat is the norm, and it leaves winter air dry. We test first, the price is fixed before work begins, and if a clean filter is the fix, we’ll tell you.',
+    'Bellevue has some of the oldest houses on the Kentucky side. Census figures show 1,900 of its 2,983 homes were built in 1939 or earlier, and most are owner-occupied. Houses that old leak air at windows and floors, their basements stay damp, and the ductwork added later carries dust through the rooms. Winter brings its own problem, since gas heat is the norm here and it leaves the air dry. Because each of those calls for a different fix, we test first, the price is fixed before work begins, and if a clean filter is the fix, we’ll tell you.',
   commonIntro:
     'In Bellevue, these are the signs that usually lead to a call.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A wheezing child, a stone basement that smells of mildew, a shedding cat, dust back on the stair rail within days and winter air dry enough to split lips all make a case for equipment in an old house here. A dirty filter makes no such case, because a new one may do the whole job. One stuffy attic bedroom can manage with a portable unit. Mold fed by an active leak waits until the leak is fixed. If you smell gas or a carbon monoxide alarm sounds, treat it as an emergency. Filter changes and clear returns are yours to handle.',
+        body: 'A wheezing child, a stone basement that smells of mildew, a shedding cat, dust back on the stair rail within days and winter air dry enough to split lips all make a case for equipment in an old house here. A dirty filter makes no such case, because a new one may do the whole job, and one stuffy attic bedroom can manage with a portable unit. Where mold is fed by an active leak, the equipment waits until the leak is fixed. Between visits, filter changes and clear returns are yours to handle. A gas smell or a carbon monoxide alarm is different, and either one should be treated as an emergency.',
       },
       {
         title: 'Humidity and Filtration for Homes in Bellevue',
-        body: 'Summers by the river get humid, and the Ohio Valley dries right out in winter once the furnace starts cycling. Old stone and brick basements soak up the summer damp, and a dehumidifier wired into the furnace and AC wrings it out and keeps mildew off the walls. A humidifier on the furnace puts moisture back for the heating months. Filtration at the air handler reaches each room on the ducts, removing lingering odors and mold spores.',
+        body: 'Summers by the river get humid, and the Ohio Valley dries right out in winter once the furnace starts cycling, so a house here needs help in both directions. Old stone and brick basements soak up the summer damp, and a dehumidifier wired into the furnace and AC wrings it out and keeps mildew off the walls, while a humidifier on the furnace puts moisture back for the heating months. Filtration at the air handler then reaches each room on the ducts, removing lingering odors and mold spores.',
       },
     ],
     whyTitle: 'Why Homeowners in Bellevue Choose Us for Indoor Air Quality',

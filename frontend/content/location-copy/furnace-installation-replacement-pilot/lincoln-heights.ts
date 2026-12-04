@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'Census figures show 73.6% of homes in Lincoln Heights are rented, so most furnace replacements here are a landlord’s decision. Many units sit in small apartment buildings with the furnace in a closet; the houses mostly date from the 1960s and 1970s, with the furnace in a basement or utility room. Fuel is close to an even split at 52.6% gas, and electricity covers nearly all the rest through heat pumps, baseboard or electric furnaces. We confirm the system, then quote flat, or say a repair will do.',
   emergencyParagraph:
-    'With about 100 freezing nights a year (NOAA normals), an apartment without heat in Lincoln Heights is urgent. If the apartment smells of gas, leave without using a light switch and phone the gas company. Everyone leaves when the carbon monoxide alarm sounds. Babies, older neighbors and the sick are most at risk. Most calls get same-day replacement, weekends too.',
+    'With about 100 freezing nights a year (NOAA normals), an apartment without heat in Lincoln Heights is urgent, and babies, older neighbors and the sick are most at risk. If the apartment smells of gas, leave without using a light switch and phone the gas company once you are out, and when the carbon monoxide alarm sounds, everyone leaves. Most calls get same-day replacement, weekends too.',
   commonIntro:
     'In the apartment buildings and houses of Lincoln Heights, owners usually replace a furnace after one of these:',
   localFaqs: [
@@ -37,12 +37,12 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Lincoln Heights',
-        body: 'Owners in Lincoln Heights can finance new furnaces. Approval comes back with an instant credit decision, and early payoff isn’t penalized. Since the flat-rate price is approved before anyone touches the old unit, a tenant family isn’t left cold while savings catch up after a breakdown in a cold snap. A landlord replacing several furnaces in one building can put the whole job through financing.',
+        body: 'Owners in Lincoln Heights can finance new furnaces, with an instant credit decision on approval and no penalty for early payoff. Because the flat-rate price is approved before anyone touches the old unit, the replacement can go ahead right away, and a tenant family isn’t left cold while savings catch up after a breakdown in a cold snap. A landlord replacing several furnaces in one building can put the whole job through financing.',
       },
     ],
     whyTitle: 'Why Landlords and Residents in Lincoln Heights Choose Us for Furnace Installation',
     whyParagraph:
-      'Closet furnaces, basement units and whole-building jobs are regular work for us in Lincoln Heights. Family owned since 1993, with licensed, insured, background-checked technicians and one flat price approved up front.',
+      'Closet furnaces, basement units and whole-building jobs are regular work for us in Lincoln Heights. We’ve been family owned since 1993, our technicians are licensed, insured and background-checked, and you approve one flat price up front.',
     sharedFaqs: [
       {
         q: 'How do you price a new furnace in Lincoln Heights?',

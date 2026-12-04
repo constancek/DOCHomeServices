@@ -27,15 +27,15 @@ export const independence: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Independence',
-        body: 'Furnaces in the newer houses of Independence are usually easy to get at, so the visit takes about an hour. It opens with the filter, swapped if it’s grey. Then the blower: wheel cleaned, motor checked, capacitor tested. The thermostat is asked for heat, wiring gets snugged, and the high-limit, flame sensor and pressure switch are tested in turn. On gas models we watch ignition, check the igniter and judge the flame, then inspect the heat exchanger for cracks. The PVC or metal vent run gets followed to its termination, and the furnace finishes a full cycle. Anything needing work is priced, and waits for your yes.',
+        body: 'Furnaces in the newer houses of Independence are usually easy to get at, so the visit takes about an hour. The filter comes first and is swapped if it’s gray. At the blower we clean the wheel, check the motor and test the capacitor. With the thermostat calling for heat, we snug the wiring and test the high-limit, flame sensor and pressure switch one after another. On gas models we watch ignition, check the igniter and judge the flame, then inspect the heat exchanger for cracks. We follow the PVC or metal vent run to its termination, and the furnace finishes a full cycle. Anything needing work is priced, and it waits for your yes.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'A tune-up in Independence is worth booking for a builder’s furnace that has never been opened, a resale house with no records, a blower that’s started to whine or knock, cycles that have gotten shorter, or a scorched-dust smell that’s still there after the first week of heat. It’s not worth booking for a furnace that had its tune-up last fall and runs normally. A furnace that’s stopped heating goes to Furnace Repair. A cracked heat exchanger we’ve already found means saving toward replacement. Heat pump and boiler homes have their own services. Filters and thermostat batteries you can handle; the rest, once a year.',
+        body: 'A tune-up in Independence is worth booking for a builder’s furnace that has never been opened, a resale house with no records, a blower that’s started to whine or knock, cycles that have gotten shorter, or a scorched-dust smell that’s still there after the first week of heat. A furnace that had its tune-up last fall and runs normally isn’t worth the booking. One that’s stopped heating goes to Furnace Repair, and a cracked heat exchanger we’ve already found means saving toward replacement. Heat pump and boiler homes have their own services. Filters and thermostat batteries you can handle, and the rest gets a look from us once a year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Independence',
-        body: 'Independence leans slightly electric for home heating. On an electric furnace we read each element’s resistance, run the sequencers, look for heat-darkened wiring and check the airflow. On a gas furnace: burners, igniter, flame sensor, gas connection, heat exchanger and vent. Part of the electric share is heat pumps, which get their own service, so tell us what you have when you book.',
+        body: 'Independence leans slightly electric for home heating. An electric furnace has each element’s resistance read, the sequencers run, the wiring checked for heat darkening and the airflow checked. A gas furnace gets its burners, igniter, flame sensor, gas connection, heat exchanger and vent gone over. Part of that electric share is heat pumps, which get their own service, so tell us what you have when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Independence Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const independence: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much should I budget for a furnace tune-up in Independence?',
-        a: 'Budget for one flat rate, which you hear before we start, with no meter running. Gas or electric and the reach to the furnace set it. A part we find worn gets its own price, and you decide. The Comfort Club covers yearly furnace and AC tune-ups, if you’d like it handled.',
+        a: 'Budget for one flat rate, which you hear before we start, with no meter running. Gas or electric and the reach to the furnace set it. A worn part we find gets its own price, and you decide on it. If you’d like it handled every year, the Comfort Club covers yearly furnace and AC tune-ups.',
       },
       {
         q: 'Is once a year enough furnace maintenance in Independence?',

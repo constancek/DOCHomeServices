@@ -35,7 +35,7 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Arlington Heights',
-        body: 'LED recessed lights suit the compact rooms in older houses here. A narrow kitchen gets even light along the counters. An upstairs bedroom loses its low glass fixture for a clean ceiling. Bathrooms take damp-rated housings near the tub. For landlords, long-lasting LEDs cut down on bulb changes between tenants, and a brighter, current-looking unit is easier to rent once it’s listed.',
+        body: 'LED recessed lights suit the compact rooms in older houses here. In a narrow kitchen they put even light along the counters, an upstairs bedroom trades its low glass fixture for a clean ceiling, and bathrooms take damp-rated housings near the tub. Landlords gain twice, since long-lasting LEDs cut down on bulb changes between tenants, and a brighter, current-looking unit is easier to rent once it’s listed.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Arlington Heights Choose Us for Recessed Lighting',

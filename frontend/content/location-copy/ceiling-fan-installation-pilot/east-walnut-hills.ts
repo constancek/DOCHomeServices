@@ -12,7 +12,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     },
     {
       q: 'Can I get a ceiling fan in my condo in East Walnut Hills?',
-      a: 'Usually, with the association’s OK and, if you rent, the owner’s. Ceilings in bigger buildings can limit where a box goes. Owners and managers book the work; tenants can still change a remote battery. In Ohio, ORC 5321.04 keeps a landlord responsible for the electrical fixtures they supply. The lease side is between you and them.',
+      a: 'Usually, with the association’s OK and, if you rent, the owner’s. Ceilings in bigger buildings can limit where a box goes, so the plan starts with what the structure allows. Owners and managers book the work, though a tenant can still change a remote battery, and in Ohio ORC 5321.04 keeps a landlord responsible for the electrical fixtures they supply. Anything the lease says about a new fan is between you and them.',
     },
   ],
   overrides: {
@@ -27,15 +27,15 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in East Walnut Hills',
-        body: 'The parlors and bedrooms in older houses here are often generous, with ceilings high enough that a short down rod brings the blades to a sensible height. Pick a wider span and stronger airflow for those. Condo bedrooms in later buildings are usually tighter and lower, so a smaller fan or a flush-mount suits them. If the only overhead light in a room is the one you are replacing, choose a fan with a light. A covered porch or balcony needs a weather-rated model. Plain styles look right in a period room.',
+        body: 'The parlors and bedrooms in older houses here are often generous, with ceilings high enough that a short down rod brings the blades to a sensible height, and those rooms call for a wider span and stronger airflow. Condo bedrooms in later buildings are usually tighter and lower, so a smaller fan or a flush-mount suits them. If the only overhead light in a room is the one you are replacing, choose a fan with a light, and a covered porch or balcony needs a weather-rated model. Back in the older rooms, plain styles look right against the period details.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in East Walnut Hills',
-        body: 'A homeowner in East Walnut Hills can do quite a bit alone. Snug up each blade iron and the bracket, then clip the counterweights from the fan’s balance kit to whichever blade dips. If the remote has gone quiet, a battery may be all it wants. Confirm the pull chain and the wall switch are both on, and flip the direction slider. Our work starts where it gets serious, with a chandelier box not made for a fan, new wire or a new switch, a lofty ceiling, or a fan that hums, runs hot or dims the lights. We also do Recessed Lighting and Lighting Fixture Installation.',
+        body: 'A homeowner in East Walnut Hills can do quite a bit alone. Snug up each blade iron and the bracket, then clip the counterweights from the fan’s balance kit to whichever blade dips. If the remote has gone quiet, a battery may be all it wants. Confirm the pull chain and the wall switch are both on, and flip the direction slider. Our work starts where it gets serious, with a chandelier box not made for a fan, new wire or a new switch, a lofty ceiling, or a fan that hums, runs hot or dims the lights. If the ceiling needs other light work as well, we also do Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in East Walnut Hills',
-        body: 'A pre-war room with a high plaster ceiling stores a lot of furnace heat where nobody sits. In winter, reverse the blades and run them slowly so that heat drifts down the walls without a draft. The room feels more even from floor to ceiling, and the heating system has an easier time of it. In a condo with one tall living room, the same trick works. A securely hung fan can run safely in either direction.',
+        body: 'A pre-war room with a high plaster ceiling stores a lot of furnace heat up where nobody sits. In winter, reverse the blades and run them slowly so that heat drifts down the walls without a draft. The room then feels more even from floor to ceiling, and the heating system has an easier time keeping up. The same trick works in a condo with one tall living room, and because a securely hung fan can run safely in either direction, it can earn its keep in both seasons.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in East Walnut Hills Choose Us for Ceiling Fans',

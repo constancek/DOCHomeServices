@@ -31,11 +31,11 @@ export const carthage: LocationServiceCopy = {
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Carthage',
-        body: 'Dimmers in houses this age usually date from the incandescent days and were sized for loads far heavier than diodes draw. That mismatch produces hiss, hum or flicker, and a dimmer listed for LED clears it as a small, quick job. Original toggles, ceiling boxes and cable often need updating to present code before new fixtures go up, so everything runs dependably. Under-counter lights in a narrow kitchen and new ceiling housings each need their own feed, and a room taking much more light can need a separate circuit. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Cincinnati. You okay the wiring cost first.',
+        body: 'Dimmers in houses this age usually date from the incandescent days and were sized for loads far heavier than diodes draw. That mismatch produces hiss, hum or flicker, and swapping in a dimmer listed for LED clears it as a small, quick job. The wiring behind those dimmers is often just as old, so original toggles, ceiling boxes and cable often need updating to present code before new fixtures go up, and everything then runs dependably. New work brings its own wiring needs: under-counter lights in a narrow kitchen and new ceiling housings each need their own feed, and a room taking much more light can need a separate circuit. Where that work needs an electrical permit, Inspection Bureau, Inc. (IBI) reviews and inspects it in Cincinnati, and you okay the wiring cost before any of it starts.',
       },
       {
         title: 'LED Color Temperature by Room in Carthage',
-        body: 'In Carthage, front rooms and bedrooms in older houses look most like home at about 2700K, a warm tone that also flatters frosted and etched shades. A kitchen calls for a brisker 3000K, and lamps with a high CRI rating keep vegetables and meat looking fresh. Cooler white earns its place over a basement workbench. Put a dimmer on the dining light for long family meals.',
+        body: 'In Carthage, front rooms and bedrooms in older houses look most like home at about 2700K, a warm tone that also flatters frosted and etched shades. Kitchens are different and call for a brisker 3000K, with lamps carrying a high CRI rating so vegetables and meat keep looking fresh on the counter. Cooler white earns its place over a basement workbench, where detail matters more than warmth. In the dining room, a dimmer on the light lets you bring it down for long family meals.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Carthage Choose Us for LED Lighting',
@@ -52,7 +52,7 @@ export const carthage: LocationServiceCopy = {
       },
       {
         q: 'What LED color temperature fits each room of an older house?',
-        a: 'About 2700K reads warm and restful in front rooms and bedrooms, and 3000K brightens a kitchen or bathroom without glare. Pick strong color rendering over the counters. Keep a colder white for the basement, workshop or garage, where seeing detail counts most.',
+        a: 'About 2700K reads warm and restful in front rooms and bedrooms, and 3000K brightens a kitchen or bathroom without glare. Over the counters, pick strong color rendering as well, so food and finishes look true. Keep a colder white for the basement, workshop or garage, where seeing detail counts most.',
       },
     ],
   },

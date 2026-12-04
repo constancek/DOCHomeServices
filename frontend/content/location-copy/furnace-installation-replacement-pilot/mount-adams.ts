@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountAdams: LocationServiceCopy = {
   localParagraph:
-    'Census figures date 50.2% of homes in Mount Adams to 1939 or earlier. The hill is a mix of old single houses, doubles and small apartment buildings, and a furnace swap usually means a basement unit tied into a masonry chimney, ducts planned around something older, and a narrow stair or a side entry. Gas heats 58.3% of homes; roughly two of every three are rented, so owners decide. Expect a fixed price up front, and a straight answer when a repair is all it needs.',
+    'Census figures date 50.2% of homes in Mount Adams to 1939 or earlier. The hill is a mix of old single houses, doubles and small apartment buildings, and a furnace swap usually means a basement unit tied into a masonry chimney, ducts planned around something older, and a narrow stair or a side entry. Gas heats 58.3% of homes. Roughly two of every three are rented, so the owner usually decides on the swap and can expect a fixed price up front, and a straight answer when a repair is all it needs.',
   emergencyParagraph:
-    'January lows near 23F turn a dead furnace, or one tagged over a cracked heat exchanger, into today’s job, more so with a baby, elderly parent or sick relative. If you smell gas, step outside without flipping anything and phone the gas company. Once the CO alarm sounds, everybody goes out. Stocked furnaces typically go in that day, weekends included.',
+    'January lows near 23F turn a dead furnace, or one tagged over a cracked heat exchanger, into today’s job, more so with a baby, elderly parent or sick relative in the house. If you smell gas, step outside without flipping anything and phone the gas company, and once the CO alarm sounds, everybody goes out. When the furnace you need is one we stock, it typically goes in that same day, weekends included.',
   commonIntro:
     'Up the hill in Mount Adams, an older house or double with a failing furnace usually shows one of these:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountAdams: LocationServiceCopy = {
     },
     {
       q: 'Who handles a dead furnace when I rent in Mount Adams?',
-      a: 'The owner does, so send your landlord a dated note about it and save that note. When a Cincinnati landlord runs the thermostat, the apartment has to reach 70F once the weather turns, and Ohio’s landlord statute covers supplied heating on top of that. Lease disputes aren’t our trade; the owner calls us for the furnace.',
+      a: 'The owner does, so send your landlord a dated note about it and save that note. When a landlord in Cincinnati runs the thermostat, the apartment has to reach 70F once the weather turns, and Ohio’s landlord statute covers supplied heating on top of that. Lease disputes aren’t our trade; the owner calls us for the furnace.',
     },
   ],
   overrides: {

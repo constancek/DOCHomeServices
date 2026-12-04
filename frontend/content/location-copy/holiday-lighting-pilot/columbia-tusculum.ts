@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'In Columbia-Tusculum, some of the oldest settled ground in the region, holiday lighting usually means an old, tall house perched on the Tusculum hills. Many homes predate the Second World War and stand high above the street, with steep roofs, porches and long runs of steps. Neighbors sit close, so a crooked line or a lopsided gap is plain to see from the road below. Most homes are owner-occupied. We walk the lot, find the outside outlets, judge what the circuits can carry and price the plan before anyone climbs.',
+    'In Columbia-Tusculum, some of the oldest settled ground in the region, holiday lighting usually means an old, tall house perched on the Tusculum hills. Many homes predate the Second World War and stand high above the street, with steep roofs, porches and long runs of steps. Neighbors sit close, so a crooked line or a lopsided gap is plain to see from the road below, and since most homes are owner-occupied, the person booking us is usually the one looking at the display all season. We walk the lot, find the outside outlets, judge what the circuits can carry and price the plan before anyone climbs.',
   commonIntro:
     'Hillsides, height and old porches account for most of what owners here ask us to solve.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const columbiaTusculum: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Columbia-Tusculum',
-        body: 'On a hillside lot, footing the ladder takes more care than hanging lights, and our crew handles both so your family stays indoors where it’s warm. We visit, quote and settle the design, then install, and most homes need just a single day. Each fastener is set to hold through winter storms, so the lines stay straight until takedown day. Iced roofs end safe climbing, and the National Weather Service lists the normal first freeze around October 25, so book early, before our calendar fills from November.',
+        body: 'On a hillside lot, footing the ladder takes more care than hanging lights, and our crew handles both so your family stays indoors where it’s warm. We visit, quote and settle the design, then install, and most homes need just a single day. Each fastener is set to hold through winter storms, so the lines stay straight until takedown day. Book early, too: iced roofs end safe climbing, the National Weather Service lists the normal first freeze around October 25, and our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Columbia-Tusculum',
-        body: 'An old house on the hill may lack an outdoor outlet where the display wants one, so we stretch the draw over the circuits it has and keep each outdoor run behind GFCI with weather-rated connectors. A missing or worn receptacle can be fixed on the same visit, priced first. Unplug any set with a cracked socket. We tend the display through the holidays and set the removal date the moment you book.',
+        body: 'An old house on the hill may lack an outdoor outlet where the display wants one, so we stretch the draw over the circuits it has and keep each outdoor run behind GFCI with weather-rated connectors. A missing or worn receptacle can be fixed on the same visit, priced first. The strands get the same scrutiny, and any set with a cracked socket should be unplugged and left out. We tend the display through the holidays and set the removal date the moment you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Holiday Lighting',

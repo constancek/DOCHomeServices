@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const turpinHills: LocationServiceCopy = {
   localParagraph:
-    'Most of Turpin Hills sits on hill ground above the Little Miami, so the pitch of the yard matters to a holiday display as much as the pitch of the roof. Census figures date the median home to 1977 and count about nine in ten as detached, so expect gabled houses from the 1960s to the 1990s with planted beds and drives that may rise from the road. On a sloping lawn a ladder seldom stands level. We walk the lot, try each outdoor receptacle and price the design first.',
+    'Most of Turpin Hills sits on hill ground above the Little Miami, so the pitch of the yard matters to a holiday display as much as the pitch of the roof. Census figures date the median home to 1977 and count about nine in ten as detached, so expect gabled houses from the 1960s to the 1990s with planted beds and drives that may rise from the road. Because a ladder seldom stands level on a sloping lawn, we walk the lot before anything goes up, try each outdoor receptacle and price the design first.',
   commonIntro:
     'Up on the hill ground of Anderson Township, families in Turpin Hills tend to call for one of these four reasons.',
   localFaqs: [

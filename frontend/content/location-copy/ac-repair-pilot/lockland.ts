@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lockland: LocationServiceCopy = {
   localParagraph:
-    'In Lockland, central air was usually added to houses that were never built for it. Census figures show 47.9% of homes went up in 1939 or earlier, so the ducts and coils came decades after the plaster, and second floors often run warm. Most homes heat with gas, which puts the coil on a basement furnace. Plenty of homes are rented, often in apartment buildings, and there the owner approves the work. You get the diagnosis and a set price before we start.',
+    'In Lockland, central air was usually added to houses that were never built for it. Census figures show 47.9% of homes went up in 1939 or earlier, so the ducts and coils came decades after the plaster, and second floors often run warm. Most homes heat with gas, which puts the coil on a basement furnace. Plenty of homes are rented, often in apartment buildings, and there the owner approves the work. Whoever signs off, you get the diagnosis and a set price before we start.',
   emergencyParagraph:
-    'Heat collects under the roofs of Lockland’s prewar homes and in second-floor flats once an AC fails, and the oldest and youngest residents struggle first. Per the National Weather Service, the Cincinnati area logs 21 days of 90 or hotter in an average year. Our technicians handle split-system and heat pump repairs, frequently the same day, and we work weekends.',
+    'Heat collects under the roofs of prewar homes in Lockland and in second-floor flats once an AC fails, and the oldest and youngest residents struggle first. Those hot spells come around often, since per the National Weather Service the Cincinnati area logs 21 days of 90 or hotter in an average year. Our technicians handle split-system and heat pump repairs, frequently the same day, and we work weekends.',
   commonIntro:
     'Nearly half of Lockland’s homes predate 1940, and their central air was fitted in later through basements and attics. The repairs we make most:',
   localFaqs: [
     {
       q: 'Can an old Lockland house get decent cooling upstairs?',
-      a: 'Usually, though the fix may be airflow, not the AC. Houses built before 1940 generally had cooling added through ducts first meant for a furnace. Small returns and long runs to the second floor leave bedrooms warm. We measure airflow and say whether a repair or a duct change makes sense.',
+      a: 'Usually, though the fix may be airflow, not the AC. Houses built before 1940 generally had cooling added through ducts first meant for a furnace, and small returns and long runs to the second floor leave bedrooms warm. We measure airflow and say whether a repair or a duct change makes sense.',
     },
     {
       q: 'I rent an apartment in Lockland. Can I call you about the AC?',
@@ -33,12 +33,12 @@ export const lockland: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your AC in Lockland?',
-        body: 'A Lockland house’s age tells you about the house, while the condenser’s nameplate tells you about the AC, and only the second matters here. A sound unit with one failed part deserves the repair. One with a seized compressor or a leaking coil, and plenty of years behind it, is usually due for replacement, sized to what the existing ducts can actually deliver; oversizing on small ducts brings noise and short cycling. We handle the permit a replacement needs. Until then, an electric bill rising through mild weather usually means low refrigerant or a matted outdoor coil.',
+        body: 'A Lockland house’s age tells you about the house, while the condenser’s nameplate tells you about the AC, and only the second matters when weighing a repair. A sound unit with one failed part deserves the repair. One with a seized compressor or a leaking coil, and plenty of years behind it, is usually due for replacement, sized to what the existing ducts can actually deliver, because oversizing on small ducts brings noise and short cycling. We handle the permit a replacement needs. Until that decision comes, keep an eye on the electric bill: one rising through mild weather usually means low refrigerant or a matted outdoor coil.',
       },
     ],
     whyTitle: 'Why Lockland Homeowners Call Us',
     whyParagraph:
-      'Lockland owners with old houses want to know whether the problem is the AC or the ducts, and we tell them, even when the answer is a cheaper fix. Every technician passes background checks and drug tests.',
+      'Owners of old houses in Lockland want to know whether the problem is the AC or the ducts, and we tell them, even when the answer is a cheaper fix. Every technician passes background checks and drug tests.',
     sharedFaqs: [
       {
         q: 'How is AC repair priced in Lockland?',
@@ -46,7 +46,7 @@ export const lockland: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace the AC in my Lockland house?',
-        a: 'Fix a reasonably young system with a single failed part. Replace an old one once the compressor fails or the coil keeps leaking. In Lockland’s prewar houses, ask whether the ducts were ever sized for cooling, because a new unit on the same cramped ducts can disappoint. We check that before quoting a replacement.',
+        a: 'Repair makes sense when a reasonably young system has a single failed part, and replacement makes sense on an old one once the compressor fails or the coil keeps leaking. In Lockland’s prewar houses there is one more question to ask, which is whether the ducts were ever sized for cooling, because a new unit pushing air through the same cramped ducts can disappoint. We check that before quoting a replacement.',
       },
       {
         q: 'Why does my Lockland AC blow warm air?',

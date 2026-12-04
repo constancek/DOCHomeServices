@@ -4,7 +4,7 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'In Mariemont, most new tanks go down into basements dug when the village was laid out in the 1920s. Census figures date 36.8% of homes to 1939 or earlier and another 26.3% to the 1940s, so we expect low beams, a tight turn at the bottom step, and gas piping and valves older than anyone in the house. Apartment buildings here hide their heaters in closets instead. When a thermocouple would do, we’ll say so, and the flat price is settled before any work.',
   emergencyParagraph:
-    'Water pooling under the heater: shut the cold valve over the tank, then the gas cock or breaker. Smell gas and walk straight out, every switch and the pilot left alone, then phone the gas company. Carbon monoxide alarm: people out first. Babies, older relatives and anyone ill are why most replacements here happen same day, weekends included.',
+    'If water is pooling under the heater, shut the cold valve over the tank, then the gas cock or breaker. If you smell gas, walk straight out, leaving every switch and the pilot alone, and phone the gas company. When a carbon monoxide alarm sounds, get people out first. Babies, older relatives and anyone ill feel a lost heater fastest, and they are why most replacements in Mariemont happen same day, weekends included.',
   commonIntro:
     'Village basements from the 1920s and 1930s, plus some apartment closets. The replacement signs we see in Mariemont:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Mariemont',
-        body: 'Houses in the village vary, so we size by headcount and habits rather than by the sticker on the old tank: who showers when, which bathrooms overlap, whether there’s a big tub. The new heater keeps whatever fuel the house already has unless you ask. Hamilton County Public Health issues the plumbing permit, and we file it. A vent that needs to exit through a wall in a local historic district gets cleared with the village first. Your old tank leaves in our truck. Tankless is possible, though seldom the simple answer in these basements.',
+        body: 'Houses in the village vary, so we size by headcount and habits rather than by the sticker on the old tank: who showers when, which bathrooms overlap, whether there’s a big tub. The new heater keeps whatever fuel the house already has unless you ask for a change. On the paperwork side, Hamilton County Public Health issues the plumbing permit and we file it, and a vent that needs to exit through a wall in a local historic district gets cleared with the village first. On install day your old tank leaves in our truck. Tankless is possible, though seldom the simple answer in these basements.',
       },
       {
         title: 'Financing a New Water Heater in Mariemont',
-        body: 'Financing is on offer for a new water heater in Mariemont, and the credit decision comes back instantly on approval. Pay early whenever you like; there’s no penalty for it. The flat-rate figure is agreed before we lift a tool, so nothing new turns up on the final bill. Owners of a small apartment building in the village can cover several tank replacements under one plan.',
+        body: 'Financing is on offer for a new water heater in Mariemont, and on approval the credit decision comes back instantly. You can pay the balance early whenever you like, with no penalty for it. Because the flat-rate figure is agreed before we lift a tool, nothing new turns up on the final bill you’re paying off. Owners of a small apartment building in the village can cover several tank replacements under one plan.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Water Heater Installation',
     whyParagraph:
-      'Low beams, tight turns and decades-old fittings come with older basements in Mariemont, and we plan the carry around them. Licensed and insured, drug-tested and background-checked, with the price settled before work starts.',
+      'Low beams, tight turns and decades-old fittings come with older basements in Mariemont, and we plan the carry around them before the old tank comes out. Our technicians are licensed and insured, drug-tested and background-checked, and the price is settled with you before work starts.',
     sharedFaqs: [
       {
         q: 'How is a new water heater priced in Mariemont?',
@@ -50,7 +50,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'Can an older water heater in Mariemont just be fixed?',
-        a: 'Plenty of times. A newer unit that lost one element or relief valve deserves a repair, and we’ll tell you so. Water weeping from the shell, rust on the hot side, repair bills that keep returning or a family that has grown past the tank all point toward replacement.',
+        a: 'Plenty of times. A newer unit that lost one element or relief valve deserves a repair, and we’ll tell you so. The picture changes when the tank itself is failing or no longer fits the house: water weeping from the shell, rust on the hot side, repair bills that keep returning or a family that has grown past the tank all point toward replacement.',
       },
       {
         q: 'What size water heater suits a house in Mariemont?',

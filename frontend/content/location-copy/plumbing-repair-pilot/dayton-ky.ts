@@ -4,7 +4,7 @@ export const daytonKy: LocationServiceCopy = {
   localParagraph:
     'In Dayton, the house decides the repair. Census figures show nearly half the homes standing by 1939, and in those we meet worn tub sets, toilets on their third flapper and faucets dripping from the stem. Close to a fifth went up after 2000 and fail at a fitting, a valve setting or a washer hookup instead. About a quarter of homes sit in apartment buildings and over two in five are rented, so tenants report to the landlord. We trace the fault and quote a flat price first.',
   emergencyParagraph:
-    'A toilet running over or a supply line splitting under a sink pushes water into the ceiling of the room below, and each hour makes the patch bigger. Find the main and close it. Older relatives can fall on slick floors. Past the October 25 first freeze, outside-wall pipes are at risk. Same-day repair is normal, weekends included.',
+    'A toilet running over or a supply line splitting under a sink pushes water into the ceiling of the room below, and each hour makes the patch bigger, so find the main and close it. Keep older relatives off the slick floors, where a fall comes easily. Once the October 25 first freeze passes, pipes in outside walls are at risk as well. Same-day repair is normal, weekends included.',
   commonIntro:
     'Pre-war houses and newer apartments sit close together in Dayton, and both send these signals.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Dayton',
-        body: 'A leak inside an old wall or under a bathroom floor can run quietly for a long time, until the ceiling underneath browns or sags. In an apartment building, that ceiling usually belongs to the tenant downstairs. Over that stretch a leak can waste tens of thousands of gallons of water and rot the wood it sits on. Leak detection tells us where to open, behind drywall or in the ceiling, so the hole stays small. We repair the joint or seal, run the water and check it, and quick work keeps mold from moving in.',
+        body: 'A leak inside an old wall or under a bathroom floor can run quietly for a long time, until the ceiling underneath browns or sags, and in an apartment building that ceiling usually belongs to the tenant downstairs. Over that stretch a leak can waste tens of thousands of gallons of water and rot the wood it sits on. Leak detection tells us where to open, behind drywall or in the ceiling, so the hole stays small. We repair the joint or seal, then run the water and check it, and because we move quickly, the wet wood has less time to invite mold.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Dayton',
-        body: 'Weak flow at one tap in a newer apartment usually comes down to a dirty aerator. Weak flow at every tap in a pre-war house usually means the supply line is failing, a much larger repair. A drain that clogs again was either a grimy trap or a blockage further down the line. We say which before quoting, level out uneven pressure and offer upkeep visits, so one repair is all you buy.',
+        body: 'Weak flow at one tap in a newer apartment usually comes down to a dirty aerator, while weak flow at every tap in a pre-war house usually means the supply line is failing, a much larger repair. A drain that clogs again raises the same kind of question, since it was either a grimy trap or a blockage further down the line. We say which before quoting, level out uneven pressure and offer upkeep visits, so one repair is all you buy.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Plumbing Repair',

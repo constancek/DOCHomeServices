@@ -8,7 +8,7 @@ export const bromley: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is it safe to switch my yard lights back on after a flood in Bromley?',
-      a: 'Not until they’ve been checked. Water that got into a transformer, a fixture or a buried splice can leave shorts and corrosion long after the Ohio drops back. We test each piece, replace what was soaked and remount the transformer higher where possible. Bromley sits on low ground beside the river, so this question comes up.',
+      a: 'Not until they’ve been checked. Bromley sits on low ground beside the river, so this question comes up, and it matters because water that got into a transformer, a fixture or a buried splice can leave shorts and corrosion long after the Ohio drops back. We test each piece, replace what was soaked and remount the transformer higher where possible.',
     },
     {
       q: 'What goes into swapping out an old porch lantern in Bromley?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bondHill: LocationServiceCopy = {
   localParagraph:
-    'Bond Hill water heater repairs usually come down to one part on a basement tank, in a house that has had a few heaters before this one. Census figures show 44.5% of homes here predate 1940 and another 28.7% went up between 1940 and 1959, many of them doubles and small multi-family buildings with a tank per unit. Close to half the homes are rented. The newer houses built since 2000 mostly call about one worn part. We locate the fault and price it up front.',
+    'Bond Hill water heater repairs usually come down to one part on a basement tank, in a house that has had a few heaters before this one. Census figures show 44.5% of homes here predate 1940 and another 28.7% went up between 1940 and 1959, many of them doubles and small multi-family buildings with a tank per unit. Close to half the homes are rented, and the newer houses built since 2000 mostly call about one worn part too. In any of them, we locate the fault and price it up front.',
   emergencyParagraph:
-    'Water escaping from the heater: close the cold valve on top and cut the fuel, gas cock or breaker. Catch a whiff of gas and you leave, switches untouched, and phone Duke Energy outdoors. Carbon monoxide alarm: everyone out, then call. Homes with babies or older relatives come first; most calls are same day, weekends included.',
+    'If water is escaping from the heater, close the cold valve on top and cut the fuel at the gas cock or breaker. If you catch a whiff of gas, leave with the switches untouched and phone Duke Energy from outdoors. If a carbon monoxide alarm sounds, get everyone out, then call. Homes with babies or older relatives come first, and most calls are same day, weekends included.',
   commonIntro:
     'Bond Hill has pre-war houses, mid-century doubles and newer homes, and each brings its own water heater calls. The usual ones:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const bondHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'When three or four people shower in a row, the tank needs time to catch up. Look at the dial, since it gets bumped when things are stored nearby. Electric heaters quit on a tripped breaker. Gas heaters quit when the shutoff on the gas line is closed or the pilot flame is gone; if the basement doesn’t smell of gas, the relight steps are printed on the tank. Renters pass anything beyond that to the landlord. We’re the call for a wet floor, banging from sediment, brown water, a sulfur smell or soot near the burner. Diagnosis, price, your approval, then the fix and a test.',
+        body: 'When three or four people shower in a row, the tank simply needs time to catch up. If it’s worse than that, look at the dial, since it gets bumped when things are stored nearby. Electric heaters quit on a tripped breaker, and gas heaters quit when the shutoff on the gas line is closed or the pilot flame is gone; if the basement doesn’t smell of gas, the relight steps are printed on the tank. Renters pass anything beyond that to the landlord. We’re the call for a wet floor, banging from sediment, brown water, a sulfur smell or soot near the burner, and the visit runs in order: we diagnose it, price it, wait for your approval, then make the fix and test it.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Bond Hill?',
-        body: 'Bond Hill has heaters of every age sitting in houses of every age, so read the sticker on the tank, not the cornerstone. A failed thermocouple, burner control, element, pressure relief valve or anode is a part swap. Rust working through the tank wall ends the discussion, because nothing patches it. Where fixing and replacing are both fair, the two figures go on one page and you pick. Landlords with doubles often handle one side now and the other later. Bond Hill is city territory, so replacements carry a Buildings & Inspections permit, which we file.',
+        body: 'Bond Hill has heaters of every age sitting in houses of every age, so read the sticker on the tank, not the cornerstone. A failed thermocouple, burner control, element, pressure relief valve or anode is a part swap. Rust working through the tank wall ends the discussion, because nothing patches it. Where fixing and replacing are both fair, the two figures go on one page and you pick. Landlords with doubles often handle one side now and the other later. Any replacement here carries a Buildings & Inspections permit, since Bond Hill is city territory, and we file it.',
       },
     ],
     whyTitle: 'Why Bond Hill Homeowners and Landlords Call Us for Water Heater Repair',

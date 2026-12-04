@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'In South Fairmount, nearly three in four homes predate 1940, by Census figures, and the median one dates from 1938. Under houses that old the lateral is usually clay or cast iron, so when sewage surfaces at the basement floor drain, a root-choked joint is our first guess. Six in ten households rent, so owners and landlords book this work and tenants tell management. Sometimes MSD’s public sewer is the culprit instead. You sign off on a written flat figure before any pipe gets touched.',
+    'In South Fairmount, nearly three in four homes predate 1940, by Census figures, and the median one dates from 1938. Under houses that old the lateral is usually clay or cast iron, so when sewage surfaces at the basement floor drain, a root-choked joint is our first guess, though sometimes MSD’s public sewer is the culprit instead. Six in ten households rent, so owners and landlords book this work and tenants tell management. You sign off on a written flat figure before any pipe gets touched.',
   emergencyParagraph:
-    'What is rising through the floor drain is raw sewage, so children and pets belong upstairs. Leave every tap and toilet alone for now. If it keeps climbing and the main shutoff can be reached without wading, close it. MSD wants word within 48 hours. Our plumbers reach most backup calls that day, weekends included.',
+    'What is rising through the floor drain is raw sewage, so children and pets belong upstairs. Leave every tap and toilet alone for now, and if it keeps climbing and the main shutoff can be reached without wading, close it. Once the water stops rising, keep in mind that MSD wants word within 48 hours. Our plumbers reach most backup calls that day, weekends included.',
   commonIntro:
     'In South Fairmount, pre-war laterals and shared apartment lines usually warn you in one of four ways before they quit.',
   localFaqs: [

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'By Census figures the median house in Groesbeck was built in 1970, the stretch when some builders used aluminum for branch circuits. That metal swells and shrinks more than copper, so screws at plugs and switches back off and run warm. The earlier postwar houses usually have copper but too few kitchen lines. About a third of homes are rentals. We meter the circuits before recommending work, say so when nothing needs replacing, and lock in a written plan and flat price before any cutting.',
+    'By Census figures the median house in Groesbeck was built in 1970, the stretch when some builders used aluminum for branch circuits. That metal swells and shrinks more than copper, so screws at plugs and switches back off and run warm. The earlier postwar houses usually have copper but too few kitchen lines. About a third of homes are rentals, and owners and landlords get the same approach: we meter the circuits before recommending work, say so when nothing needs replacing, and lock in a written plan and flat price before any cutting.',
   commonIntro:
     'Among the postwar and 1970s houses and apartment buildings of Groesbeck, worn wiring tends to show itself in these ways:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const groesbeck: LocationServiceCopy = {
     },
     {
       q: 'I rent in Groesbeck and the lights keep flickering. Can I hire you?',
-      a: 'Tell the landlord in writing and hang onto a copy. Ohio’s ORC 5321.04 (A)(4) leaves it to the owner to keep the electrical fixtures they provide safe and working, so the owner or manager schedules us. We rewire houses, not leases, and stay out of the rental side.',
+      a: 'The owner needs to book us, so tell the landlord in writing and hang onto a copy. Ohio’s ORC 5321.04 (A)(4) leaves it to the owner to keep the electrical fixtures they provide safe and working, so the owner or manager schedules the visit. We rewire houses, not leases, and stay out of the rental side.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const groesbeck: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Groesbeck',
-        body: 'The meter tells us how big the job is. Several bad runs, one room acting up or a kitchen that wants separate appliance lines make for a smaller project, and so does changing ungrounded plugs to grounded receptacles. If aluminum or original cable shows up throughout, a full-house quote goes next to the smaller one, including new breakers, an evened-out load and a larger panel if the present box is out of space. Before calling, look for a tripped GFCI in the garage, bathroom or outside, because it can shut off others down the line. A breaker that resets and holds may simply have been overloaded once.',
+        body: 'The meter tells us how big the job is. Several bad runs, one room acting up or a kitchen that wants separate appliance lines make for a smaller project, and so does changing ungrounded plugs to grounded receptacles. If aluminum or original cable shows up throughout, a full-house quote goes next to the smaller one, including new breakers, an evened-out load and a larger panel if the present box is out of space. Some dead outlets turn out to be no job at all, so before calling, look for a tripped GFCI in the garage, bathroom or outside, because it can shut off others down the line. A breaker that resets and holds may simply have been overloaded once.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Groesbeck',
-        body: 'Families stay in the house. Rooms go in an order you approve, every outage is announced first, and the signed plan names the walls and ceilings we’ll open. Electrical permits and inspections run through Inspection Bureau, Inc. (IBI), and Colerain Township may want a zoning certificate when the rewire is part of a remodel or addition. Both filings are on us.',
+        body: 'Families stay in the house while we rewire, because rooms go in an order you approve, every outage is announced first, and the signed plan names the walls and ceilings we’ll open. On the paperwork side, electrical permits and inspections run through Inspection Bureau, Inc. (IBI), and Colerain Township may want a zoning certificate when the rewire is part of a remodel or addition. Both filings are on us.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Groesbeck Choose Us for Home Rewiring',

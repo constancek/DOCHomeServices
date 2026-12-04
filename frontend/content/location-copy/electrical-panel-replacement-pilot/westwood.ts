@@ -10,7 +10,7 @@ export const westwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who should a tenant contact about a tripping panel in Westwood?',
-      a: 'Tell the landlord or manager in writing, since they book and approve panel work. We’re happy to tell a tenant what to look at first. Ohio’s ORC 5321.04 (A)(4) puts keeping supplied electrical fixtures in good and safe working order on the landlord. We replace panels, not leases.',
+      a: 'Tell the landlord or manager in writing, since they book and approve panel work, and Ohio’s ORC 5321.04 (A)(4) puts keeping supplied electrical fixtures in good and safe working order on the landlord. While you wait to hear back, we’re happy to tell you what to look at first. We replace panels, not leases.',
     },
     {
       q: 'How do you replace panels in an occupied apartment building in Westwood?',
@@ -29,11 +29,11 @@ export const westwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Westwood',
-        body: 'In Westwood, a new panel gives an apartment or a house enough room for electric heat, an electric range, laundry and air conditioning without breakers tripping every winter. Older houses trade fuses for breakers. Circuits are labeled, so a tenant or maintenance worker can find the right breaker without a service call. Landlords see fewer repeat calls from the same unit, which means fewer problems later. And when a building or house sells, the buyer’s home inspector opens the panel, so a current one keeps a common finding off the report.',
+        body: 'In Westwood, a new panel gives an apartment or a house enough room for electric heat, an electric range, laundry and air conditioning without breakers tripping every winter, and older houses trade their fuses for breakers along the way. Circuits are labeled, so a tenant or maintenance worker can find the right breaker without a service call, and landlords see fewer repeat calls from the same unit. The benefit carries to a sale too: the buyer’s home inspector opens the panel, and a current one keeps a common finding off the report.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Westwood',
-        body: 'The building’s age is a weak guide; the panel itself is the real one. A failed breaker, a lug that worked loose and overheated, or a single bad circuit is repaired and the panel stays where it is. Fuse boxes, panels too full for what a unit needs, heat damage or scorching, and boxes nobody makes parts for are replaced. Owners get both prices. Tenants can try cycling a tripped breaker all the way off and back on, and pressing the reset on a GFCI in the kitchen or bath, because one popped GFCI can cut other outlets. Then report it to management in writing.',
+        body: 'The building’s age is a weak guide; the panel itself is the real one. A failed breaker, a lug that worked loose and overheated, or a single bad circuit is repaired and the panel stays where it is. Fuse boxes, panels too full for what a unit needs, heat damage or scorching, and boxes nobody makes parts for are replaced, and owners get both prices. Tenants can try cycling a tripped breaker all the way off and back on, and pressing the reset on a GFCI in the kitchen or bath, because one popped GFCI can cut other outlets. If power still doesn’t return, report it to management in writing.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Westwood',
@@ -54,7 +54,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         q: 'Why shouldn’t I replace a panel myself in Westwood?',
-        a: 'Because power keeps flowing in from the meter until the utility disconnects it, and no switch in the house turns that off. The work also needs a city permit and a final inspection. Leave it to a licensed electrician.',
+        a: 'Because power keeps flowing in from the meter until the utility disconnects it, and no switch in the house turns that off, so parts of the panel stay live even with every breaker off. On top of that danger, the work needs a city permit and a final inspection, which a homeowner swap would skip. Leave it to a licensed electrician who can arrange the disconnect and the inspection.',
       },
     ],
   },

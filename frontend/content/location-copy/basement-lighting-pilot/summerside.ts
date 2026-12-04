@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const summerside: LocationServiceCopy = {
   localParagraph:
-    'Here in Summerside, the basement we light is usually a family room or movie room finished on a thin budget for fixtures. Census figures put the median home at 1981, with nearly every house raised between the 1960s and the 1990s, which means poured walls, comfortable headroom, and overhead either bare joists or drywall dotted with a light here and there. About a third of homes are in apartment buildings. For the houses and townhouses, we read the ceiling, test the circuit and quote before any work.',
+    'Here in Summerside, the basement we light is usually a family room or movie room finished on a thin budget for fixtures. Census figures put the median home at 1981, with nearly every house raised between the 1960s and the 1990s, which means poured walls, comfortable headroom, and overhead either bare joists or drywall dotted with a light here and there. About a third of homes are in apartment buildings, so our basement work centers on the houses and townhouses, where we read the ceiling, test the circuit and quote before any work.',
   commonIntro:
     'In the houses and townhouses off Summerside Road, these are the basements we hear about.',
   localFaqs: [
@@ -31,15 +31,15 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Summerside',
-        body: 'A light that has simply gone out may only need a new bulb, a look at the switch or breaker, or a press on a tripped GFCI, which can darken other outlets too. For a true upgrade, recessed downlights fit these drywalled family rooms better than anything else. Sunk into the ceiling, they cast even light wall to wall with no bulky hardware hanging into the room. LED gives that grid steady brightness, a smaller draw and barely any heat below grade. We start with how you use the space, look at the layout and ceiling height, place, wire, install and test, then confirm the work meets code.',
+        body: 'For a true upgrade, recessed downlights fit these drywalled family rooms better than anything else. Sunk into the ceiling, they cast even light wall to wall with no bulky hardware hanging into the room, and LED gives that grid steady brightness, a smaller draw and barely any heat below grade. We start with how you use the space, look at the layout and ceiling height, place, wire, install and test, then confirm the work meets code. If an existing light has simply gone out, it may only need a new bulb, a look at the switch or breaker, or a press on a tripped GFCI, which can darken other outlets too.',
       },
       {
         title: 'Basement Lighting Layouts in Summerside',
-        body: 'Many basements here serve as the family’s second living room, so a layered plan pays off. Recessed fixtures across the ceiling give the main light. Accent light around the TV or a bar sets the media area apart. Task light covers a desk, a craft table or a workbench in the unfinished end. LED along shelving or a wall makes the storage side easy to use. Unfinished joists are the fastest to wire, a finished ceiling takes more care from below, and most installs are done within a day.',
+        body: 'Many basements here serve as the family’s second living room, so a layered plan pays off, with each layer doing its own job. Recessed fixtures across the ceiling give the main light, while accent light around the TV or a bar sets the media area apart from the rest of the room. Task light covers a desk, a craft table or a workbench in the unfinished end, and LED along shelving or a wall makes the storage side easy to use. How long the wiring takes depends on the ceiling: unfinished joists are the fastest, a finished ceiling takes more care from below, and most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Summerside',
-        body: 'Moisture downstairs means choosing fixtures listed for damp spaces and, often, ground-fault protection on that circuit. Builders of 1970s and 1980s houses rarely sized the basement run for a full lighting plan, so we open the panel, add a circuit when it is short and price that first. Union Township is unincorporated, so Clermont County Permit Central handles building and electrical review, and we file whenever a permit applies.',
+        body: 'Moisture downstairs means choosing fixtures listed for damp spaces and, often, ground-fault protection on that circuit. Power is the other question, because builders of 1970s and 1980s houses rarely sized the basement run for a full lighting plan, so we open the panel, add a circuit when it is short and price that first. A new circuit can bring paperwork too: Union Township is unincorporated, so Clermont County Permit Central handles building and electrical review, and we file whenever a permit applies.',
       },
     ],
     whyTitle: 'Why Homeowners in Summerside Choose Us for Basement Lighting',
@@ -52,7 +52,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'How quickly can new basement lights be installed?',
-        a: 'Most installs are done within a day. Big layouts stretch past that, bare joists go up quickest, and drywall overhead takes longer since cable must be fished above it or the board opened. Your quote comes with an honest schedule.',
+        a: 'Most installs are done within a day, though a big layout can stretch past that. How the ceiling is finished matters most: bare joists go up quickest, while drywall overhead takes longer because cable must be fished above it or the board opened. Your quote comes with an honest schedule, so you know which case you’re in before we start.',
       },
       {
         q: 'Is better basement lighting a good investment in Summerside?',

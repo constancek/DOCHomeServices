@@ -28,7 +28,7 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Dayton',
-        body: 'The kitchens and baths in pre-1940 houses in Dayton were wired long before anyone thought about ground-fault protection. A GFCI watches two things, the current sent out and the current returning, and switches the outlet off quickly when they disagree, because the missing current may be flowing through somebody. It isn’t sensing water, though wet hands and wet floors are why it trips most. Code now expects that protection in a kitchen, any bathroom, the basement, the garage and outside. A basement laundry or a back-porch outlet is often where we start. USB outlets suit a newer kitchen or a bedroom full of chargers.',
+        body: 'The kitchens and baths in pre-1940 houses in Dayton were wired long before anyone thought about ground-fault protection. A GFCI watches two things, the current sent out and the current returning, and switches the outlet off quickly when they disagree, because the missing current may be flowing through somebody. It isn’t sensing water, though wet hands and wet floors are why it trips most. Code now expects that protection in a kitchen, any bathroom, the basement, the garage and outside, and a basement laundry or a back-porch outlet is often where we start. While devices are being swapped, USB outlets suit a newer kitchen or a bedroom full of chargers.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Dayton',
@@ -36,7 +36,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Dayton',
-        body: 'In Dayton, a pre-1940 house asking for more receptacles gets its panel metered and its old cable traced before we commit to anything. No free breaker slots, or cable we wouldn’t load further, shows up as Electrical Panel Replacement or Home Rewiring on the estimate beside the outlet price, and you decide which goes ahead. It’s all installed to code. When a permit applies, we take care of it and set up the inspection.',
+        body: 'In Dayton, a pre-1940 house asking for more receptacles gets its panel metered and its old cable traced before we commit to anything. No free breaker slots, or cable we wouldn’t load further, shows up as Electrical Panel Replacement or Home Rewiring on the estimate beside the outlet price, and you decide which goes ahead. Whatever you choose is installed to code, and when a permit applies, we take care of it and set up the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Switches and Outlets',
@@ -45,7 +45,7 @@ export const daytonKy: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of outlet or switch work in Dayton?',
-        a: 'Before any number, we test. Then you get a single flat price, and work waits for your yes. More devices, GFCI or USB units, and repairs to old cable or the panel each push it up. For a larger job in an older house, financing is offered.',
+        a: 'You get a single flat price, set after we test, and the work waits for your yes. More devices, GFCI or USB units, and repairs to old cable or the panel each push that price up, since every one adds parts or time. For a larger job in an older house, financing is offered.',
       },
       {
         q: 'How can a GFCI outlet tell that someone is getting a shock?',

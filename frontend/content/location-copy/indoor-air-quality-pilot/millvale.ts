@@ -48,11 +48,11 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'What are the signs of poor air in a rental unit?',
-        a: 'Residents usually mention an inhaler getting more use at home, or a stale, musty smell. Dust back on surfaces within a day, streaming windows in cold weather and dry winter air are the other signs. In tight renovated townhomes, last night’s cooking still in the air is often the first clue.',
+        a: 'Residents usually mention an inhaler getting more use at home, or a stale, musty smell. Other signs are dust back on surfaces within a day, streaming windows in cold weather and dry winter air. In tight renovated townhomes, last night’s cooking still hanging in the air is often the first clue that the place isn’t getting enough fresh air.',
       },
       {
         q: 'How often do apartment filters in Millvale get changed?',
-        a: 'As soon as they look grey and clogged. Pets or heavy heating and cooling bring that on faster. In public housing and managed buildings, maintenance staff handle filters, so a tenant who spots a clogged one should report it rather than buy a replacement.',
+        a: 'As soon as they look gray and clogged, which pets or heavy heating and cooling bring on faster. In public housing and managed buildings, maintenance staff handle filters, so a tenant who spots a clogged one should report it rather than buy a replacement.',
       },
     ],
   },

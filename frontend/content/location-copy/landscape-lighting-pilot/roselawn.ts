@@ -12,7 +12,7 @@ export const roselawn: LocationServiceCopy = {
     },
     {
       q: 'As a renter in Roselawn, who can order landscape lighting?',
-      a: 'Your landlord or property manager, who approves the work and books it. Ohio’s ORC 5321.04 (A)(4) places the duty to keep supplied electrical fixtures in good and safe working order on the landlord. We fit lights rather than settle leases, so the owner gets our price.',
+      a: 'Your landlord or property manager orders it, since they approve the work and book it. Ohio’s ORC 5321.04 (A)(4) places the duty to keep supplied electrical fixtures in good and safe working order on the landlord, which is why the decision sits with them. We fit lights rather than settle leases, so the owner is the one who gets our price.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Design in Roselawn',
-        body: 'Good design here starts with who uses the space. A house in Roselawn tends to want a soft glow on the trees and facade, a line of path light from the car and some feature light on the beds. A building or association wants the entries and darker corners covered for security first. In both cases, several gentle layers beat a single harsh floodlight, and no beam should land in the street or a neighbor’s bedroom. That buys fewer trips on the walk, more curb appeal and a yard people use after dark. Heads are staked firmly and the wire stays buried.',
+        body: 'Good design here starts with who uses the space. A house in Roselawn tends to want a soft glow on the trees and facade, a line of path light from the car and some feature light on the beds, while a building or association wants the entries and darker corners covered for security first. In both cases, several gentle layers beat a single harsh floodlight, and no beam should land in the street or a neighbor’s bedroom. That approach buys fewer trips on the walk, more curb appeal and a yard people use after dark, and it lasts because the heads are staked firmly and the wire stays buried.',
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Roselawn',
@@ -48,11 +48,11 @@ export const roselawn: LocationServiceCopy = {
       },
       {
         q: 'Is LED worth it for landscape lights in Roselawn?',
-        a: 'Yes. LED heads pull so little power that the wire barely saps them, so the last light on a run glows as strongly as the first. That sapping is what turned the end bulbs on old halogen loops weak and yellow. You also stop hunting for buried bulbs.',
+        a: 'Yes. LED heads pull so little power that the wire barely saps them, so the last light on a run glows as strongly as the first. Old halogen loops drew far more, and that sapping is what turned their end bulbs weak and yellow. With LED heads you also stop hunting for buried bulbs.',
       },
       {
         q: 'Why do cheap yard light kits fail after one winter in Roselawn?',
-        a: 'Most often the splices are plain twist-ons sitting in wet soil, and they corrode fast. January lows average about 23°F at CVG, per NOAA. We gel-seal each joint, bury wire made for it and give the transformer headroom, mounted above the snow.',
+        a: 'Most often the splices are plain twist-ons sitting in wet soil, and they corrode fast once winter sets in, with January lows averaging about 23°F at CVG, per NOAA. We gel-seal each joint, bury wire made for it and give the transformer headroom, mounted above the snow.',
       },
     ],
   },

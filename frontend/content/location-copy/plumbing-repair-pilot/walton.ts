@@ -4,7 +4,7 @@ export const walton: LocationServiceCopy = {
   localParagraph:
     'Walton is really two towns as far as plumbing goes. Near Main Street, roughly one house in five predates 1960, and its faucets, tank parts and tub valves are long past their best. Out in the subdivisions, over half the houses have gone up since 2000, according to Census figures, and there a cracked supply hose, a shower valve that never balanced or a badly set fitting is likelier. About a quarter of homes are rented. Either way, we pin down the fault and quote you before touching it.',
   emergencyParagraph:
-    'Water from an overflowing toilet or a split supply hose drops into the room beneath and keeps spreading as the hours go by. Close the main shutoff and help an older parent away from the puddle. Starting with the first freeze around October 25, pipes in exterior walls can freeze. Most jobs are finished that day, including weekends.',
+    'Water from an overflowing toilet or a split supply hose drops into the room beneath and keeps spreading as the hours go by, so close the main shutoff right away and help an older parent away from the puddle. Winter brings its own risk, because starting with the first freeze around October 25, pipes in exterior walls in Walton can freeze. Most jobs are finished that day, including weekends.',
   commonIntro:
     'Near Main Street and out in the newer subdivisions alike, owners in Walton usually call about one of these.',
   localFaqs: [
@@ -42,11 +42,11 @@ export const walton: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Walton Choose Us for Plumbing Repair',
     whyParagraph:
-      'Licensed plumbers who figure out why a part broke and tell you before they start. You okay the price first, one trip finishes most repairs, and we can usually be at your door that day.',
+      'Our licensed plumbers figure out why a part broke and tell you before they start. You okay the price first, one trip finishes most repairs, and we can usually be at your door that day.',
     sharedFaqs: [
       {
         q: 'What jobs does plumbing repair cover for houses in Walton?',
-        a: 'Toilets and sinks, tub and shower fixtures, low or uneven pressure, slow and blocked drains, and connecting dishwashers and washing machines. Near Main Street it is mostly worn fixtures, and in the subdivisions it is mostly fittings and hookups, and we handle both.',
+        a: 'It covers toilets and sinks, tub and shower fixtures, low or uneven pressure, slow and blocked drains, and connecting dishwashers and washing machines. Near Main Street the calls are mostly worn fixtures, while in the subdivisions they are mostly fittings and hookups, and we handle both.',
       },
       {
         q: 'How is the price of a plumbing repair worked out in Walton?',

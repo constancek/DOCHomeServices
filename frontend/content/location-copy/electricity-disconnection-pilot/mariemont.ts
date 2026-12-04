@@ -4,13 +4,13 @@ export const mariemont: LocationServiceCopy = {
   localParagraph:
     'Mariemont was laid out as a planned village after the 1923 groundbreaking, and Census figures put its median home at 1945. Once the utility pulls a meter here, that house stays dark until our licensed electrician has put the owner’s gear right and, nearly every time, an inspector has approved the work. Services that age can still carry a first-generation panel, grounding below today’s code, or a socket browned by decades of load. We go over everything from weatherhead to ground rod, then price it on paper.',
   emergencyParagraph:
-    'With the service gone, furnace or air conditioner and sump pump fall silent, and damage piles up daily. A meter box sagging off the siding needs a wide berth. Report a fallen line to 911 and Duke Energy Ohio first, leaving branches on it untouched. On most calls an electrician gets there that day, weekends included.',
+    'With the service gone, the furnace or air conditioner and the sump pump fall silent, and damage piles up daily. Until help comes, give a meter box sagging off the siding a wide berth, and report a fallen line to 911 and Duke Energy Ohio first, leaving any branches on it untouched. On most calls an electrician gets there that day, weekends included.',
   commonIntro:
     'Across older houses, townhouses and apartment buildings throughout the village, here is what usually keeps the power off in Mariemont:',
   localFaqs: [
     {
       q: 'Does a new meter box need historic approval in Mariemont?',
-      a: 'Quite possibly. Mariemont has seven local historic districts, and any change to an exterior there, even a paint colour, requires a Certificate of Appropriateness from its Architectural Review Board. Swapping a mast or meter box alters the outside of the house, so we confirm with the village before starting and build that review into the plan.',
+      a: 'Quite possibly. Mariemont has seven local historic districts, and any change to an exterior there, even a paint color, requires a Certificate of Appropriateness from its Architectural Review Board. Swapping a mast or meter box alters the outside of the house, so we confirm with the village before starting and build that review into the plan.',
     },
     {
       q: 'What should a tenant in Mariemont do when the power is disconnected?',
@@ -33,11 +33,11 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Red Tags and Utility Disconnects in Mariemont',
-        body: 'Old services across the village usually get tagged over a dangerous panel, absent grounding or live conductors within reach. Think of that tag as a standing instruction that nobody switches this service on. Tidying up won’t lift it. It comes off once our licensed electrician cures the underlying fault and an inspector approves the cure. Keep whatever the crew hung on the door, because the reason for the cutoff is usually written there. Leave a removed or locked meter alone. Ohio makes tampering with utility metering a criminal matter, and doing it here would send power into equipment the utility refused to serve.',
+        body: 'Old services across the village usually get tagged over a dangerous panel, absent grounding or live conductors within reach. Think of that tag as a standing instruction that nobody switches this service on, and tidying up won’t lift it. It comes off once our licensed electrician cures the underlying fault and an inspector approves the cure. Keep whatever the crew hung on the door, because the reason for the cutoff is usually written there and it tells us where to start. Leave a removed or locked meter alone as well: Ohio makes tampering with utility metering a criminal matter, and doing it here would send power into equipment the utility refused to serve.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Mariemont',
-        body: 'If a house in Mariemont has been closed up for months, perhaps after an estate, it gets a more cautious once-over before current returns, because its panel or grounding may lag decades behind code. Sometimes a brief inspection suffices; sometimes the panel must go, and we tell you which once we’ve looked. Since labour, permit and inspection barely move between rebuilding the old service and fitting one sized for a modern household, both quotes go on the table.',
+        body: 'If a house in Mariemont has been closed up for months, perhaps after an estate, it gets a more cautious once-over before current returns, because its panel or grounding may lag decades behind code. Sometimes a brief inspection suffices; sometimes the panel must go, and we tell you which once we’ve looked. Since labor, permit and inspection barely move between rebuilding the old service and fitting one sized for a modern household, both quotes go on the table.',
       },
     ],
     whyTitle: 'Why Homeowners in Mariemont Choose Us for Disconnection Repair',
@@ -54,7 +54,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'Could I put the meter back in myself in Mariemont?',
-        a: 'No. Refitting a meter the utility locked or removed is their job alone, and Ohio law treats tampering with it as a criminal offence. A fault caused the cutoff to begin with, so restoring power on your own would run current into the very equipment that failed.',
+        a: 'No. Refitting a meter the utility locked or removed is their job alone, and Ohio law treats tampering with it as a criminal offense. A fault caused the cutoff to begin with, so restoring power on your own would run current into the very equipment that failed.',
       },
     ],
   },

@@ -39,7 +39,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Addyston',
-        body: 'Owners in Addyston can finance ductless work. Applications come back with a credit answer on the spot, and clearing the balance ahead of schedule costs no penalty. Since the flat price gets signed off before our drill touches plaster, the financed figure and the quote match. A landlord outfitting several flats under one roof, or a handful of village rentals, can bundle all of it into a single application.',
+        body: 'Owners in Addyston can finance ductless work. Applications come back with a credit answer on the spot, and clearing the balance ahead of schedule costs no penalty. Since the flat price gets signed off before our drill touches plaster, the financed figure and the quote match. The same holds for bigger jobs, so a landlord outfitting several flats under one roof, or a handful of village rentals, can bundle all of it into a single application.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Addyston Choose Us for Mini-Split Installation',

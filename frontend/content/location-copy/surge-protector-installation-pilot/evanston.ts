@@ -12,7 +12,7 @@ export const evanston: LocationServiceCopy = {
     },
     {
       q: 'I own a two-family in Evanston. Do my tenants need to do anything?',
-      a: 'Not for the panel device. The owner approves and books the work, and if each unit has its own panel, each one gets checked and protected separately. Tenants can add plug-in strips to their own electronics. We give you one flat price for the building before starting.',
+      a: 'Not for the panel device, since the owner approves and books that work. If each unit has its own panel, each one gets checked and protected separately, and we give you one flat price for the whole building before starting. Tenants who want extra protection for their own electronics can add plug-in strips on their side.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Evanston',
-        body: 'Renting half of a two-family, or owning little more than a TV and a laptop, often means quality strips will do, and we’ll say so plainly. A panel device in a rental waits on the landlord’s approval, and the owner books it. ORC 5321.04 (A)(4) makes Ohio landlords keep supplied electrical fixtures safe and working, though the lease is theirs to sort out and the wiring is ours. An owner with central air and newer appliances will get more from a panel device, plus strips on the sensitive electronics. Flickering that never lets up may come from a worn termination, and we rule that out before selling anything.',
+        body: 'Renting half of a two-family, or owning little more than a TV and a laptop, often means quality strips will do, and we’ll say so plainly. If a renter does want a panel device, it waits on the landlord’s approval and the owner books it, since ORC 5321.04 (A)(4) makes Ohio landlords keep supplied electrical fixtures safe and working; the lease is theirs to sort out and the wiring is ours. An owner with central air and newer appliances will get more from a panel device, plus strips on the sensitive electronics. Flickering that never lets up may come from a worn termination instead, and we rule that out before selling anything.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Evanston',
-        body: 'Room for the device and a place to fit it correctly are what we look for in the panel. Old houses here often have one that’s full or worn, and then we explain the fix first and leave the choice to you. Code and the manufacturer’s instructions govern the install. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for city addresses, and the permit itself is ours to pull.',
+        body: 'When we open the panel, we look for room for the device and a place to fit it correctly. Old houses here often have a panel that’s full or worn, and in that case we explain the fix first and leave the choice to you. Once there’s room, the install follows code and the manufacturer’s instructions, and because Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits for city addresses, we pull that permit ourselves.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Surge Protection',

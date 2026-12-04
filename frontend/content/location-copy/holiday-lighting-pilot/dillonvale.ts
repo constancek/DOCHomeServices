@@ -31,11 +31,11 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Dillonvale',
-        body: 'Even a modest eave means standing on a ladder over cold, damp ground, and our crew does the standing. It begins with a walk around the house to look at the eave, yard and power, followed by a drawn plan and price you approve, and only after that the hanging. A typical house here takes one working day. Every fastener is set to hold through winter storms. Ice on shingles rules out safe climbing, and the usual first freeze comes near October 25, per the National Weather Service, so reserving early pays off before November fills.',
+        body: 'Even a modest eave means standing on a ladder over cold, damp ground, and our crew does the standing. It begins with a walk around the house to look at the eave, yard and power, followed by a drawn plan and price you approve, and only after that the hanging. A typical house here takes one working day, and every fastener is set to hold through winter storms. Timing matters as much as the hardware: ice on shingles rules out safe climbing, and the usual first freeze comes near October 25, per the National Weather Service, so reserving early pays off before November fills.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Dillonvale',
-        body: 'Postwar houses rarely have much exterior power, so the draw is shared over separate circuits and each outside line runs through GFCI protection. Connections hold up to rain and snow. When lights cut out after a shower, press the GFCI reset, and if it trips with every rainfall, tell us. We cover repairs midseason and set the January takedown at booking.',
+        body: 'Postwar houses rarely have much exterior power, so the draw is shared over separate circuits and each outside line runs through GFCI protection, with connections made to hold up to rain and snow. That GFCI is also the first thing to check: when lights cut out after a shower, press its reset, and if it trips with every rainfall, tell us. We cover repairs midseason and set the January takedown at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Holiday Lighting',

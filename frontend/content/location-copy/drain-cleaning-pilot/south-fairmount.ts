@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southFairmount: LocationServiceCopy = {
   localParagraph:
-    'Along Queen City and Harrison avenues in South Fairmount, the typical drain job is a pre-war house whose cast-iron stack empties toward a basement floor drain, with an aging lateral carrying everything out under the yard. Census figures date the median home to 1938. Roughly three in five households rent, some in big apartment buildings where a blockage in the shared stack pushes one tenant’s dishwater into a neighbor’s tub. Tenants tell management. The flat rate gets your okay before our cable touches the pipe.',
+    'Along Queen City and Harrison avenues in South Fairmount, the typical drain job is a pre-war house whose cast-iron stack empties toward a basement floor drain, with an aging lateral carrying everything out under the yard. Census figures date the median home to 1938. Roughly three in five households rent, some in big apartment buildings where a blockage in the shared stack pushes one tenant’s dishwater into a neighbor’s tub, and tenants in that spot should tell management first. Whoever books us, the flat rate gets your okay before our cable touches the pipe.',
   emergencyParagraph:
-    'Sewage seeping from a floor drain or filling a bathtub carries germs, and toddlers or anyone with a weakened immune system face the most danger. Drywall wicks it up and floorboards soak it in by the hour. MSD expects city households to report backups within 48 hours. Most get cleared that same day, Saturdays and Sundays too.',
+    'Sewage seeping from a floor drain or filling a bathtub carries germs, and toddlers or anyone with a weakened immune system face the most danger. The damage grows by the hour as well, because drywall wicks it up and floorboards soak it in. MSD expects city households to report backups within 48 hours, so the call shouldn’t wait. Most get cleared that same day, Saturdays and Sundays too.',
   commonIntro:
     'Four complaints come up again and again from the old houses and larger apartment blocks of South Fairmount.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const southFairmount: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in South Fairmount',
-        body: 'Kitchen sinks in these older houses collect bacon fat, rice and coffee grounds, and a disposal only grinds it finer before it lodges along rough iron. Showers and tubs knot up with hair bound in soap scum. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale that builds inside aged cast iron gives those knots a ledge to grab. Toilets plug on their own too. When floor drain, toilet and tub misbehave in unison, the main line is the problem. A thorough job takes out the whole plug, so flow returns. On a slow shower, tug the hair off the strainer and plunge.',
+        body: 'Kitchen sinks in these older houses collect bacon fat, rice and coffee grounds, and a disposal only grinds it finer before it lodges along rough iron. Showers and tubs knot up with hair bound in soap scum. Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and the scale that builds inside aged cast iron gives those knots a ledge to grab. Toilets plug on their own too, but when the floor drain, toilet and tub misbehave in unison, the trouble sits in the main line rather than any one fixture. A thorough job takes out the whole plug instead of punching a hole through it, so flow returns. For a slow shower on its own, tug the hair off the strainer and plunge.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in South Fairmount',
-        body: 'Before a tool goes in, we work out what we’re facing, and on a lateral or a clog that has returned, that means feeding a camera through the cleanout. One stubborn spot, say a single toilet, usually gives way to a snake. Hydro jetting is high-pressure water aimed at the pipe walls, and it strips away the grease and scale that keep kitchen lines here narrowing. Roots or a cracked, sunken stretch of lateral show plainly on the screen, and that counts as a repair, which we walk the owner through. Then every fixture gets a long run of water, with tips and an optional yearly visit.',
+        body: 'Before a tool goes in, we work out what we’re facing, and on a lateral or a clog that has returned, that means feeding a camera through the cleanout. The method follows what we find. One stubborn spot, say a single toilet, usually gives way to a snake, while hydro jetting, high-pressure water aimed at the pipe walls, strips away the grease and scale that keep kitchen lines here narrowing. Roots or a cracked, sunken stretch of lateral show plainly on the screen, and that counts as a repair, which we walk the owner through. Then every fixture gets a long run of water, and you get tips and an optional yearly visit.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in South Fairmount',
@@ -46,7 +46,7 @@ export const southFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What decides the price of clearing a drain in South Fairmount?',
-        a: 'Three things decide it, namely which fixture is plugged, how deep in the line the plug sits, and whether a snake does it or the job calls for jetting and a camera. You see one flat figure and approve it before work begins. Qualifying homeowners can spread the cost with financing.',
+        a: 'The price comes down to three things, namely which fixture is plugged, how deep in the line the plug sits, and whether a snake does it or the job calls for jetting and a camera. Once we know those, you see one flat figure and approve it before work begins. Qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How regularly should a pre-war house in South Fairmount have its lines cleaned?',

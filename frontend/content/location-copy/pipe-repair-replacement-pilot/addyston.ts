@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'Addyston was built around the Addyston Pipe and Steel works, and its plumbing gets tested hardest where several households share it. By Census count about six in ten households here rent, and a quarter of the village’s homes stand in buildings of five units or more. Close to three in ten date from before 1940, so rust inside galvanized lines and thinning cast-iron drains are fair suspects. Owners, landlords and the tenants who flag leaks to them land on this page. You okay a written price before we cut plaster.',
+    'Addyston was built around the Addyston Pipe and Steel works, and its plumbing gets tested hardest where several households share it. By Census count about six in ten households here rent, and a quarter of the village’s homes stand in buildings of five units or more. Age adds to the strain, since close to three in ten date from before 1940, so rust inside galvanized lines and thinning cast-iron drains are fair suspects. Owners, landlords and the tenants who flag leaks to them land on this page, and whoever books, you okay a written price before we cut plaster.',
   emergencyParagraph:
-    'Picture a split riser upstairs in an apartment block in Addyston. Until somebody twists the main shut, water rains into the flat beneath, and the soggy drywall sprouts mold that anyone asthmatic feels first. A January night near the usual 23°F low can crack pipe in an exterior wall. We roll out to most bursts that same day, weekends too.',
+    'Picture a split riser upstairs in an apartment block in Addyston. Until somebody twists the main shut, water rains into the flat beneath, and the soggy drywall sprouts mold that anyone asthmatic feels first. Cold is a common culprit, since a January night near the usual 23°F low can crack pipe in an exterior wall. We roll out to most bursts that same day, weekends too.',
   commonIntro:
     'Rentals stacked above one another and houses from the company-town era give themselves away in Addyston with these four symptoms.',
   localFaqs: [

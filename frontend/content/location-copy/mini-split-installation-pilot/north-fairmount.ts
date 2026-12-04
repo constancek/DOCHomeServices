@@ -35,7 +35,7 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in North Fairmount',
-        body: 'For one attic room, a single-zone pairing of one head and one condenser does the job. When the whole upper floor struggles, multi-zone lets two or three heads draw from a shared condenser. Sizing is room by room from what the space gains on a Cincinnati July afternoon, and we size down rather than up, since an oversized head quits early and leaves the air sticky. Heads mount near the ceiling with clear air in front. On a slope, a wall bracket often beats a pad. Copper lines and a drain tube pass through one small wall opening under a cover, with a new breaker for each system.',
+        body: 'For one attic room, a single-zone pairing of one head and one condenser does the job. When the whole upper floor struggles, multi-zone lets two or three heads draw from a shared condenser. Either way, sizing is room by room from what each space gains on a Cincinnati July afternoon, and we size down rather than up, since an oversized head quits early and leaves the air sticky. Each head mounts near the ceiling with clear air in front so it can throw air across the room. Outside, a sloped yard often makes a wall bracket a better seat for the condenser than a pad. Copper lines and a drain tube then pass through one small wall opening under a cover, and each system gets its own new breaker.',
       },
       {
         title: 'Financing a Mini-Split in North Fairmount',
@@ -48,7 +48,7 @@ export const northFairmount: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a mini-split in North Fairmount?',
-        a: 'A technician sees the rooms and the yard, then we quote a fixed amount for your approval before anything is drilled. Number of heads, one zone or more, copper line length, breaker or panel work, and whether the slope calls for a bracket all affect it. Financing is offered.',
+        a: 'Number of heads, one zone or more, copper line length, breaker or panel work, and whether the slope calls for a bracket all affect it. Because those depend on your house, a technician first sees the rooms and the yard in North Fairmount, and then we quote a fixed amount for your approval before anything is drilled. Financing is offered.',
       },
       {
         q: 'How quickly can a mini-split be installed in North Fairmount?',

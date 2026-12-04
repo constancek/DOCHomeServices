@@ -33,11 +33,11 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Mack',
-        body: 'Sizing starts with a heat-gain workup on your specific house through a Cincinnati summer; the old nameplate gets ignored. A condenser bigger than the house needs short-cycles, leaves one end cool and the other warm, and never pulls the damp out. We measure the duct runs and check them for leaks. The outdoor half gets matched to the coil and the furnace or air handler indoors, then levelled on its pad. Electricity heats more than a quarter of homes in Mack, so a heat pump gets one fair mention, no hard sell. The retired condenser leaves with its refrigerant recovered.',
+        body: 'Sizing starts with a heat-gain workup on your specific house through a Cincinnati summer, and whatever the old nameplate says gets ignored. Put in a condenser bigger than the house needs and it short-cycles, leaves one end cool and the other warm, and never pulls the damp out. We measure each duct run and check it for leaks before any new equipment is chosen. Outdoors, the condenser is matched to the indoor coil and the furnace or air handler, then leveled on its pad. Electricity heats more than a quarter of homes in Mack, so a heat pump gets one fair mention, no hard sell. The retired condenser leaves with its refrigerant recovered.',
       },
       {
         title: 'Financing a New AC in Mack',
-        body: 'Paying for a new AC over time is an option. Approval comes with an instant credit decision, and clearing the balance early costs nothing more. Since you sign the flat-rate price before work begins, a condenser that gives out during the first heat wave in Mack gets replaced that week, not after a season of saving. Owners planning a spring changeout can use the same financing.',
+        body: 'If the cash isn’t there yet, a new AC can be paid off over time. Approval comes with an instant credit decision, and clearing the balance early adds nothing to what you owe. You sign the flat-rate price before work begins, so a condenser that gives out during the first heat wave in Mack gets replaced that week, not after a season of saving. Owners who would rather plan a spring changeout can finance it the same way.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for AC Installation',

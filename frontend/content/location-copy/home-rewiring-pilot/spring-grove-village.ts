@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'Spring Grove Village is mostly detached houses from the Winton Place era, and plenty still run on their first wiring. Census figures date over half of homes here to before 1940, the typical one to 1938. Wire that old may be knob-and-tube on porcelain insulators, with no ground. About a third more were built from 1940 through 1979, when a kitchen was wired for a toaster and a fridge. We check every circuit before pricing, tell you when it passes, and put scope and flat rate on paper.',
+    'Spring Grove Village is mostly detached houses from the Winton Place era, and plenty still run on their first wiring. Census figures date over half of homes here to before 1940, the typical one to 1938, and wire that old may be knob-and-tube on porcelain insulators, with no ground. About a third more were built from 1940 through 1979, when a kitchen was wired for a toaster and a fridge. We check every circuit before pricing, tell you when it passes, and put scope and flat rate on paper.',
   commonIntro:
     'In the older houses near the cemetery and along Winton Road, worn wiring tends to announce itself in one of four ways.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Spring Grove Village',
-        body: 'Age alone doesn’t decide it, because a 1930s house may have been partly updated already. Fixing three or four runs that flunk our tests, wiring one bedroom, adding kitchen circuits for a new range and dishwasher, or putting grounded receptacles where the two-slot ones sit are all partial jobs. Knob-and-tube still feeding most rooms, or original wire in every wall, gets a second, whole-home quote. That price includes fresh breakers, a load balanced across the panel, and a panel upgrade if the old one is out of room. You decide. A single dead outlet is usually just the outlet, which is a much smaller job.',
+        body: 'Age alone doesn’t decide it, because a 1930s house may have been partly updated already. Fixing three or four runs that flunk our tests, wiring one bedroom, adding kitchen circuits for a new range and dishwasher, or putting grounded receptacles where the two-slot ones sit are all partial jobs. When knob-and-tube still feeds most rooms, or original wire runs in every wall, you get a second, whole-home quote, which includes fresh breakers, a load balanced across the panel, and a panel upgrade if the old one is out of room. The choice between them is yours. A single dead outlet is usually just the outlet, which is a much smaller job.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Spring Grove Village',
-        body: 'Families keep sleeping and cooking at home. Our crew moves through the house in stages, gives warning before a circuit goes dead, and the signed scope marks each patch of plaster we’ll open. This is a City of Cincinnati neighborhood, so electrical permits here go through Inspection Bureau, Inc. (IBI). Our office handles that filing, and we’re present for the final inspection.',
+        body: 'A rewire here doesn’t mean moving out, and families keep sleeping and cooking at home while we work. Our crew moves through the house in stages and gives warning before a circuit goes dead, and the signed scope marks each patch of plaster we’ll open, so nothing gets cut that you didn’t agree to. This is a City of Cincinnati neighborhood, so electrical permits here go through Inspection Bureau, Inc. (IBI). Our office handles that filing, and we’re present for the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Choose Us for Home Rewiring',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'Squeeze down the stairs of a townhome in Pendleton and you usually meet open joists, a socket or two nailed up years ago and walls of old masonry. Census figures date roughly four homes in five in this small triangle between Liberty and Sycamore to 1939 or earlier, and most share a building with at least one other unit, so owners, landlords and associations do most of the booking. Ceilings run low and moisture wicks through. We study the joists and the circuit, then price it.',
+    'Squeeze down the stairs of a townhome in Pendleton and you usually meet open joists, a socket or two nailed up years ago and walls of old masonry. Census figures date roughly four homes in five in this small triangle between Liberty and Sycamore to 1939 or earlier, and most share a building with at least one other unit, so owners, landlords and associations do most of the booking. Down there the ceilings run low and moisture wicks through the old walls, so we study the joists and the circuit first, then price the job around what we find.',
   commonIntro:
     'Owners and landlords in Pendleton tend to call about one of these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Pendleton',
-        body: 'Under the low cellar ceilings in Pendleton, recessed fixtures keep the head room clear and light the space evenly, with no bulky housing making it feel smaller. We usually trim them in LED, which holds a steady output, draws less power than older bulbs, lasts much longer and runs cool in a closed room. When one light dies, try a fresh bulb, the switch, and the breaker or GFCI before anything else. On a new install we ask what the room is for, look at clearance and the floor plan, plan the fixtures and cable, install, test and confirm code.',
+        body: 'Under the low cellar ceilings in Pendleton, recessed fixtures keep the head room clear and light the space evenly, with no bulky housing making it feel smaller. We usually trim them in LED, which holds a steady output, draws less power than older bulbs, lasts much longer and runs cool in a closed room. On a new install we ask what the room is for, look at clearance and the floor plan, plan the fixtures and cable, install, test and confirm code. Once it’s in, if one light ever dies, try a fresh bulb, the switch, and the breaker or GFCI before anything else.',
       },
       {
         title: 'Basement Lighting Layouts in Pendleton',
-        body: 'Basements in Pendleton are small, so the layout carries a lot. Downlights give even coverage overhead. A task light over the utility sink, bench or washer keeps chores out of shadow, and LED tape along the shelves lights the storage end. If an owner turns the front of the cellar into a den, an accent light on the TV wall finishes it. With bare joists, cable runs straight through and the work moves fast, while a closed ceiling means wiring from above or opening it. Most jobs finish within a day.',
+        body: 'Basements in Pendleton are small, so the layout carries a lot. Downlights give even coverage overhead, a task light over the utility sink, bench or washer keeps chores out of shadow, and LED tape along the shelves lights the storage end. If an owner turns the front of the cellar into a den, an accent light on the TV wall finishes it. How fast the wiring goes depends on the ceiling: with bare joists, cable runs straight through, while a closed ceiling means wiring from above or opening it. Most jobs finish within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in Pendleton',
@@ -44,7 +44,7 @@ export const pendleton: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What will basement lighting cost in Pendleton?',
-        a: 'Count of fixtures, their arrangement, bare joists versus a closed ceiling and the need, if any, for a fresh circuit. Those four set it. Owners see a flat number before we start, and financing is open to qualifying homeowners.',
+        a: 'The count of fixtures, their arrangement, bare joists versus a closed ceiling and the need, if any, for a fresh circuit are the four things that set it. Owners see a flat number before we start, and financing is open to qualifying homeowners.',
       },
       {
         q: 'How long does installing basement lights take in Pendleton?',

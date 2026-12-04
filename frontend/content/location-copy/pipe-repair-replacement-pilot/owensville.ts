@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'In Owensville, most leaks come from a single part, not a pipe that has worn out end to end. Census figures place the median home in this Stonelick Township village at 1974, and hardly any predate 1940. Detached houses make up most of the village, and most households rent, though with so few homes those shares are loose. Copper and plastic from the sixties and seventies usually has years left in it, so the fix tends to be small. The fault and a fixed written price come before any cutting.',
+    'In Owensville, most leaks come from a single part, not a pipe that has worn out end to end, and the age of the housing explains it. Census figures place the median home in this Stonelick Township village at 1974, and hardly any predate 1940. Detached houses make up most of the village, and most households rent, though with so few homes those shares are loose. Copper and plastic from the sixties and seventies usually has years left in it, so the fix tends to be small, and you see the fault and a fixed written price before any cutting.',
   emergencyParagraph:
-    'New pipe freezes too. When January lows drop near 23°F in Owensville, a hose bib still hooked to a hose or a line inside an exterior wall can split, and it flows until the shutoff is turned. Damp drywall breeds mold, roughest on people with asthma. We get to most burst pipes that day, weekends as well.',
+    'New pipe freezes too. When January lows drop near 23°F in Owensville, a hose bib still hooked to a hose or a line inside an exterior wall can split, and it flows until the shutoff is turned. The water left behind does its own damage, since damp drywall breeds mold, roughest on people with asthma. We get to most burst pipes that day, weekends as well.',
   commonIntro:
     'In houses and apartments around Owensville, these four signs bring most of our pipe calls.',
   localFaqs: [

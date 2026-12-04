@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'In Wilder, more than half the housing is in buildings of five or more units, Census figures show, and yet most households own, which usually means condos. The association then rules on where a charger goes and how it’s fed. The detached houses are mostly 1980s and 1990s builds whose panels tend to have room or can work with load management. Electric heat is the norm here. Our electrician reads the panel, totals the load, mentions it if Level 1 would serve, and prices the job before a wire moves.',
+    'In Wilder, more than half the housing is in buildings of five or more units, Census figures show, and yet most households own, which usually means condos. The association then rules on where a charger goes and how it’s fed. The detached houses are mostly 1980s and 1990s builds whose panels tend to have room or can work with load management, though electric heat is the norm here and that load counts against the panel too. Our electrician reads the panel, totals the load, mentions it if Level 1 would serve, and prices the job before a wire moves.',
   commonIntro:
     'Condo owners and householders in Wilder tend to reach us for one of these reasons.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Wilder',
-        body: 'A condo or house in Wilder with Level 2 charging gets range back far sooner than a wall outlet would manage, so the car is tied up less and ready earlier. You choose the hours, overnight or whenever suits, and the hunt for a free public plug ends. Electricity bought at your own meter generally undercuts public charging, and many utilities sell off-peak power cheaper, so ask yours. Professional work matches breaker, wire and ground to the charger, so nothing runs hot or leans on the panel. If you plan to sell one day, buyers do ask whether a charger comes with the place.',
+        body: 'A condo or house in Wilder with Level 2 charging gets range back far sooner than a wall outlet would manage, so the car is tied up less and ready earlier. Faster charging also puts the timing in your hands: you choose the hours, overnight or whenever suits, and the hunt for a free public plug ends. Charging at home changes the cost too, since electricity bought at your own meter generally undercuts public charging, and many utilities sell off-peak power cheaper, so ask yours. The installation matters as much as the charger. Professional work matches breaker, wire and ground to the charger, so nothing runs hot or leans on the panel. And if you plan to sell one day, buyers do ask whether a charger comes with the place.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Wilder',
-        body: 'For a car that mostly sits in a parking space in Wilder and covers short distances, the Level 1 cord on an ordinary 120-volt outlet may be plenty, and we’ll say so. It’s slow, though, gaining just a few miles of range for every hour, so commuters and two-EV households usually go to Level 2 on a dedicated 240-volt circuit. Two things are worth checking first. Learn whether the outlet you use also feeds lights or other rooms, and plug the cord straight into a tight, cool outlet, never an extension cord. A car without an assigned space, or one kept at the curb, rarely suits a home charger.',
+        body: 'For a car that mostly sits in a parking space in Wilder and covers short distances, the Level 1 cord on an ordinary 120-volt outlet may be plenty, and we’ll say so. It’s slow, though, gaining just a few miles of range for every hour, so commuters and two-EV households usually go to Level 2 on a dedicated 240-volt circuit. If you stay on Level 1, two things are worth checking first: learn whether the outlet you use also feeds lights or other rooms, and plug the cord straight into a tight, cool outlet, never an extension cord. Parking matters as well, since a car without an assigned space, or one kept at the curb, rarely suits a home charger.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Wilder',
-        body: 'Condo building or 1990s house, the load calculation decides it in Wilder. With capacity, the charger is wired on its own, typically on a 40 to 60 amp breaker depending on the unit. Without it, we price a load controller that holds charging back at busy times next to a bigger panel or service, and a service upgrade means working with Duke Energy Kentucky. We pull the permit and arrange the inspection.',
+        body: 'In Wilder, whether the home is a condo building or a 1990s house, the load calculation decides how the charger goes in. If the panel has capacity, the charger is wired on its own, typically on a 40 to 60 amp breaker depending on the unit. If it doesn’t, we price a load controller that holds charging back at busy times next to a bigger panel or service, and a service upgrade means working with Duke Energy Kentucky. In every case we pull the permit and arrange the inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in Wilder Choose Us for EV Charger Installation',
@@ -52,7 +52,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         q: 'Can I put in my own Level 2 charger in Wilder?',
-        a: 'Better not. Sizing that circuit against the panel takes a load calculation, and the job still needs a permit plus a sign-off from the inspector. A licensed electrician gets it right, and loose terminals, thin wire or a poor ground are what make chargers overheat.',
+        a: 'Better not. Sizing that circuit against the panel takes a load calculation, and the job still needs a permit plus a sign-off from the inspector. Loose terminals, thin wire or a poor ground are what make chargers overheat, and a licensed electrician gets each of those right the first time.',
       },
     ],
   },

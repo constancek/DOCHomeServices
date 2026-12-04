@@ -31,7 +31,7 @@ export const southLebanon: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in South Lebanon',
-        body: 'Give the fan a once-over first. Each blade fastens with a few screws that loosen over time, and the canopy bracket has more; snug them all. Most new fans ship with a balancing set of a clip and stick-on weights. A remote with a dead battery looks exactly like a dead fan. See whether the pull chain or wall switch has been left off, and slide the direction switch for the season. A vaulted or two-story ceiling, a box not rated for a fan, new wiring or a new switch, or a fan that hums, smells hot or dims the lights is our work. So is recessed lighting.',
+        body: 'Give the fan a once-over first. Each blade fastens with a few screws that loosen over time, and the canopy bracket has more, so snug them all, and if it still wobbles, use the balancing set of a clip and stick-on weights that most new fans ship with. Before deciding the motor has quit, check the remote, because one with a dead battery looks exactly like a dead fan, and see whether the pull chain or wall switch has been left off. Slide the direction switch for the season while you’re up there. A vaulted or two-story ceiling, a box not rated for a fan, new wiring or a new switch, or a fan that hums, smells hot or dims the lights is our work, and so is recessed lighting.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in South Lebanon',
@@ -40,7 +40,7 @@ export const southLebanon: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in South Lebanon Choose Us for Ceiling Fans',
     whyParagraph:
-      'Our licensed electricians check the box and its wiring before any fan is mounted. If a tightened canopy settles it, that’s what we tell you. Otherwise the fan is anchored, wired and balanced to code at the quoted price.',
+      'Our licensed electricians check the box and its wiring before any fan is mounted, and if a tightened canopy settles the wobble, that’s what we tell you. Otherwise the fan is anchored, wired and balanced to code at the quoted price.',
     sharedFaqs: [
       {
         q: 'How is a ceiling fan job priced in South Lebanon?',

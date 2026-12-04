@@ -8,7 +8,7 @@ export const glendale: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I wire a hot tub inside the historic district in Glendale?',
-      a: 'In most cases, yes. Inside the local district, exterior changes need sign-off from the village’s Planning and Historic Preservation Commission. A spa in a back garden isn’t a review item that we know of. If the tub or its disconnect would be visible from the road, we check with the village before starting. We handle the permit and inspection.',
+      a: 'In most cases, yes. Inside the local district, exterior changes need sign-off from the village’s Planning and Historic Preservation Commission, but a spa in a back garden isn’t a review item that we know of. If the tub or its disconnect would be visible from the road, we check with the village before starting, and either way we handle the permit and inspection.',
     },
     {
       q: 'Can a prewar house in Glendale take a hot tub?',
@@ -35,12 +35,12 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Glendale',
-        body: 'Behind many houses in Glendale, a spa ends up on a stone terrace or deep in a garden, so its wiring faces rain and frost. We use weather-rated fittings and conduit, put the disconnect where it has a clear view of the tub while staying clear of the water, and bond the nearby metal. The village has flood hazard areas, and spa gear that sat in flood water stays off until we test it. Then it goes to inspection.',
+        body: 'Behind many houses in Glendale, a spa ends up on a stone terrace or deep in a garden, so its wiring faces rain and frost. We use weather-rated fittings and conduit, put the disconnect where it has a clear view of the tub while staying clear of the water, and bond the nearby metal before the work goes to inspection. The village has flood hazard areas, and spa gear that sat in flood water stays off until we test it.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Hot Tub Wiring',
     whyParagraph:
-      'In Glendale, our licensed electricians treat a spa, with water beside a heavy load, as safety work. They check the box first and wire the GFCI circuit, disconnect and bonding to code at a price agreed up front.',
+      'In Glendale, our licensed electricians treat a spa as safety work, since it puts water beside a heavy load. They check the box first, then wire the GFCI circuit, disconnect and bonding to code at a price agreed up front.',
     sharedFaqs: [
       {
         q: 'What will hot tub wiring cost in Glendale?',

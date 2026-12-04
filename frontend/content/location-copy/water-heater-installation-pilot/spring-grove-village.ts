@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springGroveVillage: LocationServiceCopy = {
   localParagraph:
-    'A new water heater in Spring Grove Village usually means a basement install in a house that’s close to a century old. Census figures put the median home at 1938, and none have been built since 2010, so most tanks we replace sit beside old cast-iron drains, with a gas line and flue that predate everything else in the basement. Two-thirds of homes are detached houses, mostly owner-occupied. If what failed is a thermostat or gas valve, we’ll fix that and leave the tank.',
+    'A new water heater in Spring Grove Village usually means a basement install in a house that’s close to a century old. Census figures put the median home at 1938, and none have been built since 2010, so most tanks we replace sit beside old cast-iron drains, with a gas line and flue that predate everything else in the basement. Two-thirds of homes are detached houses, mostly owner-occupied. Not every call ends in a new tank, though: if what failed is a thermostat or gas valve, we’ll fix that and leave the tank.',
   emergencyParagraph:
-    'Water dripping from the tank shell: shut the valve where cold water enters, then cut the gas or power. A gas smell sends everyone out, switches untouched and nothing relit; the gas company gets the call from outside. Carbon monoxide alarm sounding: the same. Babies and older parents feel it first. Same-day tank swaps on most calls, weekends too.',
+    'If water is dripping from the tank shell, shut the valve where cold water enters, then cut the gas or power. A gas smell sends everyone out, with switches untouched and nothing relit, and the gas company gets the call from outside. Do the same if a carbon monoxide alarm sounds, since babies and older parents feel it first. Most calls end in a same-day tank swap, weekends too.',
   commonIntro:
     'In the older houses around Winton Road and McMakin Avenue, these are the signs a tank is done:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Water Heater for Homes in Spring Grove Village',
-        body: 'Recovery is the part you feel: the tank is ready again soon after the morning showers, and the tap stops running hot then cool. In these old basements, the swap also renews the plumbing hung around the heater. You get a shutoff valve that turns by hand again, a fresh relief valve, new flexible lines on the hot and cold side, and a properly pitched pipe up to the flue. Swapping out a tank before it rusts through spares the boxes and furniture stored down there. Sizing follows the family today; a house that added a bathroom since the last tank needs more.',
+        body: 'Recovery is the part you feel: the tank is ready again soon after the morning showers, and the tap stops running hot then cool. In these old basements, the swap also renews the plumbing hung around the heater. You get a shutoff valve that turns by hand again, a fresh relief valve, new flexible lines on the hot and cold side, and a properly pitched pipe up to the flue. Swapping out a tank before it rusts through also spares the boxes and furniture stored down there. As for size, we go by the family today, so a house that added a bathroom since the last tank gets a heater that can keep up.',
       },
       {
         title: 'Choosing the Right New Water Heater in Spring Grove Village',
@@ -37,7 +37,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Water Heater in Spring Grove Village',
-        body: 'Financing is offered too. Credit decisions come back instantly on approval, and clearing the balance ahead of schedule carries no penalty. The flat-rate figure is agreed before any work, so a tank that quit at breakfast can be replaced by supper, not next month. Paying outright works just as well; financing is there for a tank that fails at a bad time.',
+        body: 'Financing is offered too, with credit decisions coming back instantly on approval and no penalty for clearing the balance ahead of schedule. Because the flat-rate figure is agreed before any work, a tank that quit at breakfast can be replaced by supper, not next month. Paying outright works just as well; financing is simply there for a tank that fails at a bad time.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Choose Us for Water Heater Installation',
@@ -46,7 +46,7 @@ export const springGroveVillage: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a new water heater in Spring Grove Village?',
-        a: 'The tank, its fuel, any vent work and the trip out of the basement with the old one. A steep stair and a chimney connection mean more labor than an open utility room does. One flat figure comes first, and nothing starts until you agree.',
+        a: 'The price covers the tank, its fuel, any vent work and hauling the old one up out of the basement. A steep stair and a chimney connection mean more labor than an open utility room does, so the house itself moves the number. You get one flat figure first, and nothing starts until you agree.',
       },
       {
         q: 'Repair or replace a water heater in an older house in Spring Grove Village?',

@@ -27,15 +27,15 @@ export const millvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Millvale',
-        body: 'For a landlord in Millvale, a flickering fixture or cracked glass shade is worth sorting before new tenants arrive. First swap the bulb, test the switch, check that breaker, and look for an LED rating on any dimmer. When our electrician lowers that fixture, we study the box, the cable and whether there is a ground, and any code shortfall is put right. Your new fixture goes onto solid mounting, gets switched on and off a few times, and the unit is left tidy for move-in day.',
+        body: 'For a landlord in Millvale, a flickering fixture or cracked glass shade is worth sorting before new tenants arrive. A few causes can be ruled out quickly: swap the bulb, test the switch, check that breaker, and look for an LED rating on any dimmer. If the trouble is still there, our electrician lowers the fixture and studies the box, the cable and whether there is a ground, and any code shortfall is put right. Your new fixture goes onto solid mounting, gets switched on and off a few times, and the unit is left tidy for move-in day.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Millvale',
-        body: 'Fixtures must be fastened to boxes built to carry them, which is where most bad installs go wrong. Weightier pieces need a box rated for their weight, and fan combinations need fan-duty hardware. Older houses on the western slope above Mill Creek often have ceiling boxes sized for one bulb, and their cable may have no ground, which gets settled before particular fixtures go up. Lighting an entry or back porch that has always been dark means new cable, a switch and, under most local codes, a permit.',
+        body: 'Fixtures must be fastened to boxes built to carry them, which is where most bad installs go wrong. Weightier pieces need a box rated for their weight, and fan combinations need fan-duty hardware. That matters in Millvale, because older houses on the western slope above Mill Creek often have ceiling boxes sized for one bulb, and their cable may have no ground, so both get settled before particular fixtures go up. Lighting an entry or back porch that has always been dark is a bigger job, since it means new cable, a switch and, under most local codes, a permit.',
       },
       {
         title: 'LED Fixtures and Lighting by Room in Millvale',
-        body: 'Multi-unit buildings gain plenty from LED fixtures, since those lamps sip power, stay cool and burn for years, keeping corridors bright between maintenance rounds. Rental kitchens want one strong ceiling fixture for prep. Living rooms work with overhead light and a lamp. Entries and stairwells get a fixture placed so steps and door locks are easy to see at night.',
+        body: 'Multi-unit buildings gain plenty from LED fixtures, since those lamps sip power, stay cool and burn for years, keeping corridors bright between maintenance rounds. Placement then follows how each room is used. Rental kitchens want one strong ceiling fixture for prep, living rooms work with overhead light and a lamp, and entries and stairwells get a fixture placed so steps and door locks are easy to see at night.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Millvale Choose Us for Light Fixtures',
@@ -48,7 +48,7 @@ export const millvale: LocationServiceCopy = {
       },
       {
         q: 'How quickly can a vacant rental get new light fixtures?',
-        a: 'Most installs wrap up during one visit, depending on how many fixtures and splices are involved. Refitting an empty unit tends to be simple, whereas a new location needing its own switch takes extra time.',
+        a: 'Most installs wrap up during one visit, depending on how many fixtures and splices are involved. Refitting an empty unit in its existing boxes tends to be simple, whereas a new location that needs its own switch takes extra time, because cable has to reach it first.',
       },
       {
         q: 'Would LED fixtures help an apartment building in Millvale?',

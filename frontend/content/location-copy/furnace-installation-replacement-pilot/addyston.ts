@@ -4,7 +4,7 @@ export const addyston: LocationServiceCopy = {
   localParagraph:
     'In Addyston, the old company houses set the pattern: Census figures show 28.9% of homes here went up before 1940. Their furnaces live in cellars, flue into brick chimneys, and leave by a stair barely wider than the cabinet. Switch to high-efficiency and the exhaust runs out a wall through plastic pipe, which may leave the water heater alone in the chimney needing a liner. Since 61.1% of homes are rented, the landlord makes the call. A flat quote comes first, and we’ll say if fixing beats replacing.',
   emergencyParagraph:
-    'Addyston sees about 100 freezing nights a year (NOAA normals), and a dead cellar furnace is hardest on infants and grandparents. If there’s a gas odor, leave without touching anything and ring the gas company outside. If a CO alarm sounds, everybody gets out. Keep a furnace off if floodwater touched it. Same-day swaps cover most calls, weekends too.',
+    'Addyston sees about 100 freezing nights a year (NOAA normals), and a dead cellar furnace is hardest on infants and grandparents. Before thinking about heat, deal with any danger. If there’s a gas odor, leave without touching anything and ring the gas company outside, and if a CO alarm sounds, everybody gets out. A furnace that floodwater touched should stay off. Once the house is safe, we do same-day swaps on most calls, weekends too.',
   commonIntro:
     'From the old company houses near Main Street to newer apartments, these are the signs that usually lead to a new furnace in Addyston:',
   localFaqs: [

@@ -4,7 +4,7 @@ export const saylerPark: LocationServiceCopy = {
   localParagraph:
     'Sayler Park is mostly owner-occupied single houses, and Census figures put 50.8% of its homes at 1939 or earlier, old enough to have been built around radiators. In those homes the boiler work is the usual mix of air in the radiators, failing circulators and pressure that won’t hold. Newer houses more often run a gas furnace, which is a furnace repair call, not a boiler one. Either way, we diagnose first and you see the price before we start.',
   emergencyParagraph:
-    'The Cincinnati area averages about 100 nights a year at or below freezing, according to NOAA normals for the airport station. When a Sayler Park boiler quits on one of them, a baby, an older parent or someone who is ill shouldn’t sit in the cold, and radiator piping can suffer too. Most calls get a same-day visit, weekends included.',
+    'The Cincinnati area averages about 100 nights a year at or below freezing, according to NOAA normals for the airport station. When a boiler in Sayler Park quits on one of them, a baby, an older parent or someone who is ill shouldn’t sit in the cold, and radiator piping can suffer too. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'Sayler Park boiler calls are mostly in older single houses, with some two-families and small apartment buildings. What we fix most often:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const saylerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'Feel each radiator: warm at the base and cold across the top means air, so open the bleed screw with a key until water replaces the hiss. On a hot water boiler, the gauge should then sit at its normal reading; if it’s short, refill. Confirm the thermostat is on heat and the boiler’s power switch hasn’t been flipped. If every room warms, skip the call. Call for a needle that keeps falling, drips, banging, a lockout code or a yellow flame. A gas smell means leaving the house, touching no switches and phoning the gas company from the yard.',
+        body: 'Feel each radiator: warm at the base and cold across the top means air, so open the bleed screw with a key until water replaces the hiss. On a hot water boiler, the gauge should then sit at its normal reading, and if it’s short, refill. Confirm the thermostat is on heat and the boiler’s power switch hasn’t been flipped. If every room warms, skip the call. Call us when the needle keeps falling, the boiler drips or bangs, a lockout code shows or the flame burns yellow. A gas smell means leaving the house, touching no switches and phoning the gas company from the yard.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Sayler Park?',
-        body: 'Sayler Park’s houses run from before 1940 to the postwar years, and the boiler in the basement often isn’t the one the house started with. Its label carries the install date. A tired circulator, a sticky zone valve, an igniter or a flooded expansion tank is a part swap on a sound boiler. Cast iron that has cracked, a vessel or heat exchanger that weeps, or a call every January is when you see a replacement figure next to the repair figure. Owners who book a fall service get about an hour to an hour and a half on pressure, tank, leaks, controls, burner, flue and bleeding.',
+        body: 'Sayler Park’s houses run from before 1940 to the postwar years, and the boiler in the basement often isn’t the one the house started with, so its label, which carries the install date, is worth reading first. A tired circulator, a sticky zone valve, an igniter or a flooded expansion tank is a part swap on a sound boiler. Cast iron that has cracked, a vessel or heat exchanger that weeps, or a call every January is when you see a replacement figure next to the repair figure. Owners who book a fall service get about an hour to an hour and a half on pressure, tank, leaks, controls, burner, flue and bleeding, before the heating season puts the boiler to work.',
       },
     ],
     whyTitle: 'Why Sayler Park Homeowners Call Us',
@@ -42,7 +42,7 @@ export const saylerPark: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is boiler repair priced in Sayler Park?',
-        a: 'Sayler Park boiler work is quoted per job, not per hour. Freeing a stuck zone valve or clearing a lockout is quick; fitting a new circulator pump takes more. When the cause is clear you get one flat-rate number to approve, and weekends cost the same as weekdays.',
+        a: 'Boiler work in Sayler Park is quoted per job, not per hour. Freeing a stuck zone valve or clearing a lockout is quick, while fitting a new circulator pump takes more. Once the cause is clear, you get one flat-rate number to approve, and weekends cost the same as weekdays.',
       },
       {
         q: 'Should I fix or replace the boiler in my Sayler Park house?',

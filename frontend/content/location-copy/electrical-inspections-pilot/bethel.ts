@@ -40,7 +40,7 @@ export const bethel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Bethel?',
-        a: 'Bethel inspections carry a flat rate, named up front. It turns on the square footage, how many units the building holds, and why you want the report. A Sunday visit costs what a Tuesday one does, and the figure you sign off on is the figure on the bill.',
+        a: 'Inspections in Bethel carry a flat rate, named up front. That rate turns on the square footage, how many units the building holds, and why you want the report. A Sunday visit costs what a Tuesday one does, and the figure you sign off on is the figure on the bill.',
       },
       {
         q: 'What gets checked during an inspection?',

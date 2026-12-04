@@ -27,7 +27,7 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in Monroe',
-        body: 'Young patios in Monroe have open space, so café bulbs over the seating, lamps on a pergola and small step lights along a paver path all fit. The bulbs clip to a tensioned steel messenger with strain-relief grips, so summer storms can’t tug sockets off their cord. A deck takes a slim strip under each rail and lights in the stair risers to keep glare down. A covered porch needs only a damp listing, while anything open to sky gets a wet listing. If an outlet goes dead, tap its GFCI reset, check the breaker and look for one broken socket.',
+        body: 'Young patios in Monroe have open space, so café bulbs over the seating, lamps on a pergola and small step lights along a paver path all fit. The bulbs clip to a tensioned steel messenger with strain-relief grips, so summer storms can’t tug sockets off their cord. A deck takes a slim strip under each rail and lights in the stair risers to keep glare down. A covered porch needs only a damp listing, while anything open to sky gets a wet listing. Even so, a socket can fail, and if an outlet goes dead, tap its GFCI reset, check the breaker and look for one broken socket.',
       },
       {
         title: 'Patio Lighting Layouts in Monroe',
@@ -35,7 +35,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Monroe',
-        body: 'Most newer houses here have one outlet by the door and nothing farther out, so the seating often needs a fresh circuit laid under a thin cut of sod. You see that cost first. An inside switch can run the lights. GFCI guards every new run, and joins sit in sealed boxes, since NOAA counts about 100 freezing nights a year. We pull the permit where one is needed.',
+        body: 'Most newer houses here have one outlet by the door and nothing farther out, so the seating often needs a fresh circuit laid under a thin cut of sod, and you see that cost before anything is dug. Once the power reaches the patio, an inside switch can run the lights. Every new run gets GFCI protection and every join sits in a sealed box, since NOAA counts about 100 freezing nights a year in this area. We pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in Monroe Choose Us for Patio Lighting',
@@ -44,7 +44,7 @@ export const monroe: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How do you price patio lighting for a newer home in Monroe?',
-        a: 'The fixtures matter, along with whether a working outdoor outlet already sits close, how far a fresh circuit must run and whether you want an indoor switch. A patio right outside the slider costs less than lights out at a fire pit. You get one flat figure first, and qualifying homeowners can finance.',
+        a: 'The price rests on several things, starting with the fixtures, then whether a working outdoor outlet already sits close, how far a fresh circuit must run and whether you want an indoor switch. Distance is usually the big one, so a patio right outside the slider costs less than lights out at a fire pit. You get one flat figure covering all of it before work starts, and qualifying homeowners can finance.',
       },
       {
         q: 'How long does it take to light a patio in Monroe?',

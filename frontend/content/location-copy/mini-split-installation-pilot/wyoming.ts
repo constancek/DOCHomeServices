@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'Wyoming is owner country. Nearly nine in ten homes are lived in by their owners, and the Census puts the median build year at 1954. Roughly a quarter go back before 1940, including the Victorian houses around the old village, whose plaster and lath were never meant to hide ductwork. Ductless cools them without tearing in. In the Wyoming Hills, postwar houses mostly need help in a basement or an addition. Our flat quote comes before any drilling, and if a mini-split is the wrong tool, you’ll hear that.',
+    'Wyoming is owner country. Nearly nine in ten homes are lived in by their owners, and the Census puts the median build year at 1954. Roughly a quarter go back before 1940, including the Victorian houses around the old village, whose plaster and lath were never meant to hide ductwork, and ductless cools them without tearing in. The postwar houses in the Wyoming Hills are different and mostly need help in a basement or an addition. Our flat quote comes before any drilling, and if a mini-split is the wrong tool, you’ll hear that.',
   commonIntro:
     'Victorian upper floors and postwar lower levels both turn up on this list for owners in Wyoming:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Wyoming',
-        body: 'Think in rooms. One room gets a single-zone system, a lone wall head piped to its own condenser, and a full attic floor might carry several heads on one multi-zone condenser. Each room gets its own load figure for a Cincinnati July, since a head that’s too big chills fast, quits and leaves the air clammy. Heads hang near the ceiling, clear of bookcases. The condenser goes on a pad or bracket, kept off the street side when we can. Copper and drain pass through one small sleeved hole, and an older panel may need an upgrade first, with Duke Energy brought in only if the service changes.',
+        body: 'Planning starts room by room. One room gets a single-zone system, a lone wall head piped to its own condenser, while a full attic floor might carry several heads on one multi-zone condenser. Each room then gets its own load figure for a Cincinnati July, because a head that’s too big chills fast, quits and leaves the air clammy. Once the sizing is set, we hang the heads near the ceiling, clear of bookcases, and put the condenser on a pad or bracket, kept off the street side when we can. Copper and drain line pass through one small sleeved hole in the wall. Before any of that, we check the panel, since an older one may need an upgrade first, with Duke Energy brought in only if the service changes.',
       },
       {
         title: 'Financing a Mini-Split in Wyoming',
-        body: 'Owners in Wyoming can finance a mini-split. Credit is decided instantly upon approval, and retiring the balance early costs nothing. The flat quote gets your signature before we drill, so the financed sum never wanders from it. An owner can start with the hottest floor this summer and add a zone next year, financing each step the same simple way.',
+        body: 'Owners in Wyoming can finance a mini-split, with credit decided instantly upon approval and nothing extra for retiring the balance early. The flat quote gets your signature before we drill, so the financed sum never wanders from it. That also lets an owner start with the hottest floor this summer and add a zone next year, financing each step the same simple way.',
       },
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Mini-Split Installation',

@@ -46,7 +46,7 @@ export const mountCarmel: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is the price of a new panel set in Mount Carmel?',
-        a: 'One flat figure, quoted once the panel has been opened and tested. The panel itself, how much service the house should carry, whether the meter base outside is replaced, and the county permit all move that number. A swap that leaves the meter base alone runs cheaper. You approve before any work.',
+        a: 'One flat figure, quoted once the panel has been opened and tested. The panel itself, how much service the house should carry, whether the meter base outside is replaced, and the county permit all move that number, and a swap that leaves the meter base alone runs cheaper. You approve before any work.',
       },
       {
         q: 'What signs mean my panel in Mount Carmel needs replacing?',
@@ -54,7 +54,7 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         q: 'Can I replace my own panel in Mount Carmel if I’m handy?',
-        a: 'Being handy isn’t the issue. The wires feeding a panel carry high voltage until the utility disconnects the service, and the county wants a permit and inspection for the swap. That’s licensed-electrician work. Swapping an outlet cover is a Saturday job, but this isn’t.',
+        a: 'Being handy isn’t the issue. The wires feeding a panel carry high voltage until the utility disconnects the service, and the county wants a permit and inspection for the swap, so it’s licensed-electrician work. Swapping an outlet cover is a Saturday job, but a panel isn’t.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const burlington: LocationServiceCopy = {
   localParagraph:
     'In the Boone County seat, a pipe call is usually about one connection, not a whole run. Census figures put the median home in Burlington at 1998, with nearly half built since 2000, so most water lines are copper or flexible plastic and threaded steel is a rarity. Roughly one home in five is in a larger apartment complex and about a quarter of households rent, so we hear from owners, landlords and, through their managers, tenants. A written flat rate comes before any drywall is opened.',
   emergencyParagraph:
-    'A split line sprays into framing and flooring until someone closes the main, so do that first. Upstairs in an apartment, the overflow finds the ceiling below fast. Spigots with a hose still screwed on tend to freeze first when a January night slips toward 23°F. Most bursts in Burlington get one of our plumbers that same day, weekends included.',
+    'A split line sprays into framing and flooring until someone closes the main, so do that first. Upstairs in an apartment, the overflow finds the ceiling below fast, which makes every minute before the shutoff count. In winter, spigots with a hose still screwed on tend to freeze first when a January night slips toward 23°F. Most bursts in Burlington get one of our plumbers that same day, weekends included.',
   commonIntro:
     'Newer houses and apartments in Burlington usually show a pipe problem in one of these ways.',
   localFaqs: [
@@ -29,11 +29,11 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Burlington',
-        body: 'Since most homes here went up in the last few decades, the pipe itself is rarely the weak point. Joints and fittings loosen, plastic connections fail where they were crimped or glued, and shutoff valves and supply hoses wear out. Freezing is the other big cause, mostly at outside faucets and in lines that run through exterior walls. The few older houses in Burlington can have galvanized pipe that has narrowed with rust. Harsh drain cleaners also eat at drain pipe of any age. The repair depends on the cause, so we find it before we quote.',
+        body: 'Since most homes here went up in the last few decades, the pipe itself is rarely the weak point. The failures show up at the connections instead: joints and fittings loosen, plastic connections fail where they were crimped or glued, and shutoff valves and supply hoses wear out. Freezing is the other big cause, mostly at outside faucets and in lines that run through exterior walls. The few older houses in Burlington are the exception, and they can have galvanized pipe that has narrowed with rust. Harsh drain cleaners also eat at drain pipe of any age. Because the repair depends on the cause, we find it before we quote.',
       },
       {
         title: 'Pipe Repair or Replacement in Burlington',
-        body: 'Housing this young almost always gets a repair. We snip out the crimp ring, elbow or short length that let go and splice in fresh copper or plastic, keeping everything that still holds. A run is worth renewing when it has split in two or more spots after a freeze, cracked along its length, or when a drain under the house has caved in. Where the layout allows, trenchless methods can reach pipe under a slab or yard with less digging. Repiping a whole house here would be unusual. You sign off a written price first, and the line is pressure-tested before we pack up.',
+        body: 'Housing this young almost always gets a repair. We snip out the crimp ring, elbow or short length that let go and splice in fresh copper or plastic, keeping everything that still holds. A run is worth renewing when it has split in two or more spots after a freeze, cracked along its length, or when a drain under the house has caved in. Where the layout allows, trenchless methods can reach pipe under a slab or yard with less digging. Because the pipe is so young, repiping a whole house here would be unusual. You sign off a written price first, and the line is pressure-tested before we pack up.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Burlington',

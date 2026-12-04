@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const madisonville: LocationServiceCopy = {
   localParagraph:
-    'Madisonville is two neighborhoods for furnace work. Near Whetsel and Bramble avenues, most houses predate 1940 and their owners live in them, so the furnace sits in a basement venting into an old chimney, and the flue and heat exchanger get our closest look. Along Red Bank Road, newer apartments in large buildings put furnaces in closets the landlord books. By Census figures 45.9% of homes overall predate 1940. The price is settled first, and we’ll tell you if a furnace needs nothing.',
+    'Madisonville is two neighborhoods for furnace work. Near Whetsel and Bramble avenues, most houses predate 1940 and their owners live in them, so the furnace sits in a basement venting into an old chimney, and the flue and heat exchanger get our closest look. By Census figures 45.9% of homes overall predate 1940, so that older pattern covers a lot of the neighborhood. Along Red Bank Road it changes: newer apartments in large buildings put furnaces in closets the landlord books. Either way the price is settled first, and we’ll tell you if a furnace needs nothing.',
   commonIntro:
     'On both sides of Madisonville, from the old basements to the newer apartment closets, these usually lead to a booking:',
   localFaqs: [
     {
       q: 'I own several rental units in Madisonville. Can you tune up all the furnaces in one visit?',
-      a: 'Yes, and fall is the time to do it. We work through each unit, give you a flat quote per furnace before we start, and note what we find in each. Inside the city, Cincinnati’s 70F rental heat rule applies to your tenants. We service furnaces, not leases.',
+      a: 'Yes, and fall is the time to do it, before tenants start calling for heat. We work through each unit, give you a flat quote per furnace before we start, and note what we find in each. The timing matters to you as the owner, because inside the city, Cincinnati’s 70F rental heat rule applies to your tenants. We service the furnaces and leave the leases to you.',
     },
     {
       q: 'My apartment in Madisonville is in a large building. Who books the furnace service?',
@@ -27,7 +27,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Madisonville',
-        body: 'On the Bramble Avenue side, the work happens in a basement where the flue ducks into a chimney older than any furnace it has served. Toward Red Bank Road it happens in an apartment closet with inches to spare. Either way we swap a dirty filter, check the blower motor, clean the wheel and test the thermostat with a heat call. Terminals get tightened, and the flame sensor, high limit and pressure switch each prove they can stop the furnace. Burners, igniter and flame are read, the heat exchanger is inspected for cracks, and the vent is traced. A full cycle finishes. Repairs get a price first.',
+        body: 'On the Bramble Avenue side, the work happens in a basement where the flue ducks into a chimney older than any furnace it has served. Toward Red Bank Road it happens in an apartment closet with inches to spare. Either way we swap a dirty filter, check the blower motor, clean the wheel and test the thermostat with a heat call. Terminals get tightened, and the flame sensor, high limit and pressure switch each prove they can stop the furnace. Burners, igniter and flame are read, the heat exchanger is inspected for cracks, and the vent is traced, and then the furnace runs a full cycle while we watch. Any repair we find gets a price first.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const madisonville: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Madisonville',
-        body: 'Gas heats most of Madisonville, while the newer buildings toward Red Bank Road lean electric, a figure that counts heat pumps alongside furnaces. On a gas unit we check the burners, igniter and flame sensor, leak-test the fitting and inspect the heat exchanger and vent. Electric units get elements and sequencers metered, wiring inspected and airflow confirmed. Every furnace is its own line on the quote.',
+        body: 'Gas heats most of Madisonville, while the newer buildings toward Red Bank Road lean electric, a figure that counts heat pumps alongside furnaces. The visit follows the fuel. On a gas unit we check the burners, igniter and flame sensor, leak-test the fitting and inspect the heat exchanger and vent, while electric units get elements and sequencers metered, wiring inspected and airflow confirmed. In a building with several furnaces, every one is its own line on the quote.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Madisonville Book Furnace Maintenance With Us',

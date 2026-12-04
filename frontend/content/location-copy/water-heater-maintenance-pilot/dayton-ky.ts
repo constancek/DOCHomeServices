@@ -12,7 +12,7 @@ export const daytonKy: LocationServiceCopy = {
     },
     {
       q: 'I’m renting an apartment in Dayton. Can I order the water heater service?',
-      a: 'It’s the owner’s heater, so the owner or manager orders it. Write to them about knocking, rust-colored water or moisture in the pan. We service water heaters, not leases. Where a building shares one big heater, its upkeep is up to management.',
+      a: 'It’s the owner’s heater, so the owner or manager orders the service. Write to them about any knocking, rust-colored water or moisture in the pan, so they know what the technician should look at. We service water heaters, not leases, and where a building shares one big heater, its upkeep is up to management in any case.',
     },
   ],
   overrides: {
@@ -27,11 +27,11 @@ export const daytonKy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Dayton',
-        body: 'Our technician connects a hose, opens the spigot and lets the heater empty. Minerals ride in with any water, collect on the tank floor and force the burner or elements to heat through them; you hear it as knocking and feel it as hot water running thin. The anode comes out next. It exists to rust first and save the tank, and a spent one gets a price. The relief valve is opened, closed and watched for drips, then the flame, pilot, flue and gas joint, or elements and thermostats if it’s electric. Old cellar spigots and closet pans get a careful look. Repairs are quoted before anything changes.',
+        body: 'Our technician connects a hose, opens the spigot and lets the heater empty. Minerals ride in with any water, collect on the tank floor and force the burner or elements to heat through them; you hear it as knocking and feel it as hot water running thin. The anode comes out next, since it exists to rust first and save the tank, and a spent one gets a price. The relief valve is opened, closed and watched for drips, and then we check the flame, pilot, flue and gas joint, or the elements and thermostats if it’s electric. Old cellar spigots and closet pans get a careful look, and repairs are quoted before anything changes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spend the money when a heater works but hasn’t been drained in anyone’s memory, when you’ve taken over an old house with no records, when knocking first appears, or when a landlord has a building of closet tanks. Save it when water is coming through the tank itself; that heater needs replacing and draining won’t stop it. Brown hot water or a heater clearly worn out is another time we’ll recommend banking the money for its replacement. Handy owners can crack the spigot and fill a bucket now and then, which keeps the bottom a little cleaner.',
+        body: 'Spend the money when a heater works but hasn’t been drained in anyone’s memory, when you’ve taken over an old house with no records, when knocking first appears, or when a landlord has a building of closet tanks. Save it when water is coming through the tank itself; that heater needs replacing and draining won’t stop it. Brown hot water or a heater clearly worn out is another time we’ll recommend banking the money for its replacement. Between visits, handy owners can crack the spigot and fill a bucket now and then, which keeps the bottom a little cleaner.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Dayton',
@@ -48,7 +48,7 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         q: 'How regularly should the tank be drained?',
-        a: 'Yearly works for most tanks in Dayton. Knocking or rumbling earlier than that is worth a visit sooner, as it means the mineral layer is growing. Landlords can bundle all their units into one week to keep track.',
+        a: 'Yearly works for most tanks in Dayton. If the tank starts knocking or rumbling before the year is up, book a visit sooner, because that sound means the mineral layer is growing. Landlords can bundle all their units into one week, which makes the schedule easier to keep track of.',
       },
       {
         q: 'Can I drain my water heater myself?',

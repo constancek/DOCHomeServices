@@ -4,7 +4,7 @@ export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
     'Off Galbraith Road in North College Hill, drain cleaning most often means a sewer lateral under a postwar yard where trees have grown up beside the pipe. Census figures put the median house at 1952, with half built between 1940 and 1959, and four homes in five stand alone with their own lateral. Kitchen grease and bathroom hair come next. More than four in ten homes are rented, so owners and landlords book while tenants report the clog. The owner signs off on the flat price first.',
   emergencyParagraph:
-    'A main line forcing sewage up through the basement drain or into a tub threatens the health of babies, young kids and anyone with a weakened immune system. Drywall, paneling and carpet keep wicking it the longer it waits. Put a stop to flushing and laundry until the line runs. We reopen most mains the same day, weekends included.',
+    'A main line forcing sewage up through the basement drain or into a tub threatens the health of babies, young kids and anyone with a weakened immune system, and drywall, paneling and carpet keep wicking it the longer it waits. Put a stop to flushing and laundry until the line runs, since every drain used adds to the backup. We reopen most mains the same day, weekends included.',
   commonIntro:
     'Across the postwar blocks between College Hill and Mount Healthy, these drain warnings turn up most in North College Hill.',
   localFaqs: [
@@ -33,15 +33,15 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in North College Hill',
-        body: 'The worst stoppages here form in the main line, because every fixture empties into it and the lateral often runs beneath trees as old as the house. If the tub, the toilet and the basement floor drain all hesitate at once, the main is your problem. On their own, kitchen lines clog more than any single fixture, from pan grease, scraps and disposal mush. Bathroom drains fill with hair stuck in soap film. Pull the hair off the strainer and use a plunger first. Cleaning the full pipe restores flow, removes the debris behind the smell and slows the next buildup.',
+        body: 'The worst stoppages here form in the main line, because every fixture empties into it and the lateral often runs beneath trees as old as the house. If the tub, the toilet and the basement floor drain all hesitate at once, the main is your problem. On their own, kitchen lines clog more than any single fixture, from pan grease, scraps and disposal mush, while bathroom drains fill with hair stuck in soap film, and for those it’s worth pulling the hair off the strainer and trying a plunger first. When that doesn’t clear it, cleaning the full pipe restores flow, removes the debris behind the smell and slows the next buildup.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in North College Hill',
-        body: 'An assessment comes first. If a clog returns or the main runs slow, the camera goes in so we see what’s blocking it and how far out it sits. A cable machine opens a single stuck sink. Hydro jetting, which is high-pressure water, washes grease from the pipe wall and cuts roots, so it suits mains and repeat blockages under older yards. Occasionally the video shows a cracked or sagging stretch, which needs repair, and we tell you so plainly. Each drain is flow-tested before we pack up, and you get prevention tips and an optional yearly cleaning.',
+        body: 'An assessment comes first. If a clog returns or the main runs slow, the camera goes in so we see what’s blocking it and how far out it sits. That tells us which tool fits. A cable machine opens a single stuck sink. Hydro jetting, which is high-pressure water, washes grease from the pipe wall and cuts roots, so it suits mains and repeat blockages under older yards. Occasionally the video shows a cracked or sagging stretch, which needs repair, and we tell you so plainly. Each drain is flow-tested before we pack up, and you get prevention tips and an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in North College Hill',
-        body: 'Chemical openers from the store leave most of a clog in place and open only a sliver. Poured on roots in a lateral, they accomplish next to nothing. What they do manage is corroding pipe while they sit, and the mid-century lines under many houses in this city have worn enough. Leave them on the shelf. We take out the buildup and the roots instead.',
+        body: 'Chemical openers from the store leave most of a clog in place and open only a sliver, and poured on roots in a lateral, they accomplish next to nothing. What they do manage is corroding pipe while they sit, and the mid-century lines under many houses in this city have worn enough already. Leave them on the shelf and let us take out the buildup and the roots instead.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in North College Hill Choose Us for Drain Cleaning',

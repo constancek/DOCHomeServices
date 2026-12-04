@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sharonville: LocationServiceCopy = {
   localParagraph:
-    'Sharonville homes are newer than most around Cincinnati, and that changes the furnace work. Census figures put the median home at 1974, so we see plenty of 1980s and 1990s gas furnaces with their original parts wearing out. More than a third of homes heat with electricity, which here usually means an electric furnace or heat pump, often in the city’s apartment buildings. The city says about one in five properties sits in the FEMA floodplain. You get the diagnosis and a set price before we start.',
+    'Sharonville homes are newer than most around Cincinnati, and that changes the furnace work. Census figures put the median home at 1974, so we see plenty of 1980s and 1990s gas furnaces with their original parts wearing out. More than a third of homes heat with electricity, which here usually means an electric furnace or heat pump, often in the city’s apartment buildings. Location plays a part as well, since the city says about one in five properties sits in the FEMA floodplain, and we keep that in mind when a basement furnace acts up. You get the diagnosis and a set price before we start.',
   emergencyParagraph:
-    'Sharonville logs about 100 nights a year at or below freezing (NOAA normals for CVG). Lose the furnace on one of those and babies, older family members and anyone sick feel it first, and a long cold snap can freeze pipes. Gas furnace, electric furnace or heat pump, most Sharonville repairs happen the same day, weekends included.',
+    'Sharonville logs about 100 nights a year at or below freezing (NOAA normals for CVG). Lose the furnace on one of those and babies, older family members and anyone sick feel it first, and a long cold snap can freeze pipes. Whether you have a gas furnace, an electric furnace or a heat pump, most repairs in Sharonville happen the same day, weekends included.',
   commonIntro:
     'Most Sharonville heating calls involve 1970s to 1990s houses and apartment buildings with gas or electric furnaces. These come up most:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const sharonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Plenty of Sharonville no-heat calls come down to a five-minute fix. The thermostat should read heat, with fresh batteries. The furnace switch, which looks like a light switch, should be on, and so should the breaker. A dirty filter goes in the trash. Press the furnace door firmly closed, since a loose panel keeps many units off. If heat returns, we’re not needed. Catch a whiff of gas and you touch no switch and relight nothing; get outside and call the gas company from there. A carbon monoxide alarm means everyone outside first. Call us when the furnace keeps quitting, blows cold or grinds. We test, price and recheck.',
+        body: 'Plenty of no-heat calls in Sharonville come down to a five-minute fix. The thermostat should read heat, with fresh batteries, and the furnace switch, which looks like a light switch, should be on, along with the breaker. A dirty filter goes in the trash. Press the furnace door firmly closed, since a loose panel keeps many units off. If heat returns, we’re not needed. Catch a whiff of gas and you touch no switch and relight nothing. Get outside and call the gas company from there. A carbon monoxide alarm means everyone outside first. Call us when the furnace keeps quitting, blows cold or grinds, and we test, price and recheck.',
       },
       {
         title: 'Repair or Replace Your Furnace in Sharonville?',
-        body: 'We go by the furnace we find. Many Sharonville homes still run a 1980s or 1990s furnace, and a new igniter or blower capacitor on one of those can still be a fair repair. Repeat failures, rust eating through the cabinet or a cracked heat exchanger change that, and the cracked heat exchanger is a carbon monoxide danger before it is a cost question. A replacement needs a city permit, which we take care of. With electric heat, a Duke Energy Ohio bill that rises while the weather holds steady usually means the backup heat strips are carrying the load the heat pump should.',
+        body: 'We go by the furnace we find. Many Sharonville homes still run a 1980s or 1990s furnace, and a new igniter or blower capacitor on one of those can still be a fair repair. Repeat failures, rust eating through the cabinet or a cracked heat exchanger change that, and the cracked heat exchanger is a carbon monoxide danger before it is a cost question. A replacement needs a city permit, which we take care of. Homes on electric heat have their own warning sign: a Duke Energy Ohio bill that rises while the weather holds steady usually means the backup heat strips are carrying the load the heat pump should.',
       },
     ],
     whyTitle: 'Why Sharonville Homeowners and Landlords Call Us',
     whyParagraph:
-      'Gas or electric, house or apartment, we fix Sharonville furnaces at a flat-rate price you see first, with no overtime charge. Our technicians are licensed and insured, and the company has been family owned since 1993.',
+      'Gas or electric, house or apartment, we fix furnaces in Sharonville at a flat-rate price you see first, with no overtime charge. Our technicians are licensed and insured, and the company has been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much will my Sharonville furnace repair cost?',
-        a: 'That waits until we know what failed. A flame sensor cleaning is a small job; an inducer motor on an older Sharonville furnace is a bigger one. After testing you get a single flat-rate price, and nothing happens until you say yes. A Saturday or Sunday visit costs what a Tuesday one does.',
+        a: 'That waits until we know what failed. A flame sensor cleaning is a small job, while an inducer motor on an older furnace in Sharonville is a bigger one. After testing you get a single flat-rate price, and nothing happens until you say yes. A Saturday or Sunday visit costs what a Tuesday one does.',
       },
       {
         q: 'Should I replace a 1990s furnace in Sharonville?',
@@ -50,7 +50,7 @@ export const sharonville: LocationServiceCopy = {
       },
       {
         q: 'Why is my Sharonville furnace blowing cold air?',
-        a: 'Thermostat on heat, new filter in. On gas, cold air usually means the burners won’t stay lit. A heat pump blowing cool for a minute during defrost is normal. If you rent in Sharonville, ORC 5321.04 makes the landlord keep supplied heat working, so tell them first. We fix furnaces, not leases.',
+        a: 'Start by setting the thermostat to heat and putting in a new filter. On gas, cold air usually means the burners won’t stay lit, while a heat pump blowing cool for a minute during defrost is normal. If you rent in Sharonville, ORC 5321.04 makes the landlord keep supplied heat working, so tell them first. We fix furnaces, not leases.',
       },
     ],
   },

@@ -31,11 +31,11 @@ export const milford: LocationServiceCopy = {
       },
       {
         title: 'Garage Lighting Layouts in Milford',
-        body: 'Hanging a stronger bulb in the old spot leaves you bent over the bench in your own silhouette. Spacing several fixtures over the rafters cures that, so the car, the bench and the shelving each get their own pool of light. Many garages near the river hold bikes, a mower and a hobby table, so the layout serves each one. Better coverage shows extension cords across the concrete and the kitchen step, which matters with arms full. Expect a few hours on site for a typical job, depending on fixtures and wiring.',
+        body: 'Hanging a stronger bulb in the old spot leaves you bent over the bench in your own silhouette, because one light behind you still throws your shadow onto the work. Spacing several fixtures over the rafters cures that, so the car, the bench and the shelving each get their own pool of light. Many garages near the river hold bikes, a mower and a hobby table as well, and the layout is planned to serve each one. Even coverage also shows the extension cords lying across the concrete and the edge of the kitchen step, which matters when you come in with your arms full. Expect a few hours on site for a typical job, depending on the fixtures and wiring.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Milford',
-        body: 'Out by the overhead door, the drive and the alley, weather-rated fixtures with motion-activated heads make coming home late simpler. Where the garage rides on an old shared circuit, a dedicated circuit gets priced before we start, and tool outlets fitted that day spare a second permit. Any garage wiring that sat in floodwater is tested before it is switched back on. National Inspection Corporation (NIC) administers electrical permits for the city, and we pull them.',
+        body: 'Out by the overhead door, the drive and the alley, weather-rated fixtures with motion-activated heads make coming home late simpler. Inside, where the garage rides on an old shared circuit, a dedicated circuit gets priced before we start, and tool outlets fitted that same day spare a second permit. Any garage wiring that sat in floodwater is tested before it is switched back on. On the paperwork side, National Inspection Corporation (NIC) administers electrical permits for the city, and we pull them for you.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Milford Choose Us for Garage Lighting',

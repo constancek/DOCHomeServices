@@ -27,7 +27,7 @@ export const ludlow: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Ludlow',
-        body: 'Most rooms in an older house in Ludlow were lit for one bulb overhead, and that rarely matches how people use them now. Along the kitchen counters and above the sink goes task light. The parlor or living room gets a layered plan, a soft overall glow plus accent light on a mantel, built-in shelves or the chair nearest the window. A staircase should be lit top to bottom, not just at the landing. Bedrooms and baths get fixtures that sit well in an old river house. If a fixture runs hot or a switch buzzes, turn it off and give us a call.',
+        body: 'Most rooms in an older house in Ludlow were lit for one bulb overhead, and that rarely matches how people use them now. Along the kitchen counters and above the sink goes task light. The parlor or living room gets a layered plan, a soft overall glow plus accent light on a mantel, built-in shelves or the chair nearest the window. A staircase should be lit top to bottom, not just at the landing. Bedrooms and baths get fixtures that sit well in an old river house. If an existing fixture runs hot or a switch buzzes, though, don’t wait for the new plan: turn it off and give us a call.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Ludlow',
@@ -35,7 +35,7 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Ludlow',
-        body: 'Many fixtures in the older houses by the river still take inefficient bulbs, and a kitchen or front room in Ludlow may glow from supper to bedtime. Swapping to LED fixtures cuts the electricity drawn and stretches the time between bulb changes on those old plaster ceilings, so upkeep drops. We pick fixtures that look at home in an older river house.',
+        body: 'Many fixtures in the older houses by the river still take inefficient bulbs, and a kitchen or front room in Ludlow may glow on them from supper to bedtime. Swapping to LED fixtures cuts the electricity drawn over those long evenings and stretches the time between bulb changes on the old plaster ceilings, so upkeep drops too, and we pick fixtures that look at home in an older river house.',
       },
     ],
     whyTitle: 'Why Old-House Owners in Ludlow Choose Us for Indoor Lighting',
@@ -44,7 +44,7 @@ export const ludlow: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does indoor lighting installation cost in Ludlow?',
-        a: 'Old river houses vary, so the price does too. It turns on your fixture choices, what the ceiling and switch boxes look like when opened, whether a fresh circuit or new wiring is needed, and the number of rooms. You see one flat rate before we start. Financing is available for qualifying homeowners.',
+        a: 'Old river houses vary, so the price does too. It turns on your fixture choices, what the ceiling and switch boxes look like once opened, whether a fresh circuit or new wiring is needed, and how many rooms are involved. Once we know those, you see one flat rate before we start, and qualifying homeowners can spread it out with financing.',
       },
       {
         q: 'How should each room in an old house in Ludlow be lit?',

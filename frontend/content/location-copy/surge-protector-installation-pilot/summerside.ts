@@ -35,7 +35,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Summerside',
-        body: 'Our first step is confirming the panel has a vacant slot and a workable mounting spot for the device. If the panel is crowded or failing, it gets fixed before anything else, with Electrical Panel Replacement as the fallback, and the decision is yours. The work meets code and the maker’s instructions. Because Union Township has no incorporated towns, Clermont County Building Inspection reviews and inspects electrical work here, and we take out that permit.',
+        body: 'Our first step is confirming the panel has a vacant slot and a workable mounting spot for the device, since a surge protector needs both. If the panel is crowded or failing, it gets fixed before anything else, with Electrical Panel Replacement as the fallback, and the decision is yours. The installation itself meets code and the maker’s instructions. Because Union Township has no incorporated towns, Clermont County Building Inspection reviews and inspects electrical work here, so we take out that permit with the county.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Summerside Choose Us for Surge Protection',

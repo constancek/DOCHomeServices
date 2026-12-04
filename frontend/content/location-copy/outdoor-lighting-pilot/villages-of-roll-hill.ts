@@ -35,7 +35,7 @@ export const villagesOfRollHill: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in the Villages of Roll Hill',
-        body: 'Cable on this hilltop takes rain, snow and roughly 100 nights a year at or below freezing in NOAA normals, so it is outdoor-rated, sealed at every splice and GFCI-protected. New circuits and buried runs are balanced so the load stays even and no fixture flickers. Inside the City of Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file with them whenever the job requires it. Management sees the cost first.',
+        body: 'Cable on this hilltop takes rain, snow and roughly 100 nights a year at or below freezing in NOAA normals, so it is outdoor-rated, sealed at every splice and GFCI-protected. New circuits and buried runs are balanced so the load stays even and no fixture flickers. Inside the City of Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, and we file with them whenever the job requires it, with management seeing the cost before any of that work begins.',
       },
     ],
     whyTitle: 'Why Property Managers and Owners in the Villages of Roll Hill Choose Us for Outdoor Lighting',

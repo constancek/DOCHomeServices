@@ -27,20 +27,20 @@ export const burlington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Burlington',
-        body: 'Open floor plans are the norm in houses built since the 1990s, and a living area that big needs a wider span and a stronger airflow rating than any bedroom. Great rooms and two-story foyers take a down rod so the blades sit low enough to feel. Bonus rooms over the garage often have a low or sloping ceiling, which means a hugger or an angled canopy. A bedroom with just one ceiling fixture can trade it for a fan with a light. Covered patios and decks need a weather-rated fan.',
+        body: 'Open floor plans are the norm in houses built since the 1990s, and a living area that big needs a wider span and a stronger airflow rating than any bedroom. Ceiling height matters as much as size: great rooms and two-story foyers take a down rod so the blades sit low enough to feel, while bonus rooms over the garage often have a low or sloping ceiling that calls for a hugger or an angled canopy. In a bedroom with just one ceiling fixture, that fixture can trade places with a fan that carries a light. Out on covered patios and decks, the fan has to be weather-rated.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Burlington',
-        body: 'Newer fans hand the owner more to try. Snug the blade screws and bracket, clip on the weights from the balancing kit if a wobble stays, and drop a new battery in the remote; many remotes also need re-pairing with the receiver, per the fan’s manual. Click the pull chain through each setting, make sure the wall switch is on, and change the direction toggle each spring and fall. Bring in a licensed electrician when the box lacks a fan rating, when wiring or a switch is new, when the ceiling is tall, or when the motor hums, smells hot or makes lights flicker. Recessed Lighting is ours too.',
+        body: 'Newer fans hand the owner more to try before calling anyone. Snug the blade screws and bracket, clip on the weights from the balancing kit if a wobble stays, and drop a new battery in the remote; many remotes also need re-pairing with the receiver, per the fan’s manual. If the fan still won’t respond, click the pull chain through each setting and make sure the wall switch is on, and keep changing the direction toggle each spring and fall. Bring in a licensed electrician when the box lacks a fan rating, when wiring or a switch is new, when the ceiling is tall, or when the motor hums, smells hot or makes lights flicker. If you are planning Recessed Lighting as well, that is ours too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Burlington',
-        body: 'Most houses here run on electric heat, and that warmth still floats up and hangs under a great-room ceiling. Reverse the fan for winter and keep it at the slowest setting. It sends the warm air back down the walls without a chill, keeps floor and ceiling closer in temperature, and lightens the load on the heating system. Hung and balanced right, a fan is safe in both seasons.',
+        body: 'Most houses here run on electric heat, and that warmth still floats up and hangs under a great-room ceiling. Reversing the fan for winter and keeping it at the slowest setting sends the warm air back down the walls without a chill, keeps floor and ceiling closer in temperature, and lightens the load on the heating system. Hung and balanced right, a fan is safe in both seasons.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Ceiling Fans',
     whyParagraph:
-      'A newer house can hide a plain light box where somebody added a fan later. A licensed electrician checks for that and the wiring, tells you when balancing will do, and anchors and wires to code at a fixed price.',
+      'A newer house can hide a plain light box where somebody added a fan later, so a licensed electrician checks for that and looks over the wiring. If balancing will cure the wobble, you hear that, and if not, the fan is anchored and wired to code at a fixed price.',
     sharedFaqs: [
       {
         q: 'How do you price a ceiling fan installation in Burlington?',

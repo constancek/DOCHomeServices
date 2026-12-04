@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
-    'Columbia-Tusculum holds some of the oldest houses in Cincinnati, and plenty were wired before anyone grounded a circuit. Across the wider area, Census figures date 922 of 1,940 homes to 1939 or earlier. A house from that era can still have knob-and-tube or cloth-jacketed wire running to two-prong outlets. The newer infill homes on the hillsides mostly call us for an addition. Our first step is a full test, and if the system passes, you hear that. The scope and fixed price come in writing before plaster is touched.',
+    'Columbia-Tusculum holds some of the oldest houses in Cincinnati, and plenty were wired before anyone grounded a circuit. Across the wider area, Census figures date 922 of 1,940 homes to 1939 or earlier. A house from that era can still have knob-and-tube or cloth-jacketed wire running to two-prong outlets, while the newer infill homes on the hillsides mostly call us for an addition. Either way, our first step is a full test, and if the system passes, you hear that. The scope and fixed price come in writing before plaster is touched.',
   commonIntro:
     'In the painted houses on the hillsides and the older streets near Delta Avenue in Columbia-Tusculum, these are the signs that come up:',
   localFaqs: [
@@ -27,15 +27,15 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Columbia-Tusculum',
-        body: 'Grounding tends to be the biggest improvement in a house this age. Knob-and-tube never had a ground wire, its rubber insulation crumbles over time, and its splices work loose. Electrical faults are a leading source of house fires, so that matters. New wire takes the worn runs out, more circuits keep each one from overheating, and the whole house meets current code. You end up with grounded outlets for computers and appliances, capacity for central air or a heat pump, and wiring that handles smart controls and new fixtures. Buyers in a historic neighborhood notice that too.',
+        body: 'Grounding tends to be the biggest improvement in a house this age. Knob-and-tube never had a ground wire, its rubber insulation crumbles over time, and its splices work loose, which matters because electrical faults are a leading source of house fires. New wire takes the worn runs out, more circuits keep each one from overheating, and the whole house meets current code. You end up with grounded outlets for computers and appliances, capacity for central air or a heat pump, and wiring that handles smart controls and new fixtures. Buyers in a historic neighborhood notice that too.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Columbia-Tusculum',
-        body: 'Readings settle it, not the date carved over the door. Sometimes only the parlor is still on old wire, the back porch circuit has failed, or the kitchen wants lines of its own, and some owners simply want three-prong grounded receptacles. Those are modest jobs. If the old system still feeds most rooms, we write up both options, everything or just the failed parts, and the larger one covers fresh breakers, an evened-out load and a bigger panel when the existing box has no room. You choose. A GFCI that has tripped outdoors or in a bath can kill other receptacles, so press its reset first.',
+        body: 'Readings settle it, not the date carved over the door. Sometimes only the parlor is still on old wire, the back porch circuit has failed, or the kitchen wants lines of its own, and some owners simply want three-prong grounded receptacles. Those are modest jobs. If the old system still feeds most rooms, we write up both options, everything or just the failed parts, and the larger one covers fresh breakers, an evened-out load and a bigger panel when the existing box has no room. You choose. If receptacles have simply gone dead, look first for a GFCI that has tripped outdoors or in a bath, since it can kill other receptacles, and press its reset.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Columbia-Tusculum',
-        body: 'Households rarely move out for this. The crew closes up each room before starting on the next, and you get word before any breaker goes off. Old plaster calls for a light hand, so every planned opening is listed on paper ahead of time. Inspection Bureau, Inc. (IBI) handles electrical permits for city addresses, and our office files with them and books the inspector for the last day.',
+        body: 'Households rarely move out for this, because the crew closes up each room before starting on the next and you get word before any breaker goes off. Old plaster calls for a light hand, so every planned opening is listed on paper ahead of time and nothing gets cut that you haven’t seen. Inspection Bureau, Inc. (IBI) handles electrical permits for city addresses, and our office files with them and books the inspector for the last day.',
       },
     ],
     whyTitle: 'Why Homeowners in Columbia-Tusculum Choose Us for Home Rewiring',

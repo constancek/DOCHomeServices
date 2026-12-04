@@ -8,7 +8,7 @@ export const eastWalnutHills: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you redo the lighting inside a condo in East Walnut Hills?',
-      a: 'Yes. Inside a unit we work off the boxes and circuits that already serve it, and we say plainly if a new run would be needed. Read your association rules before booking, since some towers want advance notice of electrical work. Then we lay out counter light for the kitchen and quote it.',
+      a: 'Yes. Inside a unit we work off the boxes and circuits that already serve it, and we say plainly if a new run would be needed. Before booking, read your association rules, since some towers want advance notice of electrical work and that notice is easier to give early. With the building’s rules cleared, we lay out counter light for the kitchen and quote it.',
     },
     {
       q: 'Will new fixtures work on the plaster ceilings of an old house in East Walnut Hills?',
@@ -31,11 +31,11 @@ export const eastWalnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in East Walnut Hills',
-        body: 'What a room is for decides how it should be lit, and in East Walnut Hills, rooms vary widely. A condo great room looks best with a soft wash from above plus a few accent beams on artwork or built-in shelving. An older house might keep its dining room chandelier while the kitchen gains recessed cans over the prep counters. A basement turned den or home gym needs light that reaches wall to wall. We draft a custom plan that respects the character of each space. When a light dies, a new bulb and a look at the breaker come first.',
+        body: 'What a room is for decides how it should be lit, and in East Walnut Hills, rooms vary widely. A condo great room looks best with a soft wash from above plus a few accent beams on artwork or built-in shelving. An older house might keep its dining room chandelier while the kitchen gains recessed cans over the prep counters. A basement turned den or home gym needs light that reaches wall to wall. We draft a custom plan that respects the character of each space. A room that simply went dark is a smaller matter, though: when a light dies, a new bulb and a look at the breaker come first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in East Walnut Hills',
-        body: 'Houses near Madison Road built before the war often conceal ceiling boxes lacking a grounding conductor, limiting which fixtures can safely hang. The switch boxes there seldom have a neutral, so plenty of smart switches won’t wake up. Either can be corrected, far more simply before fixtures land on the porch. We watch how the room is used, plan the wiring, install, then test. Where a room calls for fresh cable or a circuit of its own, the reason and the price come first. Connections meet current code, and Inspection Bureau, Inc. (IBI) reviews city electrical permits, which we file when needed.',
+        body: 'Houses near Madison Road built before the war often conceal ceiling boxes lacking a grounding conductor, limiting which fixtures can safely hang. The switch boxes there seldom have a neutral, so plenty of smart switches won’t wake up. Either can be corrected, and far more simply before fixtures land on the porch, so planning comes ahead of shopping: we watch how the room is used, plan the wiring, install, then test. Where a room calls for fresh cable or a circuit of its own, the reason and the price come first. Connections meet current code, and Inspection Bureau, Inc. (IBI) reviews city electrical permits, which we file when needed.',
       },
       {
         title: 'Energy-Efficient Indoor Lighting in East Walnut Hills',

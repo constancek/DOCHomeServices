@@ -4,7 +4,7 @@ export const mountAdams: LocationServiceCopy = {
   localParagraph:
     'On Mount Adams the heater is usually in an older home, a double or a small apartment building on the hill. Census figures show 50.2% of homes here were built in 1939 or earlier and 66.1% are rented. Older houses keep the tank in a basement or under the stairs, with aging flue pipe and shutoff valves, while doubles often have two heaters side by side. Gas service is common. We pin down what failed and give you a flat price before the work begins.',
   emergencyParagraph:
-    'Leaking tank: shut the cold-water valve above it, then the gas valve or breaker. Gas in the air: go outside, touch nothing electrical, relight nothing, and phone the gas company. Carbon monoxide alarm: out of the house first. A home with a baby, an older relative or someone ill needs hot water back. Most calls are same day, weekends too.',
+    'If the tank is leaking, shut the cold-water valve above it, then the gas valve or breaker. If you smell gas, go outside, touch nothing electrical, relight nothing, and phone the gas company. If a carbon monoxide alarm sounds, get everyone out of the house first. Once everyone is safe, a home with a baby, an older relative or someone ill needs hot water back, and most calls are same day, weekends too.',
   commonIntro:
     'Mount Adams has old houses, doubles and small apartment buildings, each with its own heater setup. These calls come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const mountAdams: LocationServiceCopy = {
     },
     {
       q: 'I rent on Mount Adams and the hot water stopped. What now?',
-      a: 'Write to your landlord and keep the message. Ohio’s ORC 5321.04 holds owners to keeping supplied appliances in good and safe working order and to providing reasonable hot water. Many Mount Adams doubles have a heater per side, so say which unit is out. We fix water heaters, not leases.',
+      a: 'Write to your landlord and keep the message. Ohio’s ORC 5321.04 holds owners to keeping supplied appliances in good and safe working order and to providing reasonable hot water. Many doubles on Mount Adams have a heater per side, so say which unit is out. We fix water heaters, not leases, so the owner is the one who books us.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Water Heater Needs Repair, and When It Doesn’t',
-        body: 'On Mount Adams, the easy checks come first. A tank that several showers emptied reheats on its own; give it time. The temperature dial on a heater squeezed under a stair gets knocked by whatever is stored there. An electric heater can lose its breaker. On a gas heater, the supply valve may be shut or the pilot out; relight from the label’s directions, never with any gas smell. Beyond those, book us: water collecting at the base, rusty or sulfur-smelling hot water, a rumbling tank, scorched metal near the burner, or a relief valve discharging repeatedly. We diagnose, quote, repair on approval and retest.',
+        body: 'On Mount Adams, the easy checks come first. A tank that several showers emptied reheats on its own, so give it time. The temperature dial on a heater squeezed under a stair gets knocked by whatever is stored there, and an electric heater can lose its breaker. On a gas heater, the supply valve may be shut or the pilot out; relight from the label’s directions, never with any gas smell. Beyond those checks, book us for water collecting at the base, rusty or sulfur-smelling hot water, a rumbling tank, scorched metal near the burner, or a relief valve discharging repeatedly. We diagnose, quote, repair on approval and retest.',
       },
       {
         title: 'Repair or Replace Your Water Heater in Mount Adams?',
@@ -46,7 +46,7 @@ export const mountAdams: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my water heater on Mount Adams?',
-        a: 'A dry tank with one dead part gets repaired. Water seeping from the shell means replacement, and with heaters tucked under stairs here, catch it before it reaches the floor. Read the label date for us. We explain the fault and give you a price for each route.',
+        a: 'A dry tank with one dead part gets repaired. Water seeping from the shell means replacement, and with heaters tucked under stairs here, it pays to catch it before it reaches the floor. Reading the label date for us when you call helps, and we explain the fault and give you a price for each route.',
       },
       {
         q: 'Why is my hot water running out early, or missing completely?',

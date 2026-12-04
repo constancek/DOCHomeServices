@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in Crescent Springs',
-        body: 'Age, airflow and venting of the fan itself decide it, not the building’s age. Many homes in Crescent Springs date from the 1980s and 1990s, and their fans have had a long run. Where the housing is firm and the duct reaches open air, a fresh motor, a tightened connection or a new switch is often enough. Where the fan was too small from the start or put in badly, a properly sized replacement finally clears the room and ends the string of repairs. Our advice comes from weighing airflow, venting, safety and cost together, and we explain it before any work.',
+        body: 'Age, airflow and venting of the fan itself decide it, not the building’s age. Many homes in Crescent Springs date from the 1980s and 1990s, so their fans have had a long run, but the fix still depends on what we find. Where the housing is firm and the duct reaches open air, a fresh motor, a tightened connection or a new switch is often enough. Where the fan was too small from the start or put in badly, a properly sized replacement finally clears the room and ends the string of repairs. Our advice comes from weighing airflow, venting, safety and cost together, and we explain it before any work.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Crescent Springs',
@@ -35,12 +35,12 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Crescent Springs',
-        body: 'In the compact condo kitchens of Crescent Springs, steam, heat and grease from a frying pan have only a short trip to the cupboard doors and counters. We get tired kitchen exhaust fans pulling again, replace the ones that have failed and duct them outdoors where the building lets us. Air that leaves the room makes cooking more comfortable and means less wiping down. Owners can book us directly, and residents of managed buildings start with the office.',
+        body: 'In the compact condo kitchens of Crescent Springs, steam, heat and grease from a frying pan have only a short trip to the cupboard doors and counters. We get tired kitchen exhaust fans pulling again, replace the ones that have failed and duct them outdoors where the building lets us, because air that leaves the room makes cooking more comfortable and means less wiping down afterward. Owners can book us directly, and residents of managed buildings start with the office.',
       },
     ],
     whyTitle: 'Why Homeowners and Residents in Crescent Springs Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians measure the fan’s pull and find where its duct ends before quoting. If a repair keeps your fan, that’s our advice. A new fan goes in wired and vented to code, at the price you approved.',
+      'Our licensed electricians measure the fan’s pull and find where its duct ends before quoting. When a repair will keep your current fan working, that is what we recommend, and when it won’t, a new fan goes in wired and vented to code at the price you approved.',
     sharedFaqs: [
       {
         q: 'What does exhaust fan work cost in Crescent Springs?',

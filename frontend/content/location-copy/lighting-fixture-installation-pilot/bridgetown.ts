@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const bridgetown: LocationServiceCopy = {
   localParagraph:
-    'On the streets off Bridgetown Road, the usual request is more light for a hallway still lit by one frosted dome or a living room with no ceiling fixture. Two homes in five went up during the 1940s and 1950s, and the median sits at 1962 in Census figures, so builders here often gave each room a single light and stopped. Nearly nine in ten houses are lived in by their owners. A box check and a ground test come first, followed by a price you sign off on.',
+    'On the streets off Bridgetown Road, the usual request is more light for a hallway still lit by one frosted dome or a living room with no ceiling fixture. Two homes in five went up during the 1940s and 1950s, and the median sits at 1962 in Census figures, so builders here often gave each room a single light and stopped. Nearly nine in ten houses are lived in by their owners, so most calls come straight from the homeowner. A box check and a ground test come first, followed by a price you sign off on.',
   commonIntro:
     'Postwar houses across Bridgetown keep handing us the same few lighting jobs.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Bridgetown',
-        body: 'Lots of houses in Bridgetown still carry the glass domes and flush mounts from the day they were finished, and changing them brightens a room in an afternoon. When a light quits, try a new bulb, flick the switch and reset the breaker if it tripped. An old dimmer paired with LED bulbs can buzz, so it may need trading for an LED-rated one. Once the old fixture is off, we check the box, the insulation and the ground. Code gaps are fixed, the new fixture is screwed home and we test it before leaving.',
+        body: 'Lots of houses in Bridgetown still carry the glass domes and flush mounts from the day they were finished, and changing them brightens a room in an afternoon. If a light quits, try a new bulb, flick the switch and reset the breaker if it tripped, and know that an old dimmer paired with LED bulbs can buzz and may need trading for an LED-rated one. When we do the swap, we check the box, the insulation and the ground once the old fixture is off. Code gaps are fixed, the new fixture is screwed home and we test it before leaving.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Bridgetown',

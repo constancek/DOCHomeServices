@@ -27,7 +27,7 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Dillonvale',
-        body: 'We start at the drain valve, gently on a 1950s install, then empty and rinse the tank. Heated water gives up minerals that settle on the tank floor; the burner has to fire through that layer, which is the rumble and the early fade in hot water. The anode rod, the piece that corrodes in place of the tank, is pulled next, with a quote if it’s spent. Then the relief valve gets lifted and its discharge pipe traced. On gas we look over burner, pilot, flue connector and fitting; on electric, elements and thermostats. Shutoff and supply connections too. Nothing gets replaced without your yes.',
+        body: 'We start at the drain valve, gently on a 1950s install, then empty and rinse the tank. Heated water gives up minerals that settle on the tank floor, and the burner has to fire through that layer, which causes the rumble and the early fade in hot water. Next we pull the anode rod, the piece that corrodes in place of the tank, and quote a new one if it’s spent. Then the relief valve gets lifted and its discharge pipe traced. On gas we look over the burner, pilot, flue connector and fitting; on electric, the elements and thermostats. The shutoff and supply connections get checked too, and nothing gets replaced without your yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -40,7 +40,7 @@ export const dillonvale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dillonvale Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Most of what we see in Dillonvale is a basement tank in a 1940s or 1950s house. Licensed and insured technicians, family owned since 1993, and a flat rate you approve before anything is done.',
+      'Most of what we see in Dillonvale is a basement tank in a 1940s or 1950s house, and our licensed and insured technicians know that setup well. We have been family owned since 1993, and you approve a flat rate before anything is done.',
     sharedFaqs: [
       {
         q: 'How much does a water heater service cost in Dillonvale?',

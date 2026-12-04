@@ -31,11 +31,11 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Alexandria',
-        body: 'Most jobs in Alexandria are a lone wall unit plus one condenser serving the bonus room or basement. Two or three trouble rooms can share a bigger condenser as multi-zone. We calculate every room’s own heat gain for July, because oversizing makes a unit cut out early and leaves things muggy. Wall units go up near the ceiling, away from bookcases. The condenser rests on a level composite pad or bracket, copper lines and the drain leave through one sleeved opening, every system receives its own breaker, and we take care of the paperwork.',
+        body: 'Most jobs in Alexandria are a lone wall unit plus one condenser serving the bonus room or basement, though two or three trouble rooms can share a bigger condenser as multi-zone. Either way, we calculate every room’s own heat gain for July, because oversizing makes a unit cut out early and leaves things muggy. Wall units go up near the ceiling, away from bookcases that would block their air. Outside, the condenser rests on a level composite pad or bracket, copper lines and the drain leave through one sleeved opening, every system receives its own breaker, and we take care of the paperwork.',
       },
       {
         title: 'Financing a Mini-Split in Alexandria',
-        body: 'Financing is offered for ductless work across Alexandria. Applying gets an immediate credit answer, and paying it down early never adds a fee. Because you okay our fixed number before anyone drills, what you borrow equals what we quoted. That makes it easier to finish the bonus room this June instead of saving through another season. Renters should raise it with the owner, since we install mini-splits, not leases.',
+        body: 'Financing is offered for ductless work across Alexandria, with an immediate credit answer when you apply and no fee for paying it down early. Because you okay our fixed number before anyone drills, what you borrow equals what we quoted, which makes it easier to finish the bonus room this June instead of saving through another season. Renters should raise it with the owner, since we install mini-splits, not leases.',
       },
     ],
     whyTitle: 'Why Homeowners in Alexandria Choose Us for Mini-Split Installation',

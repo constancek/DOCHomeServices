@@ -27,7 +27,7 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Dry Run',
-        body: 'Basements in Dry Run tend to be open, which makes the work quicker. Your filter is looked at and swapped. The blower gets a motor check and its wheel brushed and vacuumed clean. Thermostat and furnace controls are tested together. Wiring connections get tightened and every safety device proven, the limit switch, flame sensor and pressure switch among them. Then the ignition: we watch the igniter bring the burners up, read the flame, and inspect the heat exchanger for any crack. The flue gets followed to its vent. One complete heating cycle ends it, and any fix is priced for your yes before it happens.',
+        body: 'Basements in Dry Run tend to be open, which makes the work quicker. We start with your filter, looking at it and swapping it, then check the blower motor and brush and vacuum its wheel clean. Thermostat and furnace controls are tested together, wiring connections get tightened, and every safety device is proven, the limit switch, flame sensor and pressure switch among them. Then comes the ignition: we watch the igniter bring the burners up, read the flame and inspect the heat exchanger for any crack, then follow the flue to its vent. One complete heating cycle ends the visit, and any fix we find is priced for your yes before it happens.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Dry Run',
-        body: 'Gas fires most furnaces in Dry Run. On those we go through burners, igniter and flame sensor, test the gas connection for leaks, look inside the heat exchanger and make sure the venting draws. The smaller electric group gets a different checklist: heating elements, the sequencers that bring them on in stages, wiring, and the airflow over all of it. Electric heat that turns out to be a heat pump gets its own visit.',
+        body: 'Gas fires most furnaces in Dry Run, and on those we go through burners, igniter and flame sensor, test the gas connection for leaks, look inside the heat exchanger and make sure the venting draws. The smaller electric group gets a different checklist: heating elements, the sequencers that bring them on in stages, wiring, and the airflow over all of it. Some electric heat turns out to be a heat pump, and that gets its own visit.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Book Furnace Maintenance With Us',

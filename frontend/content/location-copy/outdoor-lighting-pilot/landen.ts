@@ -35,7 +35,7 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Landen',
-        body: 'Wiring outdoors here has to outlast a January low around 23°F, per NOAA, plus the freeze-thaw that follows. We lay cable listed for direct burial, seal connectors, add GFCI protection and pull a dedicated circuit when the load needs one, sizing the transformer so the far corner of the lawn glows like the near one. Trenching and interior switches are priced first. Warren County Building Department enforces electrical code in Deerfield Township, and we arrange any permit it requires.',
+        body: 'Wiring outdoors here has to outlast a January low around 23°F, per NOAA, plus the freeze-thaw that follows. We lay cable listed for direct burial, seal connectors, add GFCI protection and pull a dedicated circuit when the load needs one, sizing the transformer so the far corner of the lawn glows like the near one. Any trenching and interior switches are priced before we start, and because Warren County Building Department enforces electrical code in Deerfield Township, we arrange any permit it requires.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Outdoor Lighting',

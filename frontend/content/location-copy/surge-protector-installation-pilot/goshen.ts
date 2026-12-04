@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const goshen: LocationServiceCopy = {
   localParagraph:
-    'Goshen has two kinds of housing. The crossroads core on State Route 28 is mostly 1950s or older, while across the township the Census Bureau’s typical house dates to 1983, and roughly one in four went up after 2000. Over half the township heats with electricity, so a heat pump or electric furnace is often the priciest target. Manufactured homes get the same look at the breaker box. That look comes first, then a set price, and we’ll say so if strips will do.',
+    'Goshen has two kinds of housing. The crossroads core on State Route 28 is mostly 1950s or older, while across the township the Census Bureau’s typical house dates to 1983, and roughly one in four went up after 2000. Over half the township heats with electricity, so a heat pump or electric furnace is often the priciest target, and manufactured homes get the same look at the breaker box as any other house. That look comes first, then a set price, and we’ll say so if strips will do.',
   commonIntro:
     'Across Goshen Township, from older houses near the crossroads to newer subdivisions and manufactured homes, these four signs are the ones we hear about.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const goshen: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Goshen',
-        body: 'Renting in Goshen, or owning little more than a big TV and a home desktop, usually means you can skip the electrician and buy two decent strip protectors. A breaker-box device starts to make sense once the house runs a heat pump or central air, a furnace, a fridge and washer with electronic controls and a pile of smart plugs, with the strips staying behind the TV and computer. Lights that blink or breakers that keep dropping may trace to a loose lug or a worn box, and we look there before selling surge protection. A strip that has eaten one heavy surge may now be just an extension cord.',
+        body: 'Renting in Goshen, or owning little more than a big TV and a home desktop, usually means you can skip the electrician and buy two decent strip protectors. A breaker-box device starts to make sense once the house runs a heat pump or central air, a furnace, a fridge and washer with electronic controls and a pile of smart plugs, with the strips staying behind the TV and computer. Lights that blink or breakers that keep dropping may trace to a loose lug or a worn box, and we look there before selling surge protection. Strips wear out in their own way, too: one that has eaten one heavy surge may now be just an extension cord.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Goshen',
-        body: 'The protector bolts in at the breaker box and needs either a free slot or a clean mounting spot right next to it, with short leads. If the box is jammed or past its prime, we say so, and replacing the panel is your call before anything else goes in. The work follows code and the maker’s directions. Clermont County Building Inspection issues permits in Goshen Township, and we handle that permit and its inspection when the job needs one.',
+        body: 'The protector bolts in at the breaker box and needs either a free slot or a clean mounting spot right next to it, with short leads. If the box is jammed or past its prime, we say so, and replacing the panel is your call before anything else goes in. Once there is room, the work follows code and the maker’s directions. Clermont County Building Inspection issues permits in Goshen Township, and we handle that permit and its inspection when the job needs one.',
       },
     ],
     whyTitle: 'Why Homeowners in Goshen Choose Us for Surge Protection',

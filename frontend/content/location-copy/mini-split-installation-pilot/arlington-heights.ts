@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const arlingtonHeights: LocationServiceCopy = {
   localParagraph:
-    'Arlington Heights is a quarter-square-mile village hemmed in by the two halves of I-75, and Census figures put 64.7% of its homes at 1939 or earlier. Those houses predate central air by decades, so plaster walls and shallow attics leave ducts nowhere to go. A ductless wall unit sidesteps that, linked by copper lines through one modest opening to a condenser outside. Renters occupy 53.5% of homes, and there the owner chooses. Our figure is fixed before work starts, and if ductless is wrong for the house, we’ll say it.',
+    'Arlington Heights is a quarter-square-mile village hemmed in by the two halves of I-75, and Census figures put 64.7% of its homes at 1939 or earlier. Those houses predate central air by decades, so plaster walls and shallow attics leave ducts nowhere to go. A ductless wall unit sidesteps that, linked by copper lines through one modest opening to a condenser outside. Renters occupy 53.5% of homes, and in those the property owner makes the call on a new system. Either way, our figure is fixed before work starts, and if ductless is wrong for the house, we’ll say it.',
   commonIntro:
     'Along Elliott Avenue and the short side streets nearby, residents of Arlington Heights tend to call about ductless for one of these reasons:',
   localFaqs: [
@@ -31,16 +31,16 @@ export const arlingtonHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Arlington Heights',
-        body: 'One bedroom gets a lone wall unit matched with its own condenser. Cooling an entire upstairs calls for multi-zone, several wall units off one larger condenser. Every room’s load comes from its own July heat gain, because an oversized unit quits before wringing out moisture. In old plaster, we find mounting spots near the ceiling with solid framing behind. Condensers sit on composite pads or wall brackets where lots are narrow, copper lines exit through one opening, and each system needs a dedicated breaker, which an older panel sometimes lacks room for.',
+        body: 'One bedroom gets a lone wall unit matched with its own condenser, while cooling an entire upstairs calls for multi-zone, several wall units off one larger condenser. Either way, every room’s load comes from its own July heat gain, because an oversized unit quits before wringing out moisture. In old plaster, we find mounting spots near the ceiling with solid framing behind. Outside, condensers sit on composite pads or wall brackets where lots are narrow, and the copper lines exit through one opening. Each system also needs a dedicated breaker, which an older panel sometimes lacks room for.',
       },
       {
         title: 'Financing a Mini-Split in Arlington Heights',
-        body: 'Ductless work in Arlington Heights can be paid over time. Approval brings an immediate credit answer, and the balance can be cleared early without any penalty. Our fixed price is signed off before drilling, so the financed sum never drifts away from the quote. A landlord cooling two or three rental houses inside the village can finance those together under one application.',
+        body: 'Ductless work in Arlington Heights can be paid over time, and the terms are simple: approval brings an immediate credit answer, and the balance can be cleared early without any penalty. Because our fixed price is signed off before drilling, the financed sum never drifts away from the quote. A landlord cooling two or three rental houses inside the village can finance those together under one application.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Arlington Heights Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Prewar houses with plaster walls are everyday work for our crews, and we vacuum up before leaving. Each tech is licensed, insured and background-checked, our family has owned the company since 1993, and overtime fees never appear.',
+      'Prewar houses with plaster walls are everyday work for our crews, and we vacuum up the dust before leaving. Each tech is licensed, insured and background-checked, our family has owned the company since 1993, and overtime fees never appear on the bill.',
     sharedFaqs: [
       {
         q: 'What will ductless cooling cost in Arlington Heights?',

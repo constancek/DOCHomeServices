@@ -4,7 +4,7 @@ export const roselawn: LocationServiceCopy = {
   localParagraph:
     'Roselawn has a lot of small apartment buildings, and that shapes furnace work here. Census figures show close to a third of homes sit in three- and four-unit buildings and nearly two-thirds are rented, so the person calling is often an owner with tenants waiting on heat. Gas heats most homes, with electric heat in much of the rest. Many buildings date from the 1960s and 1970s, with older houses mixed in. We pin down the fault and quote it before any work begins.',
   emergencyParagraph:
-    'NOAA normals put January lows near 23F at the CVG weather station, and an apartment without heat cools quickly at that temperature. Check on babies, older relatives and anyone ill first; extended cold can also freeze pipes. We repair gas furnaces and electric heat across Roselawn, mostly on the day you call, weekends included.',
+    'NOAA normals put January lows near 23F at the CVG weather station, and an apartment without heat cools quickly at that temperature, cold enough over time to freeze pipes as well. Check on babies, older relatives and anyone ill first. We repair gas furnaces and electric heat across Roselawn, mostly on the day you call, weekends included.',
   commonIntro:
     'Most Roselawn heating calls come from 1960s and 1970s apartment buildings and the older houses around them, mostly on gas. These come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const roselawn: LocationServiceCopy = {
     },
     {
       q: 'My address is 45237. Am I in Roselawn?',
-      a: 'Not always. The 45237 ZIP also covers parts of the City of Reading and Amberley Village, which run their own permits. For a furnace replacement, the city limits matter more than the ZIP, so we check your address first and send the permit to the right office. Repairs work the same everywhere.',
+      a: 'Not always. The 45237 ZIP also covers parts of the City of Reading and Amberley Village, which run their own permits. That matters for a furnace replacement, where the city limits count more than the ZIP, so we check your address first and send the permit to the right office. Repairs work the same everywhere.',
     },
   ],
   overrides: {
@@ -29,16 +29,16 @@ export const roselawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Try the quick fixes before calling. The thermostat should say heat, and weak batteries should come out. The furnace has its own on-off switch nearby and a breaker in the panel; both need to be on. A gray, matted filter gets swapped for a new one. Many furnaces read a loose front panel as open and won’t run, so press it home. If the heat kicks back in, no visit needed. With a gas smell, flip nothing, step outside and call the gas company. A carbon monoxide alarm means everyone out first. Tenants in bigger buildings report to management; owners call us to inspect, explain, price and retest.',
+        body: 'Try the quick fixes before calling. The thermostat should say heat, and weak batteries should come out. The furnace has its own on-off switch nearby and a breaker in the panel, and both need to be on. A gray, matted filter gets swapped for a new one. Many furnaces read a loose front panel as open and won’t run, so press it home. If the heat kicks back in after those checks, no visit is needed. Safety comes ahead of all of this: with a gas smell, flip nothing, step outside and call the gas company, and a carbon monoxide alarm means everyone out first. Tenants in bigger buildings report to management, while owners call us to inspect, explain, price and retest.',
       },
       {
         title: 'Repair or Replace Your Furnace in Roselawn?',
-        body: 'Base it on the furnace, never the age of the building. Plenty of 1960s Roselawn apartments run furnaces installed in the last few years, and when one loses an igniter or a pressure switch, repairing it makes sense. A cracked heat exchanger changes the question: carbon monoxide can reach the living space, so that furnace stays off and we quote a replacement. Inside city limits, replacements go through the City of Cincinnati Department of Buildings & Inspections, and we file the permit. A Duke Energy Ohio gas bill rising in a normal winter is often the first sign a furnace is working harder than it should.',
+        body: 'Base it on the furnace, never the age of the building. A Duke Energy Ohio gas bill rising in a normal winter is often the first sign a furnace is working harder than it should, and what we find inside decides the answer. Plenty of 1960s Roselawn apartments run furnaces installed in the last few years, and when one loses an igniter or a pressure switch, repairing it makes sense. A cracked heat exchanger changes the question: carbon monoxide can reach the living space, so that furnace stays off and we quote a replacement. Inside city limits, replacements go through the City of Cincinnati Department of Buildings & Inspections, and we file the permit.',
       },
     ],
     whyTitle: 'Why Roselawn Landlords and Homeowners Call Us',
     whyParagraph:
-      'Roselawn owners usually have tenants waiting on heat, so we explain the fault and settle a flat price before work. Every technician passes a background check and a drug test, and if the repair isn’t right, you don’t pay.',
+      'Owners in Roselawn usually have tenants waiting on heat, so we explain the fault and settle a flat price before work starts. Every technician passes a background check and a drug test, and if the repair isn’t right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for furnace repair in Roselawn?',

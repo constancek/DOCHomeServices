@@ -8,7 +8,7 @@ export const newport: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Does rewiring a house in the East Row need historic approval?',
-      a: 'Running new cable through interior walls isn’t usually exterior work. Buena Vista, East Row and York Street are local districts where many outside changes need a Certificate of Appropriateness. If a rewire means relocating a meter or adding anything to the facade, we talk to the city’s Historic Preservation office before we start.',
+      a: 'Usually not, because running new cable through interior walls isn’t exterior work. Buena Vista, East Row and York Street are local districts where many outside changes need a Certificate of Appropriateness, and that is where a rewire can cross the line. If it means relocating a meter or adding anything to the facade, we talk to the city’s Historic Preservation office before we start.',
     },
     {
       q: 'I rent a flat with two-prong outlets. Who books a rewire in Newport?',
@@ -27,15 +27,15 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Newport',
-        body: 'Insulation on wire this old turns brittle and terminals slacken, and bad wiring ranks high among the causes of house fires. Pulling out those runs and adding circuits keeps anything from cooking inside the walls, and the work brings each unit up to current code. A pre-1940 house also picks up a ground at every receptacle for the first time. Landlords stop fielding upstairs complaints about dead outlets. An owner heading toward a sale gets wiring that clears a buyer’s inspection and supports the price, and there’s finally capacity for smart switches, new fixtures or a bigger appliance.',
+        body: 'Insulation on wire this old turns brittle and terminals slacken, and bad wiring ranks high among the causes of house fires. Pulling out those runs and adding circuits keeps anything from cooking inside the walls, and the work brings each unit up to current code. A pre-1940 house also picks up a ground at every receptacle for the first time. For landlords, that ends the upstairs complaints about dead outlets. An owner heading toward a sale gets wiring that clears a buyer’s inspection and supports the price, and in either case there’s finally capacity for smart switches, new fixtures or a bigger appliance.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Newport',
-        body: 'The scope comes from test results, not the building’s age. Re-running one apartment’s failing circuits, giving a kitchen its own lines or swapping two-slot outlets for grounded ones counts as partial work. If original cable runs through every floor, or knob-and-tube or aluminum turns up room after room, the owner sees a whole-home price next to the partial, with breakers replaced and loads spread evenly. Then the owner decides. Start by pressing reset on the GFCIs in the kitchen, bath and basement, since a tripped one can cut outlets upstairs. Fuses over healthy wiring may only call for a panel.',
+        body: 'The scope comes from test results, not the building’s age. Re-running one apartment’s failing circuits, giving a kitchen its own lines or swapping two-slot outlets for grounded ones counts as partial work. If original cable runs through every floor, or knob-and-tube or aluminum turns up room after room, the owner sees a whole-home price next to the partial, with breakers replaced and loads spread evenly, and then the owner decides. Some problems are smaller than they look. Start by pressing reset on the GFCIs in the kitchen, bath and basement, since a tripped one can cut outlets upstairs, and fuses over healthy wiring may only call for a panel.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Newport',
-        body: 'Residents almost never have to move out. In a split house we finish one unit before opening the next, and every tenant gets warning before the power is cut. The written scope lists which plaster walls and ceilings we’ll open. The City of Newport Building Department issues the electrical permit, and our office files it and schedules the final inspection.',
+        body: 'Residents almost never have to move out. In a split house we finish one unit before opening the next, and every tenant gets warning before the power is cut. The written scope lists which plaster walls and ceilings we’ll open, so nobody is caught off guard by a hole. On the paperwork side, the City of Newport Building Department issues the electrical permit, and our office files it and schedules the final inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Home Rewiring',
@@ -52,7 +52,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'Why can’t I rewire part of my house myself in Newport?',
-        a: 'Cable that looks dead can still be live, and the city wants a permit and an inspection. A mistake can hide a fire risk in a wall, shock the next person to touch it, fail inspection and stall an insurance claim. Licensed electricians handle grounding and load balance. Resetting a GFCI or breaker is fine to try.',
+        a: 'Cable that looks dead can still be live, and the city wants a permit and an inspection on the work. A mistake can hide a fire risk in a wall, shock the next person to touch it, fail inspection and stall an insurance claim, so grounding and load balance belong with a licensed electrician. Resetting a GFCI or breaker is still fine to try yourself.',
       },
     ],
   },

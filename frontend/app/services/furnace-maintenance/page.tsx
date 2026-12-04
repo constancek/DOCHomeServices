@@ -63,10 +63,10 @@ const problems = [
 const faqs = [
   { q: 'What does furnace maintenance include?', a: 'A full tune-up covers a filter check and replacement, blower and fan inspection, thermostat and controls testing, an electrical and safety-control check, and an inspection of the combustion chamber, burners, and heat exchanger.' },
   { q: 'How often should I schedule furnace maintenance?', a: 'Once a year, ideally in the fall before heating season, keeps your system efficient and catches problems before the cold sets in.' },
-  { q: 'What is the cost of furnace maintenance service?', a: 'Maintenance is modest and far cheaper than an emergency repair or early replacement. We provide upfront, flat-rate pricing and affordable plans to keep your system running reliably year after year.' },
+  { q: 'What is the cost of furnace maintenance service?', a: 'Maintenance costs a modest amount, far less than the emergency repair or early replacement it helps you avoid. We give you upfront, flat-rate pricing, and our affordable plans keep that care on a regular schedule so your system runs reliably year after year.' },
   { q: 'What is the difference between furnace maintenance and repair?', a: 'Maintenance is preventive: it keeps the furnace running efficiently and catches small issues early. Repair fixes something that has already failed. Regular maintenance is what reduces how often you need repairs.' },
   { q: 'How long does a furnace tune-up take?', a: 'A standard tune-up usually takes about an hour, depending on the system and what we find during the inspection.' },
-  { q: 'How often should I change a furnace filter?', a: 'Every 1–3 months for a standard 1-inch filter, more often with pets or heavy use. Thicker media filters can last several months.' },
+  { q: 'How often should I change a furnace filter?', a: 'Every 1 to 3 months for a standard 1-inch filter, and more often with pets or heavy use, since both load the filter faster. Thicker media filters hold more dust and can last several months.' },
 ];
 
 const serviceSchema = {
@@ -121,24 +121,29 @@ export default function FurnaceMaintenancePage() {
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
             Furnace maintenance across {site.serviceArea} usually means a tune-up of about an
-            hour, booked in the fall before the normal first freeze, which NWS Wilmington puts
-            around October 25. The technician replaces the filter, checks the blower, tests the
-            thermostat and safety controls, and inspects the burners and heat exchanger for
-            cracks. If your furnace was serviced within the last year and runs normally, you can
-            skip a visit. Any repair we suggest comes with a price you approve before we start.
+            hour, and the best time to book it is in the fall, ahead of the normal first freeze
+            that NWS Wilmington puts around October 25. In that hour the technician replaces the
+            filter, checks the blower, tests the thermostat and safety controls, and inspects the
+            burners and heat exchanger for cracks, so the furnace goes into its first cold week
+            already checked over. If your furnace was serviced within the last year and runs
+            normally, you can skip a visit. When a tune-up does turn up something that needs
+            fixing, any repair we suggest comes with a price you approve before we start.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">
             Professional Furnace Tune-Up Services
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A reliable furnace is the heart of a comfortable home across the Greater Cincinnati and
-            Northern Kentucky area. That is why {site.name} offers professional furnace tune-up
-            services throughout {site.serviceArea}.
+            A furnace that starts every time the thermostat calls is what keeps a home
+            comfortable through winters across the Greater Cincinnati and Northern Kentucky
+            area, and regular upkeep is how it stays that dependable. That is why {site.name} offers
+            professional furnace tune-up services throughout {site.serviceArea}.
           </p>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            With years of experience, our certified technicians keep your gas or electric furnace
-            running safely and efficiently, helping you avoid costly surprises.
+            Each tune-up is done by one of our certified technicians, who bring years of
+            experience with both gas and electric furnaces. Their job on that visit is to keep
+            yours running safely and efficiently, so the first cold snap does not arrive with a
+            costly surprise attached.
           </p>
 
           <h2 className="mt-10 section-title text-brand-700">Benefits of Yearly Furnace Maintenance</h2>
@@ -157,8 +162,9 @@ export default function FurnaceMaintenancePage() {
             ))}
           </ul>
           <p className="mt-4 text-[17px] leading-relaxed text-ink/75">
-            A yearly tune-up from {site.name} helps homeowners across {site.serviceArea} enjoy
-            comfort, savings, and peace of mind.
+            Those benefits add up over the years, and a yearly tune-up from {site.name} is how
+            homeowners across {site.serviceArea} keep them coming: a warm house, lower bills and
+            fewer reasons to worry when the temperature drops.
           </p>
         </MainWithSidebar>
       </section>
@@ -167,7 +173,7 @@ export default function FurnaceMaintenancePage() {
       <section className="bg-hero-pink text-white">
         <div className="container-page grid items-center gap-8 py-14 lg:grid-cols-2 lg:py-16">
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/furnace-maint-signs.webp)' }}
             role="img"
             aria-label="Technician inspecting a furnace"
@@ -221,7 +227,7 @@ export default function FurnaceMaintenancePage() {
             </p>
           </div>
           <div
-            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2"
+            className="aspect-[4/3] rounded-2xl bg-white/15 bg-cover bg-center lg:order-2 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch"
             style={{ backgroundImage: 'url(/services/faucet-expect.webp)' }}
             role="img"
             aria-label="Technician reviewing a furnace tune-up with a homeowner"
@@ -310,10 +316,12 @@ export default function FurnaceMaintenancePage() {
           {/* Cost */}
           <h2 className="mt-12 section-title text-brand-700">Furnace Maintenance Cost</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-ink/75">
-            The cost of a maintenance visit is small compared to the price of an emergency repair or a
-            premature replacement. {site.name} provides upfront pricing and affordable plans to keep
-            your heating system running reliably year after year. Preventative maintenance lowers
-            energy bills, reduces repair costs, and extends the life of your furnace.
+            The cost of a maintenance visit is small compared to the price of an emergency
+            repair or a premature replacement, and that gap is the reason to have the furnace
+            looked at before it fails. A furnace kept in tune lowers energy bills, reduces
+            repair costs and lasts longer, so the visit tends to pay for itself. {site.name} provides
+            upfront pricing and affordable plans to keep your heating system running reliably
+            year after year.
           </p>
 
           {/* Why us */}
@@ -355,9 +363,10 @@ export default function FurnaceMaintenancePage() {
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your Furnace Tune-Up Today</h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
-              Do not wait for your furnace to break down. Staying on top of annual maintenance keeps
-              your system running smoothly, saves on energy, and helps avoid expensive repairs. Call
-              now or request an estimate.
+              Do not wait for your furnace to break down before someone looks at it. Staying on
+              top of annual maintenance keeps your system running smoothly, saves on energy, and
+              helps you avoid the expensive repairs that build up when small wear goes
+              unchecked. If your furnace is due, call now or request an estimate.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href={site.primaryPhone.href} className="btn-pink text-base">

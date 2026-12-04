@@ -48,7 +48,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         q: 'When is the right time to book holiday lights in Melbourne?',
-        a: 'September or October is best. Our dates fill from November, and an icy roof shuts down the work. Most homes are a single day once we arrive, and the takedown is booked alongside the install, so January needs no second phone call.',
+        a: 'September or October is best, because our dates fill from November and an icy roof shuts down the work. Once we arrive, most homes take a single day, and the takedown is booked alongside the install, so January needs no second phone call.',
       },
       {
         q: 'Why have a crew hang the lights on an old house in Melbourne?',

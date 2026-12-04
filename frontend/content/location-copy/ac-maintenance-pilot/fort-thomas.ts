@@ -31,11 +31,11 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Book it when the system’s past is a mystery, after buying the house, when water collects near the coil, when a squeal or rattle shows up, or when bedrooms upstairs can’t keep pace. Leave it if a technician went through everything within the last year and it still runs normally. Total failure to cool, or frozen lines, needs AC Repair. Where we’ve already called replacement, put the money toward AC Installation & Replacement. Window units aren’t worth a call. Between appointments, change filters and keep that outside cabinet clear. Annual service is enough.',
+        body: 'Book it when the system’s past is a mystery, after buying the house, when water collects near the coil, when a squeal or rattle shows up, or when bedrooms upstairs can’t keep pace. Leave it if a technician went through everything within the last year and it still runs normally. A total failure to cool, or frozen lines, needs AC Repair instead, and where we’ve already called replacement, the money belongs toward AC Installation & Replacement. Window units aren’t worth a call. Between appointments, change filters and keep that outside cabinet clear, and annual service is enough.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Fort Thomas',
-        body: 'Gas heats most homes in Fort Thomas, so the usual pairing is a gas furnace carrying an AC coil, and cooling needs one spring visit. Census figures put electric heat at 31.4%, a share covering heat pumps and every other electric setup. Any heat pump runs year-round, so it gets spring and autumn service, the second including reversing valve and defrost tests.',
+        body: 'Gas heats most homes in Fort Thomas, so the usual pairing is a gas furnace carrying an AC coil, and that setup needs one spring visit. Census figures put electric heat at 31.4%, a share covering heat pumps and every other electric setup. A heat pump in that group is different, because it runs year-round, so it gets spring and autumn service, with the autumn visit including reversing valve and defrost tests.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Book AC Maintenance With Us',
@@ -48,7 +48,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'How often does central air need servicing?',
-        a: 'Yearly, with spring best, ahead of hot weather and before our schedule fills. Heat pumps warm the house too, so they earn an autumn appointment as well. Call sooner if a new sound starts midseason.',
+        a: 'Once a year, ideally in spring, so the system gets checked ahead of hot weather and before our schedule fills. Heat pumps warm the house in winter too, so they earn an autumn appointment as well. Don’t hold out for the yearly visit if a new sound starts midseason; call sooner.',
       },
       {
         q: 'What can I do on my own to care for the AC?',

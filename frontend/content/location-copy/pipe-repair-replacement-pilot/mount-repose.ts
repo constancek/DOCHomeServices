@@ -4,7 +4,7 @@ export const mountRepose: LocationServiceCopy = {
   localParagraph:
     'In Mount Repose, most leaks we chase start at a connection, a shutoff or a line that froze, rarely at pipe worn out by age. Census figures put the median house at 1978 construction, with barely any homes older than 1940, and better than eight in ten are detached, mostly owner-occupied. Copper and plastic supply pipe from those decades stays sound for a long while, so joints, valves and lines near outside walls give out first. You approve our written flat price before anything is opened.',
   emergencyParagraph:
-    'Once a line bursts, water pours through drywall and flooring until somebody shuts the main. Moisture left behind can turn to mold, hardest on people with asthma. Cincinnati’s average January low near 23°F can crack a pipe running beside an exterior wall or a cold garage. Most bursts in Mount Repose get our plumber that same day, weekends too.',
+    'Once a line bursts, water pours through drywall and flooring until somebody shuts the main, and the moisture left behind can turn to mold, which is hardest on people with asthma. Winter is when it tends to happen, since Cincinnati’s average January low near 23°F can crack a pipe running beside an exterior wall or a cold garage. Most bursts in Mount Repose get our plumber that same day, weekends too.',
   commonIntro:
     'For houses built from the sixties onward in Mount Repose, pipe trouble usually surfaces through one of these four signs.',
   localFaqs: [
@@ -54,7 +54,7 @@ export const mountRepose: LocationServiceCopy = {
       },
       {
         q: 'Will caustic drain cleaner damage the pipes in a house in Mount Repose?',
-        a: 'It can, particularly where a drain line has aged or a joint is already weak. Bottled openers eat at that pipe and sometimes leave behind more damage than the clog caused. A drain that keeps clogging generally has a physical reason inside the line, and a camera reveals it.',
+        a: 'It can, particularly where a drain line has aged or a joint is already weak. Bottled openers eat at that pipe and sometimes leave behind more damage than the clog caused, without touching whatever made the drain clog in the first place. A drain that keeps clogging generally has a physical reason inside the line, and a camera reveals it.',
       },
     ],
   },

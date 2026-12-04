@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'Census figures show more than half the houses in Northgate date from the 1960s and 1970s, and most are detached homes lived in by their owners. On a mast of that vintage, trouble tends to start at a joint. The weatherhead slackens, the flashing on the roof splits, and rain trickles toward the meter base where nobody looks. Younger houses nearby still catch falling limbs. Our electrician goes over everything from weatherhead to panel, then names a price before lifting a tool.',
+    'Census figures show more than half the houses in Northgate date from the 1960s and 1970s, and most are detached homes lived in by their owners. On a mast of that vintage, trouble tends to start at a joint. The weatherhead slackens, the flashing on the roof splits, and rain trickles toward the meter base where nobody looks. Younger houses nearby have their own risk, since they still catch falling limbs. Whatever the age, our electrician goes over everything from weatherhead to panel, then names a price before lifting a tool.',
   emergencyParagraph:
     'Phone right away if the mast is hanging off after a limb strike, the top is throwing sparks or the kitchen works but the bedrooms don’t. Anything lying across the lawn could be energized, so keep your distance and let Duke Energy Ohio know. We get to most house-side damage the same day in Northgate, weekends too.',
   commonIntro:
@@ -29,7 +29,7 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Northgate',
-        body: 'Whether a mast in Northgate gets repaired or replaced depends on the pipe. Standing plumb and solid, it usually needs no more than a new strap, a weatherhead sealed up again or fresh flashing. Bent, rusted or storm-torn, it comes down and a new one goes up, and any conductor with cracked or chalky insulation goes with it. A house from the 1960s here may still carry its original cable. Our electrician opens the panel and meter socket before writing up a replacement, so the parts fit what’s really installed. If the wiring behind the walls is just as tired, home rewiring comes up.',
+        body: 'Whether a mast in Northgate gets repaired or replaced depends on the pipe. Standing plumb and solid, it usually needs no more than a new strap, a weatherhead sealed up again or fresh flashing. Bent, rusted or storm-torn, it comes down and a new one goes up, and any conductor with cracked or chalky insulation goes with it. That cable deserves a close look, because a house from the 1960s here may still carry its original. Our electrician also opens the panel and meter socket before writing up a replacement, so the parts fit what’s really installed, and if the wiring behind the walls is just as tired, home rewiring comes up.',
       },
       {
         title: 'Storm Damage to Service Masts in Northgate',
@@ -37,12 +37,12 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'The Utility’s Side and Yours in Northgate',
-        body: 'Your utility’s wiring runs from its pole to the attachment point on the house, and the meter belongs to it as well. The riser, weatherhead, mast, meter box and conductors are the homeowner’s. Nothing happens out of turn. The utility disconnects, our electrician works through the job, usually in one day, the inspector approves it, and power comes back. We file the permit at booking for that reason.',
+        body: 'Your utility’s wiring runs from its pole to the attachment point on the house, and the meter belongs to it as well, while the riser, weatherhead, mast, meter box and conductors are the homeowner’s. Because both sides are involved, the work follows a fixed order: the utility disconnects, our electrician works through the job, usually in one day, the inspector approves it, and power comes back. We file the permit at booking so the inspection step doesn’t hold up the rest.',
       },
     ],
     whyTitle: 'Why Homeowners in Northgate Choose Us for Mast Repair',
     whyParagraph:
-      'We send licensed electricians who examine the setup from weatherhead to panel, bring the mast to code by repairing or replacing it, and set new flashing around the roof hole. Permits are filed at booking, and prices are agreed beforehand.',
+      'We send licensed electricians who examine the setup from weatherhead to panel, then bring the mast to code by repairing or replacing it and set new flashing around the roof hole. Permits are filed at booking, and the price is agreed before any of that work begins.',
     sharedFaqs: [
       {
         q: 'How much will it cost to fix the mast on my house in Northgate?',
@@ -54,7 +54,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         q: 'Is wind alone enough to bend a mast in Northgate?',
-        a: 'Over time, yes, though a falling limb is the more usual culprit and does it all at once. Either way, a leaning mast can crack its roof flashing and let rain run inside the conductors down to the meter base. Storms cause more of our mast calls than anything else.',
+        a: 'Over time, yes, though a falling limb is the more usual culprit and bends it all at once, which is why storms cause more of our mast calls than anything else. However it happens, a leaning mast can crack its roof flashing and let rain run inside the conductors down to the meter base, so the damage keeps spreading after the bend itself.',
       },
     ],
   },

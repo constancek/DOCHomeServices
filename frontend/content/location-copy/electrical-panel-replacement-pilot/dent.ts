@@ -29,15 +29,15 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a New Electrical Panel for Homes in Dent',
-        body: 'Most homes in Dent have a working panel that was sized for the house as the builder delivered it. A new panel adds the capacity for what owners put in later, such as a charger, a hot tub, a heat pump or a finished lower level, without trips. Every circuit is labeled, including the new ones, so the panel door matches the house. It also keeps the house easy to sell. A buyer’s inspector notes a panel with doubled breakers and no room, and a new one takes that item off the list and saves trouble later.',
+        body: 'Most homes in Dent have a working panel that was sized for the house as the builder delivered it. A new panel adds the capacity for what owners put in later, such as a charger, a hot tub, a heat pump or a finished lower level, without trips. Every circuit is labeled, including the new ones, so the panel door matches the house. The upgrade pays off again when you sell, because a buyer’s inspector notes a panel with doubled breakers and no room, and a new one takes that item off the list and saves trouble later.',
       },
       {
         title: 'Electrical Panel Repair or Replacement in Dent',
-        body: 'In a house this new, a full replacement is far from automatic. A breaker that went bad early, a connection the installer left loose that has since warmed up, or one circuit with a fault is a repair. Sometimes a charger only needs its own circuit or a load-management device, and we’ll say so. Replacement is the right call when the panel can’t fit what you’re adding, shows heat damage, or takes breakers that are no longer sold. Two prices, your choice. Before you call, cycle the tripped breaker once, and press the reset on every GFCI outlet you can find, since one GFCI can protect outlets in other rooms.',
+        body: 'In a house this new, a full replacement is far from automatic. A breaker that went bad early, a connection the installer left loose that has since warmed up, or one circuit with a fault is a repair, not a new panel. Sometimes a charger only needs its own circuit or a load-management device, and we’ll say so. Replacement is the right call when the panel can’t fit what you’re adding, shows heat damage, or takes breakers that are no longer sold. Where both paths are open, you get two prices and the choice is yours. Before you call, cycle the tripped breaker once and press the reset on every GFCI outlet you can find, since one GFCI can protect outlets in other rooms and a single tripped one can look like a bigger fault.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Dent',
-        body: 'We size for the house plus what you’re adding, not for the panel the builder chose. A bigger panel can also mean a new meter base or service line, which changes the scope. Duke Energy cuts the power at the meter for the swap and restores it after. In unincorporated Green Township, Inspection Bureau, Inc. (IBI) handles the electrical permit and inspection, and we file for both.',
+        body: 'We size for the house plus what you’re adding, not for the panel the builder chose. A bigger panel can also mean a new meter base or service line, which changes the scope of the job. In either case, Duke Energy cuts the power at the meter for the swap and restores it after. In unincorporated Green Township, Inspection Bureau, Inc. (IBI) handles the electrical permit and inspection, and we file for both so that paperwork never lands on you.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Electrical Panel Replacement',
@@ -46,7 +46,7 @@ export const dent: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to replace a panel in Dent?',
-        a: 'We give a flat rate after the check. The panel, the service size the house needs with the new load added, any meter base work and the permit set the price. Condo unit panels and house panels differ. You approve it first, with no overtime fees.',
+        a: 'We give a flat rate after the check. The panel itself, the service size the house needs with the new load added, any meter base work and the permit set the price, and a condo unit panel prices differently from a house panel. You approve it first, with no overtime fees.',
       },
       {
         q: 'What are the signs a panel in Dent needs replacing?',
@@ -54,7 +54,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'Could I install a new panel myself in my house in Dent?',
-        a: 'Please don’t. The service wires carry full power until the utility disconnects them, and the work needs a permit and an IBI inspection. Panel work belongs with a licensed electrician. We set up the shutoff, do the install and handle the inspection.',
+        a: 'Please don’t. The service wires carry full power until the utility disconnects them, and the work needs a permit and an IBI inspection, which is why panel work belongs with a licensed electrician. We set up the shutoff with the utility, do the install and handle the inspection.',
       },
     ],
   },

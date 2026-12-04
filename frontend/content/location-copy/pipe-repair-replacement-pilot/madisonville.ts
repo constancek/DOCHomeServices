@@ -4,7 +4,7 @@ export const madisonville: LocationServiceCopy = {
   localParagraph:
     'Madisonville is two neighborhoods where pipes are concerned. Along streets like Whetsel and Bramble, about two in three homes date from 1939 or before, by Census figures, so corroded steel risers and iron stacks are routine. Toward Red Bank Road the stock is far younger, much of it built since 2000, including big apartment blocks where a drip from one unit lands on the next. Ownership splits evenly, so this page covers owners, landlords and tenants, who flag leaks to management. Every quote is flat and written.',
   emergencyParagraph:
-    'When a line bursts, water travels through walls and ceilings until the main is closed, and in an apartment block it may hit several households. Mold follows and is worst for asthmatic residents. With January lows near 23°F, plumbing against exterior walls freezes first. A burst pipe in Madisonville usually gets a plumber that same day, weekends too.',
+    'When a line bursts, water travels through walls and ceilings until the main is closed, and in an apartment block it may hit several households before anyone reaches the valve. The damp it leaves behind brings mold, which is worst for asthmatic residents. Cold makes all of this more likely, because with January lows near 23°F, plumbing against exterior walls freezes first. A burst pipe in Madisonville usually gets a plumber that same day, weekends too.',
   commonIntro:
     'Across the old houses and newer apartment buildings of Madisonville, pipe damage usually turns up like this.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const madisonville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Madisonville',
-        body: 'Madisonville sees two sets of causes. In the pre-war houses, threaded steel water pipe narrows with rust and drips at the couplings, while iron drain stacks crack at their joints after decades of service. Caustic clog removers eat further into that old iron. In the newer houses and apartment buildings the pipe is younger, so failures usually come from worn fittings, stops and fixture connections, or from a line inside an exterior wall that froze. Each of those needs a different repair, so we find the real cause before quoting.',
+        body: 'Madisonville sees two sets of causes. In the pre-war houses, threaded steel water pipe narrows with rust and drips at the couplings, while iron drain stacks crack at their joints after decades of service, and caustic clog removers poured down them eat further into that old iron. In the newer houses and apartment buildings the pipe is younger, so failures usually come from worn fittings, stops and fixture connections, or from a line inside an exterior wall that froze. Each of those needs a different repair, so we find the real cause before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Madisonville',

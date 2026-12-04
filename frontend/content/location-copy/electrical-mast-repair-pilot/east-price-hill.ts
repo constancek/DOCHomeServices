@@ -29,15 +29,15 @@ export const eastPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in East Price Hill',
-        body: 'A straight, solid pipe with one loose strap or a dried-out weatherhead seal gets fixed in place, and so does flashing that has simply worn. Bent, corroded or branch-flattened masts come out entirely. The cable inside deserves its own word, because on these older doubles it fails without fuss. Rain sneaking past a loose weatherhead travels down within the cable to the meter box and panel, so chalky or cracked cable is always swapped. A replacement in East Price Hill gets planned around the actual panel and meter socket, and rewiring comes up only where it fits.',
+        body: 'A straight, solid pipe with one loose strap or a dried-out weatherhead seal gets fixed in place, and so does flashing that has simply worn. Bent, corroded or branch-flattened masts come out entirely. The cable inside deserves its own word, because on these older doubles it fails without fuss: rain sneaking past a loose weatherhead travels down within the cable to the meter box and panel, so chalky or cracked cable is always swapped. For the same reason, a replacement in East Price Hill gets planned around the actual panel and meter socket, and rewiring comes up only where it fits.',
       },
       {
         title: 'Storm Damage to Service Masts in East Price Hill',
-        body: 'Storms account for most of our mast work in East Price Hill. When a branch falls across the overhead wires, the pole on the street holds, so all that tug ends up in the pipe on your roof. Steady gusts over a long night bend it gradually. Once the bend opens the roof hole or pries loose the wire anchor, rain finds the meter base and power can’t go back on. Your homeowner’s insurer handles damage to your side, not the utility. After any storm, look from the sidewalk to see the mast upright and the meter box flush.',
+        body: 'Storms account for most of our mast work in East Price Hill. When a branch falls across the overhead wires, the pole on the street holds, so all that tug ends up in the pipe on your roof, and steady gusts over a long night can bend it gradually as well. Once the bend opens the roof hole or pries loose the wire anchor, rain finds the meter base and power can’t go back on. Because that damage sits on your side, your homeowner’s insurer handles it, not the utility. After any storm, look from the sidewalk to see the mast upright and the meter box flush.',
       },
       {
         title: 'The Utility’s Side and Yours in East Price Hill',
-        body: 'Duke keeps the meter and the overhead run from its pole to the anchor bolt on your wall. Inward from that anchor, the weatherhead, pipe, riser, entrance cable and meter box are the owner’s. Duke shuts the service off, our part takes a single day, Inspection Bureau, Inc. (IBI) signs off, and Duke switches it back on. So we put the permit in on booking day.',
+        body: 'Duke keeps the meter and the overhead run from its pole to the anchor bolt on your wall, and inward from that anchor, the weatherhead, pipe, riser, entrance cable and meter box are the owner’s. A repair on the owner’s side follows a set order: Duke shuts the service off, our part takes a single day, Inspection Bureau, Inc. (IBI) signs off, and Duke switches it back on. Because the sign-off decides when the power returns, we put the permit in on booking day.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in East Price Hill Choose Us for Mast Repair',

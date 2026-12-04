@@ -31,11 +31,11 @@ export const landen: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Landen',
-        body: 'Not every house in Landen needs one. A renter, or an owner whose only concern is a television and a laptop, can get by on decent strips, and we’d say that before selling any hardware. When a heat pump or furnace, a kitchen full of electronic appliances and a home network all draw from one panel, protecting it there is money well spent, with strips left behind the delicate gear. Flicker or regular tripping can mean a wiring or panel fault instead of surges, which our electrician tests for first. A strip that once absorbed a big hit may now be spent.',
+        body: 'Not every house in Landen needs one. A renter, or an owner whose only concern is a television and a laptop, can get by on decent strips, and we’d say that before selling any hardware. When a heat pump or furnace, a kitchen full of electronic appliances and a home network all draw from one panel, protecting it there is money well spent, with strips left behind the delicate gear. Flicker or regular tripping can mean a wiring or panel fault instead of surges, which our electrician tests for first. Old strips deserve a look as well, since a strip that once absorbed a big hit may now be spent.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Landen',
-        body: 'Panels from the 1980s usually have a free slot in a workable spot, but not always. If yours is crowded or failing, a panel replacement may come first, and you decide. Installation follows code and the maker’s instructions. Where a permit is required, we file it with the Warren County Building Department and arrange the inspection for you, so the paperwork stays off your plate.',
+        body: 'Panels from the 1980s usually have a free slot in a workable spot for a surge device, but not always. If yours is crowded or failing, a panel replacement may need to come first, and that choice is yours. Either way, installation follows code and the maker’s instructions, and where a permit is required, we file it with the Warren County Building Department and arrange the inspection for you, so the paperwork stays off your plate.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Surge Protection',

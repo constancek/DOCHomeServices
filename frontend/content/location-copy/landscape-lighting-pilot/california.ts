@@ -35,7 +35,7 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in California',
-        body: 'Out in California, the systems we install hang off a 12-volt transformer that is cheap to leave on all evening and safe to dig near. Heads wired at household line voltage, or a fresh circuit for them, usually need a city electrical permit through Inspection Bureau, Inc. (IBI), and we file it where one is needed. The count of fixtures and the footage of cable set your cost. Every joint gets sealed, and the transformer hangs above the drifts.',
+        body: 'Out in California, the systems we install hang off a 12-volt transformer that is cheap to leave on all evening and safe to dig near. The count of fixtures and the footage of cable set your cost, every joint gets sealed, and the transformer hangs above the drifts. Heads wired at household line voltage, or a fresh circuit for them, usually need a city electrical permit through Inspection Bureau, Inc. (IBI), and we file it where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Landscape Lighting',

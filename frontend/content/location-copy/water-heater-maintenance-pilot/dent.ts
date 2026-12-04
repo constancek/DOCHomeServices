@@ -35,11 +35,11 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Dent, the reasons to book are a working tank that’s simply never been flushed, a resale house you’ve just moved into, or a heater that’s started popping. If you plan to sell, a service gives the buyer a dated record. Skip it when the tank is leaking from its body; that unit needs replacing, and a flush won’t help. If hot water has turned rusty, or the heater is clearly worn out, we’ll advise keeping the money for its replacement. Between visits, a handy owner can let a little water out of the drain spigot.',
+        body: 'In Dent, the reasons to book are a working tank that’s simply never been flushed, a resale house you’ve just moved into, or a heater that’s started popping. If you plan to sell, a service gives the buyer a dated record. Skip it when the tank is leaking from its body; that unit needs replacing, and a flush won’t help. If hot water has turned rusty, or the heater is clearly worn out, we’ll advise keeping the money for its replacement. For a tank that is worth keeping, a handy owner can let a little water out of the drain spigot between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Dent',
-        body: 'Storage models get the drain-down and a look at the anode. Tankless ones get descaled, which in a condo closet means a compact pump cycling cleaning solution through the heat exchanger, followed by a rinse of the inlet screen. Gas reaches a good share of homes in Dent; those units get burner and vent checks, and electric ones get element and thermostat readings. When your tank eventually retires, tankless is worth a conversation, never a hard sell.',
+        body: 'Storage models get the drain-down and a look at the anode, while tankless ones get descaled, which in a condo closet means a compact pump cycling cleaning solution through the heat exchanger, followed by a rinse of the inlet screen. Fuel shapes the rest of the visit. Gas reaches a good share of homes in Dent, and those units get burner and vent checks, while electric ones get element and thermostat readings. When your tank eventually retires, tankless is worth a conversation, never a hard sell.',
       },
     ],
     whyTitle: 'Why Homeowners in Dent Book Water Heater Maintenance With Us',

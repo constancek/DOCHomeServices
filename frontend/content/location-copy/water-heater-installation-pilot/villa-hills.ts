@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'Villa Hills is mostly owner-occupied houses from the 1960s to the 1990s; Census figures show 84.4% of homes are owned and the median was built in 1981. A new water heater here is usually a plain swap in a basement or garage, and the tank coming out often wasn’t the first one in the house. What adds time is the gas line, vent and valves left from the original build. Sometimes a thermocouple or element is the real fault, and then we repair it and tell you so.',
   emergencyParagraph:
-    'Leaking tank: turn the cold supply valve closed, then switch the gas knob off or trip the breaker. Smell gas: leave without touching switches and ring the gas company from the street. CO detector going off: everyone outside. Cold water is hardest on newborns, grandparents and the sick, and most new tanks go in that day, Sundays included.',
+    'A leaking tank needs its cold supply valve turned closed, then the gas knob switched off or the breaker tripped. Anyone who smells gas should leave without touching switches and ring the gas company from the street, and a CO detector going off sends the whole house outside. Cold water is hardest on newborns, grandparents and the sick, which is why most new tanks go in that day, Sundays included.',
   commonIntro:
     'In Villa Hills, most tanks we take out are in 1960s to 1990s houses that have already had more than one heater. Here’s what points to replacement:',
   localFaqs: [
@@ -37,20 +37,20 @@ export const villaHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Villa Hills',
-        body: 'We start from your household, not the old label: how many people, how many bathrooms and when the morning rush hits. Then the fuel, gas or electric, follows what’s already in place. For gas, we check the vent and gas line before quoting. A garage install may need the burner raised off the floor, and we handle that. Tankless can make sense for some homes here and we’ll tell you if it does. The state plumbing inspector signs off, and the old tank goes with us.',
+        body: 'We begin with your household rather than the old label, counting people and bathrooms and noting when the morning rush hits. The fuel, gas or electric, stays with what’s already in place, and on gas we check the vent and gas line before giving a quote. In a garage, the burner may need raising off the floor, and we take care of that. Tankless can make sense for some homes in Villa Hills, and we’ll tell you if it does for yours. After the state plumbing inspector signs off, we leave with the old tank.',
       },
       {
         title: 'Financing a New Water Heater in Villa Hills',
-        body: 'We offer financing on new water heaters in Villa Hills. You find out instantly whether you’re approved, and there’s no penalty if you pay it off ahead of schedule. Because the flat-rate price is agreed before any work, a failed tank can be swapped on the same visit instead of waiting for a better month. The few landlords renting out a house in the city can use it too.',
+        body: 'We offer financing on new water heaters in Villa Hills. Approval comes back instantly, and paying it off ahead of schedule carries no penalty. With the flat-rate price agreed before any work, a failed tank gets swapped on the same visit rather than waiting on a better month. The few landlords who rent out a house in the city can use the same terms.',
       },
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Water Heater Installation',
     whyParagraph:
-      'Most of our installs in Villa Hills are in basements and garages of owner-occupied houses. Licensed, insured, background-checked technicians, a flat price before work, no overtime fees, and we make it right or you don’t pay.',
+      'Most installs we do in Villa Hills sit in the basements and garages of owner-occupied houses. The technicians are licensed, insured and background-checked, the price is flat and set before work with no overtime fees, and if we don’t make it right, you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much is water heater installation in Villa Hills?',
-        a: 'One flat rate, given before anything starts. Tank type, fuel, venting and access set it. A garage swap is usually simpler than a tight basement corner behind finished walls. You approve the price first, and Saturday costs the same as Tuesday.',
+        a: 'One flat rate, given before anything starts. Tank type, fuel, venting and access set the figure, so swapping a tank in the garage usually runs simpler than working a tight basement corner behind finished walls. The price waits for your approval, and a Saturday visit costs what a Tuesday does.',
       },
       {
         q: 'Repair or replace the water heater in my house in Villa Hills?',

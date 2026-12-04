@@ -27,15 +27,15 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Riverside',
-        body: 'Along this riverfront strip, LED fixtures are what most garages get from us, typically a shop-style strip or slim panel overhead plus a utility lamp above any bench. They shine brightly on far less power, stay cool and seldom need replacing, which landlords with several houses appreciate. Pick fixtures certified for cold starts if the garage never gets heat, because CVG’s January normal low sits near 23°F (NOAA 1991 to 2020 normals) and certain LEDs won’t ignite below their rating. Roughly 4000K looks clean. Before booking, swap the bulb, flip the wall switch and breaker, and press reset on any tripped GFCI receptacle.',
+        body: 'Along this riverfront strip, LED fixtures are what most garages get from us, typically a shop-style strip or slim panel overhead plus a utility lamp above any bench. They shine brightly on far less power, stay cool and seldom need replacing, which landlords with several houses appreciate. If the garage never gets heat, pick fixtures certified for cold starts, because CVG’s January normal low sits near 23°F (NOAA 1991 to 2020 normals) and certain LEDs won’t ignite below their rating. For color, roughly 4000K looks clean over a workbench. If an existing garage light has simply quit, swap the bulb, flip the wall switch and breaker, and press reset on any tripped GFCI receptacle before booking, since that may be all it needs.',
       },
       {
         title: 'Garage Lighting Layouts in Riverside',
-        body: 'Most garages here are compact, so spreading light matters more than raw brightness. Several fixtures aimed over the car, the shelving and the door into the house light everything evenly, whereas one hotter bulb overhead only sharpens shadows. We begin by asking whether the garage serves for parking, storage or a bench, look over existing wiring, then settle placement, mount fixtures and test them against code. Steady light makes a step, a coiled hose or a dropped wrench easy to see. Plan on a few hours for most jobs.',
+        body: 'Most garages here are compact, so spreading light matters more than raw brightness. Several fixtures aimed over the car, the shelving and the door into the house light everything evenly, whereas one hotter bulb overhead only sharpens shadows, and steady, even light is what makes a step, a coiled hose or a dropped wrench easy to see. We begin by asking whether the garage serves for parking, storage or a bench, look over the existing wiring, then settle placement, mount the fixtures and test them against code. Plan on a few hours for most jobs.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Riverside',
-        body: 'Sealed lamps above the overhead door and a sensor fixture beside the walkway help you see the drive and entry once darkness falls. Older freestanding garages frequently share one tired circuit with the house, so we add a dedicated line when it’s overloaded and quote that before starting. Inspection Bureau, Inc. (IBI) reviews and inspects Cincinnati electrical permits; we file any permit the work requires.',
+        body: 'Sealed lamps above the overhead door and a sensor fixture beside the walkway help you see the drive and entry once darkness falls. Older freestanding garages frequently share one tired circuit with the house, so we add a dedicated line when it’s overloaded and quote that before starting. Any permit the work requires, we file, and in Cincinnati, Inspection Bureau, Inc. (IBI) reviews and inspects it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Riverside Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const riverside: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is garage lighting priced in Riverside?',
-        a: 'Fixture count, mounting spots, the wiring route and any dedicated circuit set it. We quote one flat rate after looking and before drilling, so a landlord holding more than one house can compare them side by side. Qualifying homeowners may finance.',
+        a: 'Fixture count, mounting spots, the wiring route and any dedicated circuit set the price. We quote one flat rate after looking and before drilling, so a landlord holding more than one house in Riverside can compare them side by side, and qualifying homeowners may finance.',
       },
       {
         q: 'How long does it take to install garage lights in Riverside?',

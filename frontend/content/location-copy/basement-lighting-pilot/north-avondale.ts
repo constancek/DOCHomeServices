@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northAvondale: LocationServiceCopy = {
   localParagraph:
-    'Along Rose Hill Avenue and Clinton Springs Avenue in North Avondale, basement lighting usually means bringing a storage cellar up to living-room standard. Census figures put the median home at 1938, with close to two thirds built before 1940, so we meet fieldstone walls, timber beams that interrupt the ceiling and porcelain keyless sockets on cloth-jacketed wire. Owners now want a study, a home gym or a guest room down there. We inspect the ceiling, the walls and the circuit, then quote.',
+    'Along Rose Hill Avenue and Clinton Springs Avenue in North Avondale, basement lighting usually means bringing a storage cellar up to living-room standard, because owners now want a study, a home gym or a guest room down there. Census figures put the median home at 1938, with close to two thirds built before 1940, so we meet fieldstone walls, timber beams that interrupt the ceiling and porcelain keyless sockets on cloth-jacketed wire. Each of those shapes the plan, so we inspect the ceiling, the walls and the circuit before we quote.',
   commonIntro:
     'Owners of the older houses in North Avondale tend to describe these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const northAvondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in North Avondale',
-        body: 'Once a room under one of the older houses in North Avondale is finished, recessed trims set between the beams give it a clean ceiling with nothing poking down into the headroom. Brightness spreads across the whole floor, so a study or gym stops having glare in one spot and gloom in another. LED fits these cellars well, holding a constant output, costing less to run than the bulbs it replaces and barely heating a shut-in room. Our process runs from purpose to placement, then wiring, mounting, testing and a code check. If a single light dies, a new bulb and a glance at the breaker come first.',
+        body: 'Once a room under one of the older houses in North Avondale is finished, recessed trims set between the beams give it a clean ceiling with nothing poking down into the headroom. Brightness spreads across the whole floor, so a study or gym stops having glare in one spot and gloom in another. LED fits these cellars well, holding a constant output, costing less to run than the bulbs it replaces and barely heating a shut-in room. Our process runs from purpose to placement, then wiring, mounting, testing and a code check. Later on, if a single light dies, a new bulb and a glance at the breaker come first.',
       },
       {
         title: 'Basement Lighting Layouts in North Avondale',
-        body: 'Large cellars in North Avondale often get carved into a finished room, a laundry and a storage zone, and each wants different light. Layering handles it. Recessed trims across the finished ceiling give a steady base, an accent wash frames a media wall, and focused fixtures sit over a desk, a rowing machine or a bench. LED under shelving lights the storage zone. Where joists are still exposed, wiring moves fast. Plaster or drywall overhead means fishing cable above it or opening small sections, which costs time. Most installs are done within a day.',
+        body: 'Large cellars in North Avondale often get carved into a finished room, a laundry and a storage zone, and each wants different light. Layering handles it. Recessed trims across the finished ceiling give a steady base, an accent wash frames a media wall, focused fixtures sit over a desk, a rowing machine or a bench, and LED under shelving lights the storage zone. How quickly the wiring goes depends on the ceiling. Where joists are still exposed, it moves fast, while plaster or drywall overhead means fishing cable above it or opening small sections, which costs time. Even so, most installs are done within a day.',
       },
       {
         title: 'Basement Wiring, Damp Ratings and Circuits in North Avondale',
@@ -40,7 +40,7 @@ export const northAvondale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in North Avondale Choose Us for Basement Lighting',
     whyParagraph:
-      'We know cellars like the ones in North Avondale. Our licensed electricians plan light for how the room will live, choose damp-rated housings with GFCI protection where needed, keep every connection to code and fix the price up front.',
+      'We know cellars like the ones in North Avondale, and our licensed electricians plan light for how the room will live. They choose damp-rated housings with GFCI protection where needed, keep every connection to code and fix the price up front.',
     sharedFaqs: [
       {
         q: 'How do you price basement lighting in an older house in North Avondale?',

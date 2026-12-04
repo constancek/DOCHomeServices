@@ -31,7 +31,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Newport',
-        body: 'Steam dumped into a joist bay or attic floor never left the house. It wicks into the insulation, swells old lath and framing, and breeds mold out of sight. Around Newport, it’s routine, since so many baths were carved into houses long after they were built. We run a sealed duct to a cap on the roof or a hood on an outside wall. In a narrow house with neighbors close on both sides, a bathroom at the back of the second floor usually vents out the rear wall. A top-floor bathroom goes up through the attic.',
+        body: 'Steam dumped into a joist bay or attic floor never left the house. It wicks into the insulation, swells old lath and framing, and breeds mold out of sight. Around Newport, we find this all the time, since so many baths were carved into houses long after they were built and the fan simply blew into the nearest cavity. We fix it by running a sealed duct to a cap on the roof or a hood on an outside wall. In a narrow house with neighbors close on both sides, a bathroom at the back of the second floor usually vents out the rear wall, while a top-floor bathroom goes up through the attic.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Newport',
@@ -52,7 +52,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'Why is my bathroom in Newport still steamy with the fan running?',
-        a: 'Tall old bathrooms swallow small fans, so undersizing tops the list. Then come a duct ending in the attic, lint packed in the duct and a motor gone weak. Our electrician narrows it down before writing any price.',
+        a: 'Tall old bathrooms swallow small fans, so undersizing tops the list. If the fan is big enough, the next suspects are a duct ending in the attic, lint packed in the duct and a motor gone weak. Our electrician narrows it down before writing any price.',
       },
     ],
   },

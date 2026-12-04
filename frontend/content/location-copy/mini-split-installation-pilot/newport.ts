@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newport: LocationServiceCopy = {
   localParagraph:
-    'Much of Newport was standing before ductwork was common. By Census figures, 46.5% of its homes went up in 1939 or earlier and slightly more than half are rentals. A brick Victorian with plaster on lath and a tight attic gives ducts nowhere to go, but a wall-mounted head needs only a slim line path and one modest hole. Building owners settle it for apartments. The quote is fixed and signed off before tools come out, and we’ll be frank if ductless is the wrong buy.',
+    'Much of Newport was standing before ductwork was common. By Census figures, 46.5% of its homes went up in 1939 or earlier, and slightly more than half are rentals. A brick Victorian with plaster on lath and a tight attic gives ducts nowhere to go, but a wall-mounted head needs only a slim line path and one modest hole. In the apartments, the building owner makes that call. Either way, the quote is fixed and signed off before tools come out, and we’ll be frank if ductless is the wrong buy.',
   commonIntro:
     'In rowhouses on the East Row and flats in the bigger brick buildings, owners in Newport tend to reach out to us over one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const newport: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Newport, and Where It Doesn’t',
-        body: 'Ductless is at its best in an old house in Newport that has never seen a duct, since a head on the wall replaces the chases and patched plaster central air would demand. Attic conversions and flats where each tenant wants their own control are next in line. Some hot rooms just need a look. Where central air already runs, a technician checks that bedroom’s grille, the filter and the branch duct before we suggest new equipment. A window unit is the honest answer for a sewing room used twice a summer. A dying central unit may belong under AC Installation & Replacement instead, and we quote both.',
+        body: 'Ductless is at its best in an old house in Newport that has never seen a duct, since a head on the wall replaces the chases and patched plaster central air would demand. Attic conversions and flats where each tenant wants their own control are next in line. Not every hot room needs new equipment, though. Where central air already runs, a technician checks that bedroom’s grille, the filter and the branch duct before we suggest anything. A window unit is the honest answer for a sewing room used twice a summer, and a dying central unit may belong under AC Installation & Replacement instead, in which case we quote both.',
       },
       {
         title: 'Choosing the Right Mini-Split in Newport',
-        body: 'High ceilings, tall windows and a west-facing brick wall change what a room needs, so square footage alone misleads. We figure each room from its own Cincinnati summer heat gain. Too much capacity cools in a rush, quits, and leaves the air heavy. A single front parlor takes single-zone; a full flat usually goes multi-zone, with several heads feeding one outdoor condenser. Heads sit near the ceiling, clear of drapes and built-in shelves. On a skinny lot, a bracket on the side or back wall keeps the walkway open. Each system gets its own breaker, and an old fuse box or tired panel may need replacing first.',
+        body: 'High ceilings, tall windows and a west-facing brick wall change what a room needs, so square footage alone misleads. We figure each room from its own Cincinnati summer heat gain, because a unit with too much capacity cools in a rush, quits, and leaves the air heavy. A single front parlor takes single-zone, while a full flat usually goes multi-zone, with several heads feeding one outdoor condenser. Inside, heads sit near the ceiling, clear of drapes and built-in shelves, and outside, on a skinny lot, a bracket on the side or back wall keeps the walkway open. Each system gets its own breaker, so an old fuse box or tired panel may need replacing first.',
       },
       {
         title: 'Financing a Mini-Split in Newport',
@@ -48,7 +48,7 @@ export const newport: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does a mini-split cost in Newport?',
-        a: 'Once we’ve walked the house or building, the owner gets one fixed figure to accept before work begins. Head count, one zone or several, how far copper has to climb a brick wall, breaker or panel changes and the mounting method set it. You can finance it.',
+        a: 'Once we’ve walked the house or building, the owner gets one fixed figure to accept before work begins. That figure is set by the head count, one zone or several, how far copper has to climb a brick wall, any breaker or panel changes and the mounting method, and you can finance it.',
       },
       {
         q: 'How long does it take to install a mini-split in Newport?',

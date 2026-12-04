@@ -4,7 +4,7 @@ export const columbiaTusculum: LocationServiceCopy = {
   localParagraph:
     'Columbia-Tusculum is mostly gas-heated, so a heat pump here is usually paired with a gas furnace, though about a third of homes rely on electricity. Census figures put electric heat at 36.8% of homes. Close to 40% of houses date from before 1940, with newer homes built in around them, so we find heat pumps fitted to old frames next to systems that went in with the house. Every repair is diagnosed and priced before we begin.',
   emergencyParagraph:
-    'CVG sees freezing or colder on about 100 nights a year, going by NOAA normals. A Columbia-Tusculum house with a dead condenser and no furnace backup chills fast, and a newborn, a grandparent or a sick person feels that before anyone. Dual fuel setups, all-electric systems, air handlers: we fix them the same day on most calls, Saturdays included.',
+    'CVG sees freezing or colder on about 100 nights a year, going by NOAA normals, and a house in Columbia-Tusculum with a dead condenser and no furnace backup chills fast on any of them. A newborn, a grandparent or a sick person feels that before anyone else. We fix dual fuel setups, all-electric systems and air handlers the same day on most calls, Saturdays included.',
   commonIntro:
     'Columbia-Tusculum heat pump calls come from historic houses and newer homes alike. These are the regulars:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const columbiaTusculum: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Plenty of no-heat calls in Columbia-Tusculum end with a switch. A wall control still on cool from August is a common slip. Slide out the return filter and hold it to a window. At the panel, the condenser and the air handler sit on separate circuits; flip a tripped one back once. Clear snow off the condenser. Steam, a frosty coil and a silent fan for a few minutes are defrost, and pass. Ring us if ice stays caked on, the aux light burns all day, the house cools when it should warm, or the fan blade scrapes. You get a diagnosis, a quote to approve, and a test run.',
+        body: 'Plenty of no-heat calls in Columbia-Tusculum end with a switch, and a wall control still on cool from August is a common slip. The return filter deserves a look too, so slide it out and hold it to a window. At the panel, the condenser and the air handler sit on separate circuits, and a tripped one gets flipped back once. Clear snow off the condenser, and let steam, a frosty coil and a silent fan for a few minutes pass, since those are defrost. Ring us if ice stays caked on, the aux light burns all day, the house cools when it should warm, or the fan blade scrapes. You get a diagnosis, a quote to approve, and a test run.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Columbia-Tusculum?',
-        body: 'Look at the heat pump itself. A Columbia-Tusculum house from before 1940 may carry a heat pump installed in recent years, and a bad capacitor or reversing valve solenoid on it is worth repairing. A leaking coil or a compressor that won’t start on an older unit is when we price replacement alongside repair. Replacement needs a mechanical permit from the city’s Department of Buildings & Inspections, and we file it. In a dual fuel house, a gas bill that rises without colder weather is often the heat pump handing its work to the furnace without anyone noticing.',
+        body: 'Look at the heat pump itself rather than the age of the house. A house in Columbia-Tusculum from before 1940 may carry a heat pump installed in recent years, and a bad capacitor or reversing valve solenoid on a unit that young is worth repairing. On an older unit, a leaking coil or a compressor that won’t start is when we price replacement alongside repair, and if you go with replacement, it needs a mechanical permit from the city’s Department of Buildings & Inspections, which we file. Dual fuel houses have one more sign to watch: a gas bill that rises without colder weather is often the heat pump handing its work to the furnace without anyone noticing.',
       },
     ],
     whyTitle: 'Why Columbia-Tusculum Homeowners Call Us',
     whyParagraph:
-      'Old houses in the historic district and newer homes on the hills both turn up on our schedule. Technicians are licensed, insured and background checked, the price is flat and approved first, and we’ve been family owned since 1993.',
+      'Old houses in the historic district and newer homes on the hills both turn up on our schedule, and the technicians who work on them are licensed, insured and background checked. The price is flat and approved first, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'How much is heat pump repair in Columbia-Tusculum?',

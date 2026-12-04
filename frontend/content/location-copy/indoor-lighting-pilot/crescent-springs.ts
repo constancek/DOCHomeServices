@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crescentSprings: LocationServiceCopy = {
   localParagraph:
-    'In Crescent Springs, lighting work splits three ways, house owners, townhouse and condo owners, and the landlords and associations who keep units and common halls lit. Census figures put the median home at 1993, and only 783 of the 2,173 homes in the city are detached houses, most of the rest in apartment and condo buildings. Newer houses often came with builder fixtures, open rooms and tall entries one fixture can’t light. The box gets opened first, you see what’s inside and the quote comes first.',
+    'In Crescent Springs, lighting work splits three ways, house owners, townhouse and condo owners, and the landlords and associations who keep units and common halls lit. Census figures put the median home at 1993, and only 783 of the 2,173 homes in the city are detached houses, most of the rest in apartment and condo buildings. Newer houses often came with builder fixtures, open rooms and tall entries one fixture can’t light. In any of these homes we open the box first and show you what’s inside, and the quote comes before any work.',
   commonIntro:
     'Condo owners, landlords and owners of newer houses in Crescent Springs usually call about these:',
   localFaqs: [
     {
       q: 'Can you update the lighting in a condo in Crescent Springs?',
-      a: 'Yes. We plan condo lighting room by room, with focused light in the kitchen and layered light in the living room, using the boxes already in place where we can. Check your association’s rules on electrical work first, and we’ll plan the job around them.',
+      a: 'Yes. We plan condo lighting room by room, with focused light in the kitchen and layered light in the living room, using the boxes already in place where we can. Associations often have rules on electrical work, so check yours first, and we’ll plan the job around them.',
     },
     {
       q: 'How does a renter in Crescent Springs get new lights?',
@@ -27,7 +27,7 @@ export const crescentSprings: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Crescent Springs',
-        body: 'We plan lighting room by room for what each room does. A kitchen in Crescent Springs gets focused light at the counters, and an open living area gets ambient light layered with accent light so the space feels finished. Bedrooms and bathrooms get fixtures in the style you want. In a house, the basement and garage get coverage that reaches every corner. For landlords and associations, units and corridors get even light from fixtures that wear well and match from floor to floor. If one light goes dark, try a fresh bulb and check the switch and the breaker.',
+        body: 'We plan lighting room by room for what each room does. A kitchen in Crescent Springs gets focused light at the counters, and an open living area gets ambient light layered with accent light so the space feels finished. Bedrooms and bathrooms get fixtures in the style you want. In a house, the basement and garage get coverage that reaches every corner. For landlords and associations, units and corridors get even light from fixtures that wear well and match from floor to floor. When a single light goes dark, though, the fix may be smaller than a new plan, so try a fresh bulb and check the switch and the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Crescent Springs',
@@ -35,7 +35,7 @@ export const crescentSprings: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Crescent Springs',
-        body: 'LED fixtures draw less electricity and outlast older bulbs. In Crescent Springs, that suits open living areas lit all evening, garages and basements in houses, and corridors in condo and apartment buildings where lights burn for long stretches. Fewer bulb changes means lighter upkeep for owners and associations. We pick LED fixtures that match the room, the building and the finish you want.',
+        body: 'LED fixtures draw less electricity and outlast older bulbs, and both advantages count most where lights stay on for hours. In Crescent Springs, that describes open living areas lit all evening, garages and basements in houses, and corridors in condo and apartment buildings where lights burn for long stretches. Longer-lasting fixtures mean fewer bulb changes, which lightens upkeep for owners and associations alike. We pick LED fixtures that match the room, the building and the finish you want.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Crescent Springs Choose Us for Indoor Lighting',

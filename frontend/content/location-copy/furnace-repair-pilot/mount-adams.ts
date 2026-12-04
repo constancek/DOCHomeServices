@@ -29,11 +29,11 @@ export const mountAdams: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Begin at the thermostat. It should be on heat, have working batteries and be set a few degrees warmer than the room. Next, find the furnace’s power switch, then the breaker, the filter and the front panel, because plenty of furnaces refuse to run with that cover loose. Heat back after any of those? You don’t need us. Ring us when the flame catches and dies, the blower moves cold air, or the breaker flips again. Smelling gas means leaving, switches untouched, and phoning the gas company from the sidewalk. We inspect, explain, agree a flat price with you and run the heat through a full cycle.',
+        body: 'Begin at the thermostat, which should be on heat, have working batteries and be set a few degrees warmer than the room. Next, check the furnace’s power switch, then the breaker, the filter and the front panel, because plenty of furnaces refuse to run with that cover loose. If the heat comes back after any of those, you don’t need us. Ring us when the flame catches and dies, the blower moves cold air, or the breaker flips again. Smelling gas means leaving, switches untouched, and phoning the gas company from the sidewalk. Once we’re there, we inspect, explain, agree a flat price with you and run the heat through a full cycle.',
       },
       {
         title: 'Repair or Replace Your Furnace in Mount Adams?',
-        body: 'An 1890s Mount Adams house may have a furnace that went in a few winters ago, so the equipment gets judged, not the address. On that furnace, a dead igniter, inducer motor or control board is routine work. A cracked heat exchanger changes everything: carbon monoxide can get into the rooms through it, so we turn the furnace off and talk about a replacement rather than a patch. Inside the city, a new furnace counts as mechanical work under the Department of Buildings & Inspections, and the permit is ours to pull. Meanwhile, keep an eye on the gas bill. Short-cycling burns more gas for the same warmth.',
+        body: 'A house in Mount Adams from the 1890s may have a furnace that went in a few winters ago, so the equipment gets judged, not the address. On that furnace, a dead igniter, inducer motor or control board is routine work. A cracked heat exchanger changes everything: carbon monoxide can get into the rooms through it, so we turn the furnace off and talk about a replacement rather than a patch. Inside the city, a new furnace counts as mechanical work under the Department of Buildings & Inspections, and the permit is ours to pull. Until we get there, keep an eye on the gas bill, because a furnace that short-cycles burns more gas for the same warmth.',
       },
     ],
     whyTitle: 'Why Mount Adams Homeowners and Landlords Call Us',
@@ -42,7 +42,7 @@ export const mountAdams: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does furnace repair cost in Mount Adams?',
-        a: 'Testing comes first, since the failed part drives the price. A sooty flame sensor takes a quick cleaning. Pulling an inducer motor out of a cramped Mount Adams basement takes more time. You see a single flat-rate figure and say yes before we begin, with no overtime on evenings or weekends.',
+        a: 'Testing comes first, since the failed part drives the price: a sooty flame sensor takes a quick cleaning, while pulling an inducer motor out of a cramped Mount Adams basement takes more time. You see a single flat-rate figure and say yes before we begin, with no overtime on evenings or weekends.',
       },
       {
         q: 'Should I repair or replace my Mount Adams furnace?',

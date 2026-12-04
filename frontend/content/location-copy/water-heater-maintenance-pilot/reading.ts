@@ -12,7 +12,7 @@ export const reading: LocationServiceCopy = {
     },
     {
       q: 'Renting in Reading, can I schedule the water heater service?',
-      a: 'Ask the landlord in writing; the tank, and the booking, are theirs. ORC 5321.04 in Ohio sets landlords the duty of keeping supplied fixtures and appliances safe and working, (A)(4), and supplying reasonable hot water, (A)(6). We service water heaters, not leases. A big shared heater for the building is management’s call.',
+      a: 'Ask the landlord in writing, because the tank and the booking are theirs. In Ohio, ORC 5321.04 gives landlords the duty of keeping supplied fixtures and appliances safe and working under (A)(4) and of supplying reasonable hot water under (A)(6). We service water heaters, not leases, so the request goes through them. If the building runs on one big shared heater, its service is management’s call.',
     },
   ],
   overrides: {
@@ -31,16 +31,16 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'Upkeep is money well spent on a heater that still works but has never been drained, on a house you bought without any service papers, and on a tank that’s just started to rumble. Landlords can have several rentals done in one round. It’s wasted on a shell that’s already leaking, since that heater is due for replacement and a rinse won’t slow it. Any heater that sat in Mill Creek flood water should get a repair inspection before any flushing. When the hot tap runs rusty or the tank is clearly spent, we’ll tell you to keep the money. Handy owners can drain a little between visits.',
+        body: 'Upkeep is money well spent on a heater that still works but has never been drained, on a house you bought without any service papers, and on a tank that’s just started to rumble, and landlords can have several rentals done in one round. It’s wasted on a shell that’s already leaking, since that heater is due for replacement and a rinse won’t slow it. Flooding changes the order of things: any heater that sat in Mill Creek flood water should get a repair inspection before any flushing. When the hot tap runs rusty or the tank is clearly spent, we’ll tell you to keep the money. For heaters worth keeping, handy owners can drain a little between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Reading',
-        body: 'On a storage heater we do the drain, the rinse and the anode pull. On a tankless heater the job is descaling: a pump runs cleaning solution round the heat exchanger for a set time before a fresh-water rinse, and the inlet strainer is cleared. Gas is the common hookup in Reading, so flame and vent checks come up a lot; electric heaters get elements and thermostats metered. Tankless gets mentioned once, if it suits your house.',
+        body: 'What we do depends on the heater. On a storage heater it’s the drain, the rinse and the anode pull. On a tankless heater the job is descaling: a pump runs cleaning solution round the heat exchanger for a set time before a fresh-water rinse, and the inlet strainer is cleared. Gas is the common hookup in Reading, so flame and vent checks come up a lot, while electric heaters get their elements and thermostats metered. If you have a tank now, tankless gets mentioned once, and only if it suits your house.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Mid-century basements and apartment closets account for most of our water heater visits in Reading. Family owned since 1993, with licensed and insured technicians, and you sign off on the flat price before any work.',
+      'Mid-century basements and apartment closets account for most of our water heater visits in Reading. We have been family owned since 1993, our technicians are licensed and insured, and you sign off on the flat price before any work.',
     sharedFaqs: [
       {
         q: 'How is servicing a water heater priced in Reading?',

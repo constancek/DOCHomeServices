@@ -27,20 +27,20 @@ export const parkHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Park Hills',
-        body: 'Match the fan to the room you actually have. Cottage bedrooms from the 1920s and 1930s are compact with modest ceilings, so a flush model with shorter blades fits without crowding anyone’s head. Houses built since 2000 here often have tall living spaces where a down rod drops the fan to where people sit, and broader blades cover the floor. Decks and covered back porches on the hillside get damp air, so pick a weather-rated fan. A built-in light helps in rooms that rely on one overhead fixture. Compare airflow ratings when two styles tie.',
+        body: 'Match the fan to the room you actually have. Cottage bedrooms from the 1920s and 1930s are compact with modest ceilings, so a flush model with shorter blades fits without crowding anyone’s head. Houses built since 2000 here often have tall living spaces where a down rod drops the fan to where people sit, and broader blades cover the floor. Decks and covered back porches on the hillside get damp air, so pick a weather-rated fan out there. A built-in light helps in rooms that rely on one overhead fixture, since the fan takes that fixture’s place on the ceiling. When two styles tie on fit, compare airflow ratings and take the one that moves more air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Park Hills',
-        body: 'Owners in Park Hills can handle the easy stuff. Firm up every screw holding the blade irons and the mounting plate, then run through the weight-and-clip kit tucked in the fan’s box. Put a new cell in a remote that stopped answering. Confirm the chain hasn’t been pulled to off, the wall toggle is up, and the reverse slider sits where the season wants it. Hand us the jobs involving an old box with no fan rating, a circuit or switch that has to be added, a tall great room, or a fan that buzzes, smells of heat or makes lamps blink. We fit recessed lighting as well.',
+        body: 'Owners in Park Hills can handle the easy stuff themselves. A wobble usually traces to loose hardware, so firm up every screw holding the blade irons and the mounting plate, then run through the weight-and-clip kit tucked in the fan’s box. If the remote stopped answering, put a new cell in it before blaming the fan. Confirm the chain hasn’t been pulled to off, the wall toggle is up, and the reverse slider sits where the season wants it. Hand us the jobs that go past those checks, such as an old box with no fan rating, a circuit or switch that has to be added, a tall great room, or a fan that buzzes, smells of heat or makes lamps blink. While we’re on the ladder, we fit recessed lighting as well.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Park Hills',
-        body: 'Hillside houses catch the wind, and an upstairs room over a garage can feel colder than the rest. Switch the fan to reverse at its lowest setting. It lifts cool air from the floor and pushes the warm layer near the ceiling back down the walls, so the room feels steadier and the furnace runs a little less. A properly hung fan is fine running both ways.',
+        body: 'Hillside houses catch the wind, and an upstairs room over a garage can feel colder than the rest of the house. Running the fan in reverse at its lowest setting helps: it lifts cool air from the floor and pushes the warm layer near the ceiling back down the walls, so the room feels steadier and the furnace runs a little less. A properly hung fan is fine running in either direction.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Ceiling Fans',
     whyParagraph:
-      'Licensed electricians lift the old light off and check what’s holding it before anything is mounted. A shake that weights will cure gets that answer. Bigger jobs get secure anchoring, code wiring and true blades, at a price settled first.',
+      'Licensed electricians lift the old light off and check what’s holding it before anything is mounted. If the shake is one that weights will cure, that is the answer you get. Bigger jobs get secure anchoring, code wiring and true blades, at a price settled first.',
     sharedFaqs: [
       {
         q: 'What will a ceiling fan installation cost in Park Hills?',

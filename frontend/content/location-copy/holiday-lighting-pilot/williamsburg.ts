@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'In Williamsburg, holiday lighting often means a tall village house with a steep roof, a deep front porch and steps rising from the sidewalk. General William Lytle founded the village in 1796, and Census figures show a good share of its houses predate 1940. Farther from the center, later houses bring long rooflines, shrubs along the foundation and a driveway. Plenty of homes here are rented. We look the house over, check the outdoor receptacles and settle the price of the design before anyone climbs.',
+    'In Williamsburg, holiday lighting often means a tall village house with a steep roof, a deep front porch and steps rising from the sidewalk. General William Lytle founded the village in 1796, and Census figures show a good share of its houses predate 1940. Farther from the center, later houses bring long rooflines, shrubs along the foundation and a driveway. Plenty of homes here are rented, so the owner often has the final say on the plan. Whichever kind of house it is, we look it over, check the outdoor receptacles and settle the price of the design before anyone climbs.',
   commonIntro:
     'Between the old village streets and the newer edges near the East Fork, these four requests come up again and again.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const williamsburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Williamsburg',
-        body: 'Older houses in Williamsburg have the best bones for a display, with steep gables, tall front windows and porches made for wrapping. We trace the gable ends, spiral the porch columns, run the railings and frame the windows. On the newer streets the long roofline gets a clean run, and shrubs and the drive get lit to match. Lit garland can swag the porch rail and a wreath can hang on the door. Choose bright white or multi-color and point out what deserves attention. Commercial-grade sets stay bright into January, unlike cheap ones that go patchy in the cold.',
+        body: 'Older houses in Williamsburg have the best bones for a display, with steep gables, tall front windows and porches made for wrapping, so on those we trace the gable ends, spiral the porch columns, run the railings and frame the windows. The newer streets call for a different plan: the long roofline gets one clean run, and the shrubs and the drive get lit to match it. On either kind of house, lit garland can swag the porch rail and a wreath can hang on the door. You choose bright white or multi-color and point out what deserves attention, and we build the design around those choices. We hang commercial-grade sets because they stay bright into January, unlike cheap ones that go patchy in the cold.',
       },
       {
         title: 'Safe Holiday Light Installation in Williamsburg',
-        body: 'Steep village roofs are where we would rather our own crew stand than anyone in your family, so we take every ladder and roof. A visit with an estimate comes first, then the design you approve, then the hanging, one day’s work at most homes. Every clip gets seated to cling on through sleet. The village usually sees its first freeze around October 25, per the National Weather Service, and a frosted steep roof is off limits, so get on our list early in Williamsburg. The calendar fills from November.',
+        body: 'Steep village roofs are where we would rather our own crew stand than anyone in your family, so we take every ladder and roof. A visit with an estimate comes first, then the design you approve, then the hanging, which is one day’s work at most homes, and every clip gets seated to cling on through sleet. Timing matters on roofs that pitched. The village usually sees its first freeze around October 25, per the National Weather Service, and a frosted steep roof is off limits, so get on our list early in Williamsburg, because the calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Williamsburg',
-        body: 'Wiring in the pre-war houses around Williamsburg was laid out long before anyone strung a roofline of bulbs, so we feed the display from separate circuits, each guarded by GFCI and joined with connectors meant for snow and rain. A cracked or missing outside receptacle can be swapped that visit, priced first. A dark stretch usually means a tripped GFCI, so reset it and look at the breaker. Mid-season repairs and the January takedown are set at booking.',
+        body: 'Wiring in the pre-war houses around Williamsburg was laid out long before anyone strung a roofline of bulbs, so we feed the display from separate circuits, each guarded by GFCI and joined with connectors meant for snow and rain. If we find a cracked or missing outside receptacle along the way, it can be swapped that visit, priced first. Once the lights are up, a dark stretch usually means a tripped GFCI, so reset it and look at the breaker. Mid-season repairs and the January takedown are both set at booking.',
       },
     ],
     whyTitle: 'Why Homeowners in Williamsburg Choose Us for Holiday Lighting',

@@ -8,11 +8,11 @@ export const batavia: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'The East Fork flooded our basement in Batavia. What now?',
-      a: 'Dry it out first and remove anything soaked. The 1964 East Fork flood near Batavia was worse than 1913, so some basements here have a long history of water. Once it’s dry, a dehumidifier on the HVAC system keeps the air from turning musty. Mold already growing goes to our Mold Prevention & Remediation team.',
+      a: 'Dry it out first and remove anything soaked, because nothing else works while the walls and floor still hold water. Basements here have reason to be wary: the 1964 East Fork flood near Batavia was worse than 1913, so some have a long history of water. Once yours is dry, a dehumidifier on the HVAC system keeps the air from turning musty, and any mold already growing goes to our Mold Prevention & Remediation team.',
     },
     {
       q: 'I rent in the village of Batavia. Can I have a dehumidifier put in?',
-      a: 'That’s the landlord’s call, because whatever goes on the furnace belongs to the building. Put the dampness, mold or a dead bath fan in a letter or email; under Ohio’s ORC 5321.04 (A)(2), a rental has to stay fit and habitable. Leases are outside our trade. Once the owner phones, we’ll test and quote.',
+      a: 'That’s the landlord’s call, because whatever goes on the furnace belongs to the building. Write to the owner about the dampness, mold or dead bath fan by letter or email, since under Ohio’s ORC 5321.04 (A)(2), a rental has to stay fit and habitable. Leases are outside our trade, but once the owner phones us, we’ll test and quote.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const batavia: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'A house in the old village with a wheezing child, a basement that smells like river mud after storms, a shedding beagle, dust back on the sills within days or winter air that cracks your hands is a good candidate for equipment. A clogged filter isn’t, so slide in a new one and wait a week. One stuffy sewing room can make do with a portable unit. A leak feeding mold gets repaired before anything else. A gas smell or carbon monoxide alarm is an emergency. Swapping a dirty filter and keeping returns uncovered are yours to handle.',
+        body: 'A house in the old village with a wheezing child, a basement that smells like river mud after storms, a shedding beagle, dust back on the sills within days or winter air that cracks your hands is a good candidate for equipment. A clogged filter isn’t, so slide in a new one and wait a week, and one stuffy sewing room can make do with a portable unit. Some problems come ahead of any equipment: a leak feeding mold gets repaired before anything else, and a gas smell or carbon monoxide alarm is an emergency. Day to day, swapping a dirty filter and keeping returns uncovered are yours to handle.',
       },
       {
         title: 'Humidity and Filtration for Homes in Batavia',
-        body: 'Summers along the East Fork run humid, and winters here dry out once the furnace kicks on. A dehumidifier wired into the furnace and AC dries a damp basement and keeps mold and mildew off the joists. A humidifier evens out the January dryness. Filtration at the air handler, whether a purifier or a deeper media cabinet, reaches every room the ducts serve, easing allergies and pulling out pet dander.',
+        body: 'Summers along the East Fork run humid, and winters here dry out once the furnace kicks on, so in Batavia, a house swings between too much moisture and too little. For the damp months, a dehumidifier wired into the furnace and AC dries a damp basement and keeps mold and mildew off the joists. A humidifier handles the other end, evening out the January dryness. Filtration at the air handler, whether a purifier or a deeper media cabinet, rides on the same ductwork, so it reaches every room the ducts serve, easing allergies and pulling out pet dander.',
       },
     ],
     whyTitle: 'Why Homeowners in Batavia Choose Us for Indoor Air Quality',

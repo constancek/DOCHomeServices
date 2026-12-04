@@ -8,7 +8,7 @@ export const eastEnd: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'How can I find out if galvanized pipe remains in my house in the East End?',
-      a: 'Previous owners often swapped whatever pipe sat in plain view and left the rest buried. We follow each line from the meter to every fixture, mark the steel sections on a sketch for you and base the repipe price on what is actually there.',
+      a: 'We trace it for you, because previous owners often swapped whatever pipe sat in plain view and left the rest buried. We follow each line from the meter to every fixture, mark the steel sections on a sketch for you and base the repipe price on what is actually there.',
     },
     {
       q: 'Will new pipe help when selling a house in the East End?',
@@ -35,7 +35,7 @@ export const eastEnd: LocationServiceCopy = {
       },
       {
         title: 'Living at Home During a Repipe in the East End',
-        body: 'Nobody packs a suitcase for this. Crews move through the house a room at a time, and water flows except during brief cutovers when a fresh line joins the system. Rowhouses and two-family places wrap up sooner than a big detached house, and overall you can plan on a few days to a week depending on home size. Expect a heads-up before each cutover and a swept floor at the end of each shift.',
+        body: 'Nobody packs a suitcase for this. Crews move through the house a room at a time, and water keeps flowing except during brief cutovers when a fresh line joins the system, so you get a heads-up before each one and a swept floor at the end of each shift. How long the whole job runs depends on the house: rowhouses and two-family places wrap up sooner than a big detached house, and overall you can plan on a few days to a week depending on home size.',
       },
     ],
     whyTitle: 'Why Homeowners in the East End Choose Us for Repiping',
@@ -44,7 +44,7 @@ export const eastEnd: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Which warning signs mean a house in the East End needs repiping?',
-        a: 'Pinhole leaks in more than one room, tea-colored or yellowish water, weak flow at every faucet, knocking inside the walls, and scaly rust on visible pipe. A lone symptom may call for a spot repair. Several at once in a pre-war house almost always mean the steel is finished, and our walkthrough confirms it.',
+        a: 'The signs are pinhole leaks in more than one room, tea-colored or yellowish water, weak flow at every faucet, knocking inside the walls, and scaly rust on visible pipe. A lone symptom may call for a spot repair, but several at once in a pre-war house almost always mean the steel is finished, and our walkthrough confirms it.',
       },
       {
         q: 'Do we lose water for the entire repipe in the East End?',

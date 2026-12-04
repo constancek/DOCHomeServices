@@ -27,20 +27,20 @@ export const eastEnd: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in the East End',
-        body: 'Old rowhouses and doubles near Eastern Avenue tend to have narrow, modest bedrooms, so a compact fan, or one tucked tight to the ceiling where it’s low, fits better than a big sweep. The newer houses along Riverside Drive often have open living spaces with high ceilings. Give those a bigger blade span, more airflow and a down rod that drops the blades to a useful height. A deck or balcony over the river calls for a weather-rated fan. If a room has just one overhead fixture, a fan with its own light covers both jobs.',
+        body: 'Old rowhouses and doubles near Eastern Avenue tend to have narrow, modest bedrooms, so a compact fan, or one tucked tight to the ceiling where it’s low, fits better than a big sweep. The newer houses along Riverside Drive often have open living spaces with high ceilings, and those rooms call for a bigger blade span, more airflow and a down rod that drops the blades to a useful height. Out on a deck or balcony over the river, the fan needs a weather rating. And if a room has just one overhead fixture, a fan with its own light covers both jobs.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in the East End',
-        body: 'Before you book us, try a few things. A screwdriver on the blade screws and the mounting bracket cures plenty of wobble, and the balancing clips in most fan boxes handle the rest. A dead remote often just wants a new battery. Make sure the pull chain hasn’t been left on off and the wall switch is up. Reversing direction is a switch on the motor. Call an electrician for a lamp-only box, any new wiring or switch, ceilings too tall for your ladder, or a fan that hums, smells hot or makes lights flicker. We also handle Recessed Lighting and Lighting Fixture Installation.',
+        body: 'Before you book us, try a few things. A screwdriver on the blade screws and the mounting bracket cures plenty of wobble, and the balancing clips in most fan boxes handle the rest. If the fan won’t run, a dead remote often just wants a new battery, and it’s worth making sure the pull chain hasn’t been left on off and the wall switch is up. Reversing direction is a switch on the motor. Call an electrician for a lamp-only box, any new wiring or switch, ceilings too tall for your ladder, or a fan that hums, smells hot or makes lights flicker. We also handle Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in the East End',
-        body: 'Pre-war houses on Eastern Avenue can feel drafty near the windows while the warm air sits up by the plaster ceiling. Set the fan to run the other way for winter, on low, and it pushes that heat down the walls toward you. The room evens out and the furnace gets a break. In the taller rooms on Riverside Drive the effect is bigger. A fan that’s mounted solid runs fine in both directions.',
+        body: 'Pre-war houses on Eastern Avenue can feel drafty near the windows while the warm air sits up by the plaster ceiling. Setting the fan to run the other way for winter, on low, pushes that heat down the walls toward you, so the room evens out and the furnace gets a break. The effect is bigger in the taller rooms on Riverside Drive, where more heat collects overhead. A fan that’s mounted solid runs fine in both directions.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in the East End Choose Us for Ceiling Fans',
     whyParagraph:
-      'Old lath ceilings and tall river-facing rooms each need their own kind of anchoring. Our licensed electricians look at the box and wiring before mounting, say so when rebalancing will do, and finish to code at the price you agreed.',
+      'Old lath ceilings and tall river-facing rooms each need their own kind of anchoring, so our licensed electricians look at the box and wiring before mounting anything. If rebalancing the fan will do, they say so, and every install is finished to code at the price you agreed.',
     sharedFaqs: [
       {
         q: 'How is a ceiling fan job priced in the East End?',

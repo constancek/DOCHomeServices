@@ -248,7 +248,7 @@ export function WorkStandsOut() {
     <section className="cv-auto relative bg-blue-section pb-16 pt-12">
       <div className="container-page grid gap-10 lg:grid-cols-2 lg:items-center">
         {/* Branded shirt */}
-        <div className="aspect-[4/3] overflow-hidden rounded-2xl bg-white/10 ring-1 ring-white/20">
+        <div className="aspect-[4/3] overflow-hidden rounded-2xl bg-white/10 ring-1 ring-white/20 lg:aspect-auto lg:min-h-[14rem] lg:self-stretch">
           <img
             src="/orange-shirt.webp"
             alt="Degree of Comfort technicians in branded shirts"

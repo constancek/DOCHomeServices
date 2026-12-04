@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const stBernard: LocationServiceCopy = {
   localParagraph:
-    'St. Bernard is mostly older houses, with plenty of doubles among them. Census figures show a median build of 1955, about a third of homes from before 1940 and roughly a sixth of units in two-family buildings. Rooms then got a receptacle or two apiece, so cords run under rugs and a few outlets have no ground. Renters occupy more than a third of homes. We test the receptacle, its breaker and the panel first, say when a reset was enough, and fix the price before work.',
+    'St. Bernard is mostly older houses, with plenty of doubles among them. Census figures show a median build of 1955, about a third of homes from before 1940 and roughly a sixth of units in two-family buildings. Rooms then got a receptacle or two apiece, so cords run under rugs and a few outlets have no ground. With renters in more than a third of homes, the call often comes through a landlord. Whoever books, we test the receptacle, its breaker and the panel first, say when a reset was enough, and fix the price before work.',
   emergencyParagraph:
     'In St. Bernard, a hot, charred or sparking switch or receptacle, a jolt off a cover, a melted plug or a breaker that refuses to hold means we come out that day on most calls, weekends too. Kill that circuit only with dry hands and nothing hot nearby. If anything smokes, get everyone out, then call 911.',
   commonIntro:
@@ -14,7 +14,7 @@ export const stBernard: LocationServiceCopy = {
     },
     {
       q: 'I own a double in St. Bernard. Can you sort out both units?',
-      a: 'Yes. We go through receptacles, switches and the panel on each side and price the lot as one flat job. Under ORC 5321.04 (A)(4), you as landlord must keep supplied electrical fixtures in good and safe working order. We fix outlets, not leases, and tenants can still press a GFCI reset themselves.',
+      a: 'Yes. We go through receptacles, switches and the panel on each side and price the lot as one flat job, which fits your duty as the owner, since under ORC 5321.04 (A)(4) you as landlord must keep supplied electrical fixtures in good and safe working order. Tenants can still press a GFCI reset themselves, and anything past that comes through you.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const stBernard: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in St. Bernard',
-        body: 'In St. Bernard, the kitchen sink and the bathroom vanity are the two spots we most often find unprotected, because most houses in the village predate the requirement. Today’s code also covers garages, basements and outdoor receptacles. Inside, the device compares current sent out with current returning and trips fast when they part ways, since the shortfall may be passing through someone. It can’t sense water, which is merely the commonest trigger. In a double, each side needs its own protected kitchen and bath. A USB receptacle beside a bed or counter is a small, handy extra for phones and tablets.',
+        body: 'In St. Bernard, the kitchen sink and the bathroom vanity are the two spots we most often find unprotected, because most houses in the village predate the requirement. Today’s code also covers garages, basements and outdoor receptacles. Inside, the device compares current sent out with current returning and trips fast when they part ways, since the shortfall may be passing through someone. It can’t sense water, which is merely the commonest trigger. In a double, each side needs its own protected kitchen and bath. While receptacles are being changed, a USB receptacle beside a bed or counter is a small, handy extra for phones and tablets.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in St. Bernard',
@@ -37,7 +37,7 @@ export const stBernard: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in St. Bernard',
-        body: 'Before wiring in another receptacle, we meter the panel and the circuit it would join. Houses from the 1950s or earlier sometimes have a panel with no spare slot, or wiring that shouldn’t carry more. Then you get the outlet price and, beside it, a price for Electrical Panel Replacement or Home Rewiring, and you decide which way to go. Every device meets code.',
+        body: 'Before wiring in another receptacle, we meter the panel and the circuit it would join, because houses from the 1950s or earlier sometimes have a panel with no spare slot, or wiring that shouldn’t carry more. When we find that, you get the outlet price and, beside it, a price for Electrical Panel Replacement or Home Rewiring, and you decide which way to go. Whichever you choose, every device meets code.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in St. Bernard Choose Us for Switches and Outlets',

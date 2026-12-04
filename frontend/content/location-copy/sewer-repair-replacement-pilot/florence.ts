@@ -4,7 +4,7 @@ export const florence: LocationServiceCopy = {
   localParagraph:
     'Florence has two sewer stories running side by side in Boone County. Census figures put the median home at 1972, with two in three built before 1980, so a big share of laterals have reached the age where roots, cracked bells and sunken runs appear. The other story is density, since about four in ten homes are in buildings of two or more units and renters outnumber owners. Owners and landlords book the work, tenants alert the manager, and everyone sees the video and a fixed written quote first.',
   emergencyParagraph:
-    'Sewage creeping across a basement or into a ground-level unit in Florence should be treated as a contamination problem. Children under school age and people with a compromised immune system need to stay clear of it. Stop using water anywhere on that line. A plumber reaches most of these calls the same day, Saturdays and Sundays included.',
+    'Sewage creeping across a basement or into a ground-level unit in Florence should be treated as a contamination problem, which means children under school age and people with a compromised immune system need to stay clear of it. Stop using water anywhere on that line so the backup doesn’t grow. A plumber reaches most of these calls the same day, Saturdays and Sundays included.',
   commonIntro:
     'From seventies houses to condo blocks in Florence, these four signs point past the fixtures to the lateral.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Florence',
-        body: 'For a house built before 1980, a lateral video every couple of years is sensible, and one ahead of a purchase can spare a costly surprise. Landlords should schedule another after any repeat backup. On plastic pipe, a camera visit after a recurring clog locates the sag or bad seam behind it, while scheduled cleanouts keep busy shared lines flowing.',
+        body: 'For a house built before 1980, a lateral video every couple of years is sensible, and one ahead of a purchase can spare the buyer a costly surprise. Landlords should schedule another after any repeat backup, since a second one points to something in the line itself rather than one bad flush. Plastic pipe calls for a different approach: a camera visit after a recurring clog locates the sag or bad seam behind it, while scheduled cleanouts keep busy shared lines flowing.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Sewer Repair',
@@ -50,7 +50,7 @@ export const florence: LocationServiceCopy = {
       },
       {
         q: 'How do you work out the cost of a sewer repair in Florence?',
-        a: 'The camera sets the scope, from one seam to a whole new lateral, so nobody can price it honestly by phone. After the inspection you receive a fixed figure in writing to approve before work begins. For bigger jobs, financing involves a quick application.',
+        a: 'The camera sets the scope, which can run from one seam to a whole new lateral, so nobody can price it honestly by phone. After the inspection you receive a fixed figure in writing to approve before work begins, and if the footage points to a bigger job, financing is available through a quick application.',
       },
       {
         q: 'How long can I expect a sewer lateral to hold up in Florence?',

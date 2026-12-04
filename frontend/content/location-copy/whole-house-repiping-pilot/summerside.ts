@@ -52,7 +52,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         q: 'How do you price a whole-house repipe in Summerside?',
-        a: 'The bigger the house and the more fixtures it has, the more the job involves, and PEX and copper carry different costs. We never quote by phone. Following the inspection, you get a written estimate, and work starts only after you sign. Financing is available.',
+        a: 'A repipe is priced from what we find on inspection, since the bigger the house and the more fixtures it has, the more the job involves, and PEX and copper carry different costs. Those details can’t be judged over the phone, so we never quote that way. After the inspection you get a written estimate, work starts only after you sign it, and financing is available if you’d like to spread the cost.',
       },
     ],
   },

@@ -48,7 +48,7 @@ export const pleasantRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of basement lighting in Pleasant Run?',
-        a: 'The fixture count, how they’re arranged, tiles versus drywall versus exposed joists, and whether a fresh circuit is part of it. We see the basement, then quote one flat figure before a single wire is touched. Qualifying homeowners can spread the cost with financing.',
+        a: 'The price comes from the fixture count, how the fixtures are arranged, whether the ceiling is tiles, drywall or exposed joists, and whether a fresh circuit is part of the job. We see the basement first so those details are measured rather than guessed, then quote one flat figure before a single wire is touched. If that figure is more than you want to pay at once, qualifying homeowners can spread the cost with financing.',
       },
       {
         q: 'How many days does a basement lighting job in Pleasant Run take?',

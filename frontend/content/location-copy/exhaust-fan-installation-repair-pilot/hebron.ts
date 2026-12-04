@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const hebron: LocationServiceCopy = {
   localParagraph:
-    'Hebron is mostly newer houses. Census figures for the area put the median house at 2002, and nearly all are single houses with owners living in them. That means most bathrooms have a fan, but builders in that era often used small ones that can’t clear a larger primary bathroom, and roof cap dampers stick over time. Some ducts sag or come loose in the attic. We trace the airflow from grille to cap and quote the fix before cutting into a ceiling.',
+    'Hebron is mostly newer houses. Census figures for the area put the median house at 2002, and nearly all are single houses with owners living in them. That means most bathrooms have a fan, but those fans have their own weak spots: builders in that era often used small ones that can’t clear a larger primary bathroom, roof cap dampers stick over time, and some ducts sag or come loose in the attic. We trace the airflow from grille to cap and quote the fix before cutting into a ceiling.',
   commonIntro:
     'Around the post-1990 subdivisions of Hebron, four fan complaints show up most.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Hebron',
-        body: 'Even in a newer house, the duct is the weak point. If it ends in the attic, slips off the roof cap or sags so water pools in it, the moisture soaks the insulation and framing and can grow mold. We run the duct to an exterior cap, seal it at every joint and check the damper. Two-story houses in Hebron usually have the bathrooms upstairs under the attic, so a roof cap is the normal route. A finished basement with a bathroom vents out through the rim joist, and a first-floor powder room through the nearest wall.',
+        body: 'Even in a newer house, the duct is the weak point. If it ends in the attic, slips off the roof cap or sags so water pools in it, the moisture soaks the insulation and framing and can grow mold. We run the duct to an exterior cap, seal it at every joint and check the damper. Where that cap goes depends on where the bathroom sits. Two-story houses in Hebron usually have the bathrooms upstairs under the attic, so a roof cap is the normal route, while a finished basement with a bathroom vents out through the rim joist and a first-floor powder room through the nearest wall.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Hebron',

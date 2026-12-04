@@ -4,7 +4,7 @@ export const madeira: LocationServiceCopy = {
   localParagraph:
     'Madeira built more homes in the 1950s than in any other decade, 29.5% of the total by Census figures, and 92.2% are owner-occupied. So most hot water calls here are a homeowner standing in a 1950s or 1960s basement next to a tank that won’t heat or has started to drip. Gas service is common in Madeira, which puts the pilot, thermocouple and gas valve at the top of the suspect list. We find which one failed and price the fix before work begins.',
   emergencyParagraph:
-    'If a Madeira tank is leaking, close its top cold valve, then the gas or breaker. With a gas smell, get outside, leave switches alone and phone the gas company. A carbon monoxide alarm sends everyone out first. Babies, older relatives and anyone ill need hot water most, and we reach most Madeira calls the same day, weekends included.',
+    'If a tank in Madeira is leaking, close its top cold valve, then shut off the gas or the breaker. With a gas smell, get outside, leave switches alone and phone the gas company, and if a carbon monoxide alarm sounds, everyone goes out first. Babies, older relatives and anyone ill need hot water most, and we reach most calls in Madeira the same day, weekends included.',
   commonIntro:
     'Nearly every Madeira water heater call is a homeowner with a tank in a 1950s or 1960s basement. These top the list:',
   localFaqs: [
@@ -42,11 +42,11 @@ export const madeira: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does Madeira water heater repair cost?',
-        a: 'The part and the fuel decide. On a gas tank a thermocouple is a smaller job than a gas valve, and electric heaters have their own parts. You get a flat rate once the fault is found, and work starts after you approve it. No overtime fees on weekends.',
+        a: 'The part and the fuel decide it. On a gas tank a thermocouple is a smaller job than a gas valve, and electric heaters have their own parts. Once the fault is found you get a flat rate, work starts after you approve it, and that rate carries no overtime fee on weekends.',
       },
       {
         q: 'Repair or replace the water heater in my Madeira home?',
-        a: 'Repair if one part failed and the tank isn’t leaking; the rating plate shows how long it has been in. Replace if water is coming from the tank body. We price both on the same visit and you choose, with no pressure either way.',
+        a: 'Repair if one part failed and the tank isn’t leaking, and check the rating plate to see how long it has been in, since age weighs on the choice. Replace if water is coming from the tank body. We price both on the same visit and you choose, with no pressure either way.',
       },
       {
         q: 'Why does the hot water run out in my Madeira house?',

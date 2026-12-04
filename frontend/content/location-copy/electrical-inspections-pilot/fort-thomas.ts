@@ -12,7 +12,7 @@ export const fortThomas: LocationServiceCopy = {
     },
     {
       q: 'Do I need design approval for outside electrical work in Fort Thomas?',
-      a: 'In the Midway and Central districts, the city’s Design Review Board issues Certificates of Appropriateness for exterior work. Inside wiring and panel work don’t change the exterior. If a job would add or move anything on the outside of a building in those districts, we check with the city first.',
+      a: 'Sometimes. In the Midway and Central districts, the city’s Design Review Board issues Certificates of Appropriateness for exterior work. Inside wiring and panel work don’t change the exterior, so they stay outside that review, but if a job would add or move anything on the outside of a building in those districts, we check with the city first.',
     },
     {
       q: 'I rent out a unit in Fort Thomas. When should I book an inspection?',
@@ -40,7 +40,7 @@ export const fortThomas: LocationServiceCopy = {
     ],
     whyTitle: 'Why Fort Thomas Homeowners Call Us',
     whyParagraph:
-      'Owners live in about 71% of Fort Thomas homes, and they tend to ring us before listing, closing or remodeling. Whoever arrives carries a license and insurance and has come through a background check and drug test.',
+      'Owners live in about 71% of homes in Fort Thomas, and they tend to ring us before listing, closing or remodeling. Whichever of those brings you to us, the electrician who arrives carries a license and insurance and has come through a background check and drug test.',
     sharedFaqs: [
       {
         q: 'What does an electrical inspection cost in Fort Thomas?',

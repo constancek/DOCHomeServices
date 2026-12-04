@@ -35,7 +35,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Mariemont?',
-        body: 'Go by what we find. A house from 1928 that had its wiring redone in the 1990s may only need a few repairs, like a worn breaker or GFCI outlets in the bathrooms. A panel too small for central air or an EV charger points to a panel replacement. Original wiring through most of the walls is where we price a full rewire alongside spot fixes, and you choose between them. The Inspection Bureau signs off permit work. Duke Energy Ohio owns the meter and service line; our work starts at the meter base.',
+        body: 'The right fix depends on what the inspection finds. A house from 1928 that had its wiring redone in the 1990s may only need a few repairs, like a worn breaker or GFCI outlets in the bathrooms. A panel too small for central air or an EV charger points to a panel replacement instead. Where original wiring still runs through most of the walls, we price a full rewire alongside spot fixes, and you choose between them. Any of that permit work is signed off by the Inspection Bureau. On the utility side, Duke Energy Ohio owns the meter and service line, so our work starts at the meter base.',
       },
     ],
     whyTitle: 'Why Mariemont Homeowners Call Us',
@@ -48,7 +48,7 @@ export const mariemont: LocationServiceCopy = {
       },
       {
         q: 'What do you look at during an inspection?',
-        a: 'Panel first, with each breaker or fuse inside it. Grounding and bonding next. Receptacles get tried for a ground and for GFCI or AFCI coverage in rooms that call for it. Then any cable visible in the basement or attic, and power at the smoke alarms. Findings land in a written report.',
+        a: 'We start with the panel and each breaker or fuse inside it, then move to grounding and bonding. Receptacles get tried for a ground and for GFCI or AFCI coverage in rooms that call for it. After that we look at any cable visible in the basement or attic and check for power at the smoke alarms. Everything we find lands in a written report.',
       },
       {
         q: 'If the report lists problems, must you be the ones to fix them?',

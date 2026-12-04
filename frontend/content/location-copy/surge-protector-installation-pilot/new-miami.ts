@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const newMiami: LocationServiceCopy = {
   localParagraph:
-    'Up the Great Miami from Hamilton, New Miami is a village of mid-century houses, with a median year built of 1960 in Census figures and more than nine in ten homes detached. A box from that era often has no empty space left, so the panel check settles where a protector could mount. Many of these houses picked up central air next to a gas furnace. We open the panel first, mention it if a strip will do, and fix the price before we start.',
+    'Up the Great Miami from Hamilton, New Miami is a village of mid-century houses, with a median year built of 1960 in Census figures and more than nine in ten homes detached. Many of these houses picked up central air next to a gas furnace along the way, and a box from that era often has no empty space left, so the panel check is what settles where a protector could mount. We open the panel first, mention it if a strip will do, and fix the price before we start.',
   commonIntro:
     'On Whitaker Avenue, Riverside Drive and the streets between, these are the signs that usually lead to a surge protector in New Miami.',
   localFaqs: [
@@ -31,7 +31,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in New Miami',
-        body: 'Plenty of renters in the village, and plenty of owners with just a TV and a computer worth worrying about, would be fine with a pair of sturdy hardware-store strips. The whole-home unit is for a house running central air, a gas furnace, kitchen appliances with boards and a good amount of connected gear, and strips stay on the most delicate pieces. Think about what you’re seeing before calling. In a house built around 1960, lights that flicker and breakers that trip again and again usually mean a wiring or panel issue, and we chase that first. Any strip that has soaked up a big spike may be finished.',
+        body: 'Plenty of renters in the village, and plenty of owners with just a TV and a computer worth worrying about, would be fine with a pair of sturdy hardware-store strips. The whole-home unit is for a house running central air, a gas furnace, kitchen appliances with boards and a good amount of connected gear, and even there, strips stay on the most delicate pieces. Before calling, think about what you’re actually seeing. In a house built around 1960, lights that flicker and breakers that trip again and again usually mean a wiring or panel issue rather than surges, and we chase that first. Check your strips as well, because any strip that has soaked up a big spike may be finished.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in New Miami',
@@ -52,7 +52,7 @@ export const newMiami: LocationServiceCopy = {
       },
       {
         q: 'Can I install a whole-home surge protector myself in New Miami?',
-        a: 'We’d say no. The unit wires into the panel, and it protects nothing unless every connection is made right. Let a licensed electrician fit it per code and the manufacturer’s sheet, then test that it’s working and firmly attached before calling it done.',
+        a: 'We’d say no. The unit wires into the panel, and it protects nothing unless every connection is made right. A licensed electrician fits it per code and the manufacturer’s sheet, then tests that it’s working and firmly attached before calling it done.',
       },
     ],
   },

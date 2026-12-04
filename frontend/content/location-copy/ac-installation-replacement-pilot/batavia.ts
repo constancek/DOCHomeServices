@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const batavia: LocationServiceCopy = {
   localParagraph:
-    'Batavia has been the Clermont County seat since 1824, and Census figures put the median year built in the village at 1955. In its older houses, central air arrived after the fact, so ducts went wherever carpenters could fit them and the condenser landed wherever there was ground. A few houses still have none, which points to new ductwork or a ductless system. Renters occupy 41.6% of homes, and in those the owner decides. If one repair solves the problem, we’ll price that instead.',
+    'Batavia has been the Clermont County seat since 1824, and Census figures put the median year built in the village at 1955. In its older houses, central air arrived after the fact, so ducts went wherever carpenters could fit them and the condenser landed wherever there was ground. A few houses still have none, which points to new ductwork or a ductless system. Renters occupy 41.6% of homes, and in those the owner decides what goes in. Before quoting a new system for any of these houses, we check the old one, and if one repair solves the problem, we’ll price that instead.',
   emergencyParagraph:
     'The normal July high is 86F, per National Weather Service figures, and a house without cooling wears hardest on grandparents, infants and anyone with a weak heart or lungs. Shut it off if the breaker pops again or wiring smells hot. Given a unit on the shelf, the swap usually happens before dark, Sundays too.',
   commonIntro:

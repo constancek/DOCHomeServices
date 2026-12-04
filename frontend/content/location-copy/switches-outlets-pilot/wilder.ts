@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wilder: LocationServiceCopy = {
   localParagraph:
-    'A buzzing switch or a GFCI that won’t hold is the usual call in Wilder. Census counts show most homes went up between 1980 and 1999, and over half of all units sit in buildings of five or more, so plenty of our work is in condos and apartments. Wiring that age normally has a ground. Devices wear out, and owners want extra outlets. We meter the outlet, circuit and panel first, tell you when a reset does the trick, and fix a price before anything changes.',
+    'A buzzing switch or a GFCI that won’t hold is the usual call in Wilder. Census counts show most homes went up between 1980 and 1999, and over half of all units sit in buildings of five or more, so plenty of our work is in condos and apartments. Wiring that age normally has a ground, which means the trouble is rarely the cable in the wall. More often the devices themselves have worn out, or owners want extra outlets for the way they use their rooms now. We meter the outlet, circuit and panel first, tell you when a reset does the trick, and fix a price before anything changes.',
   emergencyParagraph:
-    'Residents of Wilder should call about a receptacle or switch running hot, throwing sparks, smoking or turning brown, a tingle from a switch, or any breaker that refuses to stay on. Shut the circuit off only from a dry, reachable panel. If there’s smoke, get out and call 911. Most calls get a same-day visit, weekends too.',
+    'Residents of Wilder should call about a receptacle or switch running hot, throwing sparks, smoking or turning brown, a tingle from a switch, or any breaker that refuses to stay on, and most of those calls get a same-day visit, weekends too. Until we arrive, shut the circuit off only if the panel is dry and easy to reach, and if there’s smoke, get out and call 911.',
   commonIntro: 'In the condos, apartments and newer houses of Wilder, these are the four we see most.',
   localFaqs: [
     {
@@ -28,7 +28,7 @@ export const wilder: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Wilder',
-        body: 'Kitchen counters, bath vanities, garages, basements and anything outdoors need GFCI protection under code. The device compares current headed to the appliance with current returning from it, and when they stop matching, some is leaking, possibly through somebody’s hand, so it cuts the power right away. Water doesn’t trip it directly; water is simply the most common cause of that leak. Many condos and houses in Wilder got GFCIs when they were built in the 1980s and 90s, and those devices wear out with use. We test them and replace the tired ones. USB outlets are an easy add at a kitchen counter or bedside.',
+        body: 'Kitchen counters, bath vanities, garages, basements and anything outdoors need GFCI protection under code. The device compares current headed to the appliance with current returning from it, and when they stop matching, some is leaking, possibly through somebody’s hand, so it cuts the power right away. Water doesn’t trip it directly; water is simply the most common cause of that leak. Many condos and houses in Wilder got GFCIs when they were built in the 1980s and 90s, and those devices wear out with use, so we test them and replace the tired ones. While we’re at it, USB outlets are an easy add at a kitchen counter or bedside.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Wilder',
@@ -36,7 +36,7 @@ export const wilder: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Wilder',
-        body: 'Wiring put in during the 1980s and 90s can usually be extended, but our electrician tests the panel and the cable serving that room first. If the panel has run out of room or the cable is in rough shape, Electrical Panel Replacement or Home Rewiring is priced on its own line, and you pick. Shared hallways need the association’s approval. The finished work meets code, and we take care of any permit and inspection it calls for.',
+        body: 'Wiring put in during the 1980s and 90s can usually be extended, but our electrician tests the panel and the cable serving that room first. If the panel has run out of room or the cable is in rough shape, Electrical Panel Replacement or Home Rewiring is priced on its own line, and you pick. Work that reaches into shared hallways also needs the association’s approval before it starts. The finished work meets code, and we take care of any permit and inspection it calls for.',
       },
     ],
     whyTitle: 'Why Owners in Wilder Choose Us for Switches and Outlets',

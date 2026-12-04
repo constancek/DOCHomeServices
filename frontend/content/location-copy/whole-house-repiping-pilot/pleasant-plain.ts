@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantPlain: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Plain, a repipe nearly always means trading out galvanized steel that has spent decades rusting inward. Census figures put roughly three of every four homes in this Harlan Township village at 1939 or earlier, and almost every one stands alone as a single-family house. Pipe that old chokes down until the far bathroom gets a dribble. About a third of the houses are rentals. Our plumber walks every run first, and the owner signs off on a written estimate before a single fitting comes loose.',
+    'In Pleasant Plain, a repipe nearly always means trading out galvanized steel that has spent decades rusting inward. Census figures put roughly three of every four homes in this Harlan Township village at 1939 or earlier, and almost every one stands alone as a single-family house. Pipe that old chokes down until the far bathroom gets a dribble. About a third of the houses are rentals, so the owner is often not the one living with that dribble. Our plumber walks every run first, and the owner signs off on a written estimate before a single fitting comes loose.',
   commonIntro:
     'These four complaints usually mean the original lines in Pleasant Plain have run their course.',
   localFaqs: [
@@ -52,7 +52,7 @@ export const pleasantPlain: LocationServiceCopy = {
       },
       {
         q: 'How do you work out the price of repiping in Pleasant Plain?',
-        a: 'Square footage, fixture count and your pick of copper or PEX set the figure. Since nobody can see inside your walls over the phone, we price after the walk-through, put it in writing and wait for your go-ahead before any work starts.',
+        a: 'We work it out from three things: square footage, fixture count and your pick of copper or PEX. Since nobody can see inside your walls over the phone, we price after the walk-through, put the figure in writing and wait for your go-ahead before any work starts.',
       },
     ],
   },

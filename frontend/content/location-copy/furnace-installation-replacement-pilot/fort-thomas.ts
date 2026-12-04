@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fortThomas: LocationServiceCopy = {
   localParagraph:
-    'Fort Thomas is mostly mid-century and older houses, a median year built of 1955 by Census figures, and gas heats 67.3% of homes. Expect a basement furnace, sometimes still exhausting up a masonry chimney, feeding ducts laid out for some earlier model. Switching to high-efficiency moves the exhaust to PVC through a wall and adds a condensate drain. In apartments the owner decides. Our number comes before any work, and if a repair covers it, we’ll tell you.',
+    'Fort Thomas is mostly mid-century and older houses, with a median year built of 1955 by Census figures, and gas heats 67.3% of homes. The typical setup is a basement furnace, sometimes still venting up a masonry chimney, pushing air through ducts laid out for an earlier model. Moving to high-efficiency sends the exhaust out a wall through PVC and adds a condensate drain. For apartments, the owner decides. Before any work you see our number, and if a repair covers it, you hear that too.',
   emergencyParagraph:
-    'In Fort Thomas, about 100 nights a year freeze, and babies, older relatives and anyone ill feel each one. If you smell gas, leave without touching a switch and phone the gas company. A carbon monoxide alarm empties the house. We red-tag and shut off a cracked heat exchanger. We swap stocked furnaces that day on most calls, weekends too.',
+    'In Fort Thomas, about 100 nights a year freeze, and babies, older relatives and anyone ill feel each one. A gas smell means leaving without touching a switch and phoning the gas company, and a carbon monoxide alarm empties the house. We red-tag and shut off any furnace with a cracked heat exchanger. On most calls we swap in a stocked furnace that day, weekends too.',
   commonIntro:
     'Across the older and mid-century houses of Fort Thomas, these are the usual signs a furnace has reached the end:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Fort Thomas, and When a Repair Will Do',
-        body: 'Weigh the furnace, not the house around it. A younger unit taken down by a single inducer motor, igniter or pressure switch deserves a repair, and our quote will say exactly that. Find a crack in the heat exchanger, though, and replacement is the answer: carbon monoxide can work its way into the bedrooms, so the unit sits shut down until then. A run of breakdowns, out-of-production parts, or a sunroom that stays chilly through every fix also points to new. Many owners in Fort Thomas would sooner swap in autumn than chance a no-heat night in January. Both prices, your decision.',
+        body: 'Judge the furnace, not the house it sits in. When a younger unit goes down on a single inducer motor, igniter or pressure switch, it deserves a repair, and our quote will say so. A crack in the heat exchanger changes that, because carbon monoxide can find its way into the bedrooms, so the unit stays shut down until it’s replaced. Repeated breakdowns, out-of-production parts, or a sunroom that stays chilly through every fix also point toward new. Many owners in Fort Thomas would sooner swap in autumn than risk a January night without heat. You see both prices and choose.',
       },
       {
         title: 'Choosing the Right New Furnace in Fort Thomas',
@@ -37,12 +37,12 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         title: 'Financing a New Furnace in Fort Thomas',
-        body: 'You can pay for a new furnace in Fort Thomas over time. Approval comes with an instant credit answer, and paying ahead of schedule carries no penalty. With the flat price agreed before work, a furnace that failed in a hard freeze gets replaced now rather than after the money is saved. An owner of a two-family off Fort Thomas Avenue can finance both furnaces that way.',
+        body: 'You can spread the cost of a new furnace over time in Fort Thomas, with an instant credit answer and no penalty for paying it off early. The flat price is agreed before work, so a furnace that quit in a hard freeze gets replaced now instead of after the money is saved. An owner of a two-family off Fort Thomas Avenue can finance both furnaces the same way.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Furnace Installation',
     whyParagraph:
-      'We size every furnace from the heat the house actually loses, and we’ve put them into basements and utility rooms across Fort Thomas. Family owned since 1993, with licensed, insured, background-checked technicians and a flat price first.',
+      'Every furnace we fit is sized to the heat the house actually loses, and we’ve set them in basements and utility rooms all over Fort Thomas. The business has been in the family since 1993, every technician is licensed, insured and background-checked, and the price is flat and settled first.',
     sharedFaqs: [
       {
         q: 'What sets the price of a new furnace in Fort Thomas?',

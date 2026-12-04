@@ -12,7 +12,7 @@ export const bellevue: LocationServiceCopy = {
     },
     {
       q: 'Does work on a house in the Fairfield Avenue or Taylor’s Daughters district need approval?',
-      a: 'Bellevue requires a Certificate of Appropriateness for most changes to the outside of houses in those two local districts. Wiring work inside the house doesn’t change the exterior. If a repair would move a meter, add an outdoor fixture or change anything visible, we check with the city before we start.',
+      a: 'Bellevue requires a Certificate of Appropriateness for most changes to the outside of houses in those two local districts. Wiring work inside the house doesn’t change the exterior, so it stays outside that review. If a repair would move a meter, add an outdoor fixture or change anything visible, we check with the city before we start.',
     },
     {
       q: 'I own a rental in Bellevue. Should I have the wiring checked?',
@@ -35,7 +35,7 @@ export const bellevue: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Bellevue?',
-        body: 'Base it on the findings, not the date over the door. Where earlier owners already updated the wiring, the list may be short: a weak breaker, a loose splice, a few receptacles needing GFCI protection. A panel that is undersized or wearing out gets replaced. If knob-and-tube or cloth cable still feeds most of the house, you get a rewire price laid next to the targeted fixes. Duke Energy Kentucky handles everything up to the meter; we take over at the meter base. The choice of electrician stays yours.',
+        body: 'Base it on the findings, not the date over the door. Where earlier owners already updated the wiring, the list may be short: a weak breaker, a loose splice, a few receptacles needing GFCI protection. A panel that is undersized or wearing out gets replaced. If knob-and-tube or cloth cable still feeds most of the house, you get a rewire price laid next to the targeted fixes. Our side of the work starts at the meter base, since Duke Energy Kentucky handles everything up to the meter. The choice of electrician stays yours.',
       },
     ],
     whyTitle: 'Why Bellevue Homeowners Call Us',

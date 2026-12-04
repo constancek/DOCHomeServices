@@ -27,7 +27,7 @@ export const springGroveVillage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'An older house with no paperwork on its wiring is reason enough, and so is a sale or purchase, a new heat pump or car charger, or water that reached the basement wiring after a storm. Watch for flicker on more than one circuit and cords run along walls as permanent wiring. Some problems aren’t ours to fix: a GFCI that has tripped just needs its reset pressed (try the bath, kitchen, garage and outdoor ones, because one feeds others), and a breaker that resets and holds is fine. A lamp on a switched outlet isn’t a fault either. Our visit ends with a written report.',
+        body: 'An older house with no paperwork on its wiring is reason enough for an inspection, and so is a sale or purchase, a new heat pump or car charger, or water that reached the basement wiring after a storm. Flicker on more than one circuit and cords run along walls as permanent wiring are signs to watch for too. Some problems aren’t ours to fix: a GFCI that has tripped just needs its reset pressed (try the bath, kitchen, garage and outdoor ones, because one feeds others), and a breaker that resets and holds is fine. A lamp on a switched outlet isn’t a fault either. When we do come, our visit ends with a written report.',
       },
       {
         title: 'Inspection, Repair or Rewire in Spring Grove Village?',
@@ -36,11 +36,11 @@ export const springGroveVillage: LocationServiceCopy = {
     ],
     whyTitle: 'Why Spring Grove Village Homeowners Call Us',
     whyParagraph:
-      'About six in ten homes here are owner-occupied, and those owners want to know what’s behind the plaster before it causes trouble. We’re family owned since 1993, licensed and insured, and charge no overtime fees.',
+      'About six in ten homes here are owner-occupied, and those owners want to know what’s behind the plaster before it causes trouble. An inspection from us gives them that answer from a company that’s been family owned since 1993, licensed and insured, and charges no overtime fees.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection in Spring Grove Village?',
-        a: 'You get a flat price before we begin. A two-story house from the 1930s with a basement full of old runs takes longer than a small ranch, and a full pre-purchase report covers more than a check for one new circuit. You approve it first, with no overtime fees.',
+        a: 'You get a flat price before we begin, and it depends on the house and the job. A two-story house from the 1930s with a basement full of old runs takes longer than a small ranch, and a full pre-purchase report covers more than a check for one new circuit. Whatever the scope, you approve the figure first, with no overtime fees.',
       },
       {
         q: 'What will you look at in my Spring Grove Village house?',

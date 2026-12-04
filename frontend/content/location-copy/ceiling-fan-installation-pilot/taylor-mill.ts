@@ -31,7 +31,7 @@ export const taylorMill: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Taylor Mill',
-        body: 'Try a few fixes first. Loose screws at the blade arms and the ceiling bracket cause most shaking, and a screwdriver handles both. If the box your fan came in had a balancing kit, put its clip on one blade at a time until the wobble stops. Remote batteries die without warning. Make sure nobody left the pull chain or wall switch off, and flip the reversing switch when the heat comes on. Hire a licensed electrician for a box that isn’t fan-rated, any new wiring or switch, a vaulted ceiling, or a fan that hums, smells hot or makes the lights dip. We fit recessed lighting too.',
+        body: 'Try a few fixes first. Loose screws at the blade arms and the ceiling bracket cause most shaking, and a screwdriver handles both. If the box your fan came in had a balancing kit, put its clip on one blade at a time until the wobble stops. When the fan won’t start at all, swap the remote batteries, since they die without warning, and make sure nobody left the pull chain or wall switch off. Once the heat comes on, flip the reversing switch. Hire a licensed electrician for a box that isn’t fan-rated, any new wiring or switch, a vaulted ceiling, or a fan that hums, smells hot or makes the lights dip, and the same visit can cover recessed lighting too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Taylor Mill',
@@ -40,7 +40,7 @@ export const taylorMill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Taylor Mill Choose Us for Ceiling Fans',
     whyParagraph:
-      'Licensed electricians check the box and wiring before a bracket goes up. We’ll tell you if balancing will do. If it needs more, we fix it to the framing, wire it to code and balance it for an agreed price.',
+      'Licensed electricians check the box and wiring before a bracket goes up, because a wobbly fan often traces back to what it hangs from. When balancing alone will do, we’ll tell you. If it needs more, we fix it to the framing, wire it to code and balance it, all for an agreed price.',
     sharedFaqs: [
       {
         q: 'How much does a new ceiling fan install cost in Taylor Mill?',

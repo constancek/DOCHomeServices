@@ -4,7 +4,7 @@ export const reading: LocationServiceCopy = {
   localParagraph:
     'In Reading, the basement floor drain is usually where a stubborn main line first gives itself away, by burping up gray water on laundry day. Census figures date the median house to 1956, and roughly one in four went up before 1940; those older ones are likeliest to carry cast-iron stacks and an older lateral that tree roots could find. About two households in five rent here, some sharing a duplex stack. We pin down the blockage, then the owner hears one fixed price to accept.',
   emergencyParagraph:
-    'Once sewage creeps over a basement floor in Reading, babies, preschoolers and relatives with fragile immune systems face the worst of the germs. Drywall drinks it up hour by hour. Stop flushing, and park the laundry and dishes until we arrive. Most backups get cleared on the day of the call, Saturday and Sunday included.',
+    'Once sewage creeps over a basement floor in Reading, babies, preschoolers and relatives with fragile immune systems face the worst of the germs, and drywall drinks it up hour by hour. Stop flushing and park the laundry and dishes until we arrive, so no more water joins it. Most backups get cleared on the day of the call, Saturday and Sunday included.',
   commonIntro:
     'Reading has postwar houses alongside a share of pre-1940 homes and plenty of rentals, and its drain trouble mostly surfaces downstairs. Calls usually start with one of these:',
   localFaqs: [
@@ -37,16 +37,16 @@ export const reading: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Reading',
-        body: 'We never start blind. A main line, or any drain that keeps relapsing, gets a camera so we can watch what is inside. A cable snake punches through a single plug in one spot. Hydro jetting blasts high-pressure water around the pipe wall and shears away grease and sludge, so it handles kitchen runs and stubborn mains best. Repeat clogs sometimes come from root intrusion or a crushed, sagging section, and the footage tells those apart. Damaged pipe means a repair. To finish, we run every fixture, share habits that keep lines clear and offer an optional yearly visit.',
+        body: 'We never start blind. A main line, or any drain that keeps relapsing, gets a camera so we can watch what is inside before picking a tool. A cable snake punches through a single plug in one spot, while hydro jetting blasts high-pressure water around the pipe wall and shears away grease and sludge, so it handles kitchen runs and stubborn mains best. Repeat clogs sometimes come from root intrusion or a crushed, sagging section, and the footage tells those apart; damaged pipe means a repair rather than another cleaning. To finish, we run every fixture, share habits that keep lines clear and offer an optional yearly visit.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Reading',
-        body: 'Bottled drain openers bore a skinny passage through the blockage and leave most of it clinging in place. Residue pooled in the trap keeps chewing at the pipe, and older cast iron in town has little metal left to give. Mechanical cleaning scrapes the buildup off the walls instead, so the drain opens to its full width with nothing corrosive left sitting inside.',
+        body: 'Bottled drain openers bore a skinny passage through the blockage and leave most of it clinging in place, so the drain soon slows again. Meanwhile the residue pooled in the trap keeps chewing at the pipe, and older cast iron in town has little metal left to give. Mechanical cleaning scrapes the buildup off the walls instead, so the drain opens to its full width with nothing corrosive left sitting inside.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Reading Choose Us for Drain Cleaning',
     whyParagraph:
-      'Rather than snaking by feel, our licensed plumbers look down the pipe with a camera. We open the entire blockage, show up the same day on most calls and agree a fixed price with you first.',
+      'Rather than snaking by feel, our licensed plumbers look down the pipe with a camera, so we can see the entire blockage and open all of it. We show up the same day on most calls and agree a fixed price with you first.',
     sharedFaqs: [
       {
         q: 'What does drain cleaning cost in Reading?',

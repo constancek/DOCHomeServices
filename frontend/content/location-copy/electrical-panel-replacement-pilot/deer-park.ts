@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const deerPark: LocationServiceCopy = {
   localParagraph:
-    'Census figures put the median home in Deer Park at 1947, and more than three in four were built before 1960. The oldest may still run on fuses. Many of the 1940s and 1950s houses carry a small panel that has since picked up central air, a dryer and a lifetime of extra outlets. Gas heats most homes, so cooling and cooking are the heavy draws. We test the panel and its feed first, tell you when a repair covers it, and fix the price before work.',
+    'Census figures put the median home in Deer Park at 1947, and more than three in four were built before 1960, so the oldest may still run on fuses. Many of the 1940s and 1950s houses carry a small panel that has since picked up central air, a dryer and a lifetime of extra outlets, and because gas heats most homes, cooling and cooking are the heavy draws on it. We test the panel and its feed first, tell you when a repair covers it, and fix the price before work.',
   emergencyParagraph:
-    'A scorched smell, a hot or humming cover, burn marks, or a breaker that kicks off the second it’s reset means call us. Never touch a panel wet from a leak; turn the breaker off only from dry floor. With smoke or fire, leave and call 911. Most calls get us there the same day, weekends too.',
+    'A scorched smell, a hot or humming cover, burn marks, or a breaker that kicks off the second it’s reset means call us, and most calls get us there the same day, weekends too. In the meantime, never touch a panel wet from a leak, and turn the breaker off only from dry floor. With smoke or fire, leave and call 911.',
   commonIntro:
     'Deer Park is mostly 1940s and 1950s houses with plenty of older ones mixed in, and these are the panel signs we see there most:',
   localFaqs: [
@@ -33,20 +33,20 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Deer Park',
-        body: 'An old house doesn’t mean the panel must go; testing tells us. A tired breaker, a wire that has come loose and discolored, or one faulty circuit we fix in place. We recommend replacing a fuse box, a panel already full of doubled breakers, one with scorch marks, or a make whose breakers can’t be bought new. The quote lists repair and replacement side by side. Ahead of a visit, reset the tripped breaker once and watch whether it holds, and check the GFCI outlets around the kitchen, bathrooms and basement, since one popped GFCI can take out others.',
+        body: 'An old house doesn’t mean the panel must go; testing tells us. A tired breaker, a wire that has come loose and discolored, or one faulty circuit we fix in place. Replacement is for panels that can’t be made right with parts: a fuse box, a panel already full of doubled breakers, one with scorch marks, or a make whose breakers can’t be bought new. Either way, the quote lists repair and replacement side by side. Ahead of a visit, reset the tripped breaker once and watch whether it holds, and check the GFCI outlets around the kitchen, bathrooms and basement, since one popped GFCI can take out others.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Deer Park',
-        body: 'The panel is sized to the loads the house carries now plus what’s planned, never just to the fuse box or panel coming out. If the meter socket or service entrance is too old or too small, it’s added to the work. Duke Energy Ohio disconnects and reconnects the power. The permit and final inspection go through IBI, and we take care of both.',
+        body: 'The panel is sized to the loads the house carries now plus what’s planned, never just to match the fuse box or panel coming out. If the meter socket or service entrance is too old or too small to feed that new panel, it’s added to the work. Duke Energy Ohio disconnects the power before the swap and reconnects it after. The permit and final inspection go through IBI, and we take care of both.',
       },
     ],
     whyTitle: 'Why Homeowners in Deer Park Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Fuse boxes and crowded 1950s panels are routine work for us in Deer Park and the nearby east side. Licensed, insured electricians, background-checked and drug-tested, and a flat price you approve before we begin.',
+      'Fuse boxes and crowded 1950s panels are routine work for us in Deer Park and the nearby east side. The electricians who handle them are licensed, insured, background-checked and drug-tested, and they give you a flat price to approve before we begin.',
     sharedFaqs: [
       {
         q: 'How much is a new electrical panel in Deer Park?',
-        a: 'It’s a flat rate we quote after checking the panel. The cost turns on the panel, the size of service the house needs, whether the meter base needs replacing, and the permit. Swapping a fuse box often takes more work than a newer panel. You approve the figure first.',
+        a: 'It’s a flat rate we quote after checking the panel. The cost turns on the panel itself, the size of service the house needs, whether the meter base needs replacing, and the permit, and swapping out a fuse box often takes more work than replacing a newer panel. You approve the figure first.',
       },
       {
         q: 'What are the signs a panel in Deer Park needs replacing?',

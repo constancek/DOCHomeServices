@@ -31,7 +31,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Bromley',
-        body: 'An attic or wall cavity is still indoors, so steam sent there never really leaves. It wets the insulation and the surrounding lumber, and mold moves in. Bromley’s older houses typically got a fan decades after the bathroom, with the duct snaked wherever it was quickest. An upstairs bathroom right under the roof gets its duct carried to a roof cap. A downstairs bathroom gets a run between the floor joists to a sidewall cap. We seal every joint and make sure the exterior flap drops shut when the fan quits.',
+        body: 'An attic or wall cavity is still indoors, so steam sent there never really leaves; it wets the insulation and the surrounding lumber, and mold moves in. Bromley’s older houses typically got a fan decades after the bathroom, with the duct snaked wherever it was quickest, so the fix is a proper route outside. An upstairs bathroom right under the roof gets its duct carried to a roof cap, and a downstairs bathroom gets a run between the floor joists to a sidewall cap. We seal every joint and make sure the exterior flap drops shut when the fan quits.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Bromley',
@@ -40,7 +40,7 @@ export const bromley: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Exhaust Fans',
     whyParagraph:
-      'Our licensed electricians begin by seeing how the fan moves air and where that air goes. Where repair is the smarter route, they repair. Any new fan is wired and vented to code for a price settled in advance.',
+      'Our licensed electricians begin by seeing how the fan moves air and where that air goes, since that tells them whether the fan or the duct is at fault. Where repair is the smarter route, they repair. Any new fan is wired and vented to code for a price settled in advance.',
     sharedFaqs: [
       {
         q: 'What does exhaust fan repair cost in Bromley?',

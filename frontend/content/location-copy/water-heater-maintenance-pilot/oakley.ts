@@ -8,7 +8,7 @@ export const oakley: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent in Oakley. Who books water heater maintenance?',
-      a: 'Your landlord or property manager; put any problem to them in writing. In Ohio, ORC 5321.04 makes the landlord responsible for keeping the appliances they supply working, (A)(4), and for reasonable hot water, (A)(6). We service water heaters, not leases. If one heater serves a whole building in Oakley, its schedule is management’s.',
+      a: 'Your landlord or property manager books it, so put any problem to them in writing. In Ohio, ORC 5321.04 makes the landlord responsible for keeping the appliances they supply working, (A)(4), and for reasonable hot water, (A)(6). If one heater serves a whole building in Oakley, its schedule is management’s as well. We service water heaters, not leases.',
     },
     {
       q: 'Does a water heater in a newer apartment in Oakley need yearly maintenance?',
@@ -27,7 +27,7 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Oakley',
-        body: 'We start every service in Oakley by emptying the tank through its drain valve until the water stops clouding. Silt collects at the bottom of all tanks, and the flame or elements have to push heat through it, so you hear noise and lose hot water. The anode rod, a deliberate weak point that corrodes first, gets pulled and priced if it’s used up. We open and release the T&P valve and follow its pipe. Gas units: burner, pilot, venting, gas connection. Electric: a meter on both elements and thermostats. In older basements we make sure the drain will shut before opening it. Nothing gets replaced without a yes.',
+        body: 'We start every service in Oakley by emptying the tank through its drain valve until the water stops clouding. Silt collects at the bottom of all tanks, and the flame or elements have to push heat through it, so you hear noise and lose hot water. The anode rod, a deliberate weak point that corrodes first, gets pulled and priced if it’s used up. We open and release the T&P valve and follow its pipe. On gas units we check the burner, pilot, venting and gas connection, and on electric ones we put a meter on both elements and thermostats. In older basements we make sure the drain will shut before opening it, and nothing gets replaced without a yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Oakley',
-        body: 'Tank heaters get the drain-out and an anode look. Tankless units carry scale, not silt, so we run descaling solution through the heat exchanger and wash the intake screen. Gas service is widespread in Oakley; gas models get flame and venting checks, electric models a meter on elements and thermostats. We’ll only bring up tankless if you’re already planning to replace the tank, and then only as one option.',
+        body: 'Tank heaters get drained to clear out their silt, plus a look at the anode. Tankless units carry scale rather than silt, so for those we run descaling solution through the heat exchanger and wash the intake screen. The fuel changes the checks too: gas service is widespread in Oakley, and gas models get flame and venting checks, while electric models get a meter on elements and thermostats. We’ll only bring up tankless if you’re already planning to replace the tank, and then only as one option.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Oakley Book Water Heater Maintenance With Us',

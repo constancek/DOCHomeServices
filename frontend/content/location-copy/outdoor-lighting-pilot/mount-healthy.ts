@@ -8,7 +8,7 @@ export const mountHealthy: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'What can renters do about a dead porch lantern in Mount Healthy?',
-      a: 'Write your landlord or manager. Ohio’s ORC 5321.04 (A)(4) leaves upkeep of supplied electrical fixtures with landlords. Renters may replace bulbs, yet fresh fixtures, circuits or garden lights require the owner’s approval and booking. Leases sit outside our trade, so keep a dated copy of that request.',
+      a: 'Write your landlord or manager, and keep a dated copy of that request. Ohio’s ORC 5321.04 (A)(4) leaves upkeep of supplied electrical fixtures with landlords, so while renters may replace bulbs, fresh fixtures, circuits or garden lights require the owner’s approval and booking. Leases sit outside our trade.',
     },
     {
       q: 'Could you light my walk out to a detached garage in Mount Healthy?',
@@ -27,15 +27,15 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Mount Healthy',
-        body: 'Hardware fastened onto siding, like porch lanterns, side-entry lamps or motion floods, takes household current through your home’s circuits. Yard fixtures, meaning garage-walk markers, stair lights or spots aimed into a tree, draw from a 12-volt transformer. Rain-facing spots need wet-location listings, since indoor-rated parts mounted outdoors quit inside a couple of seasons. We install LED, which outlasts older bulbs and draws less power. When something suddenly quits, try another bulb, then flip its switch, look at its breaker and confirm any timer or photocell still works.',
+        body: 'Hardware fastened onto siding, like porch lanterns, side-entry lamps or motion floods, takes household current through your home’s circuits, while yard fixtures, meaning garage-walk markers, stair lights or spots aimed into a tree, draw from a 12-volt transformer. Whichever system it’s on, a fixture that faces rain needs a wet-location listing, since indoor-rated parts mounted outdoors quit inside a couple of seasons. We install LED, which outlasts older bulbs and draws less power. When something suddenly quits, try another bulb, then flip its switch, look at its breaker and confirm any timer or photocell still works.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Mount Healthy',
-        body: 'Lots across this small city run modest, so smart placement beats sheer quantity. Front stoop and walk come first, then side entry, then your route toward garage or rear gate. Motion lighting at side or back doors sharpens visibility and helps deter unwanted activity. Patios or decks get low fixtures so summer evenings outside keep going after dusk. We settle each position together, aim beams for even spread without spilling into windows next door, and check brightness before packing up. We finish most projects within one day.',
+        body: 'Lots across this small city run modest, so smart placement beats sheer quantity. We light the front stoop and walk first, then the side entry, then your route toward the garage or rear gate, following the order you actually move around the house after dark. Motion lighting at side or back doors sharpens visibility there and helps deter unwanted activity. Patios or decks get low fixtures so summer evenings outside keep going after dusk. We settle each position together, aim beams for even spread without spilling into windows next door, and check brightness before packing up. We finish most projects within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Mount Healthy',
-        body: 'Exterior cable here rides out sleet, thaw and January lows near 23°F under NOAA normals. We pull outdoor-rated cable, seal every splice, add GFCI protection, give heavier loads a separate breaker and match each transformer to its fixtures. Trenching and indoor switches get priced first. Fresh circuits and hardwired exterior fixtures usually need a permit, which we pull whenever one applies.',
+        body: 'Exterior cable here rides out sleet, thaw and January lows near 23°F under NOAA normals, so we pull outdoor-rated cable, seal every splice and add GFCI protection. Heavier loads get a separate breaker, and each transformer is matched to its fixtures. Trenching and indoor switches get priced first, and because fresh circuits and hardwired exterior fixtures usually need a permit, we pull one whenever it applies.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Outdoor Lighting',

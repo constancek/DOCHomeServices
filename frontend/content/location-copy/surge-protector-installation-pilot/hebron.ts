@@ -31,11 +31,11 @@ export const hebron: LocationServiceCopy = {
       },
       {
         title: 'Whole-Home or Plug-In Surge Protection in Hebron',
-        body: 'Strip protectors are the honest answer for some people in Hebron. A renter, or an owner who only cares about the family-room television and a home office computer, can buy a few good strips and be done, and we’ll say that before quoting anything. The breaker-box device earns its cost in a house with central air or a heat pump, a furnace, smart controls and kitchen appliances with boards, with strips staying on the delicate pieces. If breakers trip often or lights flicker, the cause may be a loose connection or a tired box, and we look for that first. Replace any strip that has absorbed a heavy surge.',
+        body: 'Strip protectors are the honest answer for some people in Hebron. A renter, or an owner who only cares about the family-room television and a home office computer, can buy a few good strips and be done, and we’ll say that before quoting anything. The breaker-box device earns its cost in a house with central air or a heat pump, a furnace, smart controls and kitchen appliances with boards, with strips staying on the delicate pieces. If breakers trip often or lights flicker, the cause may be a loose connection or a tired box, and we look for that first, before any protector goes in. Any strip that has absorbed a heavy surge should be replaced as well.',
       },
       {
         title: 'Panel Check and Permits for a Surge Protector in Hebron',
-        body: 'The device has to fit at the breaker box and sit on the short path from the service. Most boxes in newer houses have a spare slot, but if yours is packed or worn, we tell you and you decide whether a new panel comes first. Wiring follows code and the manufacturer’s instructions. Hebron is unincorporated, so permits go through the Boone County Building Department, and we pull the permit and arrange any inspection.',
+        body: 'The device has to fit at the breaker box and sit on the short path from the service, so the panel decides a lot. Most boxes in newer houses have a spare slot, but if yours is packed or worn, we tell you and you decide whether a new panel comes first. Either way, the wiring follows code and the manufacturer’s instructions. Hebron is unincorporated, so permits go through the Boone County Building Department, and we pull the permit and arrange any inspection.',
       },
     ],
     whyTitle: 'Why Homeowners in Hebron Choose Us for Surge Protection',

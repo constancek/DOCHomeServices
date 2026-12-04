@@ -31,7 +31,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Evendale',
-        body: 'Testing here usually lands on something small. A dedicated line for the new range, a run out to an addition or swapping a few failing runs comes up far more often than redoing a whole house. When a 1960s or 1970s house still has its first wiring throughout, or aluminum is on most circuits, a whole-house figure sits beside the small one, with new breakers, loads balanced and a panel upgrade only where the panel can’t hold the circuits. Before booking, press reset on any tripped GFCI in the kitchen, baths, garage or outside, then see if the breaker holds.',
+        body: 'Testing here usually lands on something small. A dedicated line for the new range, a run out to an addition or swapping a few failing runs comes up far more often than redoing a whole house. When a 1960s or 1970s house still has its first wiring throughout, or aluminum is on most circuits, a whole-house figure sits beside the small one, with new breakers, loads balanced and a panel upgrade only where the panel can’t hold the circuits. If an outlet has gone dead, try this before booking: press reset on any tripped GFCI in the kitchen, baths, garage or outside, then see if the breaker holds.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Evendale',
@@ -44,7 +44,7 @@ export const evendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does it cost to rewire a house in Evendale?',
-        a: 'You get one flat figure once testing shows what’s needed. Square footage, how many circuits, how reachable the attic and walls are and whether the panel must be updated decide it. Adding a few circuits costs far less than a full rewire, and financing is available.',
+        a: 'You get one flat figure once testing shows what’s needed, because the price depends on what we find in the walls. Square footage, how many circuits the house needs, how reachable the attic and walls are and whether the panel must be updated all decide it. Adding a few circuits costs far less than a full rewire, and financing is available either way.',
       },
       {
         q: 'Can we stay at home during rewiring work in Evendale?',

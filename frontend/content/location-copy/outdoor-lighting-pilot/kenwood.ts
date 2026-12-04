@@ -27,7 +27,7 @@ export const kenwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Kenwood',
-        body: 'Two systems carry most of the work in Kenwood. Fixtures fastened to the house run on line voltage, covering a fresh stoop or entry lamp, garage lights that stop blinding you on the way in and motion heads at the back door and beside the garage. Out in the yard, a 12-volt transformer feeds deck and patio lamps, markers down the walk and uplights for the older trees. Each piece is listed for wet locations, and every lamp is LED. If a light that used to work has gone dark, check the timer or photocell and push reset on the outdoor GFCI receptacle.',
+        body: 'Two systems carry most of the work in Kenwood. Fixtures fastened to the house run on line voltage, covering a fresh stoop or entry lamp, garage lights that stop blinding you on the way in and motion heads at the back door and beside the garage. Out in the yard, a 12-volt transformer feeds deck and patio lamps, markers down the walk and uplights for the older trees. Each piece is listed for wet locations, and every lamp is LED. Later on, if a light that used to work goes dark, check the timer or photocell and push reset on the outdoor GFCI receptacle before calling.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Kenwood',
@@ -35,7 +35,7 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in Kenwood',
-        body: 'Cable outside has to survive a January low near 23°F, per NOAA, so we lay wire rated for sun, soil and water, seal each connection, add GFCI protection and pull a dedicated circuit when the load calls for one. Transformer size is chosen so the last marker matches the first. Trenching and any inside switch get priced ahead. For unincorporated Sycamore Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we take care of that paperwork.',
+        body: 'Cable outside has to survive a January low near 23°F, per NOAA, so we lay wire rated for sun, soil and water, seal each connection, add GFCI protection and pull a dedicated circuit when the load calls for one. The transformer is sized so the last marker along the run shines as bright as the first. Trenching and any inside switch get priced ahead, along with the permit: for unincorporated Sycamore Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we take care of that paperwork.',
       },
     ],
     whyTitle: 'Why Homeowners and Associations in Kenwood Choose Us for Outdoor Lighting',

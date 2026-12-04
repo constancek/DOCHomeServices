@@ -40,11 +40,11 @@ export const mountAiry: LocationServiceCopy = {
     ],
     whyTitle: 'Why Owners and Renters in Mount Airy Choose Us for Surge Protection',
     whyParagraph:
-      'We don’t sell a protector before seeing the box. A licensed electrician checks it, explains plainly what the device will catch and miss, and installs it to code once you’ve okayed a fixed price.',
+      'We don’t sell a protector before seeing the box, because what it can do depends on the panel it goes into. A licensed electrician checks it, explains plainly what the device will catch and miss, and installs it to code once you’ve okayed a fixed price.',
     sharedFaqs: [
       {
         q: 'How do you figure the cost of a surge protector in Mount Airy?',
-        a: 'From the panel. Its layout, the spot the protector needs and any fix the box needs first add up to one flat figure, given after we’ve looked. You agree to it before a wire is touched, and financing is an option for qualifying homeowners.',
+        a: 'From the panel. Its layout, the spot the protector needs and any fix the box needs first add up to one flat figure, which we give after we’ve looked. You agree to it before a wire is touched, and qualifying homeowners can finance it if they’d rather.',
       },
       {
         q: 'Will a panel surge protector keep every device in my home safe?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const maineville: LocationServiceCopy = {
   localParagraph:
-    'Settlers from Maine named this Warren County village, but most houses getting holiday lights today in Maineville are young. Census figures put the typical home at 2004, with more than half built since 2000, so fronts tend toward stacked gables, tall entries, mulched beds and trees still putting on height. Most are detached and owner-occupied. Those high peaks are the reason families stop climbing. Our first stop covers where the outdoor plugs are and what the plan costs, all from the driveway.',
+    'Settlers from Maine named this Warren County village, but most houses getting holiday lights today in Maineville are young. Census figures put the typical home at 2004, with more than half built since 2000, so fronts tend toward stacked gables, tall entries, mulched beds and trees still putting on height. Most are detached and owner-occupied, so the family is usually the one on the ladder, and those high peaks are the reason families stop climbing. Our first stop covers where the outdoor plugs are and what the plan costs, all from the driveway.',
   commonIntro:
     'In Maineville, stacked gables and young yards set the shape of nearly every holiday job. These four requests lead the pack.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const maineville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Maineville',
-        body: 'In Maineville, recent houses have crisp edges, and a display should follow every one. We outline each gable and eave, frame the tall front windows, wrap the saplings and light the beds along the walk, then hang garland with a lit wreath at the entry. Full color suits a family that wants the street to notice, and warm white keeps things tailored. That decision is yours, along with what gets featured. Matched spacing and level runs matter more on big, plain roof planes, where any wobble jumps out. Our sets are commercial grade, because discount strings tend to quit before the season wraps up.',
+        body: 'In Maineville, recent houses have crisp edges, and a display should follow every one. We outline each gable and eave, frame the tall front windows, wrap the saplings and light the beds along the walk, then hang garland with a lit wreath at the entry. Full color suits a family that wants the street to notice, and warm white keeps things tailored. That decision is yours, along with what gets featured. Matched spacing and level runs matter more on big, plain roof planes, where any wobble jumps out, and the strings themselves have to last the whole stretch, so our sets are commercial grade; discount strings tend to quit before the season wraps up.',
       },
       {
         title: 'Safe Holiday Light Installation in Maineville',
-        body: 'Tall peaks and cold aluminum ladders are the risky part, and our crew takes that on. Each job starts with a walk-through and quote, moves to a plan you approve and ends with the hanging, usually one day per house. Clips are chosen to hold on a tall face through sleet and gusts. Our calendar packs tight through November, and an iced roof is off limits to everyone, our crew included. Freezes normally begin around October 25, so calling in October leaves you the widest pick of dates.',
+        body: 'Tall peaks and cold aluminum ladders are the risky part, and our crew takes that on. Each job starts with a walk-through and quote, moves to a plan you approve and ends with the hanging, usually one day per house, with clips chosen to hold on a tall face through sleet and gusts. Timing counts as much as the hardware. Our calendar packs tight through November, and an iced roof is off limits to everyone, our crew included. Freezes normally begin around October 25, so calling in October leaves you the widest pick of dates.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Maineville',
-        body: 'A big house wearing a full display can overwhelm one outdoor circuit, so we share the draw between several and put every outdoor leg on GFCI protection. Sealed, weather-rated joints cope with snow, ice and thaw. If a section drops out, try the GFCI reset button, then the breaker. We handle mid-season failures, and January removal is reserved when you book the hanging.',
+        body: 'A big house wearing a full display can overwhelm one outdoor circuit, so we share the draw between several and put every outdoor leg on GFCI protection. To keep it running through the season, the joints are sealed and weather-rated so they cope with snow, ice and thaw. If a section drops out, try the GFCI reset button, then the breaker. We handle mid-season failures, and January removal is reserved when you book the hanging.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Holiday Lighting',

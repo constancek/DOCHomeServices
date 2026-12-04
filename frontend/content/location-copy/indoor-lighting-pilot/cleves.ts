@@ -39,7 +39,7 @@ export const cleves: LocationServiceCopy = {
       },
       {
         title: 'Energy-Efficient Indoor Lighting in Cleves',
-        body: 'Plenty of the fixtures we take down in Cleves still hold bulbs from another era. Swapping to LED fixtures trims the electricity they draw, and the new lamps outlive the old bulbs by a wide margin, which shows most in rooms lit for long evenings, a kitchen, a family room or a garage workshop. Fewer climbs up the stepladder, too. We choose LED fixtures with the room’s style in mind, so the new light looks like it was always there.',
+        body: 'Plenty of the fixtures we take down in Cleves still hold bulbs from another era. Swapping to LED fixtures trims the electricity they draw, and because the new lamps outlive the old bulbs by a wide margin, there are fewer climbs up the stepladder. That shows most in rooms lit for long evenings, a kitchen, a family room or a garage workshop. We choose LED fixtures with the room’s style in mind, so the new light looks like it was always there.',
       },
     ],
     whyTitle: 'Why Homeowners in Cleves Choose Us for Indoor Lighting',

@@ -31,15 +31,15 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in North Bend',
-        body: 'An incandescent bulb burned most of its power as heat from a glowing filament. An LED skips the filament, giving off light directly from a semiconductor, so it stays cool, takes less electricity and lasts many times longer, with savings that build in a room lit through the evening. Here in North Bend, the visit covers the layout and how you use each room, then fixture choices and positions, a plan for the connections, the install, a brightness test and a code check. Plenty of owners want brightness and colour they can adjust. When a single light fails, start with a fresh bulb and the breaker.',
+        body: 'An incandescent bulb burned most of its power as heat from a glowing filament. An LED skips the filament, giving off light directly from a semiconductor, so it stays cool, takes less electricity and lasts many times longer, with savings that build in a room lit through the evening. Here in North Bend, the visit covers the layout and how you use each room, then fixture choices and positions, a plan for the connections, the install, a brightness test and a code check, and plenty of owners ask for brightness and color they can adjust along the way. When a single light fails later, start with a fresh bulb and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in North Bend',
-        body: 'Hang LED lamps on a dimmer picked for incandescent bulbs and it struggles, because the load it was designed around has all but vanished, which shows up as a buzz or a flutter. A dimmer designed for LED ends that and counts as a small part swap. Real wiring starts with feeding light under kitchen cabinets, cutting in new recessed housings or adding a circuit for a crowded room. Pre-1940 houses near the river can also need fixtures, switches or old wire updated, and every connection meets current code. If the job requires a permit, we handle it. The wiring price is yours to agree before work.',
+        body: 'Hang LED lamps on a dimmer picked for incandescent bulbs and it struggles, because the load it was designed around has all but vanished, which shows up as a buzz or a flutter. A dimmer designed for LED ends that and counts as a small part swap. Bigger jobs involve real wiring, such as feeding light under kitchen cabinets, cutting in new recessed housings or adding a circuit for a crowded room. Pre-1940 houses near the river can also need fixtures, switches or old wire updated along the way, and every connection we make meets current code. If the job requires a permit, we handle it, and the wiring price is yours to agree before work.',
       },
       {
         title: 'LED Color Temperature by Room in North Bend',
-        body: 'A kitchen wants crisp, bright light, and 3000K suits it and the bathroom. A high-CRI lamp in the kitchen makes the difference between food looking appetising and looking grey. A living room or bedroom wants something warmer. Garages and workshops can go cooler. Dimmers are worth adding in open plans, where one room does several jobs, from homework at the table to a film on the sofa later.',
+        body: 'A kitchen wants crisp, bright light, and 3000K suits it and the bathroom alike. In the kitchen, a high-CRI lamp makes the difference between food looking appetizing and looking gray. A living room or bedroom wants something warmer, while garages and workshops can go cooler. Dimmers are worth adding in open plans, where one room does several jobs, from homework at the table to a film on the sofa later.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for LED Lighting',
@@ -48,15 +48,15 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is LED installation priced in North Bend?',
-        a: 'LED fixtures cost so little now that labour and wiring set nearly all of the price, whether that means new recessed housings, a cabinet-bottom feed, an added circuit or retiring an old dimmer. We name a flat rate up front, worked out from fixture count, install difficulty and lighting style. Qualifying homeowners can pay through financing.',
+        a: 'LED fixtures cost so little now that labor and wiring set nearly all of the price, whether that means new recessed housings, a cabinet-bottom feed, an added circuit or retiring an old dimmer. We name a flat rate up front, worked out from fixture count, install difficulty and lighting style. Qualifying homeowners can pay through financing.',
       },
       {
         q: 'Why do my new LED lights flicker when dimmed?',
-        a: 'Your dimmer probably dates from the incandescent days, when bulbs put a much bigger load on it. LEDs give it too little to work with, so the light wavers or the switch hums. Swapping in an LED-rated dimmer is a small job and usually ends it. Lights flickering together in several rooms are a wiring question for a same-day visit.',
+        a: 'Your dimmer probably dates from the incandescent days, when bulbs put a much bigger load on it. LEDs give it too little to work with, so the light wavers or the switch hums. Swapping in an LED-rated dimmer is a small job and usually ends it. If lights flicker together in several rooms, though, the dimmer is not the likely cause, and that wiring question calls for a same-day visit.',
       },
       {
         q: 'What colour temperature works best in each room?',
-        a: 'In North Bend, bedrooms and living rooms look best with warm lamps near 2700K. A kitchen or bathroom does well at 3000K, and high-CRI lamps in the kitchen show food in its real colours. Garages can run cooler. In an open plan, a dimmer takes one space from bright to soft.',
+        a: 'In North Bend, bedrooms and living rooms look best with warm lamps near 2700K. A kitchen or bathroom does well at 3000K, and high-CRI lamps in the kitchen show food in its real colors. Garages can run cooler, since they are work spaces more than rooms for relaxing. In an open plan, where one area has to serve several uses, a dimmer takes the space from bright to soft.',
       },
     ],
   },

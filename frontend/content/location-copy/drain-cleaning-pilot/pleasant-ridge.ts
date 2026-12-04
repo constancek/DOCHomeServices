@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pleasantRidge: LocationServiceCopy = {
   localParagraph:
-    'In Pleasant Ridge, drain cleaning usually means a prewar house or double off Montgomery Road and Ridge Avenue, where an iron stack drops to a basement floor drain and an old lateral heads under the yard toward the street, often past tree roots. Census figures put more than half the homes before 1940, and roughly one unit in seven is half of a two-family. Close to half of households rent, so landlords and tenants phone us as well. We trace the clog, then you okay a fixed price.',
+    'In Pleasant Ridge, drain cleaning usually means a prewar house or double off Montgomery Road and Ridge Avenue, where an iron stack drops to a basement floor drain and an old lateral heads under the yard toward the street, often past tree roots. Census figures put more than half the homes before 1940, and roughly one unit in seven is half of a two-family. Close to half of households rent, so the call comes from landlords and tenants as often as owners. Whoever phones, we trace the clog first and show you where it sits, then you okay a fixed price before any cleaning starts.',
   emergencyParagraph:
-    'If the floor drain starts pushing up sewage, babies, preschoolers and anyone whose illness or treatment has weakened their immune system should stay upstairs. Basement drywall and flooring keep soaking it in hour after hour. MSD asks for backups to be reported within 48 hours, and most here get cleared the same day, weekends included.',
+    'If the floor drain starts pushing up sewage, babies, preschoolers and anyone whose illness or treatment has weakened their immune system should stay upstairs. The longer it sits, the worse the damage, because basement drywall and flooring keep soaking it in hour after hour. MSD asks for backups to be reported within 48 hours, and most here get cleared the same day, weekends included.',
   commonIntro:
     'Prewar houses and doubles make up much of Pleasant Ridge, and their drains warn of trouble in these ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const pleasantRidge: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Pleasant Ridge',
-        body: 'The kitchen line in an older house here gives out first, as grease and scraps cool and cling to rough iron and disposal grit piles up behind them. Bath drains catch hair and soap film, and in a double both households are filling one stack. The main is the likely culprit when the washer pushes water up the floor drain or several fixtures slow at once. Clean the strainer and try a plunger on a single slow tub. A proper cleaning removes the crust, so the drain runs full, clogs return less often and the smell is gone.',
+        body: 'The kitchen line in an older house here gives out first, as grease and scraps cool and cling to rough iron and disposal grit piles up behind them. Bath drains catch hair and soap film, and in a double both households are filling one stack. When the washer pushes water up the floor drain or several fixtures slow at once, the main is the likely culprit. A single slow tub is a smaller matter, and cleaning the strainer and trying a plunger is a fair first step there. Once a line needs more than that, a proper cleaning removes the crust, so the drain runs full, clogs return less often and the smell is gone.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Pleasant Ridge',
@@ -37,7 +37,7 @@ export const pleasantRidge: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Pleasant Ridge',
-        body: 'The water Greater Cincinnati Water Works delivers here tests at 126 to 140 mg/L for hardness, and over the years it lays a crust inside older iron drains for soap and hair to snag on. Store bottles of drain opener melt a narrow gap and leave that crust untouched. Whatever pools behind keeps etching the pipe, and the old lines in Pleasant Ridge are the ones that suffer. Cable and water remove the crust instead.',
+        body: 'The water Greater Cincinnati Water Works delivers here tests at 126 to 140 mg/L for hardness, and over the years it lays a crust inside older iron drains for soap and hair to snag on. Store bottles of drain opener melt a narrow gap through the clog but leave that crust untouched, so the line soon slows again. Whatever pools behind it keeps etching the pipe, and the old lines in Pleasant Ridge are the ones that suffer most. Cable and water remove the crust itself instead of just punching a hole through it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Pleasant Ridge Choose Us for Drain Cleaning',

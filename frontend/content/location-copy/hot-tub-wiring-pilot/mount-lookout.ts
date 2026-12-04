@@ -12,7 +12,7 @@ export const mountLookout: LocationServiceCopy = {
     },
     {
       q: 'Is the original panel in a 1930s house enough for a spa in Mount Lookout?',
-      a: 'Sometimes, though a panel that old has usually picked up central air, a remodeled kitchen and more since. We add up what it already carries, look for an open breaker space, and tell you plainly whether the spa fits as is or needs panel work first, with both priced.',
+      a: 'Sometimes, though a panel that old has usually picked up central air, a remodeled kitchen and more since, so much of its room may already be spoken for. We add up what it already carries, look for an open breaker space, and tell you plainly whether the spa fits as is or needs panel work first, with both priced.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Mount Lookout',
-        body: 'In Mount Lookout, many spas sit on a terrace or deck stepped into a hilly back yard. Everything we install outside is rated for wet locations, from the conduit to the fittings, so winter thaws and summer storms stay out. You’ll be able to see the tub from the shutoff, which sits a safe distance from the water. Metal near the spa gets bonded, and inspection closes it out.',
+        body: 'In Mount Lookout, many spas sit on a terrace or deck stepped into a hilly back yard, which leaves the wiring out in the weather. Everything we install outside is rated for wet locations, from the conduit to the fittings, so winter thaws and summer storms stay out. You’ll be able to see the tub from the shutoff, which sits a safe distance from the water, and metal near the spa gets bonded before inspection closes it out.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Hot Tub Wiring',

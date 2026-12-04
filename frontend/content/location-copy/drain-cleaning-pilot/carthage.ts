@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const carthage: LocationServiceCopy = {
   localParagraph:
-    'Carthage has been part of Cincinnati since 1911. Clogs here tend to sit in old cast iron that drops to a basement floor drain, then runs out through a lateral roots have had decades to find. Census figures show more than two in three homes predate 1940, and over four in ten households rent, often a flat in a double sharing one line with the neighbors. This page serves owners, landlords and tenants, who should tell the landlord first. You sign off on the flat rate before a cable turns.',
+    'Carthage has been part of Cincinnati since 1911, and its clogs reflect how old the plumbing is. They tend to sit in old cast iron that drops to a basement floor drain, then runs out through a lateral roots have had decades to find. Census figures show more than two in three homes predate 1940, and over four in ten households rent, often a flat in a double sharing one line with the neighbors. This page serves owners, landlords and tenants, and tenants should tell the landlord first. You sign off on the flat rate before a cable turns.',
   emergencyParagraph:
-    'When a main line gives up in Carthage, sewage comes out the basement floor drain, and it’s dangerous to toddlers and anyone whose immune system is run down. Quit flushing and doing laundry. Report the backup to the Metropolitan Sewer District within 48 hours. Drywall gets worse by the hour, and most get opened the same day, weekend calls included.',
+    'When a main line gives up in Carthage, sewage comes out the basement floor drain, and it’s dangerous to toddlers and anyone whose immune system is run down. Quit flushing and doing laundry so nothing more goes down the line, and report the backup to the Metropolitan Sewer District within 48 hours. Drywall gets worse by the hour, so speed counts, and most lines get opened the same day, weekend calls included.',
   commonIntro:
     'From the doubles near the fairgrounds to the side streets off Vine Street, these are the drain complaints we hear about in Carthage:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const carthage: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Carthage',
-        body: 'Old cast iron is rough inside, and Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, so scale builds on that roughness and hair and soap snag on the scale. That is why, in Carthage, tubs and bathroom sinks slow first. Kitchens come next, with bacon fat, rice and coffee grounds packing the trap arm under the sink. When the toilet, the tub and the floor drain all go sluggish together, the trouble is past them, in the main line. Fish the hair out of the strainer and give the plunger a try first. Our cleaning pulls the whole plug, and the odor leaves with it.',
+        body: 'Old cast iron is rough inside, and Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, so scale builds on that roughness and hair and soap snag on the scale. That is why, in Carthage, tubs and bathroom sinks slow first. Kitchens come next, with bacon fat, rice and coffee grounds packing the trap arm under the sink. When the toilet, the tub and the floor drain all go sluggish together, the trouble is past them, in the main line. For a single slow tub or sink, fish the hair out of the strainer and give the plunger a try first. If the water still sits, our cleaning pulls the whole plug, and the odor leaves with it.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Carthage',
-        body: 'Nothing gets cut until we know what we are cutting. In a pre-1940 house, that often means feeding a camera down the line to see whether it is buildup, roots at an old joint or a low spot that holds water. A single plug, comes out with a snake. Hydro jetting blasts high-pressure water around the whole pipe wall, which is what grease-coated kitchen lines, the main and stubborn repeat offenders need. If the camera shows the line itself has cracked or sagged, that becomes a repair conversation. Afterward we run every fixture, hand over a few habits that keep things moving and offer a yearly cleaning.',
+        body: 'Nothing gets cut until we know what we are cutting. In a pre-1940 house, that often means feeding a camera down the line to see whether it is buildup, roots at an old joint or a low spot that holds water. What the camera shows picks the tool. A single plug comes out with a snake, while hydro jetting blasts high-pressure water around the whole pipe wall, which is what grease-coated kitchen lines, the main and stubborn repeat offenders need. If the camera shows the line itself has cracked or sagged, that becomes a repair conversation instead. Afterward we run every fixture, hand over a few habits that keep things moving and offer a yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Carthage',

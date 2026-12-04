@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northFairmount: LocationServiceCopy = {
   localParagraph:
-    'North Fairmount is a hillside of single houses, most built before 1940 according to Census figures, with a second wave from the 1960s and 1970s and nothing new since 2000. In the older houses we look for cloth-covered or knob-and-tube wiring, fuse boxes and ungrounded outlets. In the postwar ones the usual issue is a small panel with too few circuits for a modern kitchen. Homes here are split about evenly between owners and renters. We inspect, explain, and price any work up front.',
+    'North Fairmount is a hillside of single houses, most built before 1940 according to Census figures, with a second wave from the 1960s and 1970s and nothing new since 2000. In the older houses we look for cloth-covered or knob-and-tube wiring, fuse boxes and ungrounded outlets. In the postwar ones the usual issue is a small panel with too few circuits for a modern kitchen. Homes here are split about evenly between owners and renters, so the person booking may be a landlord or the family living there. Either way, we inspect, explain what we found, and price any work up front.',
   commonIntro:
     'In North Fairmount’s single houses, old and postwar alike, these faults turn up most:',
   localFaqs: [
@@ -31,12 +31,12 @@ export const northFairmount: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in North Fairmount?',
-        body: 'The inspection sets the plan, not the year built. A pre-war North Fairmount house rewired in the 1980s may need a handful of fixes, while a 1965 house can still have its first panel. A slack connection, a worn-out breaker or a kitchen without GFCI protection gets repaired on its own. A fuse box, or a panel that’s full and failing, gets replaced. Where cloth or knob-and-tube cable runs through most rooms, you see a rewiring price beside the spot repairs. Duke Energy owns the meter and service line; we work from the meter base in. Then you decide.',
+        body: 'The inspection sets the plan, not the year built. A pre-war house in North Fairmount rewired in the 1980s may need a handful of fixes, while a 1965 house can still have its first panel, so what we find decides the scope. A slack connection, a worn-out breaker or a kitchen without GFCI protection gets repaired on its own. A fuse box, or a panel that’s full and failing, gets replaced. Where cloth or knob-and-tube cable runs through most rooms, you see a rewiring price beside the spot repairs, so you can weigh one against the other. Duke Energy owns the meter and service line, and we work from the meter base in. With every option priced, you decide what gets done.',
       },
     ],
     whyTitle: 'Why North Fairmount Homeowners Call Us',
     whyParagraph:
-      'North Fairmount houses have been patched by several owners over a century. We sort out what’s safe, what isn’t and what it costs to fix, and quote flat before starting. Licensed, insured, background-checked technicians.',
+      'North Fairmount houses have been patched by several owners over a century, and our job is to sort out what’s safe, what isn’t and what it costs to fix, with a flat quote before starting. The work is done by licensed, insured, background-checked technicians.',
     sharedFaqs: [
       {
         q: 'How much does a North Fairmount electrical inspection cost?',

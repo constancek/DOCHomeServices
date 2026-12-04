@@ -12,7 +12,7 @@ export const hydePark: LocationServiceCopy = {
     },
     {
       q: 'As a renter in Hyde Park, can I have a ceiling fan installed?',
-      a: 'Only once your landlord agrees, since the wiring belongs to the building and the owner or manager does the booking. If the landlord supplied a fan, ORC 5321.04 (A)(4), Ohio’s fixture-upkeep rule for landlords, makes its safe working order their responsibility. Leases are outside our trade; fans aren’t. A remote battery is yours to swap.',
+      a: 'Only once your landlord agrees, since the wiring belongs to the building and the owner or manager does the booking. If the landlord supplied a fan, ORC 5321.04 (A)(4), Ohio’s fixture-upkeep rule for landlords, makes its safe working order their responsibility, though a remote battery is still yours to swap. Leases are outside our trade; fans aren’t.',
     },
   ],
   overrides: {
@@ -31,20 +31,20 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Hyde Park',
-        body: 'Not every fan problem needs us. Start up top with a screwdriver, snugging each blade iron and then the canopy bracket. A lingering rock usually yields to the adhesive weights tucked in the fan’s carton. Remotes go dead more often than motors, so pop in a new battery, and see whether someone left the chain or the switch by the door off. Moving the direction switch each season is yours. Opening a plaster ceiling, fitting a fan-rated box, running new wiring or a switch, or tracing a hum, a hot smell or lights that flicker should be left to us. Recessed Lighting and Lighting Fixture Installation are ours too.',
+        body: 'Not every fan problem needs us. Start up top with a screwdriver, snugging each blade iron and then the canopy bracket, and if a rock lingers, it usually yields to the adhesive weights tucked in the fan’s carton. Remotes go dead more often than motors, so pop in a new battery, and see whether someone left the chain or the switch by the door off. Moving the direction switch each season is yours to do as well. Opening a plaster ceiling, fitting a fan-rated box, running new wiring or a switch, or tracing a hum, a hot smell or lights that flicker should be left to us, along with Recessed Lighting and Lighting Fixture Installation.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Hyde Park',
-        body: 'Tall rooms in the older houses collect warm air near the ceiling while drafts work along the floor. When the furnace or boiler fires up in autumn, flip the blades to turn backward and leave them crawling. Heat parked overhead slides down past the picture rail toward the rug, the chill evens out, and the heating plant does less. A fan anchored to a fan-rated box is safe to run every month of the year.',
+        body: 'Tall rooms in the older houses collect warm air near the ceiling while drafts work along the floor. When the furnace or boiler fires up in fall, flip the blades to turn backward and leave them crawling. Heat parked overhead slides down past the picture rail toward the rug, the chill evens out, and the heating plant does less. A fan anchored to a fan-rated box is safe to run every month of the year.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hyde Park Choose Us for Ceiling Fans',
     whyParagraph:
-      'Plaster-era boxes rarely survive years of a fan tugging at them. So our licensed electrician opens yours and traces its feed first, says when balancing alone would cure it, and does the rest to code for a fixed sum.',
+      'Plaster-era boxes rarely survive years of a fan tugging at them, so our licensed electrician opens yours and traces its feed before anything else. If balancing alone would cure the wobble, we say so, and anything more gets done to code for a fixed sum.',
     sharedFaqs: [
       {
         q: 'What goes into the cost of a ceiling fan installation in Hyde Park?',
-        a: 'We name a single flat figure after peering into the box. Swapping a shallow plaster-era box for a fan-rated one adds to it. So does a lofty parlor, cable or a switch the room never had, and a porch model sealed against weather. Qualifying homeowners can finance it, which helps when new lighting goes in on the same day.',
+        a: 'We name a single flat figure after peering into the box, and a few things move it. Swapping a shallow plaster-era box for a fan-rated one adds to the price, and so does a lofty parlor ceiling, new cable or a switch the room never had, or a porch model sealed against weather. Qualifying homeowners can finance it, which helps when new lighting goes in on the same day.',
       },
       {
         q: 'Can a fan hang safely from a tall old ceiling in Hyde Park?',

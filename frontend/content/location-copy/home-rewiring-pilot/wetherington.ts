@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wetherington: LocationServiceCopy = {
   localParagraph:
-    'A whole-house rewire is rare in Wetherington. Census figures show nothing here predates 1980, and the median house was finished in 1998, so it was wired to a modern code. We’re usually asked to wire a basement finish, a kitchen remodel or an addition, or to chase one circuit that won’t behave. The first houses by the golf course are past 30 years, a sensible point for a system review. We test, tell you if it’s fine, and put scope and flat price on paper before any drywall is cut.',
+    'A whole-house rewire is rare in Wetherington. Census figures show nothing here predates 1980, and the median house was finished in 1998, so it was wired to a modern code. Instead, we’re usually asked to wire a basement finish, a kitchen remodel or an addition, or to chase one circuit that won’t behave. The first houses by the golf course are past 30 years, though, which is a sensible point for a system review. We test, tell you if it’s fine, and put scope and flat price on paper before any drywall is cut.',
   commonIntro:
     'Even in houses from the 1990s and 2000s, a few wiring complaints come up again and again in Wetherington.',
   localFaqs: [
@@ -35,7 +35,7 @@ export const wetherington: LocationServiceCopy = {
       },
       {
         title: 'Permits and Living at Home During a Rewire in Wetherington',
-        body: 'Nobody has to move out. We work through one area at a time and give you notice before shutting power down. The written scope marks every spot where we’ll cut into a wall or ceiling, and in a finished basement we route around drywall you want left alone. We take out the permit, meet the inspector, and you get the work on record.',
+        body: 'Nobody has to move out, because we work through one area at a time and give you notice before shutting power down. The written scope marks every spot where we’ll cut into a wall or ceiling, and in a finished basement we route around drywall you want left alone. We take out the permit and meet the inspector, so the finished work is on record.',
       },
     ],
     whyTitle: 'Why Homeowners in Wetherington Choose Us for Home Rewiring',

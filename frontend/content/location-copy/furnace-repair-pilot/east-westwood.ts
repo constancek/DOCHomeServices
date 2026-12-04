@@ -29,11 +29,11 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Before you report a broken furnace, try the easy fixes. Put the thermostat on heat and change its batteries. Look for a tripped breaker, and on electric heat there may be two. Check that the switch beside the furnace is on, the filter is clean and the access panel is snapped shut. If the heat returns, you don’t need us. If a breaker trips again or the furnace hums and blows cold, it’s a repair. On gas heat, a gas smell means getting out and calling the gas company from outdoors, with no switches touched. We test, explain, and price before work.',
+        body: 'Before you report a broken furnace, try the easy fixes. Put the thermostat on heat and change its batteries, then look for a tripped breaker, keeping in mind that electric heat may have two. Check that the switch beside the furnace is on, the filter is clean and the access panel is snapped shut. If the heat returns, you don’t need us. If a breaker trips again or the furnace hums and blows cold, it’s a repair, and we test, explain and price it before any work. On gas heat, a gas smell means getting out and calling the gas company from outdoors, with no switches touched.',
       },
       {
         title: 'Repair or Replace Your Furnace in East Westwood?',
-        body: 'Go by the furnace itself. An electric furnace with a failed element, sequencer or blower motor is normally a sensible repair, because the cabinet and wiring last well. A gas furnace in a 1950s house is a different check: if the heat exchanger is cracked, it can put carbon monoxide in the rooms, and replacement is the safe answer. The City of Cincinnati Department of Buildings & Inspections issues the permit for a replacement, and we take care of it. For owners, a climbing Duke Energy Ohio bill across several units is often the first sign one furnace is struggling.',
+        body: 'Go by the furnace itself. An electric furnace with a failed element, sequencer or blower motor is normally a sensible repair, because the cabinet and wiring last well. A gas furnace in a 1950s house is a different check: if the heat exchanger is cracked, it can put carbon monoxide in the rooms, and replacement is the safe answer. The City of Cincinnati Department of Buildings & Inspections issues the permit for a replacement, and we take care of it. Owners with several units can often spot the struggling furnace early, since a climbing Duke Energy Ohio bill across the units is often the first sign.',
       },
     ],
     whyTitle: 'Why East Westwood Landlords and Residents Call Us',

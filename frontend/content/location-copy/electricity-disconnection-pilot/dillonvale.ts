@@ -4,7 +4,7 @@ export const dillonvale: LocationServiceCopy = {
   localParagraph:
     'Dillonvale was laid out as a 1940s subdivision, and Census figures show roughly three in four of its homes going up between 1940 and 1959. So a refused reconnect here seldom ends at one burnt part. The utility waits on a licensed electrician to repair the homeowner’s equipment and, normally, on an inspector to approve it, and on houses of this vintage that inspector tends to find first-generation grounding and panels. We look the whole service over, then hand you a written price to accept or turn down.',
   emergencyParagraph:
-    'Once the meter is out, nothing runs, not the furnace, not the AC and not the sump pump, and each idle day costs you. Stay away from a meter box drooping off the siding. For wires down in the yard, dial 911 before the utility. Most disconnection calls in Dillonvale get an electrician the same day, weekends included.',
+    'Once the meter is out, nothing runs, not the furnace, not the AC and not the sump pump, and each idle day costs you. Stay away from a meter box drooping off the siding, and for wires down in the yard, dial 911 before the utility. With those dangers handled, most disconnection calls in Dillonvale get an electrician the same day, weekends included.',
   commonIntro:
     'Next door to Deer Park, the postwar houses of Dillonvale usually lose or keep losing their service for one of these reasons:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const dillonvale: LocationServiceCopy = {
     },
     {
       q: 'The power to my rental in Dillonvale was cut. Who has to fix it?',
-      a: 'Your landlord does. In Ohio, ORC 5321.04 puts the owner on the hook for keeping supplied wiring and electrical fixtures safe and working. Tell them about the shutoff in a dated letter or email and hold on to a copy. We restore services, not tenancies, so it is the owner who books us and accepts the price.',
+      a: 'Your landlord does. In Ohio, ORC 5321.04 puts the owner on the hook for keeping supplied wiring and electrical fixtures safe and working, so a cut service at your rental is theirs to put right. Tell them about the shutoff in a dated letter or email and hold on to a copy as your record. We restore services, not tenancies, so it is the owner who books us and accepts the price.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Dillonvale',
-        body: 'In Dillonvale, the service is usually the same age as the house, so one scorched part rarely tells the whole story. Our electrician tests each link in turn, roof bracket and weatherhead first, the cable and meter enclosure next, the breaker panel after that, and the ground rod and bonding last. That tells us whether we are fixing a socket, a mast or a panel, and which permit to pull. Permits here go through Inspection Bureau, Inc. (IBI), and we ask for their visit on booking. Grounding is corrected to current code along the way. With the meter back in, circuits are switched on singly and labelled.',
+        body: 'In Dillonvale, the service is usually the same age as the house, so one scorched part rarely tells the whole story. Our electrician tests each link in turn, roof bracket and weatherhead first, the cable and meter enclosure next, the breaker panel after that, and the ground rod and bonding last. That tells us whether we are fixing a socket, a mast or a panel, and which permit to pull. Permits here go through Inspection Bureau, Inc. (IBI), and we ask for their visit on booking. Grounding is corrected to current code along the way. With the meter back in, circuits are switched on singly and labeled.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Dillonvale',
-        body: 'Postwar houses tend to draw tags for missing grounds, worn-out panels, bare conductors and sockets that have overheated over the years. A tag is the utility’s firm instruction that the service stays dead until the reason is dealt with. Covering up burn marks makes no difference. Once a licensed electrician has corrected the fault and an inspector has approved it, the utility can take the tag down. Anything left hanging on your door is worth keeping, because the reason is normally printed on it. A pulled or locked meter must be left as it is, since Ohio treats tampering as a criminal offence.',
+        body: 'Postwar houses tend to draw tags for missing grounds, worn-out panels, bare conductors and sockets that have overheated over the years. A tag is the utility’s firm instruction that the service stays dead until the reason is dealt with, and covering up burn marks makes no difference to that. The tag comes down only once a licensed electrician has corrected the fault and an inspector has approved it. Keep anything left hanging on your door, because the reason is normally printed on it and tells us where to start. A pulled or locked meter must be left as it is, since Ohio treats tampering as a criminal offense.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Dillonvale',
-        body: 'If an estate house has stood unpowered for months, we go carefully, because the panel and ground were probably installed when it was built. A brief inspection may be all it takes, or the panel may need replacing. Putting the first-generation equipment back exactly as it was would mean another round of labour, permit and inspection before long, so we quote that rebuild and a modern service together.',
+        body: 'If an estate house has stood unpowered for months, we go carefully, because the panel and ground were probably installed when it was built. A brief inspection may be all it takes, or the panel may need replacing. Putting the first-generation equipment back exactly as it was would mean another round of labor, permit and inspection before long, so we quote that rebuild and a modern service together and you can weigh the two side by side.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Disconnection Repair',

@@ -27,7 +27,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Mason',
-        body: 'Builders here often hung one flush-mount per room and called it done, so evenings mean squinting at a cutting board. Gaps decide whether downlights fix that. Set them sparse and puddles of dark sit between each pair; pack them in and the room looks bleached. We map where you prep, sit and walk through, then aim light there. Our visit runs through the ceiling and trusses, picks a housing suited to them, then wires, mounts and switches every can on to check it. You also get our honest count of how many fixtures that room deserves.',
+        body: 'Builders here often hung one flush-mount per room and called it done, so evenings mean squinting at a cutting board. Downlights can fix that, but only when the gaps between them are right. Set them sparse and puddles of dark sit between each pair; pack them in and the room looks bleached. So we start by mapping where you prep, sit and walk through, then aim light there. Our visit runs through the ceiling and trusses, picks a housing suited to them, then wires, mounts and switches every can on to check it. Along the way you get our honest count of how many fixtures that room deserves.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mason',
@@ -35,7 +35,7 @@ export const mason: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in Mason',
-        body: 'Kitchens across Mason get crisp LED task light over counters and islands. In bathrooms we choose a housing listed for steam. A finished basement theater brightens without anything dangling from its drop, and that dim upstairs landing finally gets lit end to end. LED units last ages, rarely need swapping and sip power compared with the builder bulbs they replace.',
+        body: 'Kitchens across Mason get crisp LED task light over counters and islands, and every other room gets a housing chosen for its conditions, which in bathrooms means one listed for steam. A finished basement theater brightens without anything dangling from its drop, and that dim upstairs landing finally gets lit end to end. In each of those rooms, the LED units last ages, rarely need swapping and sip power compared with the builder bulbs they replace.',
       },
     ],
     whyTitle: 'Why Homeowners in Mason Choose Us for Recessed Lighting',

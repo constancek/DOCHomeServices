@@ -31,16 +31,16 @@ export const clifton: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'Worth it for a household with asthma or bad allergies, a basement with a musty smell that won’t quit, pets on the beds, winters that leave everyone with nosebleeds, or dust that’s back two days after cleaning. Not worth it if the filter hasn’t been touched in ages, because changing it may be enough. If one room is the problem, a portable unit may handle it. A roof or plumbing leak behind mold gets fixed before we add anything. A gas smell or a carbon monoxide alarm needs an emergency call, not a quote. Fresh filters and running the exhaust fans help a lot.',
+        body: 'Air quality work is worth it for a household with asthma or bad allergies, a basement with a musty smell that won’t quit, pets on the beds, winters that leave everyone with nosebleeds, or dust that’s back two days after cleaning. It is not worth it if the filter hasn’t been touched in ages, because changing it may be enough, and if one room is the problem, a portable unit may handle it. Where mold traces back to a roof or plumbing leak, that leak gets fixed before we add anything. A gas smell or a carbon monoxide alarm needs an emergency call, not a quote. Between visits, fresh filters and running the exhaust fans help a lot.',
       },
       {
         title: 'Humidity and Filtration for Homes in Clifton',
-        body: 'Cincinnati summers push heavy, damp air into old basements, and a gas furnace in January dries a big house until the woodwork cracks. On a ducted system, a dehumidifier handles the first problem and a humidifier the second. A whole-home purifier or media filter treats every room the ducts reach, removing germs and mold spores so allergy sufferers feel the difference.',
+        body: 'Cincinnati summers push heavy, damp air into old basements, and then a gas furnace in January dries a big house until the woodwork cracks, so the same home swings from one problem to the other over the year. On a ducted system, a dehumidifier handles the summer dampness and a humidifier the winter dryness. A whole-home purifier or media filter rides on those same ducts and treats every room they reach, removing germs and mold spores so allergy sufferers feel the difference.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Clifton Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Our work in Clifton means prewar houses, rental conversions and apartment buildings. Our licensed, insured technicians all pass background checks and drug tests, and owners and managers approve every flat-rate price before we begin.',
+      'Our work in Clifton means prewar houses, rental conversions and apartment buildings, so we often deal with an owner or manager rather than the person living there. Our licensed, insured technicians all pass background checks and drug tests, and those owners and managers approve every flat-rate price before we begin.',
     sharedFaqs: [
       {
         q: 'How is indoor air quality work priced in Clifton?',

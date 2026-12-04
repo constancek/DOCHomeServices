@@ -4,7 +4,7 @@ export const amberley: LocationServiceCopy = {
   localParagraph:
     'Owner-occupied detached houses make up nearly all of Amberley, and Census figures place about three in four of them between 1940 and 1979. Kitchens and dens of that stretch were planned around a toaster and a reading lamp, so counters now lean on cords and a few rooms keep older ungrounded receptacles. The first thing our electrician does is meter the device, the run behind it and the panel. When a tripped GFCI was the whole story, you’ll hear it, and the price is fixed before tools come out.',
   emergencyParagraph:
-    'In Amberley, call us for a hot switch, a whiff of burning at a wall plate, a melted plug, or a tingle from a lamp or faucet. Flip the breaker only if nothing around you is damp. Smoke means you get out the door first, then call 911. Same-day help covers most calls, weekends too.',
+    'In Amberley, call us for a hot switch, a whiff of burning at a wall plate, a melted plug, or a tingle from a lamp or faucet. While you wait for us, flip the breaker for that circuit only if nothing around you is damp. If there is smoke, get out the door first, then call 911. Same-day help covers most calls, weekends too.',
   commonIntro:
     'Across the mid-century streets that make up most of Amberley, owners call us about these four.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const amberley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Amberley',
-        body: 'Unless someone remodeled, kitchens and baths in Amberley were built before code asked for GFCIs there. The device keeps tabs on current leaving and current coming back, and the instant the two disagree, it opens, because the difference may be passing through a person. It doesn’t sense water. Wet hands and wet tile are only how that leak usually begins. Today code wants GFCIs in kitchens, baths, basements, garages and at outdoor receptacles. Where the family charges phones in the kitchen or a study, a USB outlet clears the clutter of adapters.',
+        body: 'Unless someone remodeled, kitchens and baths in Amberley were built before code asked for GFCIs there. The device keeps tabs on current leaving and current coming back, and the instant the two disagree, it opens, because the difference may be passing through a person. It doesn’t sense water at all; wet hands and wet tile are only how that leak usually begins. Today code wants GFCIs in kitchens, baths, basements, garages and at outdoor receptacles, so bringing those rooms up to date is also a chance to rethink the outlets themselves. Where the family charges phones in the kitchen or a study, a USB outlet clears the clutter of adapters.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Amberley',
@@ -37,7 +37,7 @@ export const amberley: LocationServiceCopy = {
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Amberley',
-        body: 'A house in Amberley may still carry its original panel or one swapped in decades ago, so we test it before hanging new outlets on it. If it can’t take the load, Electrical Panel Replacement gets its own price beside the outlet work. If the old runs won’t pass, Home Rewiring is quoted separately too. You pick. The work meets code, and we pull any permit it requires.',
+        body: 'A house in Amberley may still carry its original panel or one swapped in decades ago, so we test it before hanging new outlets on it. If it can’t take the load, Electrical Panel Replacement gets its own price beside the outlet work, and if the old runs won’t pass, Home Rewiring is quoted separately too. Seeing each price on its own lets you pick which work goes ahead. Whatever you choose meets code, and we pull any permit it requires.',
       },
     ],
     whyTitle: 'Why Homeowners in Amberley Choose Us for Switches and Outlets',

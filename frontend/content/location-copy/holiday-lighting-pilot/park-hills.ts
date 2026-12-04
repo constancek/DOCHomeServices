@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const parkHills: LocationServiceCopy = {
   localParagraph:
-    'On a hillside lot in Park Hills, the trickiest step in holiday lighting often comes before the first clip, when a ladder has to stand level on a slope. This small Kentucky city beside Devou Park filled in mostly during the decades around the Second World War, with newer houses and some apartment buildings since, so older gabled fronts sit near larger modern rooflines. Most homes are owner-occupied. We check the grade, find solid footing, test the outside receptacles and quote the design first.',
+    'On a hillside lot in Park Hills, the trickiest step in holiday lighting often comes before the first clip, when a ladder has to stand level on a slope. This small Kentucky city beside Devou Park filled in mostly during the decades around the Second World War, with newer houses and some apartment buildings since, so older gabled fronts sit near larger modern rooflines. Most homes are owner-occupied, and on any of them we check the grade, find solid footing, test the outside receptacles and quote the design first.',
   commonIntro:
     'Homeowners in Park Hills usually call us for one of these:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Park Hills',
-        body: 'Ladder work on a slope in the cold carries the most risk in decorating, and our crew takes it on so your family never has to. When ice coats a roof, nobody belongs up there, which is why reserving early matters. NOAA puts the normal January low near 23°F in the Cincinnati area, and openings shrink from November. Each job runs the same way, from a visit on the hillside to a design and price you approve, then the install. Clips and runs get anchored to hold through northern Kentucky storms.',
+        body: 'Ladder work on a slope in the cold carries the most risk in decorating, and our crew takes it on so your family never has to. When ice coats a roof, nobody belongs up there, and NOAA puts the normal January low near 23°F in the Cincinnati area, so the safe window closes as winter sets in. Openings shrink from November, which is why reserving early matters. Each job runs the same way, from a visit on the hillside to a design and price you approve, then the install, with clips and runs anchored to hold through northern Kentucky storms.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Park Hills',
-        body: 'Before anything is hung, the load is worked out and shared across more than one circuit, so the display never knocks out a breaker. Outdoor runs use GFCI protection and sealed, weather-rated plugs. If the lights die, try the reset on the GFCI outlet first. Pull any plug that feels warm. We handle repairs during the season, and removal is dated when you book.',
+        body: 'Before anything is hung, the load is worked out and shared across more than one circuit, so the display never knocks out a breaker. Outdoor runs use GFCI protection and sealed, weather-rated plugs, and that GFCI is the first place to look if the lights die, since a press of the reset on the outlet often brings them back. A plug that feels warm is a different matter, so pull it and let us know. We handle repairs during the season, and the removal date is set when you book.',
       },
     ],
     whyTitle: 'Why Homeowners in Park Hills Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const parkHills: LocationServiceCopy = {
       },
       {
         q: 'How long does holiday lighting installation take in Park Hills?',
-        a: 'Most homes are a single day. Reserve ahead, since openings run out from November and winter weather narrows the safe window on a hillside. Removal is scheduled alongside the install, so the lights come off in January without another phone call.',
+        a: 'Most homes take a single day, though getting on the calendar is the harder part. Reserve ahead, since openings run out from November and winter weather narrows the safe window on a hillside. Removal is scheduled alongside the install, so the lights come off in January without another phone call.',
       },
       {
         q: 'Why hire a pro for holiday lights in Park Hills?',

@@ -35,11 +35,11 @@ export const harrison: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for Hot Tub Wiring in Harrison',
-        body: 'Even with a tidy panel in a 2000s house, spa wiring in Harrison is a licensed electrician’s work. Our crew opens the panel, sets a ground-fault breaker that only the spa uses, hangs the outdoor disconnect, bonds the frame and rails, grounds it all and walks the inspector through it. Strict rules come with a person soaking beside a 240-volt load. Slip-ups show as a breaker that won’t latch, a pump, heater or control board that fries, and the real chance of a shock. We get the breaker size, the load figures, the GFCI test, the hot-neutral separation and the grounding right.',
+        body: 'Even with a tidy panel in a 2000s house, spa wiring in Harrison is a licensed electrician’s work. Our crew opens the panel, sets a ground-fault breaker that only the spa uses, hangs the outdoor disconnect, bonds the frame and rails, grounds it all and walks the inspector through it. The rules are strict because a person soaks right beside a 240-volt load, and slip-ups show as a breaker that won’t latch, a pump, heater or control board that fries, and the real chance of a shock. Avoiding those means getting the breaker size, the load figures, the GFCI test, the hot-neutral separation and the grounding right, and we check each one.',
       },
       {
         title: 'Hot Tub Wiring Outdoors Year-Round in Harrison',
-        body: 'Patios and decks behind the house hold most tubs in Harrison, with the odd one out in the yard. Sealed, weather-rated fittings on the conduit keep moisture out across every season, and a far-off tub gets a protected route. We mount the disconnect where you can see it from the water but can’t reach it, bond the nearby metal, and have an inspector sign off.',
+        body: 'Patios and decks behind the house hold most tubs in Harrison, with the odd one out in the yard. Wherever it sits, sealed, weather-rated fittings on the conduit keep moisture out across every season, and a far-off tub gets a protected route. We mount the disconnect where you can see it from the water but can’t reach it, bond the nearby metal, and have an inspector sign off.',
       },
     ],
     whyTitle: 'Why Homeowners in Harrison Choose Us for Hot Tub Wiring',

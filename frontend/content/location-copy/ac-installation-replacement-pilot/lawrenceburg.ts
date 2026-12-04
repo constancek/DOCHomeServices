@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lawrenceburg: LocationServiceCopy = {
   localParagraph:
-    'Lawrenceburg is younger than its downtown looks. Census figures put the median year built at 1983, about a third of homes went up in 2000 or later, and more than a third of units are in buildings of five or more. Those newer apartments and houses are mostly straight swaps. The older houses downtown got cooling late. Electricity heats just over half the homes, so the outdoor unit being replaced is frequently a heat pump. A flat price comes first, and a repair when it’s enough.',
+    'Lawrenceburg is younger than its downtown looks. Census figures put the median year built at 1983, about a third of homes went up in 2000 or later, and more than a third of units are in buildings of five or more. Those newer apartments and houses are mostly straight swaps, while the older houses downtown got cooling late and need more planning. Electricity heats just over half the homes, so the outdoor unit being replaced is frequently a heat pump. A flat price comes first, and we suggest a repair when that’s enough.',
   emergencyParagraph:
-    'Elderly relatives, infants and anyone sick or breathless face real danger when the AC dies on a 90F day, and the National Weather Service averages about 21 of those a year. If water drips from a ceiling or the breaker trips again, switch the system off. Most replacements happen same day in Lawrenceburg when the equipment is stocked, weekends included.',
+    'Elderly relatives, infants and anyone sick or breathless face real danger when the AC dies on a 90F day, and the National Weather Service averages about 21 of those a year. While you wait, switch the system off if water drips from a ceiling or the breaker trips again. When the equipment is stocked, most replacements happen the same day in Lawrenceburg, weekends included.',
   commonIntro:
     'In Lawrenceburg, newer apartments and townhomes sit alongside older houses near downtown, and these signs usually lead to a replacement:',
   localFaqs: [
@@ -33,15 +33,15 @@ export const lawrenceburg: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an AC in Lawrenceburg, and When a Repair Will Do',
-        body: 'Weigh the equipment, not the age of the building. When a younger unit has one bad part, the condenser fan motor perhaps or a contactor, or a fitting weeps a little refrigerant, we call it a repair and quote it as one. A seized compressor, a major coil leak, repeat failures, discontinued parts, or rooms that stay hot after service tip the balance toward replacement. In Lawrenceburg, plenty of owners and landlords would sooner replace in spring than get surprised in July. A heat pump also heats the place, so its failure follows you into winter. Both quotes come together, and you pick.',
+        body: 'Weigh the equipment, not the age of the building. When a younger unit has one bad part, the condenser fan motor perhaps or a contactor, or a fitting weeps a little refrigerant, we call it a repair and quote it as one. A seized compressor, a major coil leak, repeat failures, discontinued parts, or rooms that stay hot after service tip the balance toward replacement. In Lawrenceburg, plenty of owners and landlords would sooner replace in spring than get surprised in July, and with a heat pump the stakes run longer, because it also heats the place and its failure follows you into winter. Both quotes come together, and you pick.',
       },
       {
         title: 'Choosing the Right New AC in Lawrenceburg',
-        body: 'Each replacement gets its own load calculation for the house or apartment in question, so the old nameplate never sets the size. An oversized system short-cycles, leaves the back bedroom lagging behind the living room, and the air stays damp. We measure and leak-test the ducts, match the condenser to the indoor coil and the furnace or air handler, and level its pad. For an older downtown house without ductwork, the choice is new runs or ductless heads. We pull the permit where one is needed and recover the old refrigerant before hauling the unit off.',
+        body: 'Each replacement gets its own load calculation for the house or apartment in question, so the old nameplate never sets the size. That matters because an oversized system short-cycles, leaves the back bedroom lagging behind the living room, and keeps the air damp. We measure and leak-test the ducts, match the condenser to the indoor coil and the furnace or air handler, and level its pad. For an older downtown house without ductwork, the choice is new runs or ductless heads. We pull the permit where one is needed and recover the old refrigerant before hauling the unit off.',
       },
       {
         title: 'Financing a New AC in Lawrenceburg',
-        body: 'Replacement systems and first installs can both be financed. Approval brings an instant credit decision, and paying off ahead of time costs nothing. Since the flat-rate price is signed before the old unit is disconnected, a heat wave doesn’t turn into a savings drive. Landlords with equipment to replace across several apartments in Lawrenceburg can bundle the units under one agreement and schedule them together.',
+        body: 'Replacement systems and first installs can both be financed, with an instant credit decision on approval and nothing charged for paying off ahead of time. Since the flat-rate price is signed before the old unit is disconnected, a heat wave doesn’t turn into a savings drive. Landlords with equipment to replace across several apartments in Lawrenceburg can bundle the units under one agreement and schedule them together.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Lawrenceburg Choose Us for AC Installation',

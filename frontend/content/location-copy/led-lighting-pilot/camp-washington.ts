@@ -27,7 +27,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in Camp Washington',
-        body: 'In Camp Washington, hall and stair lights in a walk-up stay on from dusk until morning, so an owner notices the lower electric bill there before anywhere else. A diode glows because electrons crossing a tiny junction release light directly, with no glowing wire wasting most of the power, so globes stay cool and a bulb change becomes an occasional chore. Swap in a known-good bulb and check the breaker and wall switch when a single fitting fails. For a full building, we tour every flat and landing, recommend fittings and positions, lay out the cable, install, then measure the light and confirm code.',
+        body: 'In Camp Washington, hall and stair lights in a walk-up stay on from dusk until morning, so an owner notices the lower electric bill there before anywhere else. A diode glows because electrons crossing a tiny junction release light directly, with no glowing wire wasting most of the power, so globes stay cool and a bulb change becomes an occasional chore. When a single fitting does fail, swap in a known-good bulb and check the breaker and wall switch. For a full building, we tour every flat and landing, recommend fittings and positions, lay out the cable, install, then measure the light and confirm code.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in Camp Washington',
@@ -35,7 +35,7 @@ export const campWashington: LocationServiceCopy = {
       },
       {
         title: 'LED Color Temperature by Room in Camp Washington',
-        body: 'In compact flats and doubles in Camp Washington, an amber 2700K makes a narrow front room or bedroom feel settled rather than institutional. Galley kitchens want a sharper white, and high-CRI lamps keep a pan of onions looking golden instead of grey. Bluish light suits a cellar laundry or utility closet. A dimmer helps where one room serves as lounge and dining table alike.',
+        body: 'In compact flats and doubles in Camp Washington, an amber 2700K makes a narrow front room or bedroom feel settled rather than institutional. Galley kitchens want a sharper white, and high-CRI lamps keep a pan of onions looking golden instead of gray. Bluish light suits a cellar laundry or utility closet, where seeing clearly matters more than mood. A dimmer helps where one room serves as lounge and dining table alike.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Camp Washington Choose Us for LED Lighting',

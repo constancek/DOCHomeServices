@@ -29,15 +29,15 @@ export const newtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Newtown',
-        body: 'Small damage on a solid mast, say a strap that’s let go, a weatherhead that’s lost its seal or thin flashing, is handled with a targeted repair. If the pipe is bent, corroded or wrecked, it’s replaced, and conductors with cracked or chalky insulation are replaced without exception. In Newtown, the same job can look very different on a prewar house and a townhouse from the 1990s. We inspect the panel, meter socket and cable first so the plan suits the service that’s actually there. Where the indoor wiring needs work as well, we’ll explain home rewiring.',
+        body: 'Small damage on a solid mast, say a strap that’s let go, a weatherhead that’s lost its seal or thin flashing, is handled with a targeted repair. If the pipe is bent, corroded or wrecked, it’s replaced, and conductors with cracked or chalky insulation are replaced without exception. In Newtown, the same job can look very different on a prewar house and a townhouse from the 1990s, so we inspect the panel, meter socket and cable first and fit the plan to the service that’s actually there. If that inspection shows the indoor wiring needs work as well, we’ll explain what home rewiring would involve.',
       },
       {
         title: 'Storm Damage to Service Masts in Newtown',
-        body: 'In Newtown, most of the mast jobs we take begin with a storm. When a heavy limb settles on the wires from the street, your mast bends, because the pole is made to take that load. Years of gusts can tip it too. Worry about the bend if it has loosened the roof seal or the clamp for the wires, since water then gets in and the utility won’t switch the service back on. Damage on the homeowner’s side is for your insurer to look at, not the utility. After branches fall, look up from the drive at the mast and weatherhead.',
+        body: 'In Newtown, most of the mast jobs we take begin with a storm. When a heavy limb settles on the wires from the street, your mast bends, because the pole is made to take that load and the mast gives first. Years of gusts can tip it too. The bend on its own matters less than what it does to the parts around it: if it has loosened the roof seal or the clamp for the wires, water gets in and the utility won’t switch the service back on. Damage on the homeowner’s side is for your insurer to look at, not the utility. After branches fall, then, look up from the drive at the mast and weatherhead and check whether either has shifted.',
       },
       {
         title: 'The Utility’s Side and Yours in Newtown',
-        body: 'In Newtown, the mast, weatherhead, riser, cable and meter box on your house are the homeowner’s responsibility. The utility’s part is cutting the service before we start and restoring it at the end. Between those visits, we finish the electrical work, usually in one day, and an inspector has to pass it before power returns. So the permit and the inspection both get booked the day you book us.',
+        body: 'In Newtown, the mast, weatherhead, riser, cable and meter box on your house are the homeowner’s responsibility, and the utility’s part is cutting the service before we start and restoring it at the end. Between those visits we finish the electrical work, usually in one day, but an inspector has to pass it before power returns, so the permit and the inspection both get booked the day you book us.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtown Choose Us for Mast Repair',

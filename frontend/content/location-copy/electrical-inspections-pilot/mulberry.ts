@@ -35,7 +35,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         title: 'Inspection, Repair or Rewire in Mulberry?',
-        body: 'In houses this new, rewiring almost never comes up. The inspection usually points one of two ways. Most often it’s a repair: a loose lug, a breaker that runs hot, a missing GFCI. Sometimes the panel simply has no room for the load you want to add, and then we price a panel replacement. Either way, you get the report, decide what to do and pick who does it. A tenant’s report goes to the landlord, who makes that call. We handle any permit the work needs.',
+        body: 'In houses this new, rewiring almost never comes up, so the inspection usually points one of two ways. Most often it’s a repair: a loose lug, a breaker that runs hot, a missing GFCI. Sometimes the panel simply has no room for the load you want to add, and then we price a panel replacement. Either way, you get the report, decide what to do and pick who does it. In a rental, the tenant’s report goes to the landlord, who makes that call. Whoever decides, we handle any permit the work needs.',
       },
     ],
     whyTitle: 'Why Mulberry Homeowners Call Us',
@@ -52,7 +52,7 @@ export const mulberry: LocationServiceCopy = {
       },
       {
         q: 'Can I use another electrician for the repairs?',
-        a: 'Yes. The written report is yours to keep and share. If a buyer, lender or insurer asks for a written report, you’ll have one. Some owners use it to collect two quotes. We’ll quote the work if you ask, with financing available on larger jobs.',
+        a: 'Yes. The written report is yours to keep and share, so if a buyer, lender or insurer asks for one, you’ll have it ready, and some owners use it to collect two quotes. We’ll quote the work too if you ask, with financing available on larger jobs.',
       },
     ],
   },

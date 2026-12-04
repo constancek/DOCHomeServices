@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const monroe: LocationServiceCopy = {
   localParagraph:
-    'A whole-house rewire is rare in Monroe. The Census median home here is from 2001, with more than half built since 2000, and that wiring is grounded copper. Most calls are for an addition, a finished basement, a kitchen redo or one circuit that won’t stop tripping. About one in five houses dates from the 1960s or 1970s, and some from that era may have aluminum branch wiring. We test before quoting, say when nothing is needed, and set scope and flat price on paper first.',
+    'A whole-house rewire is rare in Monroe. The Census median home here is from 2001, with more than half built since 2000, and that wiring is grounded copper, so most calls are for an addition, a finished basement, a kitchen redo or one circuit that won’t stop tripping. The exception is the roughly one in five houses dating from the 1960s or 1970s, where some may have aluminum branch wiring worth a closer look. In every case we test before quoting, say when nothing is needed, and set scope and flat price on paper first.',
   commonIntro:
     'Even with so many homes built since 2000 in Monroe, these signs still turn up and deserve a test:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const monroe: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Monroe',
-        body: 'Testing decides, and here it usually points to partial work, like new circuits for an addition, a dedicated line for a kitchen appliance, one room’s failing runs, or grounded outlets where an older house still has two-prong ones. A whole-home quote only joins the partial when original wiring in an older house fails throughout or the test shows aluminum across it, and it covers updated breakers, balanced circuits and a panel upgrade if the panel is short of room. You pick. A tripped GFCI in a bathroom, kitchen, garage or outside outlet can cut power to others, and an outlet that quits alone usually needs only replacing.',
+        body: 'Testing decides, and here it usually points to partial work, like new circuits for an addition, a dedicated line for a kitchen appliance, one room’s failing runs, or grounded outlets where an older house still has two-prong ones. A whole-home quote only joins the partial when original wiring in an older house fails throughout or the test shows aluminum across it, and it covers updated breakers, balanced circuits and a panel upgrade if the panel is short of room. You pick between the two. Before any testing, a dead outlet may have a simple cause: a tripped GFCI in a bathroom, kitchen, garage or outside outlet can cut power to others, and an outlet that quits alone usually needs only replacing.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Monroe',

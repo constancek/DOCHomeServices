@@ -27,7 +27,7 @@ export const arlingtonHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Arlington Heights',
-        body: 'Prewar houses lean heavily on line-voltage work. Think porch ceiling globes, lanterns flanking the front door, a motion head above the back stoop and the odd wall fixture down the side, each wired into the home’s own circuits. Where a strip of grass exists, low-voltage step or path lamps on a 12-volt transformer can light the walk. Outdoors, everything must carry a wet-location rating, because an indoor fitting gives up after a season or two. LED trims the running cost. A lamp that dies may want only a fresh bulb, a flick of the switch, a breaker reset or a push on a tripped GFCI.',
+        body: 'Prewar houses lean heavily on line-voltage work: porch ceiling globes, lanterns flanking the front door, a motion head above the back stoop and the odd wall fixture down the side, each wired into the home’s own circuits. Where a strip of grass exists, low-voltage step or path lamps on a 12-volt transformer can light the walk. Outdoors, everything must carry a wet-location rating, because an indoor fitting gives up after a season or two, and LED trims the running cost on all of it. A lamp that dies may want only a fresh bulb, a flick of the switch, a breaker reset or a push on a tripped GFCI.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Arlington Heights',

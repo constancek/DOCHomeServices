@@ -4,7 +4,7 @@ export const villaHills: LocationServiceCopy = {
   localParagraph:
     'In Villa Hills, the typical pipe job means copper water lines plus the solder joints, stops and drains that have served the house since its first owners moved in. Census figures set the median home at 1981, with most built from the 1960s to the 1990s, and about five households in six own. Galvanized is unusual at that vintage, though stops and sweated joints wear out, and the earliest houses may still drain through iron. We trace the trouble and hand you a written flat figure before opening a wall.',
   emergencyParagraph:
-    'Once a line bursts, water rushes through the subfloor or down into the lower level until the main is closed, so find your shutoff before you need it. Soaked drywall and studs breed mold, and anybody with asthma notices first. In Villa Hills, a plumber reaches most ruptures the same day, Saturdays and Sundays included.',
+    'Once a line bursts, water rushes through the subfloor or down into the lower level until the main is closed, so find your shutoff before you need it. Whatever gets soaked, drywall and studs especially, starts to breed mold, and anybody in the house with asthma notices first. In Villa Hills, a plumber reaches most ruptures the same day, Saturdays and Sundays included.',
   commonIntro:
     'Across Villa Hills, houses from the 1960s to the 1990s usually reveal a bad pipe through one of these.',
   localFaqs: [
@@ -46,7 +46,7 @@ export const villaHills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Should I repair or replace a leaking pipe in a house in Villa Hills?',
-        a: 'Our camera or detection gear settles it. When the copper surrounding the leak looks healthy, splicing in a new piece is right and the line still has plenty of service ahead. If corrosion runs along the pipe, or a drain has rusted through, renewing that stretch gives better value. You see the evidence first.',
+        a: 'Our camera or detection gear settles it by showing the pipe around the leak. When the copper there looks healthy, splicing in a new piece is right, because the line still has plenty of service ahead. If corrosion runs along the pipe, or a drain has rusted through, a patch would leave the rest of that damaged pipe in place, so renewing the stretch gives better value. You see the evidence first and decide from there.',
       },
       {
         q: 'What does leaky pipe repair involve for a house in Villa Hills?',

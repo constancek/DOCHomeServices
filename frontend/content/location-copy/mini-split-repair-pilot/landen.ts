@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const landen: LocationServiceCopy = {
   localParagraph:
-    'Landen is an all-electric place for the most part, which changes what a broken ductless head means. Census figures show 88.4% of homes heat with electricity, and 69% were built between 1980 and 1999, so many of these mini-splits were added to 1980s and 1990s houses and townhomes for a bonus room or a loft, and they heat in winter as well as cool. Owners occupy nearly nine homes in ten. Our technician tracks the fault down, then you hear the cost and decide.',
+    'Landen is an all-electric place for the most part, which changes what a broken ductless head means. Census figures show 88.4% of homes heat with electricity, and 69% were built between 1980 and 1999, so many of these mini-splits were added to 1980s and 1990s houses and townhomes for a bonus room or a loft, and they heat in winter as well as cool. When one fails, that room can lose both. Owners occupy nearly nine homes in ten, so the person calling usually decides: our technician tracks the fault down, then you hear the cost and choose.',
   emergencyParagraph:
-    'Lofts and bonus rooms in Landen run warm, with a July normal high of 86F per the National Weather Service. A grandparent, an infant or anyone ill struggles to sleep there without cooling. If water runs out of the head or the breaker won’t hold, keep it off. Most calls get a same-day visit, weekends too.',
+    'Lofts and bonus rooms in Landen run warm, with a July normal high of 86F per the National Weather Service, and a grandparent, an infant or anyone ill struggles to sleep there without cooling. When the unit acts up, don’t keep forcing it: if water runs out of the head or the breaker won’t hold, keep it off until we look. Most calls get a same-day visit, weekends too.',
   commonIntro:
     'In Landen, a mini-split usually works alongside an electric heat pump or furnace, covering one room it can’t reach. These are the faults we fix most.',
   localFaqs: [
@@ -29,16 +29,16 @@ export const landen: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Start where most false alarms end. Change the remote batteries, then confirm it’s on cool, heat or dry; the fan setting only pushes air around. Flip through the electrical panel for a tripped breaker, and look for a disconnect pulled at the outdoor box. Lift the head’s cover and wash the two filters, letting them dry before reinstalling. Clear mulch, snow or cut grass away from the outdoor unit. After an outage, shut the breaker off briefly and turn it on again. Working now means you can cancel. We should come out when water drips, ice stays on the outdoor coil while cooling, or a code flashes again and again.',
+        body: 'Start where most false alarms end. Change the remote batteries, then confirm it’s on cool, heat or dry, because the fan setting only pushes air around. Flip through the electrical panel for a tripped breaker, and look for a disconnect pulled at the outdoor box. Lift the head’s cover and wash the two filters, letting them dry before reinstalling, and clear mulch, snow or cut grass away from the outdoor unit. After an outage, shut the breaker off briefly and turn it on again. If the system runs after all that, you can cancel the visit. We should come out when water drips, ice stays on the outdoor coil while cooling, or a code flashes again and again.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Landen',
-        body: 'Because these units often heat and cool, they run more of the year here than a cooling-only system, so wear shows sooner. Look at the unit, not the subdivision. We repair cracked flare fittings, fan motors, sensors, boards still in production, plugged drains and condensate pumps, and coils caked in dust. A burned-out compressor, a leaking indoor or outdoor coil, parts no longer sold, or yearly failures put a replacement quote on the table beside the repair. On a multi-zone setup, one dead head on a tired outdoor unit is the classic toss-up. You choose between the two numbers.',
+        body: 'Look at the unit, not the subdivision. Because these units often heat and cool, they run more of the year here than a cooling-only system, so wear shows sooner. We repair cracked flare fittings, fan motors, sensors, boards still in production, plugged drains and condensate pumps, and coils caked in dust. A burned-out compressor, a leaking indoor or outdoor coil, parts no longer sold, or yearly failures put a replacement quote on the table beside the repair, and on a multi-zone setup, one dead head on a tired outdoor unit is the classic toss-up. Either way, you choose between the two numbers.',
       },
     ],
     whyTitle: 'Why Homeowners in Landen Choose Us for Mini-Split Repair',
     whyParagraph:
-      'We fix ductless heat pumps that carry rooms through both seasons in Landen. Technicians are licensed, insured and drug-tested, every repair is priced flat and agreed first, and weekend calls carry no overtime fees.',
+      'We fix the ductless heat pumps that carry rooms in Landen through both seasons, with technicians who are licensed, insured and drug-tested. Every repair is priced flat and agreed first, and a breakdown on a weekend carries no overtime fee.',
     sharedFaqs: [
       {
         q: 'How do you price mini-split repair in Landen?',

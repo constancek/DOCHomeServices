@@ -4,7 +4,7 @@ export const hydePark: LocationServiceCopy = {
   localParagraph:
     'Hyde Park furnace work is mostly gas furnaces sitting in houses far older than they are. Census figures show 51.6% of homes here predate 1940, so ducts got threaded in later through walls and floors never meant to hold them, and the upstairs rooms tend to go cold first. Roughly a third of homes run on electric heat, so electric furnaces turn up as well. We test, name the failed part and give you the price before any repair.',
   emergencyParagraph:
-    'By NOAA records, the CVG station averages about 100 nights a year at or below freezing. Losing the furnace then puts a baby, an older relative or anyone ill at risk, and pipes can freeze. We work on gas and electric furnaces, and most Hyde Park calls get a same-day visit, weekends too.',
+    'By NOAA records, the CVG station averages about 100 nights a year at or below freezing. Losing the furnace on one of those nights puts a baby, an older relative or anyone ill at risk, and pipes can freeze too. We work on gas and electric furnaces, and most calls in Hyde Park get a same-day visit, weekends too.',
   commonIntro:
     'Hyde Park heat calls mostly involve gas furnaces in older houses and apartment buildings. The faults that turn up again and again:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const hydePark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'Most no-heat calls in Hyde Park start with the same short list. Thermostat on heat, batteries fresh. Breaker on, and the power switch near the furnace flipped up. A filthy filter overheats a furnace until it shuts itself off, and plenty won’t run unless the front panel sits snug. Fix one of those and you can skip us. If you smell gas, keep hands off the switches, relight nothing, get out and call the gas company from the sidewalk. A CO alarm means everyone out before anything else. Past that, our technician tests the furnace, explains what broke and gets your okay on the price first.',
+        body: 'Most no-heat calls in Hyde Park start with the same short list. Check that the thermostat is set to heat and has fresh batteries, that the breaker is on, and that the power switch near the furnace is flipped up. A filthy filter overheats a furnace until it shuts itself off, and plenty won’t run unless the front panel sits snug. Fix one of those and you can skip us. Two situations come ahead of any checklist: if you smell gas, keep hands off the switches, relight nothing, get out and call the gas company from the sidewalk, and if a CO alarm sounds, everyone gets out before anything else. Past that, our technician tests the furnace, explains what broke and gets your okay on the price first.',
       },
       {
         title: 'Repair or Replace Your Furnace in Hyde Park?',
@@ -46,7 +46,7 @@ export const hydePark: LocationServiceCopy = {
       },
       {
         q: 'Should I repair or replace my Hyde Park furnace?',
-        a: 'Read the label on the furnace, not the date on the house. A single bad part in an otherwise healthy furnace usually earns a repair. Cracks in the heat exchanger mean carbon monoxide risk, and we won’t patch those. If replacing is a real option, you get both prices next to each other.',
+        a: 'Read the label on the furnace, not the date on the house, because the furnace may have been swapped long after the house was built. A single bad part in an otherwise healthy furnace usually earns a repair. Cracks in the heat exchanger are different: they mean a carbon monoxide risk, and we won’t patch those. Whenever replacing is a real option, you get both prices next to each other so the choice is yours.',
       },
       {
         q: 'Why is my Hyde Park furnace blowing cold air?',

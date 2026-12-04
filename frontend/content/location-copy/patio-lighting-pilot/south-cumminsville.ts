@@ -27,7 +27,7 @@ export const southCumminsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Patio and Deck Light Options in South Cumminsville',
-        body: 'Most back porches around South Cumminsville sit beneath a solid roof, which means damp-location fixtures, and a flush or recessed ceiling light suits them well. An uncovered slab needs wet-location fixtures, like wall sconces on the siding, riser lights at the back stairs, or short posts along the edge. Café or hanging strings across a modest yard clip to a galvanized support wire with strain relief so their cord carries no weight. Whenever an outdoor lamp stops, try the GFCI reset and breaker, then look for a cracked socket.',
+        body: 'Most back porches around South Cumminsville sit beneath a solid roof, which means damp-location fixtures, and a flush or recessed ceiling light suits them well. An uncovered slab needs wet-location fixtures, like wall sconces on the siding, riser lights at the back stairs, or short posts along the edge. In a modest yard, café or hanging strings clip to a galvanized support wire with strain relief so their cord carries no weight. If one of those outdoor lamps stops working later, try the GFCI reset and breaker first, then look for a cracked socket.',
       },
       {
         title: 'Patio Lighting Layouts in South Cumminsville',
@@ -35,7 +35,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in South Cumminsville',
-        body: 'Around South Cumminsville, older houses rarely came with an exterior outlet, so new lights generally need a dedicated circuit routed through the porch ceiling, a soffit or beneath a slim strip of turf, with an indoor switch. GFCI protects each run, and splices sit in sealed boxes, not tape. Inspection Bureau, Inc. (IBI) reviews electrical permits for city neighbourhoods, and we file one when needed. Cost comes first.',
+        body: 'Around South Cumminsville, older houses rarely came with an exterior outlet, so new lights generally need a dedicated circuit routed through the porch ceiling, a soffit or beneath a slim strip of turf, with an indoor switch. GFCI protects each run, and splices sit in sealed boxes, not tape. Inspection Bureau, Inc. (IBI) reviews electrical permits for city neighborhoods, and we file one when needed. You see the cost of all of it before the circuit goes in.',
       },
     ],
     whyTitle: 'Why Homeowners in South Cumminsville Choose Us for Patio Lighting',
@@ -52,7 +52,7 @@ export const southCumminsville: LocationServiceCopy = {
       },
       {
         q: 'Who is responsible for safe porch lights in a rental in South Cumminsville?',
-        a: 'Owners are. ORC 5321.04 (A)(4) holds Ohio landlords to keeping supplied fixtures in good and safe working order, and we work for whoever books us, not the lease. On any job, GFCI trips when moisture finds a stray path, ratings match each spot, and splices stay in sealed boxes.',
+        a: 'Owners are. ORC 5321.04 (A)(4) holds Ohio landlords to keeping supplied fixtures in good and safe working order, and we work for whoever books us, not the lease. Whoever that is, the porch lighting gets the same safety work on every job: GFCI protection that trips when moisture finds a stray path, fixture ratings matched to each spot, and splices kept in sealed boxes.',
       },
     ],
   },

@@ -29,7 +29,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Owensville',
-        body: 'A GFCI compares current out with current back, and when part of it fails to return, it assumes that part is going through a person and switches off. Water isn’t what it senses; water is just how that leak usually begins. Kitchens, bathrooms, garages, basements and outdoor outlets all need that protection under code. Many houses in Owensville were finished before those rules reached every room, so the original garage outlet or the bath by the tub is where we most often add one. USB outlets are a small comfort upgrade for kitchens and bedrooms where phones and tablets charge.',
+        body: 'A GFCI compares current out with current back, and when part of it fails to return, it assumes that part is going through a person and switches off. Water isn’t what it senses; water is just how that leak usually begins. Kitchens, bathrooms, garages, basements and outdoor outlets all need that protection under code. Many houses in Owensville were finished before those rules reached every room, so the original garage outlet or the bath by the tub is where we most often add one. Alongside that safety work, USB outlets are a small comfort upgrade for kitchens and bedrooms where phones and tablets charge.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Owensville',
@@ -46,7 +46,7 @@ export const owensville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much does outlet or switch work cost in Owensville?',
-        a: 'We won’t guess. After testing, you see one flat figure and okay it before we start. Plug and switch count changes it, GFCI or USB choices change it, and so does any cable or breaker box repair the house needs first. Bigger jobs can be financed.',
+        a: 'We won’t guess at it. After testing, you see one flat figure and okay it before we start. The count of plugs and switches changes it, GFCI or USB choices change it, and so does any cable or breaker box repair the house needs first. If the job turns out bigger, it can be financed.',
       },
       {
         q: 'Does a GFCI outlet shut off when it gets wet?',

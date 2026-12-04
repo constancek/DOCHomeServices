@@ -33,7 +33,7 @@ export const erlanger: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Erlanger',
-        body: 'Ask us what usually wrecks a mast around Erlanger and the reply is weather. Picture a limb resting across the wires that run to your eaves. The pole shrugs it off, so your pipe absorbs that load and starts to lean. Gale after gale can coax the same lean out of it over a season. Bending alone we can fix. The bigger headache is a cracked roof boot or a loose wire bracket, because water sneaks inside and Duke refuses to reconnect. Storm harm to your hardware is for your own insurer, not the utility. Walk out to the driveway afterward and eyeball whether the pipe still stands plumb.',
+        body: 'Ask us what usually wrecks a mast around Erlanger and the answer is weather. Picture a limb resting across the wires that run to your eaves: the pole shrugs it off, so your pipe absorbs that load and starts to lean, and gale after gale can coax the same lean out of it over a season. Bending alone we can fix. The bigger headache is a cracked roof boot or a loose wire bracket, because water sneaks inside and Duke refuses to reconnect. Since storm harm to your hardware is for your own insurer, not the utility, walk out to the driveway after a storm and eyeball whether the pipe still stands plumb.',
       },
       {
         title: 'The Utility’s Side and Yours in Erlanger',

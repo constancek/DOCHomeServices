@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const highlandHeights: LocationServiceCopy = {
   localParagraph:
-    'Close to half the housing in Highland Heights is in buildings of five or more units, and Census figures count 37.5% of households renting. In those apartments the furnace usually lives in a closet, and the landlord decides on a new one. The 1960s-to-1990s houses usually mean a basement swap with venting already done. Electric heat, which includes heat pumps and baseboard, serves about two homes in three. Your price is fixed before we touch anything, and a repair gets recommended when it’s the honest answer.',
+    'Close to half the housing in Highland Heights is in buildings of five or more units, and Census figures count 37.5% of households renting. In those apartments the furnace usually lives in a closet, and the landlord decides on a new one. The houses, built from the 1960s to the 1990s, usually mean a basement swap with venting already done. Fuel shapes the job as much as the building does, since electric heat, which includes heat pumps and baseboard, serves about two homes in three. Your price is fixed before we touch anything, and a repair gets recommended when it’s the honest answer.',
   emergencyParagraph:
-    'A January night bottoms out near 23F on National Weather Service normals, too cold for an infant, a grandparent or a sick roommate. Gas odor means walking straight outside without touching a light, then calling the gas company. A carbon monoxide alarm means emptying the building first. Most calls get a same-day replacement if stock allows, weekends too.',
+    'A January night bottoms out near 23F on National Weather Service normals, too cold for an infant, a grandparent or a sick roommate to sit out a dead furnace. If you smell gas, walk straight outside without touching a light, then call the gas company, and if a carbon monoxide alarm sounds, empty the building first. Most calls get a same-day replacement if stock allows, weekends too.',
   commonIntro:
     'Between the apartment buildings near Northern Kentucky University and the houses off the main roads, here is what tells us a replacement is coming:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const highlandHeights: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Highland Heights',
-        body: 'Sizing is worked out from the home itself: how fast it sheds heat on a Cincinnati winter night, not what the old nameplate reads. Put in too large a furnace and it fires, shuts off, fires again, and the far rooms stay cool. Because electricity heats most homes in Highland Heights, a lot of jobs stay electric; a house already on gas keeps gas once we’ve tested the line. A heat pump might get one sentence from us, no more. Ductwork and venting get checked, the old furnace leaves with our crew, and the Campbell County permit gets filed. Expect quieter running.',
+        body: 'Sizing is worked out from the home itself: how fast it sheds heat on a Cincinnati winter night, not what the old nameplate reads. Put in too large a furnace and it fires, shuts off, fires again, and the far rooms stay cool. Fuel follows what the house already has. Because electricity heats most homes in Highland Heights, a lot of jobs stay electric, and a house already on gas keeps gas once we’ve tested the line. A heat pump might get one sentence from us, no more. Ductwork and venting get checked, the old furnace leaves with our crew, and the Campbell County permit gets filed. Expect quieter running.',
       },
       {
         title: 'Financing a New Furnace in Highland Heights',

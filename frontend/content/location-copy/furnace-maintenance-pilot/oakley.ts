@@ -12,7 +12,7 @@ export const oakley: LocationServiceCopy = {
     },
     {
       q: 'I rent in one of the newer apartment buildings in Oakley. Do I book the furnace service?',
-      a: 'Management or your landlord handles it. Send them a note describing the smell, noise or weak heat. Under the city’s 70F rental heat rule, keeping the heat up sits with the owner, and we service furnaces, not leases. Owners often have us go through a whole building in one fall day.',
+      a: 'Management or your landlord handles it, so send them a note describing the smell, noise or weak heat. Under the city’s 70F rental heat rule, keeping the heat up sits with the owner, and we service furnaces, not leases. Owners often have us go through a whole building in one fall day, which takes in your unit along with the rest.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const oakley: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Furnace Maintenance Includes in Oakley',
-        body: 'Down an older basement in Oakley, step one is the filter: out, judged, replaced. Then the blower, its wheel brushed clean and the motor listened to and felt for heat. Thermostat and controls get a workout, the wiring gets tightened, and the safety trio, limit switch, flame sensor and pressure switch, each has to trip and reset properly. On gas we eyeball the burners, igniter and flame pattern, hunt the heat exchanger for cracks, and walk the flue to its chimney. Apartment closets get the identical list with elbows tucked in. One full heating cycle closes things out. Anything failing gets priced; your yes comes first.',
+        body: 'In an older basement in Oakley, step one is the filter, which comes out, gets judged and is replaced. Then we move to the blower, brushing its wheel clean and listening to the motor and feeling it for heat. Thermostat and controls get a workout, the wiring gets tightened, and the safety trio of limit switch, flame sensor and pressure switch each has to trip and reset properly. On gas units we eyeball the burners, igniter and flame pattern, hunt the heat exchanger for cracks, and walk the flue to its chimney. Apartment closets get the identical list, just with elbows tucked in. One full heating cycle closes things out, and anything failing gets priced so your yes comes before we touch it.',
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Oakley',
-        body: 'About six homes in ten burn gas in Oakley, chiefly the older houses, so that’s the usual visit: burners, igniter, flame sensor, the fitting where gas reaches the furnace, heat exchanger and venting. Electric heat runs far higher in some parts of the neighborhood than others and lumps in heat pumps and baseboard. Real electric furnaces get elements, sequencers, wiring and airflow checked.',
+        body: 'About six homes in ten burn gas in Oakley, chiefly the older houses, so a gas furnace is the usual visit, and on it we check the burners, igniter, flame sensor, the fitting where gas reaches the furnace, the heat exchanger and the venting. The electric figure is harder to read, since electric heat runs far higher in some parts of the neighborhood than others and lumps in heat pumps and baseboard. Where a home does have a real electric furnace, we check its elements, sequencers, wiring and airflow.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Oakley Book Furnace Maintenance With Us',
@@ -48,7 +48,7 @@ export const oakley: LocationServiceCopy = {
       },
       {
         q: 'Once a year or more often: how frequently should a furnace be tuned up?',
-        a: 'Yearly does it for most furnaces, with fall the season to book. Our normal first freeze, per the National Weather Service, falls near October 25. Get on the calendar in September and the furnace is checked before it has to run hard through the night.',
+        a: 'Yearly does it for most furnaces, with fall the season to book, because our normal first freeze, per the National Weather Service, falls near October 25. Get on the calendar in September and the furnace is checked before it has to run hard through the night.',
       },
       {
         q: 'Which parts of furnace care are safe to do without a technician?',

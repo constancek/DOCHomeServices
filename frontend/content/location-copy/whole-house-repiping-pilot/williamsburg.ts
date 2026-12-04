@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'Williamsburg was laid out in 1796, and the whole-house repipes we do in the village mostly involve its pre-war stock, where threaded steel has scaled up inside until even the kitchen faucet runs thin. Census figures say houses older than 1940 make up close to three in ten, with a 1961 median, so original or patched steel still turns up. Renters occupy nearly four in ten homes, which leaves the call with owners. Every line gets followed, and the owner okays a written price first.',
+    'Williamsburg was laid out in 1796, and the whole-house repipes we do in the village mostly involve its pre-war stock, where threaded steel has scaled up inside until even the kitchen faucet runs thin. Census figures say houses older than 1940 make up close to three in ten, with a 1961 median, so original or patched steel still turns up. Renters occupy nearly four in ten homes, which leaves the call with owners, and before any owner decides, every line gets followed and a written price goes in front of them to okay first.',
   commonIntro:
     'Owners of the village’s older houses, and many of its mid-century ones, report these symptoms:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'Am I responsible for worn-out supply pipe in a rental I own in Williamsburg?',
-      a: 'In Ohio, yes. ORC 5321.04 (A)(4) says landlords must keep the plumbing fixtures they supply in good and safe working order, and rust-tinted water or repeat drips fall within that. We repipe houses, not leases, and we line up access with you and your tenant together.',
+      a: 'In Ohio, yes. ORC 5321.04 (A)(4) says landlords must keep the plumbing fixtures they supply in good and safe working order, and rust-tinted water or repeat drips fall within that. Our part is the pipe itself rather than the lease, so we line up access with you and your tenant together and fit the repipe around the people living there.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in Williamsburg',
-        body: 'Tracing the system decides it. Our plumber follows each exposed line, checks every joint, runs taps upstairs and down to watch the flow, and listens to what you’ve put up with. If a single branch has failed and the rest holds up, that branch gets replaced and the remainder stays. If drips are frequent, the scale is heavy or the house still runs mostly on steel, replacing everything is the smarter spend over time, and we explain the reasoning. Owners planning an addition or a kitchen redo should do it while walls are open. The priced scope comes first, and we pull the permit where code requires one.',
+        body: 'Tracing the system decides it. Our plumber follows each exposed line, checks every joint, runs taps upstairs and down to watch the flow, and listens to what you’ve put up with. If a single branch has failed and the rest holds up, that branch gets replaced and the remainder stays. If drips are frequent, the scale is heavy or the house still runs mostly on steel, replacing everything is the smarter spend over time, and we explain the reasoning. Owners planning an addition or a kitchen redo should have the repipe done alongside it, while those walls are open anyway. Either way, the priced scope comes first, and we pull the permit where code requires one.',
       },
       {
         title: 'Living at Home During a Repipe in Williamsburg',
-        body: 'Owners and renters stay put. Our plumbers finish one room, then shift to the next, leaving faucets usable wherever they can and shutting the main just for quick tie-ins. Plan on a few days to a week depending on home size. Expect a short update whenever a stage wraps up, and every room is swept and cleared before we leave it.',
+        body: 'Owners and renters stay put. Our plumbers finish one room, then shift to the next, leaving faucets usable wherever they can and shutting the main just for quick tie-ins. Over the few days to a week the job takes, depending on home size, expect a short update whenever a stage wraps up, and every room is swept and cleared before we leave it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Williamsburg Choose Us for Repiping',
@@ -44,7 +44,7 @@ export const williamsburg: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What points to a whole-house repipe in Williamsburg?',
-        a: 'Drips in more than one spot, yellow or brown water, thin flow at every faucet, clanking walls and rust on visible lines. In a pre-war or mid-century house, a few of those at once usually mean the steel has worn through its life. Tracing the lines settles the question.',
+        a: 'The usual signs are drips in more than one spot, yellow or brown water, thin flow at every faucet, clanking walls and rust on visible lines. Any one of those can have its own cause, but in a pre-war or mid-century house, a few at once usually mean the steel has worn through its life. Tracing the lines settles the question.',
       },
       {
         q: 'How long are we without water during a repipe in Williamsburg?',
@@ -52,7 +52,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         q: 'What sets what you charge to repipe a house in Williamsburg?',
-        a: 'The size of the house, how many sinks, tubs and appliances it feeds, and copper versus PEX. We won’t guess by phone. After tracing the lines, we hand you a priced scope, and work waits for your yes. Financing is offered to owners who want it.',
+        a: 'The size of the house, how many sinks, tubs and appliances it feeds, and copper versus PEX set the price, so we won’t guess by phone. After tracing the lines, we hand you a priced scope, and work waits for your yes. Financing is offered to owners who want it.',
       },
     ],
   },

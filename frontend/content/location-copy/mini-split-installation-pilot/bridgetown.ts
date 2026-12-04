@@ -27,20 +27,20 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Bridgetown, and Where It Doesn’t',
-        body: 'Rooms that came after the house are the sweet spot. Think of the porch someone glassed in, a garage traded for an office, a basement finished with carpet and drywall, or an upstairs bedroom with a supply but no return. It’s money wasted when heat in one room traces to a blocked grille, a gray filter or a duct that fell off its boot, and those get checked first. A window unit is fine for a room that sits empty most of July. When the central AC is tired, AC Installation & Replacement may be the better call. Each route gets a price.',
+        body: 'Rooms that came after the house are the sweet spot: the porch someone glassed in, a garage traded for an office, a basement finished with carpet and drywall, or an upstairs bedroom with a supply but no return. It’s money wasted when heat in one room traces to a blocked grille, a gray filter or a duct that fell off its boot, so we check those first. A window unit is fine for a room that sits empty most of July. And when the central AC itself is tired, AC Installation & Replacement may be the better call, so each route gets a price.',
       },
       {
         title: 'Choosing the Right Mini-Split in Bridgetown',
-        body: 'Expect a one-to-one pairing for most porches and offices here, a single head married to its own condenser. A basement and porch at opposite corners can still share one multi-zone condenser, each with its own remote. Load gets figured room by room for a Cincinnati July; overshoot it and the head satisfies the thermostat, quits early and leaves dampness hanging. Heads go up high where a bookshelf won’t block them. Condensers get a leveled pad or bracket. A small bore under a cover carries copper and drain line outside, a fresh breaker feeds it, and Duke Energy only comes into it if the service itself needs upgrading.',
+        body: 'Expect a one-to-one pairing for most porches and offices here, a single head married to its own condenser, though a basement and porch at opposite corners can still share one multi-zone condenser, each with its own remote. Load gets figured room by room for a Cincinnati July, because if we overshoot it, the head satisfies the thermostat, quits early and leaves dampness hanging. Heads go up high where a bookshelf won’t block them, and condensers get a leveled pad or bracket. Between the two, a small bore under a cover carries copper and drain line outside, a fresh breaker feeds it, and Duke Energy only comes into it if the service itself needs upgrading.',
       },
       {
         title: 'Financing a Mini-Split in Bridgetown',
-        body: 'Paying over time for a ductless room in Bridgetown is an option. Applicants hear yes or no right away, and a balance cleared ahead of schedule draws no fee. Our fixed figure is signed by you before drilling, so the loan can’t creep above the quote. The porch can go in this summer and the basement next spring, each priced and financed as it comes up.',
+        body: 'Paying over time for a ductless room in Bridgetown is an option. Applicants hear yes or no right away, and a balance cleared ahead of schedule draws no fee. Because you sign our fixed figure before drilling, the loan can’t creep above the quote. That also makes it easy to go in stages: the porch can go in this summer and the basement next spring, each priced and financed as it comes up.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Mini-Split Installation',
     whyParagraph:
-      'Your ductwork gets tested before any new equipment is mentioned, and finished rooms are left clean. Every tech is licensed, insured and drug-tested. Family owned since 1993, and we make it right or you don’t pay.',
+      'Your ductwork gets tested before any new equipment is mentioned, and finished rooms are left clean. Every tech is licensed, insured and drug-tested, we’ve been family owned since 1993, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How do you price a mini-split in Bridgetown?',

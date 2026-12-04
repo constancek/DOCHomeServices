@@ -4,7 +4,7 @@ export const westernHills: LocationServiceCopy = {
   localParagraph:
     'Western Hills is a local name, not one city, so a cooling call starts with whose address it is: the City of Cincinnati, the City of Cheviot or Green Township. Census figures date the typical home to 1958 in ZIP 45211 and 1962 in 45238, so the ducts often went in before anyone planned for cooling. Most houses cool through a coil on a gas furnace, and a large minority run heat pumps. You hear the cause and the flat price before we touch anything.',
   emergencyParagraph:
-    'In the larger Western Hills apartment buildings, a failed system quickly turns the upper floors hot, and older tenants feel it first. Cincinnati’s National Weather Service office records roughly 21 days yearly reaching 90 degrees. We restore furnace coils and heat pumps, usually on the day you ask, Saturdays and Sundays included.',
+    'In the larger Western Hills apartment buildings, a failed system quickly turns the upper floors hot, and older tenants feel it first, especially on the roughly 21 days a year that Cincinnati’s National Weather Service office records reaching 90 degrees. We restore furnace coils and heat pumps, usually on the day you ask, Saturdays and Sundays included.',
   commonIntro:
     'Western Hills housing is largely mid-century, with gas furnaces in most homes and electric heat pumps in a large minority. These cooling faults show up most:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'Before booking anyone, run the free checks. Set cooling a little under the indoor temperature, swap out a clogged filter and give a tripped breaker a single reset. When the vents blow cold again, you can skip the technician. With a heat pump, also make sure the thermostat isn’t parked on emergency heat. Bring us in when frost coats the thick refrigerant pipe outside or the condenser buzzes without its fan moving. A breaker that trips twice sends the same signal. We test the system, show you the fault and price it flat, then confirm chilled air at the registers before leaving.',
+        body: 'Before booking anyone, run the free checks. Set cooling a little under the indoor temperature, swap out a clogged filter and give a tripped breaker a single reset, and with a heat pump, also make sure the thermostat isn’t parked on emergency heat. When the vents blow cold again, you can skip the technician. Bring us in when frost coats the thick refrigerant pipe outside, when the condenser buzzes without its fan moving, or when a breaker trips twice, since each of those points past a simple fix. We test the system, show you the fault and price it flat, then confirm chilled air at the registers before leaving.',
       },
       {
         title: 'Repair or Replace Your AC in Western Hills?',
@@ -50,7 +50,7 @@ export const westernHills: LocationServiceCopy = {
       },
       {
         q: 'Why is my Western Hills AC blowing warm air?',
-        a: 'Start at the panel and the filter. A silent outdoor fan usually means a failed capacitor, and a running fan with warm vents points to low refrigerant. Plenty of Western Hills homes use electric heat, so a heat pump that won’t leave heating is another usual suspect, and we test for it.',
+        a: 'Start at the panel and the filter, since a tripped breaker or a choked filter is the cheapest fix. If those check out, a silent outdoor fan usually means a failed capacitor, and a running fan with warm vents points to low refrigerant. Plenty of homes in Western Hills use electric heat, so a heat pump that won’t leave heating is another usual suspect, and we test for it.',
       },
     ],
   },

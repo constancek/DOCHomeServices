@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Rewiring in Kenwood is mostly about capacity and aluminum, because most houses here went up in the 1960s and 1970s. Census figures peg the median house at 1967. Some houses from that stretch may have aluminum branch circuits, and plenty were wired for a kitchen with far fewer appliances. Condos and apartments in bigger buildings make up nearly one home in four. If testing clears the wiring, you’ll hear that; if not, a flat price and a written scope come before anyone opens a wall.',
+    'Rewiring in Kenwood is mostly about capacity and aluminum, because most houses here went up in the 1960s and 1970s; Census figures peg the median house at 1967. Some houses from that stretch may have aluminum branch circuits, and plenty were wired for a kitchen with far fewer appliances. Nearly one home in four is a condo or apartment in a bigger building. Whatever the home, if testing clears the wiring, you’ll hear that; if not, a flat price and a written scope come before anyone opens a wall.',
   commonIntro:
     'In the ranches, split-levels and condos of Kenwood, these are the wiring problems we’re called about most.',
   localFaqs: [
@@ -31,11 +31,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Kenwood',
-        body: 'Results from testing decide it. A kitchen needing separate runs for the range and fridge, several circuits that keep failing or ungrounded receptacles traded for three-prong ones is partial. Aluminum or worn first-generation wire in most rooms means you’ll see a whole-home number beside the partial and can pick; that larger job brings new breakers, evenly spread circuits and, where the existing panel lacks room, a panel upgrade. Before calling, push reset on every GFCI in the kitchen, baths, garage and outdoors, because one that has tripped can shut down several others. If a breaker resets and holds, a single overload may have been the cause.',
+        body: 'Results from testing decide it. A kitchen needing separate runs for the range and fridge, several circuits that keep failing, or ungrounded receptacles traded for three-prong ones points to a partial rewire. When aluminum or worn first-generation wire runs through most rooms, you’ll see a whole-home number beside the partial and can pick; that larger job brings new breakers, evenly spread circuits and, where the existing panel lacks room, a panel upgrade. Before you call about dead outlets, push reset on every GFCI in the kitchen, baths, garage and outdoors, because one that has tripped can shut down several others. If a breaker resets and holds, a single overload may have been the cause rather than the wiring.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Kenwood',
-        body: 'People stay in their homes through the work almost without exception. We go section by section and say ahead of time which rooms will be dark. The scope you sign lists every opening in walls and ceilings. Because Kenwood sits in unincorporated Sycamore Township, Inspection Bureau, Inc. (IBI) handles review and inspection of electrical work; we submit the permit and stand with the inspector for the final.',
+        body: 'People stay in their homes through the work almost without exception, because we go section by section and say ahead of time which rooms will be dark. The scope you sign lists every opening in walls and ceilings, so you know where the patching will be. Because Kenwood sits in unincorporated Sycamore Township, Inspection Bureau, Inc. (IBI) handles review and inspection of electrical work; we submit the permit and stand with the inspector for the final.',
       },
     ],
     whyTitle: 'Why Homeowners in Kenwood Choose Us for Home Rewiring',
@@ -48,11 +48,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         q: 'Does the family need to move out while you rewire in Kenwood?',
-        a: 'Yes. In a ranch or split-level we usually work one level or wing at a time and keep the kitchen running as long as we can. In a condo, we coordinate with the association or manager about any shared spaces.',
+        a: 'Usually not. In a ranch or split-level we usually work one level or wing at a time and keep the kitchen running as long as we can. In a condo, we coordinate with the association or manager about any shared spaces.',
       },
       {
         q: 'Should a homeowner try rewiring on their own in Kenwood?',
-        a: 'No. Live conductors can injure you, and code allows little slack; errors become fire hazards, shocks, failed inspections or insurance trouble. A licensed electrician grounds the system the right way and spreads the load evenly across the panel.',
+        a: 'No. Live conductors can injure you, and code allows little slack, so errors turn into fire hazards, shocks, failed inspections or trouble with your insurer. A licensed electrician grounds the system the right way and spreads the load evenly across the panel, so no single part of it carries more than it should.',
       },
     ],
   },

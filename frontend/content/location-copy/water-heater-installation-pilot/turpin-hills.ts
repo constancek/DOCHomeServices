@@ -4,13 +4,13 @@ export const turpinHills: LocationServiceCopy = {
   localParagraph:
     'In Turpin Hills a new water heater is usually a clean swap in a basement or garage of a house from the 1960s through the 1990s. Census figures show a median build year of 1977, and 89.5% of homes are detached houses, so there’s room to work and a straight path for the old tank out. Before we sell you anything, we check whether a part would fix it. When the tank really is done, we quote the installed price up front.',
   emergencyParagraph:
-    'Water spreading from under the tank: close the cold line above it, then its gas or breaker. Smell gas: leave, flip nothing, relight nothing, call the gas company from the street. If the carbon monoxide alarm sounds, get the family out. A home with a newborn or an ill parent shouldn’t wait. Most tanks get replaced same day, weekends included.',
+    'If water is spreading from under the tank, close the cold line above it, then shut off its gas or breaker. If you smell gas, leave, flip nothing, relight nothing, and call the gas company from the street. If the carbon monoxide alarm sounds, get the family out. A home with a newborn or an ill parent shouldn’t wait on any of these, and most tanks get replaced same day, weekends included.',
   commonIntro:
     'Most homes in Turpin Hills are owner-occupied houses from the 1970s and 1980s. These are the signs that point to a new tank rather than a part:',
   localFaqs: [
     {
       q: 'Do I need a permit to replace a water heater in Turpin Hills?',
-      a: 'Because Turpin Hills is part of unincorporated Anderson Township, the plumbing permit for a water heater comes from Hamilton County Public Health rather than a village office. We apply, schedule the inspector and fold the permit into the quoted price. Nothing for you to file with the township or the county.',
+      a: 'Because Turpin Hills is part of unincorporated Anderson Township, the plumbing permit for a water heater comes from Hamilton County Public Health rather than a village office. We apply, schedule the inspector and fold the permit into the quoted price, so there’s nothing for you to file with the township or the county.',
     },
     {
       q: 'Can you put the new water heater somewhere other than where the old one was?',
@@ -33,7 +33,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Turpin Hills',
-        body: 'Ignore the number stamped on the old tank and think about the house as it runs now: who’s home, how many bathrooms, and whether three showers happen back to back. Gas service is common in Turpin Hills, so we typically replace gas with gas after checking the supply pipe and the flue; electric stays electric unless you say otherwise. Hamilton County Public Health issues the plumbing permit, and we file it. The old heater rides out on our dolly. Tankless suits some of these houses, and we’ll say if yours is one.',
+        body: 'Ignore the number stamped on the old tank and think about the house as it runs now: who’s home, how many bathrooms, and whether three showers happen back to back. Gas service is common in Turpin Hills, so we typically replace gas with gas after checking the supply pipe and the flue; electric stays electric unless you say otherwise. Hamilton County Public Health issues the plumbing permit, which we file, and on install day the old heater rides out on our dolly. If you’re open to something different, tankless suits some of these houses, and we’ll say if yours is one.',
       },
       {
         title: 'Financing a New Water Heater in Turpin Hills',
@@ -42,7 +42,7 @@ export const turpinHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Turpin Hills Choose Us for Water Heater Installation',
     whyParagraph:
-      'We install water heaters in houses across Anderson Township and know the basements and garages in Turpin Hills well. Licensed technicians, background-checked and drug-tested, with no overtime fees on weekends.',
+      'We install water heaters in houses across Anderson Township and know the basements and garages in Turpin Hills well. Our technicians are licensed, background-checked and drug-tested, and weekend visits carry no overtime fees.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Turpin Hills?',

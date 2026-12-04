@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillonvale was laid out as a 1940s subdivision, and Census figures put the median house at 1956, with about three in four built between 1940 and 1959. Rooms of that era were given few outlets. A bedroom now holds a TV and chargers, a kitchen holds a row of appliances, and some original two-prong outlets are still in use. We test from the outlet back to the panel, say when a reset or breaker was the fix, and price the job before we start.',
+    'Dillonvale was laid out as a 1940s subdivision, and Census figures put the median house at 1956, with about three in four built between 1940 and 1959. Rooms of that era were given few outlets, which strains now that a bedroom holds a TV and chargers, a kitchen holds a row of appliances, and some original two-prong outlets are still in use. We test from the outlet back to the panel, say when a reset or breaker was the fix, and price the job before we start.',
   emergencyParagraph:
     'Keep your hands off any receptacle that’s hot, sparking or blackened, or one gripping a melted plug, and ring us. A tingle from a switch or a breaker that won’t hold counts as urgent. Throw that breaker only with dry hands. If smoke shows, step outside before dialing 911. We’re there the same day on most calls, weekends included.',
   commonIntro: 'In the 1940s and 1950s houses of Dillonvale, we mostly see these four:',
@@ -28,15 +28,15 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Dillonvale',
-        body: 'Most houses in Dillonvale were built before GFCI outlets existed, so any protection in the kitchen, bath, basement or garage was added later, if at all. Code now expects it there and outdoors. A GFCI compares what goes out through the hot wire with what returns on the neutral, and when the two differ, current is leaking along some other path, possibly through you, so it shuts off quickly. Wet hands and damp floors are the usual reason, but water isn’t what it senses. USB outlets are a handy addition in a 1950s bedroom with one outlet.',
+        body: 'Most houses in Dillonvale were built before GFCI outlets existed, so any protection in the kitchen, bath, basement or garage was added later, if at all. Code now expects it there and outdoors. A GFCI compares what goes out through the hot wire with what returns on the neutral, and when the two differ, current is leaking along some other path, possibly through you, so it shuts off quickly. Wet hands and damp floors are the usual reason, but water isn’t what it senses. While we’re updating receptacles, USB outlets are a handy addition too, especially in a 1950s bedroom with one outlet.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Dillonvale',
-        body: 'In Dillonvale, plenty of no-power complaints end before we arrive. Push the button on each GFCI, in the bath, basement, garage and outside, since one of those could be what feeds the silent receptacle. Then open the panel and look for a handle knocked out of line. Living rooms from the 1950s sometimes have a receptacle wired to the wall switch, so flip it. If that does it, you’re done. A USB receptacle or smart switch is a convenience item, never a fix. A device that runs hot, buzzes, looks burned or sparks, or a breaker that trips the moment it’s reset, needs us.',
+        body: 'In Dillonvale, plenty of no-power complaints end before we arrive. Push the button on each GFCI, in the bath, basement, garage and outside, since one of those could be what feeds the silent receptacle. If that changes nothing, open the panel and look for a handle knocked out of line. Living rooms from the 1950s sometimes have a receptacle wired to the wall switch, so flip that too. If any of that does it, you’re done. Swapping in a USB receptacle or smart switch is a convenience upgrade, never a fix for a dead outlet. A device that runs hot, buzzes, looks burned or sparks, or a breaker that trips the moment it’s reset, needs us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Dillonvale',
-        body: 'Before wiring any new receptacle into a 1950s house in Dillonvale, we meter the panel and check the original cable. A panel with no room, or cable past safe service, is listed on the estimate as Electrical Panel Replacement or Home Rewiring alongside the outlet job, and you decide. The install meets code. Inspection Bureau, Inc. (IBI) handles electrical permits in Sycamore Township, and where one applies, we pull it.',
+        body: 'Before wiring any new receptacle into a 1950s house in Dillonvale, we meter the panel and check the original cable. A panel with no room, or cable past safe service, is listed on the estimate as Electrical Panel Replacement or Home Rewiring alongside the outlet job, and you decide how far to go. Whatever you choose, the install meets code and gets checked: Inspection Bureau, Inc. (IBI) handles electrical permits in Sycamore Township, and where one applies, we pull it.',
       },
     ],
     whyTitle: 'Why Homeowners in Dillonvale Choose Us for Switches and Outlets',

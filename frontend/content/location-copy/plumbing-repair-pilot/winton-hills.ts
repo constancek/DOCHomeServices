@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wintonHills: LocationServiceCopy = {
   localParagraph:
-    'Almost every household in Winton Hills rents, and most of the homes belong to the Cincinnati Metropolitan Housing Authority, in Winton Terrace and Findlater Gardens. Plumbing repair here is ordered by the housing authority, a manager or a private owner, and this page is for them and for tenants deciding what to report. Census figures put the median building at 1955. Brick townhouses share walls, so a toilet that runs or a drip under a tub often affects the neighbors. We identify the fault and agree a flat rate first.',
+    'Almost every household in Winton Hills rents, and most of the homes belong to the Cincinnati Metropolitan Housing Authority, in Winton Terrace and Findlater Gardens. Plumbing repair here is therefore ordered by the housing authority, a manager or a private owner, and this page is for them and for tenants deciding what to report. Census figures put the median building at 1955, and the brick townhouses share walls, so a toilet that runs or a drip under a tub often affects the neighbors as well. We identify the fault and agree a flat rate first.',
   emergencyParagraph:
-    'When a supply line breaks or a toilet overflows, water can work through to the next unit, and every hour spreads it further. Tenants should close the valve at the fixture and alert management. Older residents should stay clear of wet floors. In a hard freeze, exterior-wall lines can split. Most repairs are done that day, including weekends.',
+    'When a supply line breaks or a toilet overflows, water can work through to the next unit, and every hour spreads it further. Tenants should close the valve at the fixture and alert management, and older residents should stay clear of wet floors. Cold weather brings its own breaks, since in a hard freeze, exterior-wall lines can split. Whatever the cause, most repairs are done that day, including weekends.',
   commonIntro:
     'These four signs most often turn into work orders across the townhouses and apartment buildings of Winton Hills.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Winton Hills',
-        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and across Winton Hills that scale settles on faucet cartridges and toilet fill valves until they drip or won’t shut off. Those two parts drive most of our repair work here, followed by tub and shower trim worn down by constant use and slow kitchen drains. Managers often line up several units in one booking. We carry stock for these jobs, finish most in a single visit and report back on what failed and how to keep it from recurring.',
+        body: 'Greater Cincinnati Water Works reports hardness of 126 to 140 mg/L, and across Winton Hills that scale settles on faucet cartridges and toilet fill valves until they drip or won’t shut off. Those two parts drive most of our repair work here, followed by tub and shower trim worn down by constant use and slow kitchen drains. Because the same parts wear out unit after unit, managers often line up several units in one booking. We carry stock for these jobs, finish most in a single visit and report back on what failed and how to keep it from recurring.',
       },
       {
         title: 'Plumbing Leak Repair in Winton Hills',
@@ -37,7 +37,7 @@ export const wintonHills: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Winton Hills',
-        body: 'A single weak faucet usually has an aerator choked with scale, and cleaning it restores the flow. Weak flow at every fixture in a unit points instead to the line or valve that feeds it. A drain that backs up again quickly may have a fouled trap or a deeper clog in the building’s stack. We determine which, balance pressure and set up preventive visits for managers, so repairs last.',
+        body: 'A single weak faucet usually has an aerator choked with scale, and cleaning it restores the flow. Weak flow at every fixture in a unit points instead to the line or valve that feeds it, so the fix sits upstream of the faucets. A drain that backs up again quickly may have a fouled trap or a deeper clog in the building’s stack. We determine which it is, balance pressure and, for managers, set up preventive visits so the repairs last.',
       },
     ],
     whyTitle: 'Why Property Managers and Residents in Winton Hills Choose Us for Plumbing Repair',

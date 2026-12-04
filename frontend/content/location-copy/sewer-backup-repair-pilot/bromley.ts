@@ -37,7 +37,7 @@ export const bromley: LocationServiceCopy = {
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Bromley',
-        body: 'Pushing a cable through packed river mud, roots or fat opens one small hole and leaves the bulk behind, which is why the lateral seals itself again on the same schedule. A sag stays low and keeps trapping solids. Homeowners in Bromley who have snaked one pipe again and again have usually funded a diagnosis no plumber ever made. One recorded look settles the cause.',
+        body: 'Pushing a cable through packed river mud, roots or fat opens one small hole and leaves the bulk behind, which is why the lateral seals itself again on the same schedule. A sag is harder still, since it stays low and keeps trapping solids however often it gets cleared. Homeowners in Bromley who have snaked one pipe again and again have usually been paying for a diagnosis no plumber ever made, and one recorded look settles the cause.',
       },
     ],
     whyTitle: 'Why Homeowners in Bromley Choose Us for Sewer Backup Repair',
@@ -46,7 +46,7 @@ export const bromley: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should happen first when sewage rises into a basement in Bromley?',
-        a: 'Upstairs go the kids and pets. Then every toilet, sink and appliance in the house sits idle, because each one sends more water down. Shut the main if the water is gaining and you can get there on dry footing. Carpet, drywall or subfloor soaked by sewage belongs in the dumpster, since no washing makes it safe.',
+        a: 'Get the kids and pets upstairs first. Then leave every toilet, sink and appliance in the house idle, because each one you use sends more water down a line that is already backing up. If the water is gaining and you can reach the main on dry footing, shut it off. Afterward, any carpet, drywall or subfloor soaked by sewage belongs in the dumpster, since no washing makes it safe.',
       },
       {
         q: 'What does it cost to repair a sewer backup in Bromley?',

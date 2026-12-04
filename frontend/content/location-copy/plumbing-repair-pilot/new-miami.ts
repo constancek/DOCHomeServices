@@ -4,7 +4,7 @@ export const newMiami: LocationServiceCopy = {
   localParagraph:
     'In New Miami, the plumbing we repair is usually a toilet tank that won’t shut off, a kitchen faucet dripping into the basin or a tub spout that barely trickles. The village grew up around coke ovens and a steel mill, and its houses followed, with a median build year of 1960 by Census figures. More than nine in ten are single detached houses, and over a third are rented out. We trace the fault, then quote one fixed price for you to sign off.',
   emergencyParagraph:
-    'When a toilet overflows or a braided hose under the sink lets go, water runs across the floor and down below, costlier by the hour. Twist the main shutoff closed, and steady grandparents on slick kitchen floors. From around October 25, the National Weather Service’s average first freeze, outside-wall pipes can split. Most repairs are same-day, weekends too.',
+    'When a toilet overflows or a braided hose under the sink lets go, water runs across the floor and down below, getting costlier by the hour. Twist the main shutoff closed first, and steady grandparents on slick kitchen floors while the water is cleared. Cold weather adds its own risk, because from around October 25, the National Weather Service’s average first freeze, outside-wall pipes can split. Most repairs are same-day, weekends too.',
   commonIntro:
     'Owners and landlords around the old mill village of New Miami usually phone us about one of these.',
   localFaqs: [

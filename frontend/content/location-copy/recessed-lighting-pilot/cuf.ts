@@ -16,7 +16,7 @@ export const cuf: LocationServiceCopy = {
     },
     {
       q: 'Can you light the common stairwells in a building we own in CUF?',
-      a: 'Yes. An older building may get by with one dim fixture per landing. We set cans along the treads and halls, load-check the house circuit feeding them and file the permit with Inspection Bureau, Inc. (IBI), which reviews electrical work across Cincinnati.',
+      a: 'Yes. An older building may get by with one dim fixture per landing, and we can do much better than that. We set cans along the treads and halls, load-check the house circuit feeding them and file the permit with Inspection Bureau, Inc. (IBI), which reviews electrical work across Cincinnati.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const cuf: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in CUF',
-        body: 'Most old houses in CUF were laid out around a lone ceiling light, with lamps doing the rest. Begin with a new bulb, then the wall switch, the breaker and a dimmer that’s actually meant for LED. If a room is just underlit, we walk it with you and mark where tenants cook, study and cut through, then target those spots. Spaced too wide, cans throw stripes of dark across the floorboards; packed too tight, the room goes flat and chalky. We work out how many fixtures give even coverage and quote that count.',
+        body: 'Most old houses in CUF were laid out around a lone ceiling light, with lamps doing the rest. If that light has gone dim or dark, begin with a new bulb, then the wall switch, the breaker and a dimmer that’s actually meant for LED. If a room is simply underlit, we walk it with you and mark where tenants cook, study and cut through, then target those spots. Spacing is the balance to strike: spaced too wide, cans throw stripes of dark across the floorboards, and packed too tight, the room goes flat and chalky. We work out how many fixtures give even coverage and quote that count.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in CUF',
@@ -39,7 +39,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'LED Recessed Lighting by Room in CUF',
-        body: 'LED downlights over a rental kitchen counter give tenants real light to cook by and almost never need a bulb. Bathrooms take damp-rated cans. A stairwell or corridor lit evenly top to bottom is safer underfoot after dark, and long LED life means fewer maintenance runs for an owner juggling several units. Power draw drops too, compared with the tired fixtures coming out.',
+        body: 'LED downlights over a rental kitchen counter give tenants real light to cook by and almost never need a bulb, and the bathrooms get the same benefit from damp-rated cans. A stairwell or corridor lit evenly top to bottom is safer underfoot after dark, and long LED life means fewer maintenance runs for an owner juggling several units. Compared with the tired fixtures coming out, the new cans draw less power as well.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in CUF Choose Us for Recessed Lighting',
@@ -56,7 +56,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         q: 'In CUF, do recessed lights make a property worth more?',
-        a: 'Modestly, and less than a kitchen or bath. Buyers and prospective tenants both respond to rooms that feel bright and current, and downlights give that without using up floor or wall. Treat it as a comfort upgrade that shows well rather than cash you recover at sale.',
+        a: 'Modestly, and less than a kitchen or bath would. Buyers and prospective tenants both respond to rooms that feel bright and current, and downlights give a room that look without using up any floor or wall. So treat it as a comfort upgrade you enjoy while you live there and that shows well later, rather than cash you recover at sale.',
       },
     ],
   },

@@ -8,7 +8,7 @@ export const woodlawn: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Woodlawn. Who arranges water heater maintenance?',
-      a: 'It’s the landlord’s or manager’s job; the heater is their property. Write to them if it pops, drips into its pan or quits halfway through a shower. Ohio’s ORC 5321.04 makes the landlord answerable for supplied appliances being safe and working, and for reasonable hot water. We service water heaters, not leases.',
+      a: 'Your landlord or property manager arranges it, because the heater belongs to them. If it pops, drips into its pan or quits halfway through a shower, write to them and describe what you saw. Ohio’s ORC 5321.04 makes the landlord answerable for keeping supplied appliances safe and working and for providing reasonable hot water, so the repair is theirs to book. We service water heaters, not leases.',
     },
     {
       q: 'My house in Woodlawn is only a few years old. Does the water heater need maintenance yet?',
@@ -31,7 +31,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Woodlawn we’d book one for a 1990s or 2000s tank nobody has drained, a house you’ve just bought, the first popping, and a landlord whose closet heaters across several units need one yearly round. We wouldn’t for a tank that has started leaking through the steel; that’s a replacement, and flushing won’t hold it off. Rust in the hot water, or a heater near its last year, gets the advice to save for the replacement. Owners who like to do their own upkeep can fill a pail from the drain valve now and then. Plan on the full service every twelve months.',
+        body: 'In Woodlawn we’d book a service for a 1990s or 2000s tank nobody has drained, a house you’ve just bought, the first popping from the tank, and a landlord whose closet heaters across several units need one yearly round. We wouldn’t book one for a tank that has started leaking through the steel; that’s a replacement, and flushing won’t hold it off. Rust in the hot water, or a heater near its last year, gets the same honest answer: save for the replacement. For the tanks that do qualify, plan on the full service every twelve months, and owners who like to do their own upkeep can fill a pail from the drain valve now and then in between.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Woodlawn',
@@ -52,7 +52,7 @@ export const woodlawn: LocationServiceCopy = {
       },
       {
         q: 'Is flushing a water heater a do-it-yourself job?',
-        a: 'Partly. A handy owner can bleed a little water from the drain valve between visits. The relief valve test, an older drain valve that may not shut tight, and anything on a gas burner are for us. In a rental, the landlord decides who does it.',
+        a: 'Partly. A handy owner can bleed a little water from the drain valve between visits to carry off loose sediment. The relief valve test, an older drain valve that may not shut tight once it’s opened, and anything on a gas burner are for us, since each one can leave you with a leak or a gas problem. In a rental, the landlord decides who does it.',
       },
     ],
   },

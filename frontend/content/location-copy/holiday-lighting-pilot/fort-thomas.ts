@@ -27,15 +27,15 @@ export const fortThomas: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Custom Holiday Lighting Designs in Fort Thomas',
-        body: 'In Fort Thomas, a tall older house looks its best when the lights trace its bones. We follow each steep gable and the eaves below with true, evenly spaced lines, outline the upper windows and spiral the porch posts before running light along the rail. Steps and the walk can be edged so the route to the door glows, and foundation shrubs or a front tree can join in. Clean white, multi-color or a combination is your call, along with what gets highlighted. Our commercial-grade lights hold up where retail strands often dim or die before New Year.',
+        body: 'In Fort Thomas, a tall older house looks its best when the lights trace its bones. We follow each steep gable and the eaves below with true, evenly spaced lines, outline the upper windows and spiral the porch posts before running light along the rail. Steps and the walk can be edged so the route to the door glows, and foundation shrubs or a front tree can join in. Clean white, multi-color or a combination is your call, along with what gets highlighted. Whatever you pick goes up on our commercial-grade lights, which hold up where retail strands often dim or die before New Year.',
       },
       {
         title: 'Safe Holiday Light Installation in Fort Thomas',
-        body: 'Tall prewar pitches are the riskiest climbs of the season, so our crew takes every one and your family keeps its feet on the sidewalk. We come out first to sketch the layout and quote it, and the install follows your approval. Fasteners are set to hold through winter storms and gusts across a high roof. Most homes take a single day. The National Weather Service marks October 25 as the normal first freeze, and ice puts a steep roof off limits, so book early. Our calendar fills from November.',
+        body: 'Tall prewar pitches are the riskiest climbs of the season, so our crew takes every one and your family keeps its feet on the sidewalk. We come out first to sketch the layout and quote it, and the install follows your approval, with fasteners set to hold through winter storms and gusts across a high roof. Most homes take a single day. The timing of the booking matters more, because the National Weather Service marks October 25 as the normal first freeze and ice puts a steep roof off limits, so book early, since our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Fort Thomas',
-        body: 'Prewar and postwar wiring was never sized for a roof full of lights, so we total the display and parcel it out between circuits until no breaker complains. Outdoor runs carry GFCI protection and weather-rated connections. When a GFCI trips, press its reset and check the breaker. We repair anything that fails during the season, and your takedown is scheduled along with the install.',
+        body: 'Prewar and postwar wiring was never sized for a roof full of lights, so we total the display and parcel it out between circuits until no breaker complains. Outdoor runs carry GFCI protection and weather-rated connections, and if a GFCI trips during the season, press its reset and check the breaker. Anything that still fails, we repair, and your takedown is scheduled along with the install.',
       },
     ],
     whyTitle: 'Why Homeowners in Fort Thomas Choose Us for Holiday Lighting',
@@ -48,7 +48,7 @@ export const fortThomas: LocationServiceCopy = {
       },
       {
         q: 'When do I need to book holiday lights in Fort Thomas, and how long is the job?',
-        a: 'Most homes are a single day. Book early, since November fills our calendar and steep roofs become unsafe once ice forms. The removal date for your house in Fort Thomas is set the day you book the install, so January takes no planning from your family.',
+        a: 'Most homes are a single day of work, but book early, since November fills our calendar and steep roofs become unsafe once ice forms. The removal date for your house in Fort Thomas is set the day you book the install, so January takes no planning from your family.',
       },
       {
         q: 'Why should I hire a pro for holiday lights in Fort Thomas?',

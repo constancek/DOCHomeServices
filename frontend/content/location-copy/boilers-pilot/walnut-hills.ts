@@ -4,7 +4,7 @@ export const walnutHills: LocationServiceCopy = {
   localParagraph:
     'Boiler work in Walnut Hills is mostly about apartment buildings. Census figures show 48.3% of homes went up in 1939 or earlier, and most units sit in buildings of five or more, so the old brick blocks around Peebles’ Corner often heat every flat from one basement boiler. The mid-century and newer buildings mostly use electric heat instead. When a shared boiler fails, a whole building goes cold at once. We find the fault, give the owner a price and wait for approval.',
   emergencyParagraph:
-    'NOAA normals put about 100 nights a year at or below freezing at CVG. A central boiler failing on one of them can leave dozens of Walnut Hills tenants cold, including babies, older people and anyone who is sick. Radiator lines in unheated stairwells can be at risk too. Most calls get a same-day visit, weekends included.',
+    'NOAA normals put about 100 nights a year at or below freezing at CVG, and a central boiler failing on one of them can leave dozens of tenants in Walnut Hills cold, including babies, older people and anyone who is sick. The cold reaches the piping as well, since radiator lines in unheated stairwells can be at risk. Most calls get a same-day visit, weekends included.',
   commonIntro:
     'In Walnut Hills the typical boiler call is a central system in an older apartment building. These come up most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const walnutHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'A tenant can handle a couple of things alone. Let the air out of a radiator that’s cool at the top using a radiator key, and set the thermostat to heat. Owners should confirm the boiler switch is on and, on hot water systems, top up pressure that reads low after bleeding. If the building is under another company’s service contract, call them first. We’re needed when pressure keeps falling, water leaks at the boiler, the flame burns yellow or it locks out on a code. If anyone smells gas, clear the building, touch no switches and call the gas company from the street.',
+        body: 'A tenant can handle a couple of things alone: let the air out of a radiator that’s cool at the top using a radiator key, and set the thermostat to heat. Owners should confirm the boiler switch is on and, on hot water systems, top up pressure that reads low after bleeding. If the building is under another company’s service contract, call them first. We’re needed when pressure keeps falling, water leaks at the boiler, the flame burns yellow or it locks out on a code, since those are faults inside the boiler itself. If anyone smells gas, clear the building, touch no switches and call the gas company from the street.',
       },
       {
         title: 'Boiler Maintenance or Replacement in Walnut Hills?',
-        body: 'Many Walnut Hills apartment blocks got a newer boiler long after they were built, so read its plate for the install year. When a circulator, zone or riser valve, igniter or expansion tank fails, we change the part. Owners see a replacement quote beside the repair quote once the vessel or a section leaks, or the boiler goes down every winter, and financing can cover it. An early-fall service runs about 60 to 90 minutes: pressure, expansion tank, safety controls, burner, venting, a leak check and radiator bleeding. One boiler serving a whole building of tenants is where that visit pays off.',
+        body: 'Many Walnut Hills apartment blocks got a newer boiler long after they were built, so the plate on the boiler, not the building’s age, tells you the install year. When a circulator, zone or riser valve, igniter or expansion tank fails, we change that part and leave the rest. Once the vessel or a section leaks, or the boiler goes down every winter, owners see a replacement quote beside the repair quote, and financing can cover it. Keeping a boiler from reaching that point is the job of an early-fall service, which runs about 60 to 90 minutes and covers pressure, expansion tank, safety controls, burner, venting, a leak check and radiator bleeding. One boiler serving a whole building of tenants is where that visit pays off.',
       },
     ],
     whyTitle: 'Why Walnut Hills Landlords and Tenants Call Us',
@@ -46,7 +46,7 @@ export const walnutHills: LocationServiceCopy = {
       },
       {
         q: 'Should a Walnut Hills landlord repair or replace a boiler?',
-        a: 'Repair it if the vessel is tight and one component failed. Replace it when the heat exchanger leaks or the repair calls come every winter. We put both prices in front of you, and financing is available for a replacement.',
+        a: 'Repair it if the vessel is tight and only one component failed, since the boiler itself still has life in it. Replace it when the heat exchanger leaks or the repair calls come every winter. Either way, we put both prices in front of you, and financing is available for a replacement.',
       },
       {
         q: 'Why are some apartments colder than others in my Walnut Hills building?',

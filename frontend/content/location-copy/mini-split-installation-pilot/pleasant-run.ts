@@ -31,7 +31,7 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Pleasant Run',
-        body: 'A single addition or basement here usually takes a single-zone system, one head and one condenser on a pad at the side of the house. Two or three rooms share a condenser as multi-zone. We work out each room’s summer heat gain separately, and a sunroom full of glass needs far more than its floor area would suggest; oversize the head and it never runs long enough to wring out the moisture. Heads sit high on a wall. The line set and drain exit through one small hole under a cover. A dedicated circuit feeds each system, so we look for an open slot in the panel.',
+        body: 'A single addition or basement here usually takes a single-zone system, one head and one condenser on a pad at the side of the house, while two or three rooms can share a condenser as multi-zone. We work out each room’s summer heat gain separately, since a sunroom full of glass needs far more than its floor area would suggest, and an oversized head never runs long enough to wring out the moisture. Heads sit high on a wall, and the line set and drain exit through one small hole under a cover. A dedicated circuit feeds each system, so we look for an open slot in the panel before anything goes up.',
       },
       {
         title: 'Financing a Mini-Split in Pleasant Run',
@@ -44,11 +44,11 @@ export const pleasantRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a mini-split cost in Pleasant Run?',
-        a: 'After we see the space, we quote one flat rate, and you approve it before work begins. A single head for a sunroom sits at the simple end, while an addition, a basement and a converted garage sharing one condenser cost more. Wiring and line set length shift it too. Financing is available.',
+        a: 'After we see the space, we quote one flat rate, and you approve it before work begins. A single head for a sunroom sits at the simple end, while an addition, a basement and a converted garage sharing one condenser cost more, and wiring and line set length shift it too. Financing is available whichever setup you choose.',
       },
       {
         q: 'How long will installers be at my house in Pleasant Run?',
-        a: 'Plan on a day for a single-zone system in one addition or basement. Multi-zone jobs stretch longer. Framing from the 1970s usually gives the line sets an easier route than prewar plaster would, and the quote comes with a written schedule.',
+        a: 'Plan on a day for a single-zone system in one addition or basement, while multi-zone jobs stretch longer. Framing from the 1970s usually gives the line sets an easier route than prewar plaster would, which helps keep the work moving, and the quote comes with a written schedule.',
       },
       {
         q: 'Does a mini-split heat in winter in Pleasant Run?',

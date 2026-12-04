@@ -4,7 +4,7 @@ export const greendale: LocationServiceCopy = {
   localParagraph:
     'Greendale was laid out in 1852, yet the bulk of its housing is mid-twentieth century, with the Census placing the median house at 1958. That puts most laterals at clay or iron that has spent generations underground, where roots creep into joints and rust eats at the bore. Close to nine in ten homes are lived in by their owners, so the person who calls is usually the person who pays. The footage and a fixed written price come before we lift any sod.',
   emergencyParagraph:
-    'Raw sewage climbing out of a basement floor drain in Greendale is more than a mess. Little ones and anyone being treated for an illness that lowers immunity should keep off that floor, and the household should stop flushing and draining until the line is open. Our plumbers reach most sewer calls the day they come in, weekends among them.',
+    'Raw sewage climbing out of a basement floor drain in Greendale is a health problem as much as a mess. Little ones and anyone being treated for an illness that lowers immunity should keep off that floor, and the household should stop flushing and draining until the line is open, since anything sent down adds to what comes up. Our plumbers reach most sewer calls the day they come in, weekends among them.',
   commonIntro:
     'Owners of older houses around Greendale tend to spot one of these four first.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const greendale: LocationServiceCopy = {
       },
       {
         title: 'Sewer Line Repair or Replacement in Greendale',
-        body: 'When the recording shows one split joint or a single run clogged with roots, a short repair usually settles it. Rust along much of the pipe, repeated caving, or an old clay lateral broken in several spots makes a new line the better choice. Where the pipe suits it, we draw a fresh one through the old bore or line it from within, keeping the lawn and drive largely intact. A fallen section may still mean a pit. Written prices come before we disturb the ground, any required permit is our job, and a closing camera pass shows clean flow.',
+        body: 'When the recording shows one split joint or a single run clogged with roots, a short repair usually settles it. Rust along much of the pipe, repeated caving, or an old clay lateral broken in several spots makes a new line the better choice. Where the pipe suits it, we draw a fresh one through the old bore or line it from within, keeping the lawn and drive largely intact, though a section that has fallen in may still mean a pit to reach it. Written prices come before we disturb the ground, any required permit is our job, and a closing camera pass shows clean flow.',
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Greendale',

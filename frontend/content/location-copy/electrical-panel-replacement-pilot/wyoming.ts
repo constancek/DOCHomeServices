@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const wyoming: LocationServiceCopy = {
   localParagraph:
-    'In Wyoming, a quarter of the houses predate 1940 and the 1950s were the busiest building decade, Census figures show, with the median home dating from 1954. Victorian houses near the Village may still have a fuse box. The ranches in the Wyoming Hills were wired before central air and an electric range shared one service. We start with the panel, its breakers, the conductors behind them and the meter base. If a repair covers it, you hear that, and the price is agreed first.',
+    'In Wyoming, a quarter of the houses predate 1940 and the 1950s were the busiest building decade, Census figures show, with the median home dating from 1954. Victorian houses near the Village may still have a fuse box, and the ranches in the Wyoming Hills were wired before central air and an electric range shared one service. In either kind of house we start with the panel, its breakers, the conductors behind them and the meter base. If a repair covers it, you hear that, and the price is agreed first.',
   emergencyParagraph:
-    'Call right away about a panel that smells charred, gives off heat, sizzles, carries soot marks or throws sparks, and about any breaker that won’t stay set. After a basement leak, a damp panel is off limits. If you see smoke or flame, get your family out and call 911. On most calls we come the same day, weekends included.',
+    'Call right away about a panel that smells charred, gives off heat, sizzles, carries soot marks or throws sparks, and about any breaker that won’t stay set. After a basement leak, a damp panel is off limits, so keep your hands off it until it has been checked. If you see smoke or flame, get your family out and call 911. On most calls we come the same day, weekends included.',
   commonIntro:
     'Between century-old houses near the Village and post-war ranches on the hills, panels in Wyoming tend to show their age in these ways:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const wyoming: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Wyoming',
-        body: 'Old houses here don’t all need new panels, and our check is what decides. A breaker that no longer holds, one connection that has loosened and run hot, or a faulty circuit gets repaired by itself. We replace a fuse box, a panel with no spaces for the circuits you want, one with burn marks or heat damage, or one whose parts are no longer made. Both prices are on the table and the choice is yours. Before you call, reset the tripped breaker and check whether it stays on, and test the GFCI outlets around the house.',
+        body: 'Old houses here don’t all need new panels, and our check is what decides. A breaker that no longer holds, one connection that has loosened and run hot, or a faulty circuit gets repaired by itself. We replace a fuse box, a panel with no spaces for the circuits you want, one with burn marks or heat damage, or one whose parts are no longer made. Both prices are on the table and the choice is yours. A couple of quick checks before you call can narrow things down: reset the tripped breaker and see whether it stays on, and test the GFCI outlets around the house.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Wyoming',
@@ -42,7 +42,7 @@ export const wyoming: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Wyoming Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'We work in the Victorian houses near the Village and the ranches on the hills, and we treat old plaster and finished basements with care. Licensed, insured electricians and one flat price, family owned since 1993.',
+      'We work in the Victorian houses near the Village and the ranches on the hills, and we treat old plaster and finished basements with care. The work is done by licensed, insured electricians for one flat price, and we’ve been family owned since 1993.',
     sharedFaqs: [
       {
         q: 'What does a new electrical panel cost in Wyoming?',

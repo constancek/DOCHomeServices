@@ -27,15 +27,15 @@ export const avondale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Avondale',
-        body: 'Prewar rooms here are often compact and squarish, so a modest blade span suits them; a giant fan in a narrow bedroom looms. Many ceilings run tall, and a down rod brings the breeze down to bed or sofa height. A top-floor room squeezed under the roof wants a hugger that sits flat to the plaster. If a lone fixture is the only light, a fan with its own light kit keeps the room bright. Porches on two-family houses need a weather-rated fan, and for a crowded living room, look for a stronger airflow rating on the carton.',
+        body: 'Prewar rooms here are often compact and squarish, so a modest blade span suits them, while a giant fan in a narrow bedroom looms. Ceiling height matters next. Many ceilings run tall, and a down rod brings the breeze down to bed or sofa height, while a top-floor room squeezed under the roof wants a hugger that sits flat to the plaster. If a lone fixture is the only light, a fan with its own light kit keeps the room bright. Porches on two-family houses need a weather-rated fan, and for a crowded living room, look for a stronger airflow rating on the carton.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Avondale',
-        body: 'A shaky or silent fan is often an owner’s fix. Go blade by blade tightening every screw and then the canopy bracket bolts; if it still shimmies, the stick-on weights in the fan’s balancing bag usually settle it. Swap in a fresh remote battery, give the pull chain a few tugs, and check nobody flipped the wall switch down. Renters may handle the battery and the direction slider, nothing more. Call us for an unrated box, any new wire or switch, a lofty prewar ceiling, or a motor that hums, smells hot or dims the lamps. Lighting Fixture Installation is our work too.',
+        body: 'A shaky or silent fan is often an owner’s fix. Go blade by blade tightening every screw and then the canopy bracket bolts; if it still shimmies, the stick-on weights in the fan’s balancing bag usually settle it. For a fan that won’t run, swap in a fresh remote battery, give the pull chain a few tugs, and check nobody flipped the wall switch down. Renters may handle the battery and the direction slider, nothing more. Call us for an unrated box, any new wire or switch, a lofty prewar ceiling, or a motor that hums, smells hot or dims the lamps, and remember that Lighting Fixture Installation is our work too.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Avondale',
-        body: 'Many flats here run on electric heat, which drifts up to tall prewar ceilings and leaves the floorboards chilly. When the heat starts up in the fall, set the fan spinning backwards at a crawl. It draws air up the middle of the room and lets the warm layer slide down the walls, so drafty corners soften and the heating gets a slight break. Mounted and balanced right, the fan can run in any month.',
+        body: 'Many flats here run on electric heat, which drifts up to tall prewar ceilings and leaves the floorboards chilly. Setting the fan spinning backwards at a crawl when the heat starts up in the fall draws air up the middle of the room and lets the warm layer slide down the walls, so drafty corners soften and the heating gets a slight break. Mounted and balanced right, the fan can run in any month.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Avondale Choose Us for Ceiling Fans',

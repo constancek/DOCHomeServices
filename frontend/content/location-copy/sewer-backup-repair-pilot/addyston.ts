@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const addyston: LocationServiceCopy = {
   localParagraph:
-    'This village grew up as the company town of Addyston Pipe and Steel, and when sewage climbs out of a floor drain here, the culprit is usually a tired lateral, a grease-choked shared line or mud the river left behind. Census figures put close to three in ten village homes at 1939 or older. Roughly six in ten households rent, so landlords and tenants lean on this page too. The camera settles where the plug sits, and you okay a price on paper before any pipe gets cut.',
+    'This village grew up as the company town of Addyston Pipe and Steel, and when sewage climbs out of a floor drain here, the culprit is usually a tired lateral, a grease-choked shared line or mud the river left behind. Age plays its part too, since Census figures put close to three in ten village homes at 1939 or older. Roughly six in ten households rent, so landlords and tenants lean on this page as well. Whoever is reading, the camera settles where the plug sits, and you okay a price on paper before any pipe gets cut.',
   emergencyParagraph:
-    'In Addyston, a basement drain spitting up sewage means raw waste, so kids and animals belong upstairs. Hold off on flushes, showers and wash loads. Should the level keep creeping, shut the house water valve, only if you can get to it without wading. Most calls in Addyston get a plumber that day, Saturdays and Sundays too.',
+    'In Addyston, a basement drain spitting up sewage means raw waste, so kids and animals belong upstairs. Hold off on flushes, showers and wash loads, since whatever you send down has nowhere to go but back up that drain. Should the level keep creeping, shut the house water valve, but only if you can get to it without wading. Most calls in Addyston get a plumber that day, Saturdays and Sundays too.',
   commonIntro:
     'Here is how a struggling sewer tends to show itself in Addyston, usually at two fixtures or more.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const addyston: LocationServiceCopy = {
       },
       {
         title: 'Camera Inspection, Clearing and Sewer Line Repair in Addyston',
-        body: 'We pop the cleanout cap and feed a camera in, and the picture plays on a screen you can watch. Depending on what turns up, a cutting cable chews out roots or a water jetter blasts away mud and grease, and then the camera rides through again to inspect what the plug was hiding. A pipe that has truly failed gets a set price on paper before anyone breaks ground. Sound pipe can often take a liner, while a caved-in or pulled-apart section is dug and swapped. You learn which side of the property line holds the fault and keep the photos and video.',
+        body: 'We pop the cleanout cap and feed a camera in, and the picture plays on a screen you can watch. Depending on what turns up, a cutting cable chews out roots or a water jetter blasts away mud and grease, and then the camera rides through again to inspect what the plug was hiding. If that second pass shows a pipe that has truly failed, the repair depends on its condition: sound pipe can often take a liner, while a caved-in or pulled-apart section is dug and swapped. Either way, you get a set price on paper before anyone breaks ground. You also learn which side of the property line holds the fault and keep the photos and video.',
       },
       {
         title: 'Why Snaking Alone Keeps a Sewer Backing Up in Addyston',

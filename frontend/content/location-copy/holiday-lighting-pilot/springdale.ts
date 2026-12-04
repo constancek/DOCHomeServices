@@ -31,7 +31,7 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Springdale',
-        body: 'A low roof still turns treacherous once frost glazes the gutters and the shingles, and that is the footing our crew takes on. Once there’s ice on a roof, we stay off it. NOAA puts the January low near 23°F around Cincinnati, so we aim to have the eaves lit well before then. The work moves from a visit and estimate to a design you sign off on and then the hanging, with each fastener set to hold through winter storms. A single day finishes most homes, and because bookings fill from November, an early call wins the better dates.',
+        body: 'A low roof still turns treacherous once frost glazes the gutters and the shingles, and that is the footing our crew takes on. Once there’s ice on a roof, we stay off it, and since NOAA puts the January low near 23°F around Cincinnati, we aim to have the eaves lit well before the cold sets in. The job starts with a visit and estimate, moves to a design you sign off on, and ends with the hanging, with each fastener set to hold through winter storms. A single day finishes most homes, but bookings fill from November, so an early call is what wins the better dates and keeps your install ahead of the ice.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Springdale',

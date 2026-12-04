@@ -27,11 +27,11 @@ export const forestville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Choosing the Right Ceiling Fan in Forestville',
-        body: 'The houses here give you more ceiling than most, so start with height. A vaulted or two-story room needs a down rod that drops the blades to a useful level, and a wider blade span to cover an open floor plan. Bedrooms with standard ceilings take an ordinary mount or a flush mount, sized to the room. Covered patios and decks need a weather-rated fan. If the fan is going where the room has only one fixture, choose one with a light. A higher airflow rating matters most in those big rooms.',
+        body: 'The houses here give you more ceiling than most, so start with height. A vaulted or two-story room needs a down rod that drops the blades to a useful level and a wider blade span to cover an open floor plan, and in those big rooms a higher airflow rating matters most. Bedrooms with standard ceilings take an ordinary mount or a flush mount, sized to the room. Covered patios and decks sit outdoors, so they need a weather-rated fan. Wherever the fan replaces the only fixture in a room, choose one with a light so you don’t trade light for air.',
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Forestville',
-        body: 'A homeowner in Forestville can handle the basics. Snug the blade and bracket screws, clip on the balancing weights packed with the fan, put a new cell in the remote, and look at both the chain setting and the wall switch. The direction slider is yours to flip each season. Leave the rest to us, starting with any fan near the peak of a vaulted ceiling, which is no job for a stepladder. The same goes for a box not rated for a fan, new wiring or a switch, or a fan that hums, smells hot or flickers the lights. We also handle Lighting Fixture Installation for tall rooms.',
+        body: 'A homeowner in Forestville can handle the basics. Snug the blade and bracket screws, clip on the balancing weights packed with the fan, put a new cell in the remote, and look at both the chain setting and the wall switch before deciding the fan has failed. The direction slider is yours to flip each season. Leave the rest to us, starting with any fan near the peak of a vaulted ceiling, which is no job for a stepladder. The same goes for a box not rated for a fan, new wiring or a switch, or a fan that hums, smells hot or flickers the lights, since those point to the wiring or the mount. Because tall rooms are already part of our work, we also handle Lighting Fixture Installation for them.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Forestville',
@@ -40,7 +40,7 @@ export const forestville: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Forestville Choose Us for Ceiling Fans',
     whyParagraph:
-      'On a tall ceiling in Forestville, a loose fan hides well. Our licensed electrician checks the box and wiring first, says when a rebalance is enough, and anchors and wires to code at an approved price.',
+      'On a tall ceiling in Forestville, a loose fan hides well, since a slight wobble is hard to see from the floor. Our licensed electrician checks the box and wiring first, says when a rebalance is enough, and anchors and wires to code at an approved price.',
     sharedFaqs: [
       {
         q: 'What sets the price of a ceiling fan install in Forestville?',

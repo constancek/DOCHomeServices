@@ -52,7 +52,7 @@ export const dillonvale: LocationServiceCopy = {
       },
       {
         q: 'What LED color temperature fits a mid-century house?',
-        a: 'For bedrooms and the front room, 2700K gives a warm glow much like the original lamps. Small kitchens and baths look sharper at 3000K. Cooler lamps belong at a basement bench or in the garage. Over kitchen worktops, high color rendering stops food turning grey.',
+        a: 'For bedrooms and the front room, 2700K gives a warm glow much like the original lamps. Small kitchens and baths look sharper at 3000K, while cooler lamps belong at a basement bench or in the garage. Over kitchen worktops, the number to watch is color rendering rather than temperature, because high color rendering stops food turning gray.',
       },
     ],
   },

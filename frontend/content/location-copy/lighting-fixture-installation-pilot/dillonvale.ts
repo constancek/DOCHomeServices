@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dillonvale: LocationServiceCopy = {
   localParagraph:
-    'Dillonvale was laid out in the 1940s by Dillon Builders, and Census figures show nearly three quarters of its homes date from 1940 to 1959. Those compact houses near East Galbraith Road were wired for one ceiling light per room and a hallway with a single small fixture. Their boxes were not meant for heavy lights, and some ceilings have no ground. Many owners here want brighter LED fixtures. We check the box and give you a set price before anything comes down.',
+    'Dillonvale was laid out in the 1940s by Dillon Builders, and Census figures show nearly three quarters of its homes date from 1940 to 1959. Those compact houses near East Galbraith Road were wired for one ceiling light per room and a hallway with a single small fixture. Their boxes were not meant for heavy lights, and some ceilings have no ground, which matters now that many owners here want brighter LED fixtures. We check the box and give you a set price before anything comes down.',
   commonIntro:
     'Owners in Dillonvale tend to call us for these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const dillonvale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing an Old Light Fixture in Dillonvale',
-        body: 'Some kitchens and halls in Dillonvale still have the glass shades Dillon Builders put up, or the ones from a first remodel, and trading them out changes a room quickly. When a light quits, try a known-good bulb, work the switch, look at the breaker and read the dimmer to be sure it is LED-rated. With the old shade off, we check the box, the wiring and any ground. What falls short of code gets corrected, then the new fixture is fastened, connected and tested while you watch.',
+        body: 'Some kitchens and halls in Dillonvale still have the glass shades Dillon Builders put up, or the ones from a first remodel, and trading them out changes a room quickly. With the old shade off, we check the box, the wiring and any ground, correct whatever falls short of code, then fasten, connect and test the new fixture while you watch. If one of the existing lights quits before then, try a known-good bulb, work the switch, look at the breaker and read the dimmer to be sure it is LED-rated.',
       },
       {
         title: 'Mounting and Wiring a Light Fixture Safely in Dillonvale',

@@ -27,7 +27,7 @@ export const dayHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What AC Maintenance Includes in Day Heights',
-        body: 'The cooling coil in these houses lives on top of the furnace, so we start there. A flashlight goes over the coil face, water is poured down the drain line to prove it empties, and a rusty or wet pan gets noted; a grey filter is swapped. Out back, the condenser fins are hosed off and turf, leaves and mulch are pulled clear. Gauges show whether the charge is right, and a short charge means a leak we hunt down and quote. Capacitor, contactor, wiring, blower and thermostat each get tested, and a complete cooling run closes the visit. Repairs wait for your yes.',
+        body: 'The cooling coil in these houses lives on top of the furnace, so we start there. A flashlight goes over the coil face, water is poured down the drain line to prove it empties, a rusty or wet pan gets noted, and a gray filter is swapped. Out back, the condenser fins are hosed off and turf, leaves and mulch are pulled clear. Gauges show whether the charge is right, and a short charge means a leak we hunt down and quote. Capacitor, contactor, wiring, blower and thermostat each get tested, and a complete cooling run closes the visit. Repairs wait for your yes.',
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',

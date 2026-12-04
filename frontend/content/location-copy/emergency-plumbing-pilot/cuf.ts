@@ -4,7 +4,7 @@ export const cuf: LocationServiceCopy = {
   localParagraph:
     'Nearly every emergency call we take in CUF is for a rental, since more than eight in ten homes here are rented. The oldest stock sits in Fairview and the west side of Clifton Heights, mostly built before 1940, and plenty of buildings hold two to four apartments on one set of drains, so a clog or cracked line reaches every tenant at once. This page serves landlords and tenants alike, and we settle the price with the owner before repairs start.',
   emergencyParagraph:
-    'Water pouring into a ground-floor apartment, or sewage rising in a tub small children use, worsens by the hour. Pipe on a cold hillside wall can split below freezing. If you smell gas, walk out first and call the gas utility or 911 from the sidewalk. Most calls here see a plumber before nightfall, Sundays included.',
+    'Water pouring into a ground-floor apartment, or sewage rising in a tub small children use, worsens by the hour, and winter adds its own threat, since pipe on a cold hillside wall can split below freezing. If you smell gas, walk out first and call the gas utility or 911 from the sidewalk. Most calls here see a plumber before nightfall, Sundays included.',
   commonIntro:
     'Old two- to four-unit houses and big 1970s buildings break in different ways, and these are the calls landlords and tenants make most in CUF:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const cuf: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in CUF',
-        body: 'Shut the main valve where the supply enters the building, or close the valve under the leaking fixture if you can’t reach the main. Tenants should ring the landlord or manager at once. Stay off every sink, toilet and shower until we clear the line, lift belongings out of the water and keep children and pets well back from sewage. We can talk you through each step over the phone while we drive.',
+        body: 'Shut the main valve where the supply enters the building, or close the valve under the leaking fixture if you can’t reach the main. Tenants should ring the landlord or manager at once. Stay off every sink, toilet and shower until we clear the line, lift belongings out of the water and keep children and pets well back from sewage. If any of that feels uncertain, we can talk you through each step over the phone while we drive.',
       },
     ],
     whyTitle: 'Why Landlords and Tenants in CUF Call Us for Emergency Plumbing',

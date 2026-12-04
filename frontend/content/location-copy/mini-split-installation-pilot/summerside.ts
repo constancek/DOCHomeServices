@@ -8,7 +8,7 @@ export const summerside: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can I add a mini-split to a condo in Summerside?',
-      a: 'Usually, with the association’s approval. Many condo rules say where an outdoor unit may sit and how lines can run along an outside wall, so we read the rules or talk to the board before quoting. Inside, a single head on its own circuit is often all a condo needs.',
+      a: 'Usually, with the association’s approval. Many condo rules say where an outdoor unit may sit and how lines can run along an outside wall, so we read the rules or talk to the board before quoting. The inside part is simpler, since a single head on its own circuit is often all a condo needs.',
     },
     {
       q: 'I rent an apartment in Summerside. Can I ask for a mini-split?',
@@ -27,7 +27,7 @@ export const summerside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Where a Mini-Split Makes Sense in Summerside, and Where It Doesn’t',
-        body: 'Ducts run through nearly every house in Summerside, so a hot room starts with detective work. The cause may be a register shoved shut behind a couch, a filter nobody changed, or a duct that slipped its collar in the attic, all cheaper than a new system. Ductless earns its place in a sunroom, a basement, an addition, or a room that needs its own setting. For a guest room that sees company twice a summer, a window unit is plenty. When the original central unit from the 1980s or 1990s is the real problem, AC Installation & Replacement may do more for the house. Both options come priced.',
+        body: 'Ducts run through nearly every house in Summerside, so a hot room starts with detective work. The cause may be a register shoved shut behind a couch, a filter nobody changed, or a duct that slipped its collar in the attic, all cheaper than a new system. Beyond those fixes, ductless earns its place in a sunroom, a basement, an addition, or a room that needs its own setting. For a guest room that sees company twice a summer, a window unit is plenty. When the original central unit from the 1980s or 1990s is the real problem, AC Installation & Replacement may do more for the house. Both options come priced.',
       },
       {
         title: 'Choosing the Right Mini-Split in Summerside',
@@ -35,7 +35,7 @@ export const summerside: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Summerside',
-        body: 'Financing is offered on a mini-split in Summerside. Credit comes back instantly on approval, and paying early carries no penalty. With the flat price approved before we begin, the financed amount holds no surprises. Landlords and condo owners adding mini-splits to several units at once can carry the whole project on one plan instead of splitting it into separate jobs over several years.',
+        body: 'Financing is offered on a mini-split in Summerside, with an instant credit answer on approval and no penalty for paying early. Because the flat price is approved before we begin, the financed amount holds no surprises. Landlords and condo owners adding mini-splits to several units at once can carry the whole project on one plan instead of splitting it into separate jobs over several years.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Summerside Choose Us for Mini-Split Installation',

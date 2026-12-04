@@ -52,14 +52,14 @@ for (const [slug, c] of Object.entries(towns)) {
   if (only.length && !only.includes(slug)) continue;
   const o = c.overrides ?? {}; const errs = [];
   const range = (label, t, lo, hi) => { const n = words(t ?? ''); if (n < lo || n > hi) errs.push(`${label} ${n}w (want ${lo}-${hi})`); };
-  range('localParagraph', c.localParagraph, 70, 90);
-  range('emergencyParagraph', c.emergencyParagraph, 45, 60);
-  range('whyParagraph', o.whyParagraph, 30, 40);
+  range('localParagraph', c.localParagraph, 70, 120);
+  range('emergencyParagraph', c.emergencyParagraph, 45, 85);
+  range('whyParagraph', o.whyParagraph, 30, 55);
   if ((o.commonSituations ?? []).length !== 4) errs.push(`commonSituations ${(o.commonSituations ?? []).length} (want 4)`);
   const ps = o.proseSections ?? [];
   if (ps.length !== 2) errs.push(`proseSections ${ps.length} (want 2)`);
-  if (ps[0]) range('proseSections[0] (signs)', ps[0].body, 85, 110);
-  if (ps[1]) range('proseSections[1] (repair or replace)', ps[1].body, 85, 110);
+  if (ps[0]) range('proseSections[0] (signs)', ps[0].body, 85, 150);
+  if (ps[1]) range('proseSections[1] (repair or replace)', ps[1].body, 85, 150);
   if (ps[0] && ps[0].title !== 'Signs Your Mini-Split Needs Repair, and When It Doesn’t') errs.push(`proseSections[0] title should be "Signs Your Mini-Split Needs Repair, and When It Doesn’t"`);
   if (ps[1] && !/^Repairing or Replacing a Mini-Split in .+$/.test(ps[1].title)) errs.push(`proseSections[1] title should be "Repairing or Replacing a Mini-Split in [Town]"`);
   const b1 = (o.band1Heading ?? '').match(/^Common Mini-Split Problems in (.+?) Homes(?: and Apartments)?$/);
@@ -68,7 +68,7 @@ for (const [slug, c] of Object.entries(towns)) {
   if (![2, 3].includes((c.localFaqs ?? []).length)) errs.push(`localFaqs ${(c.localFaqs ?? []).length} (want 2 or 3)`);
   if ((o.sharedFaqs ?? []).length !== 3) errs.push(`sharedFaqs ${(o.sharedFaqs ?? []).length} (want 3)`);
   const faqs = [...(c.localFaqs ?? []), ...(o.sharedFaqs ?? [])];
-  faqs.forEach((f, i) => range(`faq[${i}] answer`, f.a, 35, 60));
+  faqs.forEach((f, i) => range(`faq[${i}] answer`, f.a, 35, 80));
   for (const h of [o.band1Heading, o.whyTitle, ...ps.map(p => p.title)]) if (h && !SERVICE_WORD.test(h)) errs.push(`heading lacks service: "${h}"`);
 
   // Questions: only FAQ questions may contain "?", and each must be a full

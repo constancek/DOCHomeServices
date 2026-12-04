@@ -35,7 +35,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Mount Lookout',
-        body: 'Out on the drive, a sealed lamp rated for weather over the door and motion sensor fixtures along the walk make a long, dark approach easier to park on and climb. When a garage leans on an old circuit shared with the house, or that circuit is maxed out, we install a dedicated one and give you the figure first. Tool outlets can be fitted on that trip, saving a second visit and permit.',
+        body: 'Out on the drive, a sealed lamp rated for weather over the door and motion sensor fixtures along the walk make a long, dark approach easier to park on and climb. Inside, a garage that leans on an old circuit shared with the house, or on a circuit that is already maxed out, gets a dedicated one from us, with the figure given to you first. While that circuit is going in, tool outlets can be fitted on the same trip, which saves a second visit and a second permit.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Lookout Choose Us for Garage Lighting',
@@ -44,7 +44,7 @@ export const mountLookout: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does it cost to upgrade garage lighting in Mount Lookout?',
-        a: 'Four things set it, namely how many fixtures, their layout, the wire involved and whether a dedicated circuit is needed. You get one flat figure first. Inspection Bureau, Inc. (IBI) handles electrical permits for city addresses, and we file wherever the job requires. Homeowners who qualify can use financing.',
+        a: 'Four things set it, namely how many fixtures, their layout, the wire involved and whether a dedicated circuit is needed, and you get one flat figure covering them first. If the job requires a permit we file it, and Inspection Bureau, Inc. (IBI) handles electrical permits for city addresses. Homeowners who qualify can use financing.',
       },
       {
         q: 'How long does a garage lighting job usually take?',
@@ -52,7 +52,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'Which lights work best in a garage in Mount Lookout?',
-        a: 'Go with cold-rated LED shop fixtures set near 4000K. That tone reads crisp and workmanlike with no bluish cast. Upkeep means wiping grit off the lenses once in a while, and integrated fixtures carry no bulb, so a failed one gets replaced whole.',
+        a: 'Go with cold-rated LED shop fixtures set near 4000K, which start reliably in an unheated garage and give a tone that reads crisp and workmanlike with no bluish cast. Upkeep is light, just wiping grit off the lenses once in a while. Integrated fixtures carry no bulb, so a failed one gets replaced whole.',
       },
     ],
   },

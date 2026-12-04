@@ -27,7 +27,7 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in North Bend',
-        body: 'The calendar on the house doesn’t settle it. A townhouse from 2005 can carry a worn-out fan, and a prewar house may have one put in a few years back. We look at the fan’s own age, its pull and its exhaust path. A newer unit with a snug housing and an outdoor vent typically needs only a motor, a switch or a loose wire made good. A fan that’s aged, undersized for the bath or installed badly is worth trading for one matched to the room, which pulls the damp out and keeps ceilings from needing repaint. Airflow, venting, safety and cost decide it.',
+        body: 'The calendar on the house doesn’t settle it. A townhouse from 2005 can carry a worn-out fan, and a prewar house may have one put in a few years back, so we look at the fan’s own age, its pull and its exhaust path. A newer unit with a snug housing and an outdoor vent typically needs only a motor, a switch or a loose wire made good. A fan that’s aged, undersized for the bath or installed badly is worth trading for one matched to the room, which pulls the damp out and keeps ceilings from needing repaint. Between those two, the call comes down to airflow, venting, safety and cost.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in North Bend',

@@ -41,12 +41,12 @@ export const maineville: LocationServiceCopy = {
       },
       {
         title: 'Sewer Camera Inspections and Cleanouts in Maineville',
-        body: 'Scope the lateral before buying a house in Maineville, even a newer one, and after any backup that comes back. The few older houses deserve a look every couple of years. Regular cleanouts flush grease, soap film and silt before they settle in a low spot, and they keep a line with a slight sag from closing up entirely between inspections.',
+        body: 'Scope the lateral before buying a house in Maineville, even a newer one, and again after any backup that comes back, because a repeat points to the line rather than to one bad flush. The few older houses deserve a look every couple of years as well. Between those camera checks, regular cleanouts flush grease, soap film and silt before they settle in a low spot, and they keep a line with a slight sag from closing up entirely between inspections.',
       },
     ],
     whyTitle: 'Why Homeowners in Maineville Choose Us for Sewer Repair',
     whyParagraph:
-      'We send licensed plumbers who scope the line first, show you the video and tell you which side of the property line the trouble is on. Every job follows local code and is scoped once more at the end.',
+      'We send licensed plumbers who scope the line first, show you the video and tell you which side of the property line the trouble is on, so you know where the repair sits. Every job follows local code, and we scope it once more at the end to show the line is clear.',
     sharedFaqs: [
       {
         q: 'How do I tell a main line problem from one slow drain in Maineville?',
@@ -54,11 +54,11 @@ export const maineville: LocationServiceCopy = {
       },
       {
         q: 'How is sewer line work priced in Maineville?',
-        a: 'The cause sets it, along with whether the scope shows a local repair or a new lateral. We give no phone estimates. Once the inspection is done, a firm figure arrives in writing for you to accept before we start. Financing is there for larger jobs, and applying is quick.',
+        a: 'The cause sets the price, along with whether the scope shows a local repair or a new lateral, which is why we give no phone estimates. Once the inspection is done, a firm figure arrives in writing for you to accept before we start. Financing is there for larger jobs, and applying is quick.',
       },
       {
         q: 'How long should a sewer line last in Maineville?',
-        a: 'Clay lines often last 50 to 60 years and cast iron 50 to 75 years, with plastic going well beyond either. Most laterals here are newer plastic, so age is rarely the culprit. Sags and joints set poorly are, and scoping reveals both.',
+        a: 'Clay lines often last 50 to 60 years and cast iron 50 to 75 years, with plastic going well beyond either. Most laterals here are newer plastic, so age is rarely what fails them. The usual culprits are sags and poorly set joints, and a camera scope reveals both.',
       },
     ],
   },

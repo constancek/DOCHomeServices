@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const crestviewHills: LocationServiceCopy = {
   localParagraph:
-    'Around Crestview Hills, a December display goes on a townhome, a condo end unit or a house put up in the 1980s or 1990s, and what shapes the plan is the height of its gable plus the spot where its exterior receptacle sits. Census figures place the median home at 1984, and attached units are common, so many owners share a roofline with a neighbor. Association approval comes first for those. Our visit covers every eave and outlet, and the quote arrives before anyone leans a ladder on a gutter.',
+    'Around Crestview Hills, a December display goes on a townhome, a condo end unit or a house put up in the 1980s or 1990s, and what shapes the plan is the height of its gable plus the spot where its exterior receptacle sits. Census figures place the median home at 1984, and attached units are common, so many owners share a roofline with a neighbor, and for those, association approval comes first. Our visit covers every eave and outlet, and the quote arrives before anyone leans a ladder on a gutter.',
   commonIntro:
     'Near Thomas More University and up and down these Kenton County streets, most requests trace back to one of four things.',
   localFaqs: [
@@ -48,7 +48,7 @@ export const crestviewHills: LocationServiceCopy = {
       },
       {
         q: 'When should I schedule holiday light installation in Crestview Hills?',
-        a: 'Aim for early fall. Install days usually take one working day, but open dates thin out fast as November arrives. Your removal gets scheduled during that same booking, so the display comes down in January with no reminder needed from you.',
+        a: 'Aim for early fall. Install days usually take one working day, but open dates thin out fast as November arrives, so booking ahead gets you the day you want. Your removal gets scheduled during that same booking, and the display comes down in January with no reminder needed from you.',
       },
       {
         q: 'Why have a crew hang the holiday lights on my home in Crestview Hills?',

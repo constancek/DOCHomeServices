@@ -31,7 +31,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'Owners in Deer Park get real value from a tune-up when the AC has no service record, when the deed is fresh, when water collects by the furnace, when a buzz starts outside, or when the gap between upstairs and downstairs keeps widening. There’s little point if a technician went through it last year and it cools like it should. No cooling at all, or frost on the lines, means book AC Repair. If we’ve told you the system is finished, save that money for AC Installation & Replacement. Window units can skip us. Owners can handle filters, keep vents open and keep plants off the condenser.',
+        body: 'Owners in Deer Park get real value from a tune-up when the AC has no service record, when the deed is fresh, when water collects by the furnace, when a buzz starts outside, or when the gap between upstairs and downstairs keeps widening. There’s little point if a technician went through it last year and it cools like it should. Some problems are past a tune-up: no cooling at all, or frost on the lines, means booking AC Repair, and if we’ve told you the system is finished, save that money for AC Installation & Replacement. Window units can skip us. Between visits, owners can handle filters, keep vents open and keep plants off the condenser.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Deer Park',

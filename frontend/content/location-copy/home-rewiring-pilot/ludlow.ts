@@ -31,11 +31,11 @@ export const ludlow: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Ludlow',
-        body: 'The test results, not the year a house went up, draw the line here. Partial work in Ludlow might be one parlor, a few runs that fail testing, fresh lines for a kitchen, or grounded receptacles where two-slot ones sit. If knob-and-tube or the original cable reaches every floor, we write a whole-house figure beside the partial one, which includes replacement breakers, circuits evened out and a bigger panel if the current one is full. You pick between them. Plenty of fuse boxes sit on wiring that tests sound, and then a panel replacement alone may do. Before phoning, reset any tripped GFCI and see if the breaker stays put.',
+        body: 'The test results, not the year a house went up, draw the line here. Partial work in Ludlow might be one parlor, a few runs that fail testing, fresh lines for a kitchen, or grounded receptacles where two-slot ones sit. If knob-and-tube or the original cable reaches every floor, we write a whole-house figure beside the partial one, which includes replacement breakers, circuits evened out and a bigger panel if the current one is full, and you pick between them. Testing can also point the other way, since plenty of fuse boxes sit on wiring that tests sound, and then a panel replacement alone may do. If the trouble is a dead circuit, reset any tripped GFCI before phoning and see if the breaker stays put.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Ludlow',
-        body: 'Most families stay put in the house while we work in Ludlow. The crew handles a room or two, then moves on, and you hear about each shutoff before it happens. The signed scope pinpoints which plaster walls and ceilings get opened. We get the permit and the inspection lined up. Where a whole-house rewire brings a new service, Duke Energy Kentucky owns the meter and service line, and we deal with them directly.',
+        body: 'Most families stay put in the house while we work in Ludlow. The crew handles a room or two, then moves on, and you hear about each shutoff before it happens. The signed scope pinpoints which plaster walls and ceilings get opened, and we line up the permit and the inspection. Where a whole-house rewire brings a new service, Duke Energy Kentucky owns the meter and service line, and we deal with them directly.',
       },
     ],
     whyTitle: 'Why Homeowners in Ludlow Choose Us for Home Rewiring',

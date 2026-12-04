@@ -4,7 +4,7 @@ export const lincolnHeights: LocationServiceCopy = {
   localParagraph:
     'Lincoln Heights is mostly a renters’ village, so this page is written for property owners, landlords and managers, and for the tenants who spot the leak first. Around three households in four rent, Census figures show, a third of the units sit in buildings of five or more, and the middle home dates from 1973. Tenants should alert management right away and close the fixture valve if water spreads. For owners, we stop the flow before anything else and agree a fixed price before repairs.',
   emergencyParagraph:
-    'Upstairs in a fourplex, a split line rains into the flat below, and sewage welling into a ground-floor tub puts the youngsters living there at risk. Both get worse by the hour. Pipe in a cold outside wall can crack below freezing. Owners and managers get a plumber the same day on most calls, Sundays included.',
+    'Upstairs in a fourplex, a split line rains into the flat below, and sewage welling into a ground-floor tub puts the youngsters living there at risk; both get worse by the hour. Cold adds its own trouble, since pipe in an outside wall can crack below freezing. Owners and managers get a plumber the same day on most calls, Sundays included.',
   commonIntro:
     'Across the small apartment buildings, fourplexes and houses of Lincoln Heights, these four calls come in most:',
   localFaqs: [
@@ -29,15 +29,15 @@ export const lincolnHeights: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Burst Pipes and Emergency Plumbing Repair in Lincoln Heights',
-        body: 'Since much of the housing in Lincoln Heights is from 1960 to 1979, so the burst lines we repair are usually original supply runs with worn joints, or pipe along a cold exterior wall that froze in a bitter stretch of weather. In a multi-unit building, that leak doesn’t stay put. It drops through to the tenant below, damaging ceilings, flooring and light fixtures, and left alone it can bring mold. Our plumber shuts off the supply, reaches the break, rebuilds or replaces that run, runs the water to prove it’s sound and gives the owner tips to stop a repeat.',
+        body: 'Much of the housing in Lincoln Heights is from 1960 to 1979, so the burst lines we repair are usually original supply runs with worn joints, or pipe along a cold exterior wall that froze in a bitter stretch of weather. In a multi-unit building, that leak doesn’t stay put. It drops through to the tenant below, damaging ceilings, flooring and light fixtures, and left alone it can bring mold. Our plumber shuts off the supply, reaches the break, rebuilds or replaces that run, runs the water to prove it’s sound and gives the owner tips to stop a repeat.',
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Lincoln Heights',
-        body: 'Ground-floor tenants are the ones who suffer when a stack plugs, because waste from the floors above surfaces in their tub and sink, and that’s the backup we drop everything for in Lincoln Heights. In a single house, a toilet, shower and kitchen sink choking together means a stopped main, which our plumber augers open and scopes with a camera if it plugs again. One heater often serves a whole fourplex, so a tank that springs a leak leaves every unit cold, and we mend or swap it, frequently by evening. Runaway toilets get sorted as well, making things safe before the permanent repair.',
+        body: 'Ground-floor tenants are the ones who suffer when a stack plugs, because waste from the floors above surfaces in their tub and sink, and that’s the backup we drop everything for in Lincoln Heights. In a single house, a toilet, shower and kitchen sink choking together means a stopped main, which our plumber augers open and scopes with a camera if it plugs again. One heater often serves a whole fourplex, so a tank that springs a leak leaves every unit cold, and we mend or swap it, frequently by evening. Runaway toilets get sorted as well, and in every case we make things safe first, then price the permanent repair.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Lincoln Heights',
-        body: 'Renters can turn the small handle behind the toilet or under the sink that feeds the leak, then let the landlord know without delay. An owner on site should find the main, usually beside the heater or where the service pipe comes in. Hold off flushing upstairs, and make sure kids and pets stay off any spot that sewage has reached. If you smell gas, everybody goes outdoors before phoning the gas utility or 911. We coach you meanwhile.',
+        body: 'Renters can turn the small handle behind the toilet or under the sink that feeds the leak, then let the landlord know without delay. An owner on site should find the main, usually beside the heater or where the service pipe comes in. Hold off flushing upstairs, and make sure kids and pets stay off any spot that sewage has reached. If you smell gas, everybody goes outdoors before phoning the gas utility or 911. While our plumber is on the way, we can talk you through any of these steps by phone.',
       },
     ],
     whyTitle: 'Why Landlords and Property Owners in Lincoln Heights Call Us for Emergency Plumbing',

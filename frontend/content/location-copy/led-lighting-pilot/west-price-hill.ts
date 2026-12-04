@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const westPriceHill: LocationServiceCopy = {
   localParagraph:
-    'Ask around West Price Hill and the LED job people want most is a basement they can see in. Over a third of homes date from 1939 or earlier, Census figures show, with nearly half more from 1940 through 1969 and about half the households renting. Pre-war houses along Glenway and Sunset tend to hold onto rotary dimmers and period fittings. Postwar houses off Rapid Run usually give the basement, garage and kitchen one ceiling fixture apiece. We test fixtures, dimmers and wiring and quote before work.',
+    'Ask around West Price Hill and the LED job people want most is a basement they can see in. Over a third of homes date from 1939 or earlier, Census figures show, with nearly half more from 1940 through 1969 and about half the households renting. Each era left its own lighting behind. Pre-war houses along Glenway and Sunset tend to hold onto rotary dimmers and period fittings, while postwar houses off Rapid Run usually give the basement, garage and kitchen one ceiling fixture apiece. We test fixtures, dimmers and wiring and quote before work.',
   commonIntro:
     'Most houses here predate 1970, and in West Price Hill, the lighting falls short in familiar places.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const westPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Switching to LED Lighting in West Price Hill',
-        body: 'In West Price Hill, the move to LED tends to start in a room that has always been short on light, often the basement, the garage or a narrow kitchen. Our visit goes room first, then fittings and where they hang, the wiring route, the install, and finally a test of the light and of the code. Diodes give off light where current crosses a semiconductor junction, with no filament to cook, so they stay cool, sip electricity and outlast older lamps, handy for the basement light nobody remembers to turn off. When a fitting dies, try a new bulb, the wall switch and the breaker.',
+        body: 'In West Price Hill, the move to LED tends to start in a room that has always been short on light, often the basement, the garage or a narrow kitchen. Diodes give off light where current crosses a semiconductor junction, with no filament to cook, so they stay cool, sip electricity and outlast older lamps, which suits the basement light nobody remembers to turn off. Our visit goes room first, then fittings and where they hang, the wiring route, the install, and finally a test of the light and of the code. If a fitting dies before we get there, try a new bulb, the wall switch and the breaker.',
       },
       {
         title: 'LED Wiring, Dimmers and Circuits in West Price Hill',
-        body: 'Many older houses in West Price Hill need cable or switches renewed before diode lamps go up. The rotary dimmers in those houses were sized for filament bulbs and their heavy pull, so diodes on them hum or waver, and one built for LED settles them in a short visit. Worn fittings get replaced, and any connection we touch is left to current code. A brighter basement or garage may call for a new circuit, while cabinet strips and fresh cans need cable runs. Inspections Bureau, Inc. (IBI) does electrical permit review and inspection for the city, so we file there when required. You approve the price first.',
+        body: 'Many older houses in West Price Hill need cable or switches renewed before diode lamps go up. The rotary dimmers in those houses were sized for filament bulbs and their heavy pull, so diodes on them hum or waver, and one built for LED settles them in a short visit. Worn fittings get replaced, and any connection we touch is left to current code. A brighter basement or garage may call for a new circuit, while cabinet strips and fresh cans need cable runs. Inspections Bureau, Inc. (IBI) does electrical permit review and inspection for the city, so we file there when required, and you approve the price before any of it starts.',
       },
       {
         title: 'LED Color Temperature by Room in West Price Hill',
-        body: 'Cold light at 4000K and above picks out detail on a basement bench or in a garage in West Price Hill, but it makes a living room feel like an office. A kitchen or bath reads well at 3000K, and over the counter a high-CRI lamp stops supper from looking grey. Bedrooms and the front room are cosier in amber. Dimmers rated for LED help the family room wind down at night.',
+        body: 'Cold light at 4000K and above picks out detail on a basement bench or in a garage in West Price Hill, but it makes a living room feel like an office. A kitchen or bath reads well at 3000K, and over the counter a high-CRI lamp stops supper from looking gray. Bedrooms and the front room are cozier in amber, and dimmers rated for LED help the family room wind down at night.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in West Price Hill Choose Us for LED Lighting',
@@ -44,7 +44,7 @@ export const westPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does LED lighting cost for a house in West Price Hill?',
-        a: 'Labour and wiring make up most of it, since fittings themselves no longer cost much. Cans, cabinet strips, an extra circuit or worn-out dimmers take the hours. Before starting we name one flat number, which rises or falls with the number of fittings, the fiddliness of the install and the lighting type. Financing is open to qualifying homeowners.',
+        a: 'Labor and wiring make up most of it, since fittings themselves no longer cost much; it’s the cans, cabinet strips, an extra circuit or worn-out dimmers that take the hours. Before starting we name one flat number, which rises or falls with the number of fittings, the fiddliness of the install and the lighting type. Financing is open to qualifying homeowners.',
       },
       {
         q: 'Why do diode bulbs buzz in a house built before the war?',

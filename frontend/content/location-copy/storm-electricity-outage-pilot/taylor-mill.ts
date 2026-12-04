@@ -4,7 +4,7 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'If yours is the one house in Taylor Mill still dark after a storm, the damage almost surely sits on equipment you own, and we repair it, arrange the inspection and set up the reconnect. Four in five homes here are detached, with a median build year of 1975, Census figures show. Many still use older masts, service cable and panels, so a limb on the drop can cause more than the visible harm. We take pictures and quote before work.',
   emergencyParagraph:
-    'A storm outage takes heat or cooling and the sump pump offline in Taylor Mill, often while rain keeps falling. Downed lines are 911’s business and your utility’s, ahead of ours. Our phones light up the next morning, but most homes in Taylor Mill still see one of us before the day is done, weekends too.',
+    'A storm outage takes heat or cooling and the sump pump offline in Taylor Mill, often while rain keeps falling, so water can rise in the basement. If lines are down, that’s 911’s business and your utility’s, ahead of ours. Once their side is clear, call us for the damage on your end: our phones light up the next morning, but most homes in Taylor Mill still see one of us before the day is done, weekends too.',
   commonIntro:
     'Most jobs here are detached houses built between the 1940s and the 1990s, and these storm repairs come up again and again in Taylor Mill:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const taylorMill: LocationServiceCopy = {
     },
     {
       q: 'What should I do if the house I rent in Taylor Mill is still dark after a storm?',
-      a: 'Let your landlord know quickly and in writing, attaching photos of the meter or mast if you can take them from a safe spot. The owner arranges the repair and calls us. Meanwhile, run any generator outdoors with cords going straight to the appliances you need.',
+      a: 'Let your landlord know quickly and in writing, attaching photos of the meter or mast if you can take them from a safe spot, since the owner is the one who arranges the repair and calls us. While you wait, run any generator outdoors with cords going straight to the appliances you need.',
     },
   ],
   overrides: {
@@ -46,11 +46,11 @@ export const taylorMill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'Why is my house in Taylor Mill still out when the street has power?',
-        a: 'Your utility looks after its own lines and goes no further than the meter. A meter box hanging off the house or a crooked mast is left dead until a licensed electrician rebuilds it and the work clears inspection.',
+        a: 'Your utility looks after its own lines and goes no further than the meter, so when the street comes back, damage on the house side stays dark. A meter box hanging off the house or a crooked mast is left dead until a licensed electrician rebuilds it and the work clears inspection.',
       },
       {
         q: 'What does my insurance company need after storm damage in Taylor Mill?',
-        a: 'Homeowner-side storm damage goes through your own insurance company rather than the utility. Adjusters typically ask for photos of the damage as found and an itemised invoice. We shoot pictures before touching anything and list each part and the labour. Financing is there for qualifying homeowners.',
+        a: 'Homeowner-side storm damage goes through your own insurance company rather than the utility, and adjusters typically ask for photos of the damage as found and an itemized invoice. We cover both, shooting pictures before touching anything and listing each part and the labor on the bill. Financing is there for qualifying homeowners.',
       },
       {
         q: 'How fast can an electrician come to Taylor Mill after a storm?',

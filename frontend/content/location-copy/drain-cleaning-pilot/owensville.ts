@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const owensville: LocationServiceCopy = {
   localParagraph:
-    'Owensville sits in Stonelick Township, and its houses mostly went up after the war, so a slow drain here is rarely about century-old iron. More often it’s a kitchen run gummed with bacon fat, or a lateral crossing a backyard where a tree has had decades to send roots toward it. Census figures give a median build year of 1974. Renters outnumber owners, and small apartment blocks are common, so tenants flag clogs to their landlord. Nobody snakes anything until the owner has okayed a fixed price.',
+    'Owensville sits in Stonelick Township, and its houses mostly went up after the war, so a slow drain here is rarely about century-old iron. Census figures give a median build year of 1974. More often the trouble is a kitchen run gummed with bacon fat, or a lateral crossing a backyard where a tree has had decades to send roots toward it. Who books the work matters here too, because renters outnumber owners and small apartment blocks are common, so tenants flag clogs to their landlord, and nobody snakes anything until the owner has okayed a fixed price.',
   emergencyParagraph:
-    'Raw sewage on a basement floor or in a bathtub carries germs that can make toddlers sick fast, and the same goes for anyone fighting an illness that weakens the body’s defenses. Drywall wicks it up while you wait. Leave the toilet, washer and dishwasher alone for now. Same-day clearing is the norm with us, Saturdays and Sundays too.',
+    'Raw sewage on a basement floor or in a bathtub carries germs that can make toddlers sick fast, and the same goes for anyone fighting an illness that weakens the body’s defenses. The longer it sits, the more the drywall wicks it up. Until the line is clear, leave the toilet, washer and dishwasher alone, since whatever they send down comes back up. Same-day clearing is the norm with us, Saturdays and Sundays too.',
   commonIntro:
     'Post-war houses and apartment blocks around Owensville tend to announce trouble in a few ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const owensville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Owensville',
-        body: 'Grease is the big one in Owensville. Pan drippings and disposal slurry cool inside the kitchen run and set like candle wax, and each meal adds a layer. Bathrooms lose the fight to hair and soap film, quicker when a crowd of roommates shares one shower. Toilets choke on wipes. Once the toilet bubbles while a sink empties, or two fixtures stall together, the blockage has moved down into the main line that collects everything. A quick tug of hair from a shower strainer and a few plunger strokes are worth doing first. Our cleaning scrapes out the whole waxy ring, so water moves at full speed again.',
+        body: 'Grease is the big one in Owensville. Pan drippings and disposal slurry cool inside the kitchen run and set like candle wax, and each meal adds a layer. Bathrooms lose the fight to hair and soap film, quicker when a crowd of roommates shares one shower, and toilets choke on wipes. Once the toilet bubbles while a sink empties, or two fixtures stall together, the blockage has moved down into the main line that collects everything. While it’s still a single slow drain, a quick tug of hair from a shower strainer and a few plunger strokes are worth doing first. When they don’t clear it, our cleaning scrapes out the whole waxy ring, so water moves at full speed again.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Owensville',
@@ -50,7 +50,7 @@ export const owensville: LocationServiceCopy = {
       },
       {
         q: 'Is a yearly drain cleaning worth it for a house in Owensville?',
-        a: 'For most homes, about once a year is the right rhythm. Go sooner if a big tree shades the lateral, the household is large, the plumbing is original, or this is the third clog since spring. We can pencil in an optional reminder after the first visit.',
+        a: 'For most homes, about once a year is the right rhythm. Some houses clog faster, though, so go sooner if a big tree shades the lateral, the household is large, the plumbing is original, or this is the third clog since spring. If a yearly cleaning suits your house, we can pencil in an optional reminder after the first visit.',
       },
       {
         q: 'Why would the same sink stop up again soon after a clearing in Owensville?',

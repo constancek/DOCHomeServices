@@ -31,7 +31,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Dry Run',
-        body: 'A garage room alone takes single-zone, one wall unit matched to one outside unit. Add the basement and the two can share an outside unit as multi-zone. We size every room by its own heat load, worked out for a Cincinnati July, since an oversized wall unit kicks on and off and leaves the air sticky. The wall units go high. Outside, the unit gets a level pad away from shrubs, and its location may have to honor the setbacks on the township site plan. Copper and drain pass through a modest hole under a trim cover, and the system runs on a breaker of its own.',
+        body: 'A garage room alone takes single-zone, one wall unit matched to one outside unit. Add the basement and the two can share an outside unit as multi-zone. We size every room by its own heat load, worked out for a Cincinnati July, since an oversized wall unit kicks on and off and leaves the air sticky. Inside, the wall units go high on the wall. Outside, the unit gets a level pad away from shrubs, and its location may have to honor the setbacks on the township site plan. Between the two, copper and drain pass through a modest hole under a trim cover, and the system runs on a breaker of its own.',
       },
       {
         title: 'Financing a Mini-Split in Dry Run',
@@ -44,7 +44,7 @@ export const dryRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a ductless install cost in Dry Run?',
-        a: 'The price is one flat number, written after we see the room and accepted by you before anything starts. Extra wall units, more zones, a longer tubing run, a new breaker and the outside unit’s mount each push it up or down. Financing is there if you’d like it.',
+        a: 'The price is one flat number, written after we see the room and accepted by you before anything starts. What goes into it is the setup itself: extra wall units, more zones, a longer tubing run, a new breaker and the outside unit’s mount each push it up or down. Financing is there if you’d like to spread that number out.',
       },
       {
         q: 'How long does a mini-split install take in Dry Run?',

@@ -27,15 +27,15 @@ export const bridgetown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Bridgetown',
-        body: 'If your kitchen counters sit in shadow, a hallway relies on one small globe or the living room needs three lamps to read by, the room needs a plan before it needs holes. Spacing is where these jobs go right or wrong. Gaps that are too wide leave dark stripes, and lights bunched together wash the room out. We put light where you cook, sit and walk. The visit covers the room and the framing, the layout, the right housing, the wiring, the install and a final test. A light already acting up may need only a fresh bulb, so try that first.',
+        body: 'If your kitchen counters sit in shadow, a hallway relies on one small globe or the living room needs three lamps to read by, the room needs a plan before it needs holes. Spacing is where these jobs go right or wrong. Gaps that are too wide leave dark stripes, and lights bunched together wash the room out, so we put light where you cook, sit and walk. The visit covers the room and the framing, the layout, the right housing, the wiring, the install and a final test. If a light you already have is acting up, it may need only a fresh bulb, so try that first.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Bridgetown',
-        body: 'The attic over a 1960s house in Green Township often holds a few layers of insulation, so every housing up there is one rated for contact with it. A garage ceiling with a bedroom on top tends to be fire-rated, and it isn’t opened until we have a way to keep that rating. Count on a new circuit, or a check that the current one can take the added lights, and on the wiring already in the walls being left as it was. Bare basement joists or a gutted kitchen wire up quickly. A finished ceiling gets a few small, careful cuts, and we take care of the permit.',
+        body: 'The attic over a 1960s house in Green Township often holds a few layers of insulation, so every housing up there is one rated for contact with it. A garage ceiling with a bedroom on top tends to be fire-rated, and it isn’t opened until we have a way to keep that rating. Count on a new circuit, or a check that the current one can take the added lights, and on the wiring already in the walls being left as it was. How the work goes depends on what’s open: bare basement joists or a gutted kitchen wire up quickly, while a finished ceiling gets a few small, careful cuts. Either way, we take care of the permit.',
       },
       {
         title: 'LED Recessed Lighting by Room in Bridgetown',
-        body: 'Basement rec rooms are where LED recessed lights earn their keep here, since a low ceiling with flush cans feels taller than one with a hanging fixture. In the kitchen, they put light right where you chop and stir. Bathrooms take fixtures made for damp spaces. Hallways get light along the whole run. They also last for years and draw less power than the old incandescent bulbs did.',
+        body: 'Basement rec rooms are where LED recessed lights earn their keep here, since a low ceiling with flush cans feels taller than one with a hanging fixture. They work just as hard upstairs. In the kitchen they put light right where you chop and stir, bathrooms take fixtures made for damp spaces, and hallways get light along the whole run. Wherever they go, they last for years and draw less power than the old incandescent bulbs did.',
       },
     ],
     whyTitle: 'Why Homeowners in Bridgetown Choose Us for Recessed Lighting',

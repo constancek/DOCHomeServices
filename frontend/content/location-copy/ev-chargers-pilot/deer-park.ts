@@ -27,7 +27,7 @@ export const deerPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Deer Park',
-        body: 'With Level 2 on the wall, charging becomes part of the evening routine in Deer Park. Plug in after dinner, and by morning the battery is topped up, far faster than a household outlet manages, so each charge gives you more range and less downtime. You pick the hours, and since many utilities charge less overnight, home charging can come in under public station prices. In houses mostly built before 1960, the breaker, the wire and the ground connection all need to be right, because a long charge exposes weak joints. Done properly, it’s a feature buyers will look for.',
+        body: 'With Level 2 on the wall, charging becomes part of the evening routine in Deer Park. Plug in after dinner, and by morning the battery is topped up, far faster than a household outlet manages, so each charge gives you more range and less downtime. You pick the hours, and since many utilities charge less overnight, home charging can come in under public station prices. That convenience depends on the wiring behind it. In houses mostly built before 1960, the breaker, the wire and the ground connection all need to be right, because a long charge exposes weak joints. Done properly, the charger becomes a feature buyers will look for.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Deer Park',

@@ -29,11 +29,11 @@ export const northBend: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'The remote needs live batteries and cool or dry mode, not fan. Both the panel breaker and the pull-out disconnect outside have to be on. Pop the head’s cover and wash its filters, then dry them. Rake grass and leaves off the outdoor unit. When a storm drops the power, give the system a short rest with the breaker off before switching back. If it comes back to life, no service call is needed. Call us for a dripping head, frost on the copper in July, a code that returns or a rattle. We diagnose, quote, then test the whole system.',
+        body: 'Start with the remote, which needs live batteries and cool or dry mode, not fan. Both the panel breaker and the pull-out disconnect outside have to be on. Then pop the head’s cover, wash its filters and dry them, and rake grass and leaves off the outdoor unit. When a storm drops the power, give the system a short rest with the breaker off before switching back, and if it comes back to life, no service call is needed. Call us for a dripping head, frost on the copper in July, a code that returns or a rattle, and we’ll diagnose it, quote the fix, then test the whole system.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in North Bend',
-        body: 'Judge the equipment, not the deed. Many homes in the village were built since 1980, so their mini-splits are often fairly young, and a leaking flare fitting, a fan motor, a sensor or a blocked condensate drain is a fix we quote and finish. The decision shifts when the compressor dies, the indoor coil leaks, the board is out of production, or the unit keeps failing. A flooded outdoor unit may fall there too. We write up the repair and the replacement so you can compare. A replacement goes to our Mini-Split Installation team, and we pull the permit where one is needed.',
+        body: 'Judge the equipment, not the deed. Many homes in the village were built since 1980, so their mini-splits are often fairly young, and a leaking flare fitting, a fan motor, a sensor or a blocked condensate drain is a fix we quote and finish. The decision shifts when the compressor dies, the indoor coil leaks, the board is out of production, or the unit keeps failing, and a flooded outdoor unit may fall there too. In those cases we write up the repair and the replacement so you can compare them. If you choose replacement, it goes to our Mini-Split Installation team, and we pull the permit where one is needed.',
       },
     ],
     whyTitle: 'Why Homeowners in North Bend Choose Us for Mini-Split Repair',
@@ -42,7 +42,7 @@ export const northBend: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is mini-split repair priced in North Bend?',
-        a: 'By the fault, the part and how hard the equipment is to reach. An outdoor unit on a steep slope or a head two floors up adds labor. We read the error code, find the cause and give you one flat price. You decide before anything is replaced.',
+        a: 'Pricing comes down to the fault, the part and how hard the equipment is to reach, since an outdoor unit on a steep slope or a head two floors up adds labor. We read the error code and find the cause, and only then give you one flat price, so you decide before anything is replaced.',
       },
       {
         q: 'Should I fix an aging mini-split in North Bend or buy new?',

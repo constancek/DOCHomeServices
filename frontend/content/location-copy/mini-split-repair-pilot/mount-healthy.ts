@@ -4,7 +4,7 @@ export const mountHealthy: LocationServiceCopy = {
   localParagraph:
     'Census figures put the median home in Mount Healthy at 1956, and 29.3% are older than 1940. Those older houses got their ductless heads late, in an upstairs bedroom or a closed-in porch the furnace never warmed, while the outdoor unit ended up in whatever strip of side yard was left. Half the homes are rented, the larger complexes included, so a landlord or leasing office signs off on most repairs. You’ll hear exactly what broke, and the cost, before any work begins.',
   emergencyParagraph:
-    'A typical summer here has about 21 days at 90F or hotter, per National Weather Service numbers, and the upstairs bedroom goes first when its head quits. That hits older people, infants and anyone with breathing trouble. A wet floor or a burning smell means kill the breaker. We come the same day on most calls, weekends included.',
+    'A typical summer here has about 21 days at 90F or hotter, per National Weather Service numbers, and the upstairs bedroom goes first when its head quits, which hits older people, infants and anyone with breathing trouble hardest. If you find a wet floor or smell burning, kill the breaker before anything else. We come the same day on most calls, weekends included.',
   commonIntro:
     'In Mount Healthy, ductless work divides between older houses with added heads and rented apartments. These four come up the most.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountHealthy: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'A moment with the remote saves a visit. Flat batteries, or a mode left on fan, give you air that neither cools nor heats, so pick cool, heat or dry. Look for a flipped breaker, and check that the disconnect next to the outdoor unit hasn’t been tugged loose. The screens under the head’s lid rinse clean in a sink and must dry before going back. A power blip can scramble the controls, and a brief rest at the breaker sorts it. A drip, ice on the outdoor unit in July, a stalled fan or a code that won’t clear means book us. We find it, quote it and test.',
+        body: 'A moment with the remote saves a visit. Flat batteries, or a mode left on fan, give you air that neither cools nor heats, so pick cool, heat or dry. Next, look for a flipped breaker, and check that the disconnect next to the outdoor unit hasn’t been tugged loose. If airflow seems weak, the screens under the head’s lid rinse clean in a sink and must dry before going back. A power blip can scramble the controls, and a brief rest at the breaker sorts it. Past those checks, a drip, ice on the outdoor unit in July, a stalled fan or a code that won’t clear means it is time to book us, and we find the fault, quote it and test the repair.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Mount Healthy',
@@ -38,7 +38,7 @@ export const mountHealthy: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Healthy Choose Us for Mini-Split Repair',
     whyParagraph:
-      'Porch heads in old houses and wall units in big complexes keep us busy in Mount Healthy. Each tech is screened and drug-tested before hire, and if a repair isn’t right, we make it right or you don’t pay.',
+      'Porch heads in old houses and wall units in big complexes keep us busy in Mount Healthy. Each tech who works on them is screened and drug-tested before hire, and if a repair isn’t right, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much will a mini-split repair in Mount Healthy run?',

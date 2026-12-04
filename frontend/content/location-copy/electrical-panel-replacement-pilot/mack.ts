@@ -37,7 +37,7 @@ export const mack: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Mack',
-        body: 'Capacity is worked out from the house’s current load plus what you’re adding, a charger, hot tub or heat pump, not simply matched to the old panel. Work on the meter base or the line from the street widens the job, and it shows on the quote before you say yes. Duke Energy disconnects the power for the swap and reconnects it after. Permit and inspection are part of what we handle.',
+        body: 'Capacity is worked out from the house’s current load plus what you’re adding, whether a charger, hot tub or heat pump, rather than simply matched to the old panel. Sometimes the meter base or the line from the street needs work too, which widens the job, and when it does, that shows on the quote before you say yes. On the day of the swap, Duke Energy disconnects the power and reconnects it after, and the permit and inspection are part of what we handle.',
       },
     ],
     whyTitle: 'Why Homeowners in Mack Choose Us for Electrical Panel Replacement',

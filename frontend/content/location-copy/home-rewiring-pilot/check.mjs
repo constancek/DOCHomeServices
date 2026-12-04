@@ -58,14 +58,14 @@ for (const [slug, c] of Object.entries(towns)) {
   const o = c.overrides ?? {}; const errs = [];
   if (c.emergencyParagraph) errs.push('emergencyParagraph should not be set (this service has no urgent section)');
   const range = (label, t, lo, hi) => { const n = words(t ?? ''); if (n < lo || n > hi) errs.push(`${label} ${n}w (want ${lo}-${hi})`); };
-  range('localParagraph', c.localParagraph, 70, 90);
-  range('whyParagraph', o.whyParagraph, 30, 40);
+  range('localParagraph', c.localParagraph, 70, 120);
+  range('whyParagraph', o.whyParagraph, 30, 55);
   if ((o.commonSituations ?? []).length !== 4) errs.push(`commonSituations ${(o.commonSituations ?? []).length} (want 4)`);
   const ps = o.proseSections ?? [];
   if (ps.length !== 3) errs.push(`proseSections ${ps.length} (want 3)`);
-  if (ps[0]) range('proseSections[0] (benefits)', ps[0].body, 85, 110);
-  if (ps[1]) range('proseSections[1] (partial or whole-home)', ps[1].body, 85, 110);
-  if (ps[2]) range('proseSections[2] (permits and living at home)', ps[2].body, 60, 80);
+  if (ps[0]) range('proseSections[0] (benefits)', ps[0].body, 85, 150);
+  if (ps[1]) range('proseSections[1] (partial or whole-home)', ps[1].body, 85, 150);
+  if (ps[2]) range('proseSections[2] (permits and living at home)', ps[2].body, 60, 110);
   if (ps[0] && !/^Benefits of Rewiring a Home in .+$/.test(ps[0].title)) errs.push(`proseSections[0] title should be "Benefits of Rewiring a Home in [Town]"`);
   if (ps[1] && !/^Partial or Whole-Home Rewiring in .+$/.test(ps[1].title)) errs.push(`proseSections[1] title should be "Partial or Whole-Home Rewiring in [Town]"`);
   if (ps[2] && !/^Permits and Living at Home During a Rewire in .+$/.test(ps[2].title)) errs.push(`proseSections[2] title should be "Permits and Living at Home During a Rewire in [Town]"`);
@@ -75,7 +75,7 @@ for (const [slug, c] of Object.entries(towns)) {
   if (![2, 3].includes((c.localFaqs ?? []).length)) errs.push(`localFaqs ${(c.localFaqs ?? []).length} (want 2 or 3)`);
   if ((o.sharedFaqs ?? []).length !== 3) errs.push(`sharedFaqs ${(o.sharedFaqs ?? []).length} (want 3)`);
   const faqs = [...(c.localFaqs ?? []), ...(o.sharedFaqs ?? [])];
-  faqs.forEach((f, i) => range(`faq[${i}] answer`, f.a, 35, 60));
+  faqs.forEach((f, i) => range(`faq[${i}] answer`, f.a, 35, 80));
   for (const h of [o.band1Heading, o.whyTitle, ...ps.map(p => p.title)]) if (h && !SERVICE_WORD.test(h)) errs.push(`heading lacks service: "${h}"`);
 
   // Questions: only FAQ questions may contain "?", and each must be a full

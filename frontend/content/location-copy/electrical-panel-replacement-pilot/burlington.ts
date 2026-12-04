@@ -4,7 +4,7 @@ export const burlington: LocationServiceCopy = {
   localParagraph:
     'Houses in Burlington are mostly young, with a median year built of 1998 in Census figures, so panels rarely wear out here. They fill up. About six in ten homes heat with electricity, which takes a big share of the panel before a car charger or hot tub arrives, and that’s when breakers start tripping or slots run out. We inspect the panel, breakers, feeders and meter base, say plainly when one added circuit will do, and set a price before any work.',
   emergencyParagraph:
-    'A box that’s hot, buzzing, sparking or marked with scorch, a smell of hot plastic, or a breaker that won’t survive a reset gets a same-day visit, weekends included. Stay clear of a soaked panel. Turn that breaker off only with dry hands and a cool box. Smoke or fire means getting the family out and dialing 911.',
+    'A box that’s hot, buzzing, sparking or marked with scorch, a smell of hot plastic, or a breaker that won’t survive a reset gets a same-day visit, weekends included. Until we arrive, stay clear of a soaked panel, and turn the breaker off only if your hands are dry and the box is cool. If there is smoke or fire, get the family out and dial 911.',
   commonIntro:
     'In the subdivisions and apartment complexes of Burlington, panel calls usually come down to one of these:',
   localFaqs: [
@@ -33,16 +33,16 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Burlington',
-        body: 'In houses this young, fixing one part is the usual outcome. If it’s a single breaker that quit, a lug that backed off or got hot, or a lone circuit with a short, that piece gets replaced and the box stays. If the panel is out of positions for what you’re adding, has scorch or heat marks, or comes from a maker whose parts have dried up, a new panel goes on the quote beside the repair, and you decide. Before calling, flip the tripped breaker off and on to see if it holds, and press reset on garage, kitchen, bath and exterior GFCI outlets, as one can kill several.',
+        body: 'In houses this young, fixing one part is the usual outcome. If it’s a single breaker that quit, a lug that backed off or got hot, or a lone circuit with a short, that piece gets replaced and the box stays. If the panel is out of positions for what you’re adding, has scorch or heat marks, or comes from a maker whose parts have dried up, a new panel goes on the quote beside the repair, and you decide between them. A couple of checks before you call can narrow down which case you have: flip the tripped breaker off and on to see if it holds, and press reset on the garage, kitchen, bath and exterior GFCI outlets, since one tripped GFCI can kill several outlets at once.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Burlington',
-        body: 'Sizing starts with a load count that includes the electric heat, then adds the charger, tub or addition on your list. The old panel’s rating doesn’t set the new one. A meter base or service line that needs upgrading changes the scope, and you’ll know why before agreeing. Whichever utility serves your street pulls the power for the swap and puts it back afterward. Permit and inspection are part of our job.',
+        body: 'Sizing starts with a load count that includes the electric heat, then adds the charger, tub or addition on your list, because the old panel’s rating doesn’t set the new one. If a meter base or service line needs upgrading, that changes the scope, and you’ll know why before agreeing. Whichever utility serves your street pulls the power for the swap and puts it back afterward, while the permit and inspection are part of our job.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Electrical Panel Replacement',
     whyParagraph:
-      'Garages, finished lower levels and electric heat are what we plan around in Burlington and the rest of Boone County. Every electrician carries a license and insurance, and you okay a flat quote before work.',
+      'Garages, finished lower levels and electric heat are what we plan around in Burlington and the rest of Boone County, since each one adds load the new panel has to carry. Every electrician carries a license and insurance, and you okay a flat quote before work starts.',
     sharedFaqs: [
       {
         q: 'How much is a new electrical panel in Burlington?',
@@ -50,7 +50,7 @@ export const burlington: LocationServiceCopy = {
       },
       {
         q: 'What are the warning signs a panel in Burlington needs replacing?',
-        a: 'Breakers that trip a lot, especially on cold days with the electric heat running, lights that dim when the heat or air conditioner starts, a burning smell, a warm breaker, or equipment short on power. A full panel with nowhere to add a circuit is the other one we see.',
+        a: 'The usual signs are breakers that trip a lot, especially on cold days with the electric heat running, lights that dim when the heat or air conditioner starts, a burning smell, a warm breaker, or equipment short on power. The other one we see is a full panel with nowhere to add a circuit.',
       },
       {
         q: 'Can I put in a new panel myself in Burlington?',

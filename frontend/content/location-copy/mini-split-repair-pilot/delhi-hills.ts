@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Delhi Hills is detached houses on a bluff, many built in the 1960s and 1970s, and Census figures show electricity heats 48.5% of them. In homes heated that way, a mini-split often does winter duty, warming a sunroom, a lower level the family finished, or a bedroom above the garage. Most were added after the house was built, and on sloped lots the outdoor unit may stand on a bracket or a pad cut into the hillside. We find what failed, and you approve the cost first.',
   emergencyParagraph:
-    'Where a ductless head is a room’s only heat, losing it on a January night near 23F (the National Weather Service normal) turns the room cold fast. Keep a baby, an older relative or anyone sick elsewhere. Pouring water, a burning smell or a double trip means that breaker goes off. Same-day visits happen on most calls, weekends too.',
+    'Where a ductless head is a room’s only heat, losing it on a January night near 23F (the National Weather Service normal) turns the room cold fast, so move a baby, an older relative or anyone sick to a warmer room. If water is pouring, you smell burning or the breaker trips twice, switch that breaker off and leave it. Same-day visits happen on most calls, weekends too.',
   commonIntro:
     'Here the ductless systems pull double duty, heating rooms in winter and cooling them in summer. The faults that bring us out most:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Look at the remote first. Weak batteries or a fan setting will stop it, and it should read cool, heat or dry. Then check the panel breaker and the outdoor disconnect. Washable screens sit under the head’s front lid; run them under a tap and let them dry. Blown leaves and drifted snow pile against outdoor units on these slopes, so clear them. A breaker cycle after an outage resets most boards. We’re needed for drips, ice that stays, an outdoor fan that won’t spin, a musty odor or a code that comes back. The technician reads the code, prices the fix and runs every head.',
+        body: 'Look at the remote first, since weak batteries or a fan setting will stop the system, and it should read cool, heat or dry. Then check the panel breaker and the outdoor disconnect. Washable screens sit under the head’s front lid, so run them under a tap and let them dry. Outside, blown leaves and drifted snow pile against units on these slopes, so clear them away, and after an outage a breaker cycle resets most boards. Past those checks, we’re needed for drips, ice that stays, an outdoor fan that won’t spin, a musty odor or a code that comes back, and the technician reads the code, prices the fix and runs every head.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Delhi Hills',
-        body: 'Plenty of houses here went up around 1971, but the ductless unit bolted to one may be a fraction of that age, so read its label. Worth repairing are a seeping flare nut, a weak fan motor, a thermistor reading wrong, a drain or pump choked with sludge, a coil caked in dust, or a board still in the catalog. A dead compressor or an evaporator that leaks is where we write a replacement quote too, and so is a third failure or a part nobody stocks. When one head on a multi-zone system quits, we price both ways. You decide.',
+        body: 'Plenty of houses here went up around 1971, but the ductless unit bolted to one may be a fraction of that age, so read its label. Worth repairing are a seeping flare nut, a weak fan motor, a thermistor reading wrong, a drain or pump choked with sludge, a coil caked in dust, or a board still in the catalog. A dead compressor or an evaporator that leaks is where we write a replacement quote too, and so is a third failure or a part nobody stocks. When one head on a multi-zone system quits, we price both ways and you decide.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Mini-Split Repair',

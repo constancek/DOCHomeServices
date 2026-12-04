@@ -4,7 +4,7 @@ export const finneytown: LocationServiceCopy = {
   localParagraph:
     'Most of the pipe we replace in Finneytown is steel or iron that went in when the subdivisions were new. According to the Census, more than half the homes here date from 1940 to 1959, and close to nine in ten stand on their own, mostly with the owner living there. That generation of house got threaded galvanized water lines, which choke on their own rust, and hub-and-spigot cast-iron drains. Before a saw touches drywall, you’ll have the culprit pointed out and a fixed price on paper.',
   emergencyParagraph:
-    'Once a line splits, it won’t stop until somebody turns the main, and that valve is worth tagging now. Damp subfloor sprouts mold soon after, rough on anyone with asthma. Galvanized in an exterior wall can freeze on a bitter night. For a burst pipe in Finneytown, one of our plumbers usually arrives the same day, weekends included.',
+    'Once a line splits, water keeps coming until somebody turns the main, so that valve is worth finding and tagging now, before you need it. The damp doesn’t stay harmless either: a soaked subfloor sprouts mold soon after, which is rough on anyone with asthma. Galvanized in an exterior wall can freeze on a bitter night and start the same trouble. For a burst pipe in Finneytown, one of our plumbers usually arrives the same day, weekends included.',
   commonIntro:
     'Owners on the older blocks of Finneytown usually first notice trouble through one of these.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const finneytown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Finneytown',
-        body: 'Rust, thinning iron and cold do most of the harm here. Rust inside galvanized water lines narrows them for decades and finally weeps at a threaded nipple. Cast iron thins along the bottom of the drain, where wastewater sits, until a crack opens or scale chokes the flow. Any line tucked in an exterior wall or an unheated garage can ice up and split. Roots slipping into an old drain joint and caustic cleaners poured down a stubborn sink add to it. Patching rust is a different job from fixing a freeze split, so we sort out which one you have before quoting.',
+        body: 'Rust, thinning iron and cold do most of the harm here. Rust inside galvanized water lines narrows them for decades and finally weeps at a threaded nipple, while cast iron thins along the bottom of the drain, where wastewater sits, until a crack opens or scale chokes the flow. Cold works on a different set of pipes: any line tucked in an exterior wall or an unheated garage can ice up and split. Roots slipping into an old drain joint and caustic cleaners poured down a stubborn sink add to the wear. Patching rust is a different job from fixing a freeze split, so we sort out which one you have before quoting.',
       },
       {
         title: 'Pipe Repair or Replacement in Finneytown',

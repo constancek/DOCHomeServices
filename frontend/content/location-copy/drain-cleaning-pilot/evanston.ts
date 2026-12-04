@@ -4,7 +4,7 @@ export const evanston: LocationServiceCopy = {
   localParagraph:
     'Evanston was annexed in 1903, and nearly everything we unclog here is pre-war plumbing. Census figures put roughly seven in ten homes at 1939 or earlier. Expect a cast-iron soil stack, a grated floor drain by the laundry tubs and a lateral that roots have spent most of a century working toward. On the narrow lots around Hewitt, Dana and Clarion, three in five homes are single houses, mixed with doubles and little walk-ups, and about four in ten rent. Our flat price comes first, and so does your okay.',
   emergencyParagraph:
-    'In Evanston, a sewer backup usually shows itself at the basement floor drain first. It can make an infant or an immune-compromised adult sick, and it seeps into plaster and flooring the longer it stands. MSD asks for backups to be reported within 48 hours. Most of ours are cleared the same day, weekends included.',
+    'In Evanston, a sewer backup usually shows itself at the basement floor drain first. It can make an infant or an immune-compromised adult sick, and it seeps into plaster and flooring the longer it stands. Let MSD know as well, since they ask for backups to be reported within 48 hours. Most of ours are cleared the same day, weekends included.',
   commonIntro:
     'In the pre-war houses and doubles of Evanston, these are the signs that get us called:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Evanston',
-        body: 'In Evanston, a pre-war house routes every fixture through a cast-iron stack into one sewer, so a toilet that bubbles as the tub empties is pointing below itself. Kitchen branches clog with fat, scraps and disposal grindings. Bathroom drains collect hair and soap, and that buildup grips the rough inside of old iron. Clean the strainer, then give a slow shower a few plunges. Several drains acting up together means the lateral. Opening it fully restores flow and ends the smell that trapped debris gives off.',
+        body: 'In Evanston, a pre-war house routes every fixture through a cast-iron stack into one sewer, so a toilet that bubbles as the tub empties is pointing below itself. Kitchen branches clog with fat, scraps and disposal grindings, while bathroom drains collect hair and soap, and that buildup grips the rough inside of old iron. For one slow shower, clean the strainer and give it a few plunges. Several drains acting up together means the lateral, and opening it fully restores flow and ends the smell that trapped debris gives off.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Evanston',

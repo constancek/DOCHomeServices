@@ -12,7 +12,7 @@ export const williamsburg: LocationServiceCopy = {
     },
     {
       q: 'I rent a house in Williamsburg. Who books the AC tune-up?',
-      a: 'Your landlord, so send them a dated note about any weak cooling or moisture near the indoor unit. Under Ohio’s ORC 5321.04 (A)(4), a landlord who provides air conditioning must keep it in good and safe working order. We service air conditioners, not leases, and we take the booking from the owner.',
+      a: 'Your landlord, so send them a dated note about any weak cooling or moisture near the indoor unit. Under Ohio’s ORC 5321.04 (A)(4), a landlord who provides air conditioning must keep it in good and safe working order, which is why we take the tune-up booking from the owner rather than the tenant.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'When AC Maintenance Is Worth It, and When It Isn’t',
-        body: 'It pays to book when nobody knows the system’s history, when the house is newly yours, when moisture shows up around the air handler, or when a rattle starts. Sticky upstairs rooms in an old house with added ducts are a fair reason as well, as is a landlord owning a few rentals in the village. Save your money if the AC had a tune-up in the last year and still runs properly. One that has lost its cooling, or wears frost on its lines, is a job for AC Repair. A unit we have already judged finished is better replaced through AC Installation & Replacement. Window units go without.',
+        body: 'It pays to book a tune-up when nobody knows the system’s history, when the house is newly yours, when moisture shows up around the air handler, or when a rattle starts. Sticky upstairs rooms in an old house with added ducts are a fair reason as well, and so is a landlord owning a few rentals in the village who wants each unit looked at. Save your money if the AC had a tune-up in the last year and still runs properly. Other problems belong to a different service: one that has lost its cooling, or wears frost on its lines, is a job for AC Repair, and a unit we have already judged finished is better replaced through AC Installation & Replacement. Window units go without.',
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Williamsburg',

@@ -31,16 +31,16 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'You may not need us. If a bathroom or kitchen outlet is dead, check every GFCI in the house, including the garage and outside ones, and press reset; one can shut off several. A breaker that trips once and stays on after resetting just had a passing overload. A single dark fixture is usually the bulb. Book an inspection when lights flicker on several circuits, a breaker keeps tripping when the electric heat runs, or extension cords are doing a circuit’s job. Selling or buying a Northgate home with no recent electrical work is another good reason.',
+        body: 'You may not need us. If a bathroom or kitchen outlet is dead, check every GFCI in the house, including the garage and outside ones, and press reset, because one can shut off several. A breaker that trips once and stays on after resetting just had a passing overload, and a single dark fixture is usually the bulb. The signs that do call for an inspection are lights flickering on several circuits, a breaker that keeps tripping when the electric heat runs, or extension cords doing a circuit’s job. Selling or buying a home in Northgate with no recent electrical work is another good reason to book one.',
       },
       {
         title: 'Inspection, Repair or Rewire in Northgate?',
-        body: 'Few Northgate houses are old enough for cloth or knob-and-tube wiring to be the issue, so rewiring rarely comes up. The usual outcome is a short list of repairs, such as loose terminals, a breaker that has stopped protecting its circuit, or a missing GFCI by the sink, plus a hard look at the panel. When electric heat already takes most of its capacity, or the panel shows corrosion or heat marks, we quote a replacement and handle the permit. You read the report, decide, and hire whoever you like.',
+        body: 'Few houses in Northgate are old enough for cloth or knob-and-tube wiring to be the issue, so rewiring rarely comes up. The usual outcome is a short list of repairs, such as loose terminals, a breaker that has stopped protecting its circuit, or a missing GFCI by the sink, plus a hard look at the panel. When electric heat already takes most of its capacity, or the panel shows corrosion or heat marks, we quote a replacement and handle the permit. You read the report, decide, and hire whoever you like.',
       },
     ],
     whyTitle: 'Why Northgate Homeowners Call Us',
     whyParagraph:
-      'Most Northgate homes are owner-occupied houses from the 1960s and 1970s, half of them heated electrically. Our technicians hold licenses and insurance, pass background checks and drug tests, and give you a flat price before starting.',
+      'Most Northgate homes are owner-occupied houses from the 1960s and 1970s, half of them heated electrically, and those are the panels and circuits we spend our days testing here. The technicians who walk through them hold licenses and insurance, pass background checks and drug tests, and give you a flat price before starting.',
     sharedFaqs: [
       {
         q: 'What will an electrical inspection cost for my Northgate home?',

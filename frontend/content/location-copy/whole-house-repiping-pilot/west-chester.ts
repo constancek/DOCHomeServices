@@ -27,7 +27,7 @@ export const westChester: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Why Repipe a Home in West Chester',
-        body: 'Most owners in the township are planning ahead rather than reacting to rusty water. A house from the 1980s or 1990s that has had a handful of fitting leaks, or one partway through a remodel, gains the most from supply lines sized to how the family uses water today. Force holds when several fixtures run together, and the cycle of repeat drips and urgent visits ends. We fit PEX or copper made for decades of service. Since so many owners here will sell someday, a replumbed house is easier to market and adds to the property’s value.',
+        body: 'Most owners in the township are planning ahead rather than reacting to rusty water. A house from the 1980s or 1990s that has had a handful of fitting leaks, or one partway through a remodel, gains the most from supply lines sized to how the family uses water today. With those lines in, pressure holds when several fixtures run together, and the cycle of repeat drips and urgent visits ends. We fit PEX or copper made for decades of service, and since so many owners here will sell someday, a replumbed house is easier to market and adds to the property’s value.',
       },
       {
         title: 'Whole-House Repiping or a Targeted Repair in West Chester',
@@ -52,7 +52,7 @@ export const westChester: LocationServiceCopy = {
       },
       {
         q: 'How do you price whole-house repiping in West Chester?',
-        a: 'By house size, fixture count and the material, PEX or copper. We don’t do phone quotes. After the walkthrough we hand you an itemized figure, and nothing begins until you approve it. Financing is available for owners who want it.',
+        a: 'By house size, fixture count and the material, PEX or copper, which is why we don’t do phone quotes. After the walkthrough we hand you an itemized figure, and nothing begins until you approve it. Financing is available for owners who want it.',
       },
     ],
   },

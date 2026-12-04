@@ -27,7 +27,7 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Evendale',
-        body: 'When there’s open floor around the heater, the hose goes on quickly and the tank drains until the outflow stops carrying sand-like grit. Then the anode: a rod screwed into the top that corrodes on purpose to spare the tank. If it’s worn thin, you get a price for a new one. The temperature and pressure relief valve is lifted, and we confirm its discharge pipe runs where it should. With gas, burner, pilot, flue and gas connection get looked at; with electric, each element and thermostat gets tested. The shutoff and supply lines are checked last, and nothing is swapped unless you say yes.',
+        body: 'When there’s open floor around the heater, the hose goes on quickly and the tank drains until the outflow stops carrying sand-like grit. Next we check the anode, a rod screwed into the top that corrodes on purpose to spare the tank, and if it’s worn thin, you get a price for a new one. The temperature and pressure relief valve is lifted, and we confirm its discharge pipe runs where it should. With gas, burner, pilot, flue and gas connection get looked at; with electric, each element and thermostat gets tested. The shutoff and supply lines are checked last, and nothing is swapped unless you say yes.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
@@ -35,7 +35,7 @@ export const evendale: LocationServiceCopy = {
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Evendale',
-        body: 'Tanks: flush, then anode. Tankless: descaling, where a cleaning solution runs through the heat exchanger to dissolve buildup, and a rinse of the inlet filter. Gas heaters get their burner and venting checked; electric ones, elements and thermostats. Either way the order holds: look first, price second, work third. If the tank in your house is near replacement anyway, tankless is worth a question, and we’ll leave the decision with you.',
+        body: 'A tank heater gets flushed first, then its anode checked. A tankless unit gets descaled, which means running a cleaning solution through the heat exchanger to dissolve buildup, plus a rinse of the inlet filter. Gas heaters also get their burner and venting checked, and electric ones their elements and thermostats. Either way the order holds: look first, price second, work third. If the tank in your house is near replacement anyway, tankless is worth a question, and we’ll leave the decision with you.',
       },
     ],
     whyTitle: 'Why Homeowners in Evendale Book Water Heater Maintenance With Us',

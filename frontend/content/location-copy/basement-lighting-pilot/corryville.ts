@@ -27,7 +27,7 @@ export const corryville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Corryville',
-        body: 'Flush recessed housings make sense in the older basements in Corryville because a tenant hauling a laundry basket under low joists should not be ducking around glass. Evenly spread light also wipes out the shadowy pockets that make a basement feel unsafe after dark. Inside, LED holds a steady output, draws a small share of what old bulbs did, lasts long enough to cut maintenance trips and adds little heat. The job runs from how the space is used through layout, height, spacing, cable, mounting, testing and a code check. When one goes out, a fresh bulb or the breaker is the first thing to try.',
+        body: 'Flush recessed housings make sense in the older basements in Corryville because a tenant hauling a laundry basket under low joists should not be ducking around glass. Evenly spread light also wipes out the shadowy pockets that make a basement feel unsafe after dark. Inside, LED holds a steady output, draws a small share of what old bulbs did, lasts long enough to cut maintenance trips and adds little heat. Each job runs from how the space is used through layout, height, spacing, cable, mounting, testing and a code check. Once the lights are in, a fixture that goes out calls for a fresh bulb or a look at the breaker first.',
       },
       {
         title: 'Basement Lighting Layouts in Corryville',

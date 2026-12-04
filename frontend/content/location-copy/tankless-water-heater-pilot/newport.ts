@@ -4,13 +4,13 @@ export const newport: LocationServiceCopy = {
   localParagraph:
     'Newport is mostly renters and old houses: Census figures show 52.3% of homes are rented and 46.5% went up in 1939 or earlier. In the East Row’s Victorians, a tankless unit means a basement wall, a new exhaust through brick, and often a heavier gas pipe, because the old flue stays with the furnace. Apartment closets are tighter, and switching there is the landlord’s decision. Newer buildings by the riverfront are simpler. Every job in Newport is priced before we begin.',
   emergencyParagraph:
-    'In an apartment over someone else’s, a leaking unit is urgent: close its cold valve, then gas or breaker. A gas smell sends everyone out to the sidewalk, switches untouched, nothing relit, gas company called from there. A carbon monoxide alarm clears the building first. Babies, grandparents and the sick feel it first. Same day on most, weekends too.',
+    'In an apartment over someone else’s, a leaking unit is urgent, so close its cold valve, then shut the gas or the breaker. A gas smell sends everyone out to the sidewalk with switches untouched and nothing relit, and the gas company gets called from there. A carbon monoxide alarm means clearing the building first, because babies, grandparents and the sick feel it first. We come the same day on most of these calls, weekends too.',
   commonIntro:
     'Landlords and homeowners in Newport usually call about one of these.',
   localFaqs: [
     {
       q: 'Can a tankless unit go in a house in the East Row Historic District?',
-      a: 'Usually, but the exhaust takes thought. East Row, Buena Vista and York Street are local historic districts, and many exterior changes there need a free Certificate of Appropriateness from the city’s Historic Preservation office before work starts. We clear the exhaust spot with them first. The city’s own Building Department handles the permits.',
+      a: 'Usually, though the exhaust needs planning because it has to leave the house through an outside wall or roof. East Row, Buena Vista and York Street are local historic districts, and many exterior changes there need a free Certificate of Appropriateness from the city’s Historic Preservation office before work starts, so we clear the exhaust spot with that office first. Permits are a separate step, handled by the city’s own Building Department.',
     },
     {
       q: 'I’m a tenant in Newport with no hot water. Can I call you?',
@@ -42,7 +42,7 @@ export const newport: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Newport Choose Us for Tankless Water Heaters',
     whyParagraph:
-      'Old masonry, historic district exhausts and apartment closets are routine for us in Newport. Upfront flat-rate pricing, licensed and insured technicians, and a promise to make it right, or you don’t pay.',
+      'Old masonry, historic district exhausts and apartment closets are routine for us in Newport. Our technicians are licensed and insured, pricing is flat-rate and upfront, and we promise to make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does tankless water heater work cost in Newport?',
@@ -54,7 +54,7 @@ export const newport: LocationServiceCopy = {
       },
       {
         q: 'Do I need to service a tankless water heater?',
-        a: 'Once a year, for descaling. A handy owner can wash the inlet screen between visits. The full flush through the isolation valves, and any work on the burner or gas valve, is ours to do, along with the exhaust check.',
+        a: 'Once a year, for descaling, since minerals build up inside the heat exchanger. A handy owner can wash the inlet screen between visits. The full flush through the isolation valves, and any work on the burner or gas valve, is ours to do, along with the exhaust check.',
       },
     ],
   },

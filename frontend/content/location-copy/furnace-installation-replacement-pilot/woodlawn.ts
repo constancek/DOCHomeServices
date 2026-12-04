@@ -4,7 +4,7 @@ export const woodlawn: LocationServiceCopy = {
   localParagraph:
     'A furnace replacement in Woodlawn is more often an apartment job than a house job. Census figures show 49.3% of homes here in buildings of five or more units and 66.6% rented, so the owner usually decides. Housing is fairly new, with a median year built of 1987, and electricity heats 56.4% of homes, more than gas, though that covers heat pumps and baseboard too. Newer houses tend to be a straight swap with venting in place. We quote flat first, or say when a repair will do.',
   emergencyParagraph:
-    'With January lows around 23F (NOAA normals), an apartment in Woodlawn without heat gets cold fast. If gas is in the air, leave the switches alone as you go out and phone the gas company outside. A carbon monoxide alarm gets everybody out first. Babies and older relatives are most at risk. Most calls get same-day replacement, weekends too.',
+    'With January lows around 23F (NOAA normals), an apartment in Woodlawn without heat gets cold fast, and babies and older relatives are most at risk. If gas is in the air, leave the switches alone as you go out and phone the gas company from outside, and if a carbon monoxide alarm sounds, everybody gets out first. Most calls get same-day replacement, weekends too.',
   commonIntro:
     'Apartment closets and newer houses account for most of the replacement calls we get in Woodlawn, usually after one of these:',
   localFaqs: [
@@ -29,20 +29,20 @@ export const woodlawn: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Woodlawn, and When a Repair Will Do',
-        body: 'Much of the equipment in Woodlawn is fairly young, so a repair is often the right answer. If one part has failed, an igniter or a blower motor for example, we fix it and price that rather than a new unit. Replacement makes sense once a gas furnace has a cracked heat exchanger, which can leak carbon monoxide and means it stays off, or when the unit keeps breaking, needs parts no longer made, or leaves rooms cold through repairs. Some owners replace in the fall so tenants stay warm all winter. We price both, and the owner chooses.',
+        body: 'Much of the equipment in Woodlawn is fairly young, so a repair is often the right answer. If one part has failed, an igniter or a blower motor for example, we fix it and price that rather than a new unit. Replacement makes sense once a gas furnace has a cracked heat exchanger, which can leak carbon monoxide and means it stays off, or when the unit keeps breaking, needs parts no longer made, or leaves rooms cold through repairs. The calendar plays a part as well, and some owners replace in the fall so tenants stay warm all winter. We price both, and the owner chooses.',
       },
       {
         title: 'Choosing the Right New Furnace in Woodlawn',
-        body: 'Each furnace is sized to the apartment or house it serves, worked out from the heat that space loses in a Cincinnati winter, not copied from the old label. A furnace too big for a small unit cycles on and off and heats unevenly. Electric units get electric replacements unless the owner wants gas brought in; gas houses stay on gas. A heat pump, alone or with gas backup, gets one mention where it fits. We check the vent path, the power or gas supply and the ductwork, file any permit that applies, and haul the old furnace off.',
+        body: 'Each furnace is sized to the apartment or house it serves, worked out from the heat that space loses in a Cincinnati winter, not copied from the old label. A furnace too big for a small unit cycles on and off and heats unevenly. The fuel normally stays as it is: electric units get electric replacements unless the owner wants gas brought in, and gas houses stay on gas. A heat pump, alone or with gas backup, gets one mention where it fits. We check the vent path, the power or gas supply and the ductwork, file any permit that applies, and haul the old furnace off.',
       },
       {
         title: 'Financing a New Furnace in Woodlawn',
-        body: 'Owners in Woodlawn can spread the cost of new furnaces through financing. The credit answer is instant on approval, and an early payoff carries no penalty. You agree to the flat-rate figure before any work, so an apartment left cold in a hard freeze gets a new furnace now. A landlord with several closet units can finance each one as it fails, or all at once. New closet units also run quieter.',
+        body: 'Owners in Woodlawn can spread the cost of new furnaces through financing. The credit answer is instant on approval, and an early payoff carries no penalty. Because you agree to the flat-rate figure before any work, an apartment left cold in a hard freeze gets a new furnace now. A landlord with several closet units can finance each one as it fails, or all at once, and tenants tend to notice that the new closet units also run quieter.',
       },
     ],
     whyTitle: 'Why Landlords and Homeowners in Woodlawn Choose Us for Furnace Installation',
     whyParagraph:
-      'In Woodlawn, we replace electric closet furnaces in apartments as often as gas units in houses, and multi-unit jobs are routine. Family owned since 1993; licensed, insured, background-checked technicians; flat price approved first.',
+      'In Woodlawn, we replace electric closet furnaces in apartments as often as gas units in houses, and multi-unit jobs are routine. We’ve been family owned since 1993, our technicians are licensed, insured and background-checked, and the flat price is approved before work starts.',
     sharedFaqs: [
       {
         q: 'What does it cost to replace a furnace in Woodlawn?',

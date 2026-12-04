@@ -27,20 +27,20 @@ export const wintonHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Water Heater Maintenance Includes in Winton Hills',
-        body: 'Sediment is what the visit is built around. The water brings minerals in, they settle under the tank’s contents, and the burner or elements heat through them, which tenants report as popping or hot water that won’t last. We drain and flush, making sure the drain valve in that basement or closet closes cleanly after. The anode rod, a rod whose job is to corrode in the tank’s place, gets inspected and priced if it’s gone. We test the relief valve and its discharge line. Gas tanks: burner, pilot, vent, gas line. Electric: elements, thermostats. Shutoff and supply lines on both. The owner approves any repair before we do it.',
+        body: 'Sediment is what the visit is built around. The water brings minerals in, they settle under the tank’s contents, and the burner or elements have to heat through them, which tenants report as popping or hot water that won’t last. So we drain and flush the tank, making sure the drain valve in that basement or closet closes cleanly after. The anode rod, whose job is to corrode in the tank’s place, gets inspected and priced if it’s gone, and we test the relief valve and its discharge line. On a gas tank we also check the burner, pilot, vent and gas line, on an electric one the elements and thermostats, and on both the shutoff and supply lines. The owner approves any repair before we do it.',
       },
       {
         title: 'When Water Heater Maintenance Is Worth It, and When It Isn’t',
-        body: 'For a landlord in Winton Hills with tanks in several units, a yearly round is the plainest case for maintenance. It also makes sense on a working tank never flushed, a rental bought without records, and a heater that’s just started popping. It makes no sense on a tank with water seeping from its body; that’s replacement territory, and flushing won’t change it. A tank giving rusty hot water or nearing its end gets the same call from us: keep the money for its replacement. Owners comfortable with tools can drain a few buckets between visits. Once a year is enough.',
+        body: 'For a landlord in Winton Hills with tanks in several units, a yearly round is the plainest case for maintenance. It also makes sense on a working tank never flushed, a rental bought without records, and a heater that’s just started popping. It makes no sense on a tank with water seeping from its body; that’s replacement territory, and flushing won’t change it. A tank giving rusty hot water or nearing its end gets the same call from us: keep the money for its replacement. For healthy tanks once a year is enough, and owners comfortable with tools can drain a few buckets between visits.',
       },
       {
         title: 'Tank and Tankless Water Heater Maintenance in Winton Hills',
-        body: 'Most private rentals we see here have tanks, and those get the flush and anode check. Gas units get burner and vent attention, electric units an element and thermostat test. Should you own a tankless unit, it gets descaled by circulating cleaning solution through the heat exchanger, and its inlet filter cleaned. At replacement time we can compare tankless with you, without any push.',
+        body: 'Most private rentals we see here have tanks, and those get the flush and anode check, with burner and vent attention on gas units and an element and thermostat test on electric ones. Should you own a tankless unit, it gets descaled by circulating cleaning solution through the heat exchanger, and its inlet filter gets cleaned. When a tank reaches replacement time, we can compare tankless with you, without any push.',
       },
     ],
     whyTitle: 'Why Landlords in Winton Hills Book Water Heater Maintenance With Us',
     whyParagraph:
-      'Owners of doubles and small buildings in Winton Hills keep every unit’s heater on a yearly list with us. Licensed and insured technicians, background checks and drug tests on all staff, and every price approved first.',
+      'Owners of doubles and small buildings in Winton Hills keep every unit’s heater on a yearly list with us. Our technicians are licensed and insured, all staff pass background checks and drug tests, and every price is approved first.',
     sharedFaqs: [
       {
         q: 'How is water heater service priced for rentals in Winton Hills?',

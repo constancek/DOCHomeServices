@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Evanston calls us mostly for tired faucets, stubborn toilets and taps that trickle all over the house. Going by Census figures, roughly seven in ten dwellings here predate 1940, and the middle house was finished around 1938. Single houses dominate the streets near Xavier, with doubles and small apartment blocks mixed in. Those old fixtures have had nearly a century of hands on them. A lone sluggish tap often needs nothing more than a rinsed aerator. Anything bigger, we trace first, and you sign off on one flat price.',
+    'Evanston calls us mostly for tired faucets, stubborn toilets and taps that trickle all over the house. Going by Census figures, roughly seven in ten dwellings here predate 1940, and the middle house was finished around 1938, with single houses dominating the streets near Xavier and doubles and small apartment blocks mixed in. Those old fixtures have had nearly a century of hands on them, yet not every problem is a big one: a lone sluggish tap often needs nothing more than a rinsed aerator. Anything bigger, we trace first, and you sign off on one flat price.',
   emergencyParagraph:
-    'Water pouring from a cracked supply hose or a toilet spilling over upstairs will reach the ceiling beneath it fast, and every hour it runs makes the patch bigger. Twist the main shut. Wet floors trip older relatives. Pipes tucked in exterior walls may freeze once nights fall below freezing. Same-day visits cover most jobs, Saturdays and Sundays too.',
+    'Water pouring from a cracked supply hose or a toilet spilling over upstairs will reach the ceiling beneath it fast, and every hour it runs makes the patch bigger, so twist the main shut first. Keep older relatives off the wet floors, where a slip comes easily. In cold weather, pipes tucked in exterior walls may freeze once nights fall below freezing. Same-day visits cover most jobs, Saturdays and Sundays too.',
   commonIntro:
     'Near Xavier and along the quieter side streets of Evanston, owners and renters tend to phone us about these four.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Common Plumbing Repairs in Evanston',
-        body: 'Bathrooms in Evanston tend to be a patchwork. A newer vanity might sit beside a tub valve from decades back, and the two age very differently. Toilet tanks with brittle guts and faucets with worn stems make up most of our tickets. Hard city water stiffens cartridges and slows fill valves, which is why a dripping spout keeps returning. Tub and shower trim swaps are frequent, slow lavatory drains a close second. Doubles add laundry hookups that loosen as tenants come and go. Our van holds the usual parts, so the majority wrap up before we leave, and you get a plain account of what wore out.',
+        body: 'Bathrooms in Evanston tend to be a patchwork. A newer vanity might sit beside a tub valve from decades back, and the two age very differently. Toilet tanks with brittle guts and faucets with worn stems make up most of our tickets, and hard city water is a big part of why, since it stiffens cartridges and slows fill valves until a dripping spout keeps returning. Tub and shower trim swaps are frequent, with slow lavatory drains a close second. Doubles add one more job, laundry hookups that loosen as tenants come and go. Our van holds the usual parts, so the majority wrap up before we leave, and you get a plain account of what wore out.',
       },
       {
         title: 'Plumbing Leak Repair in Evanston',
@@ -41,7 +41,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Evanston',
-        body: 'A single feeble faucet tells a different story than a whole house gone feeble. The first is usually grit in the aerator; the second points back toward the street line. Likewise, a sink that chokes every month may hold a packed trap, or something further along. Sorting out which is our job. Balancing pressure between floors and an occasional checkup visit keep the same complaint from resurfacing.',
+        body: 'A single feeble faucet tells a different story than a whole house gone feeble. The first is usually grit in the aerator, while the second points back toward the street line. A sink that chokes every month works the same way, since it may hold a packed trap or something further along the drain. Sorting out which one you have is our job, and once it is fixed, balancing pressure between floors and an occasional checkup visit keep the same complaint from resurfacing.',
       },
     ],
     whyTitle: 'Why Residents in Evanston Choose Us for Plumbing Repair',

@@ -4,7 +4,7 @@ export const dryRun: LocationServiceCopy = {
   localParagraph:
     'Owners call us in Dry Run, since nearly every home is a detached house lived in by the family that owns it. By Census count the median house was built in 1986 and about a quarter since 2000, which makes this a suburb of fairly young houses where plumbing repair is about parts and joints. Faucet cartridges wear, toilet fill valves tire, upstairs showers lose pressure and fittings creep loose over the years. We trace the cause, and a flat price waits for your approval before any work.',
   emergencyParagraph:
-    'When a washer hose ruptures or an upstairs toilet overflows, water soaks the ceiling of the room under it, and the cleanup grows each hour. Close the main valve. Older relatives can lose their footing on a wet floor. After the first freeze near October 25, pipes in exterior walls can freeze. Same-day service covers most calls, weekends included.',
+    'When a washer hose ruptures or an upstairs toilet overflows, water soaks the ceiling of the room under it, and the cleanup grows each hour, so close the main valve right away. A wet floor is also where older relatives lose their footing. After the first freeze near October 25, pipes in exterior walls can freeze too. Same-day service covers most calls, weekends included.',
   commonIntro:
     'Young houses develop quirks too, and these are the ones that most often bring us to a door in Dry Run.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Dry Run',
-        body: 'Younger plumbing tends to leak at a joint, not through a pipe wall. A vanity supply that seeps, a toilet connection dripping slowly or a washer hose fraying inside its braid can go on for months inside a cabinet or wall. Over that time a leak can waste tens of thousands of gallons of water. We pinpoint it with leak detection behind drywall, under a floor or in a ceiling, open as little as possible and repair the joint. A pressure test afterward confirms it, and the quick fix keeps mold away.',
+        body: 'Younger plumbing tends to leak at a joint, not through a pipe wall. A vanity supply that seeps, a toilet connection dripping slowly or a washer hose fraying inside its braid can go on for months inside a cabinet or wall, and over that time a leak can waste tens of thousands of gallons of water. We pinpoint it with leak detection behind drywall, under a floor or in a ceiling, open as little as possible and repair the joint. A pressure test afterward confirms the repair held, and catching the leak quickly keeps mold from taking hold in the wet cavity.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Dry Run',
-        body: 'A faucet that loses flow by itself typically has a plugged aerator, so twist it off and clean it. Flow dropping through the whole house points at a valve, the pressure regulator or the incoming line. A drain that keeps choking up has a trap issue or a partial blockage deeper down. We find the real culprit, adjust pressure so the upstairs shower keeps up and offer seasonal checkups, so the repair sticks.',
+        body: 'When one faucet loses flow by itself, the cause is typically a plugged aerator, and you can twist it off and clean it. When flow drops through the whole house, the problem sits further upstream, at a valve, the pressure regulator or the incoming line. A drain that keeps choking up points to a trap issue or a partial blockage deeper down. Whichever it is, we find the real culprit rather than treating the symptom, adjust pressure so the upstairs shower keeps up and offer seasonal checkups, so the repair sticks.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for Plumbing Repair',

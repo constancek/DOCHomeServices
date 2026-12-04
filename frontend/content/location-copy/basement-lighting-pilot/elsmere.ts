@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Much of what we plan in Elsmere is lighting for a basement that’s about to become a family room, and cabling bare joists first saves work later. Census counts put the median home at 1970, with roughly one in five built since 2000, and those poured foundations are ready for wire. Houses from before the war more often bring a low ceiling and a few bulbs on their first circuit. Owners live in most of these detached homes. Our quote comes after a look upward and at the breaker.',
+    'Much of what we plan in Elsmere is lighting for a basement that’s about to become a family room, and cabling bare joists first saves work later. Census counts put the median home at 1970, with roughly one in five built since 2000, and those poured foundations are ready for wire. Houses from before the war more often bring a low ceiling and a few bulbs on their first circuit. Owners live in most of these detached homes, so they are usually the ones planning the finish. Our quote comes after a look upward and at the breaker.',
   commonIntro:
     'Owners in Elsmere, in houses old and new, bring up these four most.',
   localFaqs: [

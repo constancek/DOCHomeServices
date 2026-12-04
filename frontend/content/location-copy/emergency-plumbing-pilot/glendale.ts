@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'In Glendale, most emergency calls involve a house older than anyone living in it. Census figures show more than half the village’s homes predate 1940, and nearly nine in ten stand detached, most of them lived in by their owners. Supply pipe and drains that have served that long rarely announce their last day; a frozen January morning or a slow corrosion pinhole does it for them. Owners usually phone us directly. Our plumber stops the flow, then names a flat price you approve before any work begins.',
+    'In Glendale, most emergency calls involve a house older than anyone living in it. Census figures show more than half the village’s homes predate 1940, and nearly nine in ten stand detached, most of them lived in by their owners. Supply pipe and drains that have served that long rarely announce their last day; a frozen January morning or a slow corrosion pinhole does it for them. With so many houses owner-occupied, the owner usually phones us directly, and our plumber stops the flow, then names a flat price you approve before any work begins.',
   emergencyParagraph:
-    'A split pipe above a plastered dining room, or sewage bubbling up where grandchildren play, spreads damage by the hour. Cincinnati logs about 100 freezing nights a year on NOAA normals, and old line chased through an outside wall is exactly what cracks first. Most calls here get a plumber that same day, Sunday calls included.',
+    'A split pipe above a plastered dining room, or sewage bubbling up where grandchildren play, spreads damage by the hour, so the clock starts the moment you notice it. Freezes cause a lot of these calls: Cincinnati logs about 100 freezing nights a year on NOAA normals, and old line chased through an outside wall is exactly what cracks first. Because the damage keeps growing, most calls here get a plumber that same day, Sunday calls included.',
   commonIntro:
     'Across the older detached houses of Glendale, four emergencies outnumber the rest.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         q: 'How fast can a plumber come out on a Sunday in Glendale?',
-        a: 'Yes. We work seven days a week, and Sunday emergencies get the same treatment here as Tuesday ones: a plumber the same day on most calls, often within hours, and the identical flat rate with no weekend surcharge added.',
+        a: 'Usually the same day. We work seven days a week, and Sunday emergencies get the same treatment here as Tuesday ones: a plumber the same day on most calls, often within hours, and the identical flat rate with no weekend surcharge added.',
       },
   ],
   overrides: {
@@ -37,7 +37,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Glendale',
-        body: 'Turn the main valve off first. In older houses here it often sits low on the wall where the service pipe enters, beside the meter, and an old gate valve may need firm, steady turns. Stop using the sinks, tubs and toilets involved. Keep children and dogs out of any sewage. If you notice a gas smell, step outside and call the gas utility or 911 once you’re clear of the house. We can guide you by phone.',
+        body: 'Turn the main valve off first. In older houses here it often sits low on the wall where the service pipe enters, beside the meter, and an old gate valve may need firm, steady turns before it closes. Then stop using the sinks, tubs and toilets involved so no more water heads down the failed line, and keep children and dogs out of any sewage. If you notice a gas smell, step outside and call the gas utility or 911 once you’re clear of the house. We can guide you by phone.',
       },
     ],
     whyTitle: 'Why Homeowners in Glendale Call Us for Emergency Plumbing',

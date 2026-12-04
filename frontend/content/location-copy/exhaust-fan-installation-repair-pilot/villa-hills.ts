@@ -40,7 +40,7 @@ export const villaHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Villa Hills Choose Us for Exhaust Fans',
     whyParagraph:
-      'We start every quote with a licensed electrician checking how hard the fan pulls and where its duct ends up. A fan worth saving is repaired; the rest are replaced, wired and vented to code at an agreed price.',
+      'We start every quote with a licensed electrician checking how hard the fan pulls and where its duct ends up, since those two things decide whether it can be saved. A fan worth saving is repaired; the rest are replaced, wired and vented to code at an agreed price.',
     sharedFaqs: [
       {
         q: 'What does exhaust fan work cost in Villa Hills?',

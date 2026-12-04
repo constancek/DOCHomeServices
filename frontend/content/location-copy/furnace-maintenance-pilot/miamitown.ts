@@ -8,11 +8,11 @@ export const miamitown: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'I rent an apartment in Miamitown. Who books the furnace maintenance?',
-      a: 'Whoever owns or manages the building. Under ORC 5321.04, an Ohio landlord answers for reasonable heat and for the appliances they provide, furnace included. We service furnaces, not leases. Tell management in writing about noises, smells or weak heat, and keep the vents in your unit uncovered.',
+      a: 'Whoever owns or manages the building. Under ORC 5321.04, an Ohio landlord answers for reasonable heat and for the appliances they provide, furnace included, and we service furnaces, not leases. Your part is to tell management in writing about noises, smells or weak heat, and to keep the vents in your unit uncovered.',
     },
     {
       q: 'Our building in Miamitown was flooded by the Great Miami River. Should we book a tune-up?',
-      a: 'Not if water reached the furnace. Leave it off and book a repair inspection; the controls, gas valve or electric elements have to be checked before it runs. The National Weather Service names Front Street and River Street among the first to see water. If the furnace stayed dry, routine maintenance is fine.',
+      a: 'Not if water reached the furnace. Leave it off and book a repair inspection, because the controls, gas valve or electric elements have to be checked before it runs. The National Weather Service names Front Street and River Street among the first to see water, so buildings there are the ones to look at closely. If the furnace stayed dry, routine maintenance is fine.',
     },
   ],
   overrides: {

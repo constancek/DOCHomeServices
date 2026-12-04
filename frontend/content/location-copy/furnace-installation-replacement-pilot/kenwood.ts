@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Most furnace replacements in Kenwood are in 1960s and 1970s houses, with condos and apartments mixed in. Census figures give a median year built of 1967 and show 75.5% of homes on gas. In the houses the furnace is downstairs, and a high-efficiency model trades the chimney flue for plastic pipe out a side wall plus a condensate drain. In condos and rentals, 38.3% of homes here, the owner or association decides. Before starting we set a flat price, or tell you a repair is enough.',
+    'Most furnace replacements in Kenwood are in 1960s and 1970s houses, with condos and apartments mixed in. Census figures give a median year built of 1967 and show 75.5% of homes on gas. In the houses the furnace is downstairs, and a high-efficiency model trades the chimney flue for plastic pipe out a side wall plus a condensate drain. Condos and rentals, 38.3% of homes here, work differently, because the owner or association decides. Either way, before starting we set a flat price, or tell you a repair is enough.',
   emergencyParagraph:
-    'Kenwood gets January lows near 23F on NOAA normals, so a stopped furnace is urgent. Anyone smelling gas should go outside without touching a switch, then call the gas company. A carbon monoxide alarm means clearing the house before anything else. Babies and older relatives are most exposed. Most calls get the new furnace that day, weekends included.',
+    'Kenwood gets January lows near 23F on NOAA normals, so a stopped furnace is urgent, and babies and older relatives are the most exposed. Anyone smelling gas should go outside without touching a switch, then call the gas company, and a carbon monoxide alarm means clearing the house before anything else. Most calls get the new furnace that day, weekends included.',
   commonIntro:
     'Houses, condos and apartments all turn up on replacement calls in Kenwood, and these signs come up most:',
   localFaqs: [

@@ -4,7 +4,7 @@ export const pleasantRun: LocationServiceCopy = {
   localParagraph:
     'Census figures show no homes built before 1940 in Pleasant Run, and the median one dates from 1974, so a fuse box is a rare find here. More often it’s the panel installed when the house was new, now feeding electric heat in close to half the houses, plus air conditioning. We start by checking the panel, its breakers, the feed wires and the meter base. Plenty of these just need one breaker replaced, and you’ll get the price before any wire is disconnected.',
   emergencyParagraph:
-    'A scorched smell, humming, a cover warm enough to notice, sparks, or a breaker that won’t latch back on shouldn’t wait for a weekday appointment. Leave a wet box alone. If it’s dry, switch that breaker off. For smoke or fire, get everybody out, then dial 911. We’re out same day on most calls, weekends included.',
+    'A scorched smell, humming, a cover warm enough to notice, sparks, or a breaker that won’t latch back on shouldn’t wait for a weekday appointment. If the box is wet, leave it alone; if it’s dry, switch that breaker off. For smoke or fire, get everybody out, then dial 911. We’re out the same day on most calls in Pleasant Run, weekends included.',
   commonIntro:
     'These are the panel complaints we hear most from owners in Pleasant Run, where most houses are detached single-family homes:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const pleasantRun: LocationServiceCopy = {
       },
       {
         title: 'Electrical Panel Repair or Replacement in Pleasant Run',
-        body: 'Most panels from the 1970s that we open here are still serviceable, so we replace one only when it gives us a reason. A dead breaker, a lug that has browned from heat, or a single shorted circuit isn’t a reason; we fix the part. A bus with burn marks, a box with every space filled when you need two more, or a model whose breakers nobody manufactures anymore is. You get the repair figure and the replacement figure together. First, try the tripped breaker once more and press the reset button on any GFCI that has popped, because a single one can shut off outlets in other rooms.',
+        body: 'Before calling, try the tripped breaker once more and press the reset button on any GFCI that has popped, because a single one can shut off outlets in other rooms. If the trouble stays, it helps to know that most panels from the 1970s that we open here are still serviceable, so we replace one only when it gives us a reason. A dead breaker, a lug that has browned from heat, or a single shorted circuit isn’t a reason; we fix the part. A bus with burn marks, a box with every space filled when you need two more, or a model whose breakers nobody manufactures anymore is. Either way, you get the repair figure and the replacement figure together.',
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Pleasant Run',
-        body: 'Nobody should size a panel by reading the old one’s label. We add up the electric heat, the air conditioning, the range and dryer, then the heat pump or charger you’re planning, and pick the size from that total. A tired meter base or service line makes the job bigger, and that shows on the quote before you sign. Duke Energy Ohio takes the power down and brings it back. We pull the permit and see the final inspection through.',
+        body: 'Nobody should size a panel by reading the old one’s label. We add up the electric heat, the air conditioning, the range and dryer, then the heat pump or charger you’re planning, and pick the size from that total. A tired meter base or service line makes the job bigger, and that shows on the quote before you sign. On the day, Duke Energy Ohio takes the power down and brings it back, while we pull the permit and see the final inspection through.',
       },
     ],
     whyTitle: 'Why Homeowners in Pleasant Run Choose Us for Electrical Panel Replacement',

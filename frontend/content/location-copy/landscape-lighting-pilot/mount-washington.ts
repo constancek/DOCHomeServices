@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountWashington: LocationServiceCopy = {
   localParagraph:
-    'In Mount Washington, lighting usually has to follow the grade. The neighborhood rides a hilltop and its flanks at the city’s east edge, and Census figures show only about one home in nine predates 1940. Post-war ranches and split-levels off Beechmont and Sutton Avenues often have a lawn up front and a backyard that drops behind a timber or block wall. About four in ten homes are rented. We go over the slope with you, mark the fixture spots and settle a fixed price before any digging.',
+    'In Mount Washington, lighting usually has to follow the grade. The neighborhood rides a hilltop and its flanks at the city’s east edge, and Census figures show only about one home in nine predates 1940. Post-war ranches and split-levels off Beechmont and Sutton Avenues often have a lawn up front and a backyard that drops behind a timber or block wall. About four in ten homes are rented, so on those the owner is the one who approves the plan. We go over the slope with you, mark the fixture spots and settle a fixed price before any digging.',
   commonIntro:
     'Post-war houses perched on a hill shape nearly every lighting request east of Beechmont Hill. The common ones in Mount Washington:',
   localFaqs: [
@@ -12,7 +12,7 @@ export const mountWashington: LocationServiceCopy = {
     },
     {
       q: 'Can renters in Mount Washington have yard lights added?',
-      a: 'Only once the owner agrees, and the owner or manager books it. Ohio’s ORC 5321.04 (A)(4) makes the landlord responsible for keeping supplied electrical fixtures in good and safe working order, so dead yard lamps belong in a written repair request. We hang lights, not leases.',
+      a: 'Only once the owner agrees, and the owner or manager books it. Ohio’s ORC 5321.04 (A)(4) makes the landlord responsible for keeping supplied electrical fixtures in good and safe working order, so dead yard lamps belong in a written repair request to them. When they book it, we do the wiring and stay out of the lease.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const mountWashington: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Mount Washington',
-        body: 'Price comes first, figured from lamp count and cable down the hill. Nearly all of these run low-voltage from a 12-volt transformer with room for more, on a GFCI outlet set high above drifting snow. Cable built for burial and joints sealed against water replace twist caps that corrode in soggy clay. A line-voltage fixture or a new circuit usually needs a permit, which Inspection Bureau, Inc. (IBI) reviews for the city, and we pull it where required.',
+        body: 'We give the price first, figured from the lamp count and the length of cable running down the hill. Nearly all of these systems run low-voltage from a 12-volt transformer with room for more, on a GFCI outlet set high above drifting snow. Twist caps corrode in soggy clay, so we use cable built for burial and joints sealed against water instead. A line-voltage fixture or a new circuit usually needs a permit, which Inspection Bureau, Inc. (IBI) reviews for the city, and we pull it where required.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Mount Washington Choose Us for Landscape Lighting',

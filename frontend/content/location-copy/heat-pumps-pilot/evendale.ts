@@ -29,11 +29,11 @@ export const evendale: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Try a few things before booking. The thermostat mode needs to show heat. Replace a gray filter. In a dual fuel house the condenser has its own breaker and the furnace has another, and a trip on either stops the heat. Clear leaves and snow from around the condenser. A thin layer of frost, a wisp of vapor and a fan that stops for a few minutes add up to a normal defrost. Warm again? Then we aren’t needed. Call us if the coil stays packed in ice or the fan never turns. Any gas smell by the furnace: everyone out, then call the gas company from the yard.',
+        body: 'Try a few things before booking. Make sure the thermostat mode shows heat, and replace a filter that has turned gray. In a dual fuel house the condenser has its own breaker and the furnace has another, and a trip on either one stops the heat, so check both. Outside, clear leaves and snow from around the condenser. A thin layer of frost, a wisp of vapor and a fan that stops for a few minutes add up to a normal defrost, not a breakdown. If the house warms up again after those checks, we aren’t needed. Call us if the coil stays packed in ice or the fan never turns. If you smell gas by the furnace, get everyone out and call the gas company from the yard.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Evendale?',
-        body: 'Read the date on the condenser label. The median Evendale house was built in 1982, and many have had the heat pump swapped since, so the house’s age is a poor guide. On a young unit, a bad capacitor or fan motor gets fixed. On an aging one, leaking refrigerant or a dead compressor gets a replacement quote written next to the repair quote. Gas backup hides a struggling heat pump: the furnace fires more often and the gas bill climbs while the electric bill barely moves. If Mill Creek water got into the condenser, leave the breaker off until we inspect it.',
+        body: 'Read the date on the condenser label, because the age of the house is a poor guide here. The median house in Evendale was built in 1982, and many have had the heat pump swapped since. On a young unit, a bad capacitor or fan motor gets fixed. On an aging one, leaking refrigerant or a dead compressor gets a replacement quote written next to the repair quote. Gas backup can hide a struggling heat pump, since the furnace fires more often and the gas bill climbs while the electric bill barely moves. If Mill Creek water got into the condenser, leave the breaker off until we inspect it.',
       },
     ],
     whyTitle: 'Why Evendale Homeowners Call Us',
@@ -42,15 +42,15 @@ export const evendale: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does heat pump repair cost in Evendale?',
-        a: 'It depends on the fault we find. Swapping a capacitor is quick. Sorting out a dual fuel handoff, or chasing a refrigerant leak, takes more time. Before any part is changed, you see one flat price and approve it. Saturday and Sunday calls cost the same as weekday ones.',
+        a: 'It depends on the fault we find, because the jobs range widely in time. Swapping a capacitor is quick, while sorting out a dual fuel handoff or chasing a refrigerant leak takes longer. Whatever it turns out to be, you see one flat price and approve it before any part is changed, and Saturday and Sunday calls cost the same as weekday ones.',
       },
       {
         q: 'Should I repair or replace my Evendale heat pump?',
-        a: 'Young unit, one bad part: fix it. Older unit with a seized compressor or refrigerant that won’t stay in: look at a new one. With 84.5% of Evendale homes on gas, most owners have a furnace carrying the house while they think it over, so nobody has to rush.',
+        a: 'If the unit is young and one part went bad, fix it. If it is older, with a seized compressor or refrigerant that won’t stay in, look at a new one. With 84.5% of homes in Evendale on gas, most owners have a furnace carrying the house while they think it over, so nobody has to rush.',
       },
       {
         q: 'Why does my Evendale heat pump blow cool air in winter?',
-        a: 'You are used to furnace heat, which comes out hot. A heat pump in mild weather sends milder air, and that is how it should feel. Cold air while the condenser is frozen over or silent means a part failed. A furnace that won’t step in on a bitter night points to the dual fuel control.',
+        a: 'Usually it’s working as designed. You are used to furnace heat, which comes out hot, and a heat pump in mild weather sends milder air, which is how it should feel. Cold air while the condenser is frozen over or silent is different and means a part failed, and a furnace that won’t step in on a bitter night points to the dual fuel control.',
       },
     ],
   },

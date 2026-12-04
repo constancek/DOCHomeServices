@@ -2,13 +2,13 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const covedale: LocationServiceCopy = {
   localParagraph:
-    'In Covedale, most patio lighting starts with a concrete slab or modest deck behind a postwar house, lit by a single fixture next to the kitchen door. On the Green Township side, Census figures put the median home at 1959, and 2,639 of 2,766 homes are detached houses, nearly all owner-occupied. Along Glenway, the city side runs older, with more porches and two-families. The lone outdoor outlet rarely sits by the patio. We size up the slab and where power can come from, then price it before sod is lifted.',
+    'In Covedale, most patio lighting starts with a concrete slab or modest deck behind a postwar house, lit by a single fixture next to the kitchen door. On the Green Township side, Census figures put the median home at 1959, and 2,639 of 2,766 homes are detached houses, nearly all owner-occupied. Along Glenway, the city side runs older, with more porches and two-families. On either side, the lone outdoor outlet rarely sits by the patio, so getting power out there is usually the first question. We size up the slab and where power can come from, then price it before sod is lifted.',
   commonIntro:
     'Around Covedale, kitchen-door patios and the porches on older city-side houses bring most calls, for reasons like these:',
   localFaqs: [
     {
       q: 'Can you light a patio that sits off the kitchen in Covedale?',
-      a: 'Yes, and it’s the layout we see most here. Since the kitchen wall usually faces the slab, a switch can go right by the back door, with the circuit carrying on to a wall sconce, a post light or string lights above the picnic table. The price is set before we start.',
+      a: 'Yes, and it’s the layout we see most here. Since the kitchen wall usually faces the slab, a switch can go right by the back door, with the circuit carrying on to a wall sconce, a post light or string lights above the picnic table. Once you pick the fixtures and where they go, we set the price before we start, so the plan and the cost are both settled up front.',
     },
     {
       q: 'Who handles the electrical permit for a patio in Covedale?',
@@ -35,7 +35,7 @@ export const covedale: LocationServiceCopy = {
       },
       {
         title: 'Patio Lighting Circuits and GFCI Protection in Covedale',
-        body: 'In Covedale, many houses have one outdoor outlet, rarely on the patio side. If it isn’t handy, or you want a kitchen switch, a new circuit leaves the panel through the basement rim, a soffit or under a narrow strip of sod. Each circuit gets ground-fault protection, weather-rated cable and gasketed boxes. NOAA counts about 100 nights a year at or below freezing, and those parts are made for it. You hear the cost first.',
+        body: 'In Covedale, many houses have one outdoor outlet, and it is rarely on the patio side. If it isn’t handy, or you want a kitchen switch, a new circuit leaves the panel through the basement rim, a soffit or under a narrow strip of sod. Each circuit gets ground-fault protection, weather-rated cable and gasketed boxes, parts made for winters with about 100 nights a year at or below freezing, by NOAA’s count. You hear the cost of the route first.',
       },
     ],
     whyTitle: 'Why Homeowners in Covedale Choose Us for Patio Lighting',

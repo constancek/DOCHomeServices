@@ -4,7 +4,7 @@ export const florence: LocationServiceCopy = {
   localParagraph:
     'In Florence, the typical house went up in the 1960s or 1970s (a median year built of 1972, by Census figures), so most replacements are a swap in a basement or utility room where venting already exists. Heat here splits evenly, with gas in 48.9% of homes and electricity in 48.5%, a share that also covers heat pumps and baseboard. Apartments and condos often tuck the furnace in a closet, and there the owner decides. You see the price first, and if a repair does the job, we say so.',
   emergencyParagraph:
-    'In Florence, about 100 nights a year freeze, and that’s hard on babies, elders and the ill. If gas is in the air, head outside without touching a light or pilot and phone the gas company. A beeping carbon monoxide detector empties the house. We won’t run a cracked heat exchanger. Stocked swaps usually happen that day, weekends too.',
+    'In Florence, about 100 nights a year freeze, and a dead furnace on one of them is hard on babies, elders and the ill. Safety comes before heat, though. If gas is in the air, head outside without touching a light or pilot and phone the gas company, and if a carbon monoxide detector is beeping, empty the house. For the same reason we won’t run a cracked heat exchanger. When the furnace does need replacing, stocked swaps usually happen that day, weekends too.',
   commonIntro:
     'Across houses from the 1960s and 1970s, condos and apartments in Florence, replacement usually follows one of these:',
   localFaqs: [
@@ -33,11 +33,11 @@ export const florence: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Furnace in Florence',
-        body: 'With gas and electricity heating nearly equal shares of homes in Florence, step one is matching what’s already there: a gas furnace where a gas line runs to it, electric where none does. Sizing comes second, worked out from the heat the house or condo loses in deep cold rather than the old label; too much furnace short-cycles and leaves some rooms behind. Dual fuel, a heat pump with gas backup, gets a mention if the home suits it. We check the venting, the wiring or gas piping and the ducts, file the permit, and the old unit goes out with us.',
+        body: 'With gas and electricity heating nearly equal shares of homes in Florence, step one is matching what’s already there: a gas furnace where a gas line runs to it, electric where none does. Sizing comes second, worked out from the heat the house or condo loses in deep cold rather than the old label, because too much furnace short-cycles and leaves some rooms behind. If the home suits it, we also mention dual fuel, a heat pump with gas backup. Before the install we check the venting, the wiring or gas piping and the ducts, then file the permit, and the old unit goes out with us.',
       },
       {
         title: 'Financing a New Furnace in Florence',
-        body: 'New furnaces in Florence can be financed, with credit answered instantly on approval and nothing charged for early payoff. Agree to the flat price before we start, and a furnace that stopped in a cold snap is replaced now, not when savings allow. Landlords and condo owners replacing furnaces across several units can use the same financing, and it suits a planned swap before winter too.',
+        body: 'New furnaces in Florence can be financed, with credit answered instantly on approval and nothing charged for early payoff. Once you agree to the flat price, a furnace that stopped in a cold snap is replaced now rather than when savings allow. The same financing works for landlords and condo owners replacing furnaces across several units, and it suits a planned swap before winter just as well.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Florence Choose Us for Furnace Installation',

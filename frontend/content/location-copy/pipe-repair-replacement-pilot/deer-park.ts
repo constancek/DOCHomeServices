@@ -4,7 +4,7 @@ export const deerPark: LocationServiceCopy = {
   localParagraph:
     'Galvanized supply pipe drives most pipe repair in Deer Park. Census figures put the median house at 1947 and about three in four before 1960, an era when galvanized was widely used. It corrodes from the inside, so pressure fades for years and then a threaded fitting lets go. About eight in ten homes are single houses, and roughly a quarter of households rent. We show you the rusted length, explain what failed and put a flat price in writing before a wall is opened.',
   emergencyParagraph:
-    'When a supply pipe bursts in Deer Park, close the main right away, because the flow will not stop on its own. Water left in walls breeds mold, which hits anyone with asthma hardest. January nights near 23°F can crack lines along exterior walls. Most burst calls in Deer Park get a licensed plumber that same day, weekends as well.',
+    'When a supply pipe bursts in Deer Park, close the main right away, because the flow will not stop on its own. Every minute it runs pushes more water into the walls, and water left there breeds mold, which hits anyone with asthma hardest. The risk peaks in winter, when January nights near 23°F can crack lines along exterior walls. Most burst calls in Deer Park get a licensed plumber that same day, weekends as well.',
   commonIntro:
     'Among the forties and fifties houses of Deer Park, failing pipe usually announces itself like this.',
   localFaqs: [
@@ -14,7 +14,7 @@ export const deerPark: LocationServiceCopy = {
     },
     {
       q: 'Does my landlord in Deer Park have to fix a leaking pipe?',
-      a: 'Yes. Ohio law makes the owner keep the plumbing they supply in working order. Report the leak in writing with a photo and keep a copy. The landlord hires the plumber, and once the flat price is approved, we find the leak and repair it.',
+      a: 'Yes. Ohio law makes the owner keep the plumbing they supply in working order, so report the leak in writing with a photo and keep a copy. From there the landlord hires the plumber, and once the flat price is approved, we find the leak and repair it.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const deerPark: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Deer Park',
-        body: 'Galvanized rarely fails at only one spot, so once a fitting starts leaking in Deer Park, its neighbors are usually close behind. A single drip on otherwise healthy pipe still gets a targeted repair. Where pressure is poor throughout and the pipe we cut open is rusted nearly shut, replacing that run with copper or plastic makes more sense, and a full repipe if most of the supply side looks the same. Cracked or collapsed drain sections are replaced, trenchless where the layout allows. The price is in writing first, and the new pipe is tested before we go.',
+        body: 'Galvanized rarely fails at only one spot, so once a fitting starts leaking in Deer Park, its neighbors are usually close behind. Even so, a single drip on otherwise healthy pipe still gets a targeted repair. Where pressure is poor throughout and the pipe we cut open is rusted nearly shut, replacing that run with copper or plastic makes more sense, and a full repipe if most of the supply side looks the same. On the drain side, cracked or collapsed sections are replaced, trenchless where the layout allows. The price is in writing first, and the new pipe is tested before we go.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Deer Park',

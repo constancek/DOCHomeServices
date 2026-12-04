@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const groesbeck: LocationServiceCopy = {
   localParagraph:
-    'For most recessed lighting in Groesbeck, the house dates from the 1960s or 1970s and has an attic sitting right over its top-floor rooms. Census figures put the median home at 1970, and roughly a third of households rent, many in apartment buildings among the houses. That kind of attic generally means decent access, though its insulation dictates which housing fits. Basements in these Colerain Township houses often get finished years later, and that ceiling is the easiest of all. We chalk each spot and quote before cutting.',
+    'For most recessed lighting in Groesbeck, the house dates from the 1960s or 1970s and has an attic sitting right over its top-floor rooms. Census figures put the median home at 1970, and roughly a third of households rent, many in apartment buildings among the houses. That kind of attic generally means decent access, though its insulation dictates which housing fits. Lower down, basements in these Colerain Township houses often get finished years later, and that ceiling is the easiest of all to work in. Wherever the lights go, we chalk each spot and quote before cutting.',
   commonIntro:
     'In Groesbeck, calls arrive from 1960s and 1970s houses, newer builds and apartments alike. These rooms top the list.',
   localFaqs: [
@@ -27,15 +27,15 @@ export const groesbeck: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Groesbeck',
-        body: 'Patchy brightness along a kitchen counter, a murky hallway and a family room that needs every lamp burning prompt most of these calls. Spacing is what solves them. Set downlights too far apart and the floor between goes dark; set them too near each other and the room turns flat and glary. We direct light toward the counter, the couch and the walk back to the bedrooms. Work proceeds from looking over the room and ceiling, through placement, housing selection and wiring, to mounting and testing. A suggested fixture count follows that first look at the room.',
+        body: 'Patchy brightness along a kitchen counter, a murky hallway and a family room that needs every lamp burning prompt most of these calls, and spacing is what solves all three. Set downlights too far apart and the floor between them goes dark; set them too near each other and the room turns flat and glary. Getting it right means aiming the light where people actually use the room, toward the counter, the couch and the walk back to the bedrooms. The work runs in the same order every time, starting with a look over the room and ceiling, then placement, housing selection and wiring, and finally mounting and testing. Because the right number of fixtures depends on what that first look turns up, a suggested count follows it rather than coming before it.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Groesbeck',
-        body: 'Having an attic overhead simplifies cable runs, yet insulation lying across that ceiling means each housing must be approved for contact with it. Ceilings beneath a second story, or between units in an apartment block, might be fire-rated and need a plan before anyone cuts. Added lights usually go on their own circuit or get a load check on the circuit they join. Present wiring remains protected. Exposed joists during a remodel keep it quick; a finished ceiling takes careful access. In unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, which we pull.',
+        body: 'Having an attic overhead simplifies cable runs, yet insulation lying across that ceiling means each housing must be approved for contact with it. Ceilings beneath a second story, or between units in an apartment block, might be fire-rated and need a plan before anyone cuts. On the electrical side, added lights usually go on their own circuit or get a load check on the circuit they join, so the present wiring stays protected. Timing matters too, since exposed joists during a remodel keep the job quick, while a finished ceiling takes careful access. In unincorporated Hamilton County, Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits, which we pull.',
       },
       {
         title: 'LED Recessed Lighting by Room in Groesbeck',
-        body: 'LED downlights match the rooms these houses revolve around. Counters in the kitchen gain level light for cooking. A finished basement keeps a tidy ceiling with nothing hanging low enough to duck under, and a hallway gets steady light end to end. Bathrooms take a damp-rated light, and cabinets or shelving can receive accent lighting. Such fixtures keep running for many years and pull less electricity than older bulbs.',
+        body: 'LED downlights suit the rooms these houses revolve around. Kitchen counters gain level light for cooking, a finished basement keeps a tidy ceiling with nothing hanging low enough to duck under, and a hallway gets steady light end to end. Bathrooms take a damp-rated light, and cabinets or shelving can receive accent lighting from the same kind of fixture. Once in, these lights keep running for many years and pull less electricity than older bulbs.',
       },
     ],
     whyTitle: 'Why Homeowners in Groesbeck Choose Us for Recessed Lighting',

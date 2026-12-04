@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'Most South Lebanon homes heat with forced air. Census figures show 65.9% were built in 2000 or later, and those subdivisions went in with furnaces and ductwork. The boilers we service here sit in the older core along the Little Miami, among the roughly one in five houses built before 1960. Homes with floor vents and ducts want our furnace repair team. If it has radiators or baseboard loops, we find the fault, often air, low pressure or a worn pump, and price the repair before starting.',
+    'Most South Lebanon homes heat with forced air, because Census figures show 65.9% were built in 2000 or later, and those subdivisions went in with furnaces and ductwork. The boilers we service here sit in the older core along the Little Miami, among the roughly one in five houses built before 1960. A look at the rooms tells you which you have: homes with floor vents and ducts want our furnace repair team, while for radiators or baseboard loops, we find the fault, often air, low pressure or a worn pump, and price the repair before starting.',
   emergencyParagraph:
     'National Weather Service records for the CVG station count about 100 nights a year at freezing or colder. Lose the boiler on one of those and babies, grandparents and anyone sick in the house feel it first, while pipes running to radiators in cold rooms can freeze. Most no-heat calls get a technician the same day, Saturdays and Sundays too.',
   commonIntro:
@@ -29,11 +29,11 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Boiler Needs Repair, and When It Doesn’t',
-        body: 'A good share of cold houses get warm again without us. Turn the thermostat to heat and up a few degrees, and flip on the switch beside the boiler. Where a radiator or baseboard loop runs cold along its top edge, let the air out, then add water if the hot water gauge has dropped. Heat back means you can cancel the visit. We need to come when the gauge sinks again, water appears around the boiler or a valve, the pipes knock or kettle, or the flame looks yellow. If you smell gas, leave without touching switches and call the gas company or 911 from outside.',
+        body: 'A good share of cold houses get warm again without us. Turn the thermostat to heat and up a few degrees, and flip on the switch beside the boiler. Where a radiator or baseboard loop runs cold along its top edge, let the air out, then add water if the hot water gauge has dropped. If the heat comes back, you can cancel the visit. We need to come when it doesn’t, or when the gauge sinks again, water appears around the boiler or a valve, the pipes knock or kettle, or the flame looks yellow. If you smell gas, leave without touching switches and call the gas company or 911 from outside.',
       },
       {
         title: 'Boiler Maintenance or Replacement in South Lebanon?',
-        body: 'Go by the install date on the boiler’s plate, not the age of the house. We fix circulators that wear out, zone valves that stick, igniters that quit and expansion tanks full of water. A heat exchanger or vessel that leaks, or a boiler we keep visiting each winter, earns a second price for a new one so you can weigh both. Book the yearly tune-up in early fall; in 60 to 90 minutes we go over pressure, the expansion tank, leaks, safety controls, burner and venting. A boiler that sat in floodwater needs that check before it runs at all.',
+        body: 'Go by the install date on the boiler’s plate, not the age of the house. We fix circulators that wear out, zone valves that stick, igniters that quit and expansion tanks full of water. A heat exchanger or vessel that leaks, or a boiler we keep visiting each winter, earns a second price for a new one so you can weigh both. Between repairs there is the yearly tune-up, best booked in early fall, when in 60 to 90 minutes we go over pressure, the expansion tank, leaks, safety controls, burner and venting. A boiler that sat in floodwater needs that same check before it runs at all.',
       },
     ],
     whyTitle: 'Why South Lebanon Homeowners Call Us',

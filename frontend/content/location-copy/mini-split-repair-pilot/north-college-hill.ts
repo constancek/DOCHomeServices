@@ -4,7 +4,7 @@ export const northCollegeHill: LocationServiceCopy = {
   localParagraph:
     'Census figures put half the housing stock of North College Hill in the 1940s and 1950s, mostly modest single-family houses heated by gas. A ductless system there was bolted on later, to a finished attic, an enclosed back porch or a garage now used as a den, with copper strapped along the siding. Over four in ten homes are rented, so owners make many of the calls. We pin down the fault from the code and the symptoms, then quote one price that you sign off on first.',
   emergencyParagraph:
-    'About 21 afternoons a year top 90F (National Weather Service), and an attic with a dead head bakes through each one, so grandparents, babies and anybody who wheezes should sleep downstairs. If water seeps through the plaster below or the breaker won’t reset, shut it down. A technician gets to most calls the same day, weekends as well.',
+    'About 21 afternoons a year top 90F (National Weather Service), and an attic with a dead head bakes through each one, so grandparents, babies and anybody who wheezes should sleep downstairs until it is running again. Some failures mean the unit should be off entirely: if water seeps through the plaster below or the breaker won’t reset, shut it down. A technician gets to most calls the same day, weekends as well.',
   commonIntro:
     'In the postwar houses on the side streets off Galbraith Road, these ductless troubles fill most of our schedule in North College Hill.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const northCollegeHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Before you call, give the system a fair test. Fresh AAA cells in the handset and a mode of cool, heat or dry matter, because fan by itself just stirs the room. Kids and lawn mowers bump outdoor shutoff boxes, so check that one and the panel breaker. Unclip the mesh screens under the head’s lid, wash them in the sink and let them dry. Rake leaves away from the outdoor unit’s base. A system that wakes up after that didn’t need us. A head that leaks, smells stale, keeps blinking or blows room-temperature air did. We decode it, quote it, and run every head before we pack up.',
+        body: 'Before you call, give the system a fair test. Fresh AAA cells in the handset and a mode of cool, heat or dry matter, because fan by itself just stirs the room. Kids and lawn mowers bump outdoor shutoff boxes, so check that one along with the panel breaker. Then unclip the mesh screens under the head’s lid, wash them in the sink and let them dry, and rake leaves away from the outdoor unit’s base. A system that wakes up after that didn’t need us, but a head that leaks, smells stale, keeps blinking or blows room-temperature air does. We decode the fault, quote it, and run every head before we pack up.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in North College Hill',
@@ -50,7 +50,7 @@ export const northCollegeHill: LocationServiceCopy = {
       },
       {
         q: 'Why does my ductless unit leak water or blow air that isn’t cold?',
-        a: 'Most leaks come from a blocked condensate drain, with dirty mesh screens close behind. Air that never gets cold can mean the handset is set wrong, the screens need washing, refrigerant is escaping or a component broke. Frost creeping along the lines in cooling season means switch off and ring us.',
+        a: 'Most leaks come from a blocked condensate drain, with dirty mesh screens close behind. Air that never gets cold can mean the handset is set wrong, the screens need washing, refrigerant is escaping or a component broke. If frost creeps along the lines in cooling season, switch the unit off and ring us.',
       },
     ],
   },

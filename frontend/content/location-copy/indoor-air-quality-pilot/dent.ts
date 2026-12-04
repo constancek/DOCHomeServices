@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'Most housing in Dent is newer, with a median of 1995 in Census figures and a large share built after 2000, including many townhomes and units in bigger buildings. Builders sealed these homes tightly, which means stove smells and cleaning fumes linger unless fresh air is brought in, so ventilation is often the answer. Electric heat is common here and leaves winter air dry. We read the air first, set a firm price before any work, and if a new filter is enough, you’ll hear it from us.',
+    'Most housing in Dent is newer, with a median of 1995 in Census figures and a large share built after 2000, including many townhomes and units in bigger buildings. Builders sealed these homes tightly, which means stove smells and cleaning fumes linger unless fresh air is brought in, so ventilation is often the answer. Winter brings a different complaint, because electric heat is common here and leaves the air dry. We read the air first, set a firm price before any work, and if a new filter is enough, you’ll hear it from us.',
   commonIntro:
     'In the newer houses, townhomes and condos around Dent, people notice these first:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'New equipment makes sense when allergies or asthma are in the household, when pets live with you, when a sealed house feels close, or when dust settles again fast. Dry air on electric heat is reason enough too. It’s a waste when a filter packed with dust is the whole issue, so change it and see. A plug-in air cleaner may do for one stuffy room. If a pipe or roof is still dripping, that repair comes before any mold work. Between visits, swap a grey filter, use exhaust fans during cooking and showers, and keep the return grille clear.',
+        body: 'New equipment makes sense when allergies or asthma are in the household, when pets live with you, when a sealed house feels close, or when dust settles again fast, and dry air on electric heat is reason enough too. It’s a waste when a filter packed with dust is the whole issue, so change it first and see whether the air improves. For a single stuffy room, a plug-in air cleaner may do. Mold work has an order to it as well: if a pipe or roof is still dripping, that repair comes first. Between visits, swap a gray filter, use exhaust fans during cooking and showers, and keep the return grille clear so the system can keep pulling air.',
       },
       {
         title: 'Humidity and Filtration for Homes in Dent',
@@ -40,7 +40,7 @@ export const dent: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Dent Choose Us for Indoor Air Quality',
     whyParagraph:
-      'Sealed newer construction is the rule in Dent, and its houses, townhomes and condos are where most of our air quality jobs happen. Each technician is licensed and insured, passes background and drug checks, and quotes before starting.',
+      'Sealed newer construction is the rule in Dent, and its houses, townhomes and condos are where most of our air quality jobs happen. Each technician who comes into those homes is licensed and insured, passes background and drug checks, and quotes the work before starting.',
     sharedFaqs: [
       {
         q: 'What does it cost to improve the air in a home in Dent?',

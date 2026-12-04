@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elmwoodPlace: LocationServiceCopy = {
   localParagraph:
-    'About 946 homes are packed into a third of a square mile in Elmwood Place, and 62.3% of them predate 1940, by Census count. On lots that tight, the outdoor unit often sits in the gap between two houses or hangs off a back wall, and the indoor head usually cools an upstairs bedroom in a frame house or one floor of a doubles. With 62.9% of homes rented, the landlord is often the one who calls. We work out the fault and agree a price before tools come out.',
+    'About 946 homes are packed into a third of a square mile in Elmwood Place, and 62.3% of them predate 1940, by Census count. On lots that tight, the outdoor unit often sits in the gap between two houses or hangs off a back wall, and the indoor head usually cools an upstairs bedroom in a frame house or one floor of a doubles. With 62.9% of homes rented, the landlord is often the one who calls, and whoever calls, we work out the fault and agree a price before tools come out.',
   emergencyParagraph:
-    'The Cincinnati area averages about 21 days a year at 90F, the National Weather Service says. Without cooling, an upstairs bedroom quickly becomes risky for a baby, a grandparent or someone with asthma. Kill the breaker on any head leaking through to the floor below. We can be there the same day on most calls, weekends included.',
+    'The Cincinnati area averages about 21 days a year at 90F, the National Weather Service says, and on those days an upstairs bedroom without cooling quickly becomes risky for a baby, a grandparent or someone with asthma. If a head is leaking through to the floor below, kill its breaker. We can be there the same day on most calls, weekends included.',
   commonIntro:
     'Most calls in the village involve old frame houses and two-family buildings on narrow lots. The four below come up again and again.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const elmwoodPlace: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Mini-Split Needs Repair, and When It Doesn’t',
-        body: 'Start with the handheld remote. Fresh batteries and the right mode, cool, heat or dry, fix more calls than you’d think, since fan mode just stirs warm air. Then check the breaker panel and the outdoor disconnect, which a mower or a neighbor can knock off in a narrow side passage. Pop the head open, slide out its filters, wash them and let them dry. Pick litter and leaves out from around the outdoor unit. After an outage, power down at the breaker a little while before restoring it. If the room cools, skip the visit. Steady drips, frosty lines or a code that returns need a technician.',
+        body: 'Start with the handheld remote, because fresh batteries and the right mode, cool, heat or dry, fix more calls than you’d think, since fan mode just stirs warm air. Then check the breaker panel and the outdoor disconnect, which a mower or a neighbor can knock off in a narrow side passage. Pop the head open, slide out its filters, wash them and let them dry, and pick litter and leaves out from around the outdoor unit. After an outage, power down at the breaker a little while before restoring it. If the room cools, skip the visit, but steady drips, frosty lines or a code that returns need a technician.',
       },
       {
         title: 'Repairing or Replacing a Mini-Split in Elmwood Place',

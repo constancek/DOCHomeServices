@@ -29,7 +29,7 @@ export const campWashington: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'Camp Washington tenants and owners can rule out simple causes. Is the thermostat on heat? Cool or off means nothing will warm up. Is the filter clogged? Fit a fresh one. Are both breakers on, the one for the unit outdoors and the one for the air handler inside the apartment? Clear snow or trash off the outdoor cabinet. A short pause of the fan with steam and a skin of frost is defrost doing its job. Heat back? You’re fine. Ice that sticks to the coil or an emergency heat light that stays lit goes to the landlord or to us, and we quote before we fix.',
+        body: 'Tenants and owners in Camp Washington can rule out simple causes first. Check that the thermostat is on heat, because cool or off means nothing will warm up. Fit a fresh filter if the old one is clogged. Make sure both breakers are on, the one for the unit outdoors and the one for the air handler inside the apartment, and clear snow or trash off the outdoor cabinet. A short pause of the fan with steam and a skin of frost is defrost doing its job, and if heat comes back after it, you’re fine. Ice that sticks to the coil or an emergency heat light that stays lit goes to the landlord or to us, and we quote before we fix.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Camp Washington?',

@@ -4,7 +4,7 @@ export const aurora: LocationServiceCopy = {
   localParagraph:
     'In Aurora, plenty of plumbing repair happens inside doubles and small walk-ups, where a drip on the second floor shows up as a stain on the first. More than one home in five sits in a two-to-four-unit building, close to two in five predate 1940, and the midpoint house dates from 1952. Expect tired toilets, worn-out faucets from another era and pressure that changes from apartment to apartment. Owners, landlords and renters all reach us. We name the broken part, and you approve a set price first.',
   emergencyParagraph:
-    'Once a toilet runs over or a supply tube snaps upstairs, water reaches the ceiling of the apartment below quickly and keeps spreading by the hour. Close the main and keep older relatives off slick floors. Following the usual first freeze around October 25, lines along outside walls can freeze. A plumber reaches most addresses that day, weekends too.',
+    'Once a toilet runs over or a supply tube snaps upstairs, water reaches the ceiling of the apartment below quickly and keeps spreading by the hour, so close the main and keep older relatives off slick floors. Cold weather brings its own risk, since after the usual first freeze around October 25, lines along outside walls can freeze. A plumber reaches most addresses that day, weekends too.',
   commonIntro:
     'Across the river city’s old houses and small rental buildings, these clues come up most often in Aurora.',
   localFaqs: [
@@ -33,11 +33,11 @@ export const aurora: LocationServiceCopy = {
       },
       {
         title: 'Plumbing Leak Repair in Aurora',
-        body: 'Water in old houses and stacked units wanders. A seeping tub drain or wax ring follows the joists and appears as a stain somewhere unexpected, often inside the apartment underneath. A small leak like that can waste tens of thousands of gallons before it shows. Our detection gear traces it inside the drywall or ceiling, we open the least we can, and the seal, joint or valve that failed gets rebuilt. Afterward we check the unit below. Prompt repair keeps the ceiling whole and stops mold early.',
+        body: 'Water in old houses and stacked units wanders. A seeping tub drain or wax ring follows the joists and appears as a stain somewhere unexpected, often inside the apartment underneath, and a small leak like that can waste tens of thousands of gallons before it shows. Our detection gear traces it inside the drywall or ceiling, so we open the least we can, and the seal, joint or valve that failed gets rebuilt. Afterward we check the unit below, because prompt repair is what keeps that ceiling whole and stops mold early.',
       },
       {
         title: 'Fixing the Cause of a Plumbing Problem in Aurora',
-        body: 'If one faucet is weak, rinsing its aerator often fixes it on the spot. If an entire apartment or house is weak, blame usually falls on the line feeding it. A drain that keeps plugging may have a bad trap or trouble deeper in the run. We pin down which, rebalance pressure among apartments and offer periodic checkups, so the repair stays done.',
+        body: 'If one faucet is weak, rinsing its aerator often fixes it on the spot. If an entire apartment or house is weak, blame usually falls on the line feeding it, and a drain that keeps plugging may have a bad trap or trouble deeper in the run. In each case we pin down which it is, rebalance pressure among apartments and offer periodic checkups, so the repair stays done.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Aurora Choose Us for Plumbing Repair',

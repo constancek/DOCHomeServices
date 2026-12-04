@@ -27,7 +27,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs You Need an Electrical Inspection, and When You Don’t',
-        body: 'Before booking, try a reset. Bathroom, kitchen and outdoor outlets are often protected by a GFCI that can sit in another room, and pressing its reset button brings them back. One breaker that trips and then holds after a reset doesn’t need us, and a lamp plugged into a switched outlet may just need the switch flipped. Landlords should book an inspection when a building still has fuses, two-prong outlets throughout, cords running between rooms, or tenants reporting flicker on more than one circuit. Buying a Lower Price Hill building is another good time.',
+        body: 'Before booking, try a reset. Bathroom, kitchen and outdoor outlets are often protected by a GFCI that can sit in another room, and pressing its reset button brings them back. One breaker that trips and then holds after a reset doesn’t need us, and a lamp plugged into a switched outlet may just need the switch flipped. Landlords should book an inspection when a building still has fuses, two-prong outlets throughout, cords running between rooms, or tenants reporting flicker on more than one circuit, and buying a building in Lower Price Hill is another good time for one.',
       },
       {
         title: 'Inspection, Repair or Rewire in Lower Price Hill?',
@@ -36,7 +36,7 @@ export const lowerPriceHill: LocationServiceCopy = {
     ],
     whyTitle: 'Why Lower Price Hill Landlords and Tenants Call Us',
     whyParagraph:
-      'Landlords get a written list they can act on, and tenants get a building that’s been checked. Licensed and insured electricians, background checks and drug tests on every employee, and a price agreed first.',
+      'Landlords get a written list they can act on, and tenants get a building that’s been checked. Our electricians are licensed and insured, every employee passes a background check and drug test, and the price is agreed first.',
     sharedFaqs: [
       {
         q: 'How much is an electrical inspection for a Lower Price Hill building?',

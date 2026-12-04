@@ -39,16 +39,16 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'LED Fixtures and Lighting by Room in Ross',
-        body: 'LED fixtures cast steady light for less power, stay cool and rarely need a bulb change. In a kitchen with an island, combine a general ceiling light with pendants over the counter where the cooking happens. Hang the dining fixture over the table itself. A family room often wants a dimmable ceiling light, and a long hall may be better with two smaller fixtures than one big one.',
+        body: 'LED fixtures cast steady light for less power, stay cool and rarely need a bulb change, so the real choice is where each one goes. In a kitchen with an island, combine a general ceiling light with pendants over the counter where the cooking happens. In the dining room, hang the fixture over the table itself rather than the center of the ceiling. A family room often wants a dimmable ceiling light, and a long hall may be better lit by two smaller fixtures than one big one.',
       },
     ],
     whyTitle: 'Why Homeowners in Ross Choose Us for Light Fixtures',
     whyParagraph:
-      'Licensed electricians check the box, the ground and the cable before anything is mounted. Each fixture goes on hardware made for its weight, is wired to code, and you approve the cost before we begin.',
+      'Before anything is mounted in Ross, licensed electricians check the box, the ground and the cable, because a fixture is only as secure as what holds it. Each one then goes on hardware made for its weight and is wired to code, and you approve the cost before any of that work starts.',
     sharedFaqs: [
       {
         q: 'How much does it cost to hang a light fixture in Ross?',
-        a: 'We quote one flat price after the box is checked. The fixture’s style and weight, whether the box must be replaced, whether a ground exists and whether we are wiring a new spot set it. Homeowners who qualify can finance it.',
+        a: 'We quote one flat price after the box is checked. That price depends on the fixture’s style and weight, whether the box must be replaced, whether a ground exists and whether we are wiring a new spot. Homeowners who qualify can finance it.',
       },
       {
         q: 'Can island pendants be installed in a single visit?',

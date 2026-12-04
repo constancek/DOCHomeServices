@@ -4,7 +4,7 @@ export const monroe: LocationServiceCopy = {
   localParagraph:
     'Over half of Monroe’s houses date from 2000 or later, Census figures show, which means outlet calls here are rarely about tired wiring. People want more, whether that’s a GFCI-protected outlet on the deck, USB ports by the kitchen island or a fresh circuit for a garage workshop. The older houses, some from before 1960, still get a careful look. We test the receptacle, circuit and panel, say so if a reset solved it, and set the price before work begins.',
   emergencyParagraph:
-    'A 2000s build doesn’t rule out trouble. Heat, sparks or a melting-plastic smell at a receptacle, a switch that jolts you, or a breaker that won’t survive a reset all need us that day. Cut that circuit only if the panel is dry. If there’s smoke, leave and call 911. Same-day visits cover most calls in Monroe, weekends included.',
+    'A 2000s build doesn’t rule out trouble at an outlet or switch. Heat, sparks or a melting-plastic smell at a receptacle, a switch that jolts you, or a breaker that won’t survive a reset all need us that day. Until we arrive, cut that circuit only if the panel is dry, and if there’s smoke, leave and call 911. Same-day visits cover most calls in Monroe, weekends included.',
   commonIntro: 'In Monroe, nearly every outlet call is one of these four.',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const monroe: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Monroe',
-        body: 'A GFCI keeps score of the current going out to an appliance and the current coming back from it. If less comes home than left, the difference is leaking somewhere, maybe through a person, and the GFCI switches off fast. It can’t sense water, though water is behind most leaks. Code calls for GFCIs in kitchens, bathrooms, garages, basements and outdoors. So many houses in Monroe are recent that our GFCI work here is mostly new deck outlets, basements finished after the sale and worn GFCIs that refuse to reset. USB receptacles in kitchens and bedrooms simply make charging phones easier.',
+        body: 'A GFCI keeps score of the current going out to an appliance and the current coming back from it. If less comes home than left, the difference is leaking somewhere, maybe through a person, and the GFCI switches off fast. It can’t sense water, though water is behind most leaks, so code calls for GFCIs in kitchens, bathrooms, garages, basements and outdoors. So many houses in Monroe are recent that our GFCI work here is mostly new deck outlets, basements finished after the sale and worn GFCIs that refuse to reset. While we’re at those outlets, USB receptacles in kitchens and bedrooms simply make charging phones easier.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Monroe',
-        body: 'Houses built in Monroe since 2000 still lose outlets, and the fix is usually free. Builders tend to run several receptacles through one GFCI in the garage, a bathroom or outside, so press every reset button you can find. Check the breaker panel for a handle out of line, and try the wall switches around the dead receptacle, since one may control it. When power returns, there’s nothing to book. A USB outlet or a smart switch is an upgrade, never a repair. Warmth, buzzing, scorch marks, sparks, or a breaker that trips again immediately mean it’s time to call an electrician.',
+        body: 'Houses built in Monroe since 2000 still lose outlets, and the fix is usually free. Builders tend to run several receptacles through one GFCI in the garage, a bathroom or outside, so press every reset button you can find. Check the breaker panel for a handle out of line, and try the wall switches around the dead receptacle, since one may control it. When power returns, there’s nothing to book. A USB outlet or a smart switch can wait for another day, since that’s an upgrade, never a repair. Warmth, buzzing, scorch marks, sparks, or a breaker that trips again immediately mean it’s time to call an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Monroe',

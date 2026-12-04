@@ -31,7 +31,7 @@ export const lincolnHeights: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Lincoln Heights',
-        body: 'An owner rarely needs every wire replaced; testing shows which ones. One unit with failing runs, a kitchen that needs separate appliance circuits, or two-prong receptacles swapped for grounded ones counts as partial. Original wire or aluminum showing up throughout a house or building is when we write a whole-rewire price next to the partial; it includes fresh breakers, balanced circuits and, if the panel is too small for the new circuits, a panel upgrade. The owner decides. Tenants can first reset any tripped GFCI in a kitchen, bathroom or outdoor outlet, since it may control others, and a single dead receptacle is usually only that receptacle.',
+        body: 'An owner rarely needs every wire replaced; testing shows which ones. One unit with failing runs, a kitchen that needs separate appliance circuits, or two-prong receptacles swapped for grounded ones counts as partial. Original wire or aluminum showing up throughout a house or building is when we write a whole-rewire price next to the partial; it includes fresh breakers, balanced circuits and, if the panel is too small for the new circuits, a panel upgrade. With both prices side by side, the owner decides which way to go. Before anyone calls, tenants can first reset any tripped GFCI in a kitchen, bathroom or outdoor outlet, since it may control others, and a single dead receptacle is usually only that receptacle.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Lincoln Heights',
@@ -44,7 +44,7 @@ export const lincolnHeights: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How are rewiring jobs on rentals priced in Lincoln Heights?',
-        a: 'Each job gets a flat rate once testing is finished. Unit count and size, the number of circuits, how much plaster or drywall must come open and any panel work drive it. Doing a few units costs less than a whole building. Work begins only after the owner signs off.',
+        a: 'Each job gets a flat rate once testing is finished, driven by the unit count and size, the number of circuits, how much plaster or drywall must come open and any panel work. Doing a few units therefore costs less than a whole building. Work begins only after the owner signs off on that number.',
       },
       {
         q: 'Do tenants have to move out for rewiring in Lincoln Heights?',

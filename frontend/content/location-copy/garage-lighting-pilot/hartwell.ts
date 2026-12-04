@@ -34,7 +34,7 @@ export const hartwell: LocationServiceCopy = {
       },
       {
         title: 'Exterior Garage Lights and Circuits in Hartwell',
-        body: 'Outdoors, a weather-rated fixture above the overhead door and a sensor light aimed down the alley let you back in and reach the kitchen door without a flashlight. Old garages often share a tired circuit with half the house, and a table saw or space heater knocks it out. If a fresh circuit is the answer, you hear its price before we start, and bench receptacles added that same day spare you another permit and appointment.',
+        body: 'Outdoors, a weather-rated fixture above the overhead door and a sensor light aimed down the alley let you back in and reach the kitchen door without a flashlight. Inside, the wiring is often the weak spot, since old garages tend to share a tired circuit with half the house, and a table saw or space heater knocks it out. If a fresh circuit is the answer, you hear its price before we start, and adding bench receptacles that same day spares you another permit and appointment.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Hartwell Choose Us for Garage Lighting',

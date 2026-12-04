@@ -30,7 +30,7 @@ export const ross: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Ross',
-        body: 'One space calls for single-zone, with a head inside and a condenser outside. Two or more spaces can share a condenser on multi-zone. We calculate each room’s summer heat gain separately, because an oversized head runs short cycles and leaves the room damp. Inside, the head mounts high and clear of furniture. Outside, the condenser usually sits on a level pad near the foundation, or on wall brackets if the yard holds water after storms. A small opening carries the copper and wiring, a cover tidies it, and the job adds a dedicated circuit and a condensate line.',
+        body: 'One space calls for single-zone, with a head inside and a condenser outside, while two or more spaces can share a condenser on multi-zone. Either way, we calculate each room’s summer heat gain separately, because an oversized head runs short cycles and leaves the room damp. Once the sizing is settled, placement follows. Inside, the head mounts high and clear of furniture. Outside, the condenser usually sits on a level pad near the foundation, or on wall brackets if the yard holds water after storms. A small opening carries the copper and wiring between the two, a cover tidies it, and the job adds a dedicated circuit and a condensate line.',
       },
       {
         title: 'Financing a Mini-Split in Ross',

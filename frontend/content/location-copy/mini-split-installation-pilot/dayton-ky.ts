@@ -35,11 +35,11 @@ export const daytonKy: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Dayton',
-        body: 'For a bedroom, single-zone is enough, meaning one wall unit and its own outside unit. A whole upper floor of an old house calls for multi-zone, with several wall units sharing one outside unit. Each room’s load is worked out from the heat it gathers in a Cincinnati summer, and an oversized unit cycles constantly, leaving the room muggy. Wall units hang high. Outside, we use a pad or a wall bracket, and within the historic district we check with the city first. Copper and drain exit through a modest hole under trim, every system gets its own breaker, and the county permit is ours.',
+        body: 'For a bedroom, single-zone is enough, meaning one wall unit and its own outside unit, while a whole upper floor of an old house calls for multi-zone, with several wall units sharing one outside unit. Each room’s load is worked out from the heat it gathers in a Cincinnati summer, because an oversized unit cycles constantly and leaves the room muggy. Inside, the wall units hang high; outside, we use a pad or a wall bracket, and within the historic district we check with the city first. Copper and drain exit through a modest hole under trim, every system gets its own breaker, and the county permit is ours.',
       },
       {
         title: 'Financing a Mini-Split in Dayton',
-        body: 'Ductless work in Dayton can be financed. A credit answer arrives on the spot, and early payoff carries no penalty. The flat figure is approved before any drilling, so what you borrow equals what we quoted. A landlord fitting several apartments, or both levels of a two-family, can finance the whole batch under one approval rather than one at a time.',
+        body: 'Ductless work in Dayton can be financed, with a credit answer that arrives on the spot and no penalty for paying it off early. Because the flat figure is approved before any drilling, what you borrow equals what we quoted. A landlord fitting several apartments, or both levels of a two-family, can finance the whole batch under one approval rather than one at a time.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Dayton Choose Us for Mini-Split Installation',

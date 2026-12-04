@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const linwood: LocationServiceCopy = {
   localParagraph:
-    'In Linwood, drain work nearly always means a pre-war house. Census figures show more than eight in ten homes were up by 1939, and close to a third of units sit in two-family houses. So the typical job is a cast-iron stack dropping to a cellar, a floor drain beside it and an aged lateral, and in a double, upstairs and downstairs share one main. Over half of households rent. The owner agrees to a fixed price before our cable goes in.',
+    'In Linwood, drain work nearly always means a pre-war house. Census figures show more than eight in ten homes were up by 1939, and close to a third of units sit in two-family houses. The typical job is a cast-iron stack dropping to a cellar, a floor drain beside it and an aged lateral, and in a double, upstairs and downstairs share one main. Over half of households rent, so it’s usually the owner who agrees to a fixed price before our cable goes in.',
   emergencyParagraph:
-    'Sewage coming up into the cellar or a bathtub can make people sick, toddlers and anyone with low immunity most of all, and plaster and floorboards draw it in by the hour. In a double, both floors should quit running water. MSD wants a backup reported within 48 hours, and most get cleared that same day, Saturdays too.',
+    'Sewage coming up into the cellar or a bathtub can make people sick, toddlers and anyone with low immunity most of all, and plaster and floorboards draw it in by the hour. In a double, both floors should quit running water so nothing more goes down the drain. MSD wants a backup reported within 48 hours, and we clear most of them that same day, Saturdays too.',
   commonIntro:
     'In the pre-war houses and doubles of Linwood, drain problems tend to show up in these ways.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const linwood: LocationServiceCopy = {
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Linwood',
-        body: 'No tool comes off the truck until we know what we are fighting. A stoppage that keeps returning, or one sitting out past the trap, gets a camera pass so you can watch it on the screen. The cable handles a single tight spot. Hydro jetting, a high-pressure water spray that strips a pipe back to bare wall, is for fat-coated kitchen runs, chronic clogs and century-old mains. Laterals this old can let roots in at a joint or dip low, and the footage settles which. Cracked pipe means a repair, said once and plainly. We finish by running the fixtures hard and can book an annual cleaning.',
+        body: 'No tool comes off the truck until we know what we are fighting. A stoppage that keeps returning, or one sitting out past the trap, gets a camera pass so you can watch it on the screen. What it shows picks the tool: the cable handles a single tight spot, while hydro jetting, a high-pressure water spray that strips a pipe back to bare wall, is for fat-coated kitchen runs, chronic clogs and century-old mains. Laterals this old can let roots in at a joint or dip low, and the footage settles which. If it shows cracked pipe, that means a repair, and we say so once and plainly. We finish by running the fixtures hard and can book an annual cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Linwood',

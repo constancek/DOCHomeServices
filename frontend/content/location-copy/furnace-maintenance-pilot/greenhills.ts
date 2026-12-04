@@ -12,7 +12,7 @@ export const greenhills: LocationServiceCopy = {
     },
     {
       q: 'Does furnace work in Greenhills need a village permit?',
-      a: 'The village’s permit list covers new or replacement heating equipment and installing, altering, repairing or replacing gas and mechanical systems. If a tune-up turns up work that falls under that, we’ll tell you and handle the permit before starting. The routine checks themselves are what the visit is for.',
+      a: 'Only if the work goes past a tune-up. The village’s permit list covers new or replacement heating equipment and installing, altering, repairing or replacing gas and mechanical systems. The routine checks are what the visit is for, and if one of them turns up work that falls under that list, we’ll tell you and handle the permit before starting.',
     },
   ],
   overrides: {
@@ -31,11 +31,11 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'In Greenhills, book the visit for a furnace with no paper trail, a house or townhome that’s new to you, or a crawl-space unit out of sight and out of mind for years. Fresh noises, a rattle or squeal, count too, as do short cycling and a scorched-dust smell outlasting the first chilly days. Don’t bother if the furnace was serviced inside the past year and runs right. One that has stopped heating needs Furnace Repair, and once we’ve found a cracked heat exchanger, keep your money for its replacement. Boiler or heat pump houses should book those services. Plan on a visit every year.',
+        body: 'In Greenhills, book the visit for a furnace with no paper trail, a house or townhome that’s new to you, or a crawl-space unit out of sight and out of mind for years. Fresh noises such as a rattle or squeal count too, as do short cycling and a scorched-dust smell outlasting the first chilly days. Don’t bother if the furnace was serviced inside the past year and runs right. A few situations belong elsewhere: one that has stopped heating needs Furnace Repair, once we’ve found a cracked heat exchanger you should keep your money for its replacement, and boiler or heat pump houses should book those services. For everyone else, plan on a visit every year.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Greenhills',
-        body: 'Gas fuels most furnaces in Greenhills. Those get the burners and igniter watched, the flame sensor cleaned, the gas fitting checked, the heat exchanger examined and the flue proven to draw. Electric furnaces are the minority here; on one we meter the elements, test the sequencers, inspect the wiring and confirm the air moving across it all. Electric heat that turns out to be a heat pump goes to that service instead.',
+        body: 'Gas fuels most furnaces in Greenhills, and on those we watch the burners and igniter, clean the flame sensor, check the gas fitting, examine the heat exchanger and prove the flue draws. Electric furnaces are the minority here and need a different set of checks: we meter the elements, test the sequencers, inspect the wiring and confirm the air moving across it all. Sometimes electric heat turns out to be a heat pump, and that goes to our heat pump service instead.',
       },
     ],
     whyTitle: 'Why Homeowners in Greenhills Book Furnace Maintenance With Us',
@@ -44,7 +44,7 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does a furnace tune-up cost in Greenhills?',
-        a: 'A flat price, stated before we start. It follows the fuel and the access, and a crawl-space unit is more work than one in a closet. Anything found along the way gets its own price and stays untouched until you approve it.',
+        a: 'A flat price, stated before we start. It follows the fuel and the access, since a crawl-space unit is more work than one in a closet. Anything found along the way gets its own price and stays untouched until you approve it.',
       },
       {
         q: 'How often should a furnace in Greenhills be maintained?',
@@ -52,7 +52,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'What can I take care of myself between furnace visits?',
-        a: 'Keep a clean filter in, swapping it when it greys. Leave registers and returns unblocked, put new batteries in the thermostat, and keep the crawl-space hatch or closet door free of clutter. Anything behind the burner panel, gas valve included, waits for a technician.',
+        a: 'Keep a clean filter in, swapping it when it grays. Leave registers and returns unblocked, put new batteries in the thermostat, and keep the crawl-space hatch or closet door free of clutter so the furnace can draw air. Anything behind the burner panel, gas valve included, waits for a technician.',
       },
     ],
   },

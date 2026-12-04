@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const dent: LocationServiceCopy = {
   localParagraph:
-    'When a storm leaves a house or condo in Dent without power, the camera comes out before the tools, because insurers want the evidence and the photos also decide between a mast repair and a full service replacement. Nearly always it’s owner equipment that failed. By Census figures, most homes here are post-1980 and many sit in condo and apartment buildings, so the trouble is more often a limb on the drop or a surge than worn wiring. You approve the price first.',
+    'When a storm leaves a house or condo in Dent without power, the camera comes out before the tools, because insurers want the evidence and the photos also decide between a mast repair and a full service replacement. Nearly always it’s owner equipment that failed, and by Census figures most homes here are post-1980, with many in condo and apartment buildings, so the trouble is more often a limb on the drop or a surge than worn wiring. Once we know which, you approve the price before work starts.',
   emergencyParagraph:
-    'A storm outage takes the heat or air conditioning with it, and a sump pump goes silent just when the rain is heaviest. A line on the ground near your building means 911, then the utility. Calls stack up the morning after a storm, but most still get an electrician through the door that day, Saturday or Sunday.',
+    'A storm outage takes the heat or air conditioning with it, and a sump pump goes silent just when the rain is heaviest. Check outside before anything else, because a line on the ground near your building means calling 911, then the utility. Calls stack up the morning after a storm, but most still get an electrician through the door that day, Saturday or Sunday.',
   commonIntro:
     'Dent is mostly newer houses, townhomes and condo buildings, so storm damage here usually lands on the outside equipment or comes in as a surge:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const dent: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Dent',
-        body: 'The townhomes opposite have their porch lights on, and your unit in Dent is still black. So the trouble is on your equipment. Duke Energy keeps the poles, the drop and the meter; past that point the weatherhead, mast, meter box and panel are the owner’s, and the meter box catches most owners out. Line crews switch their own gear back on and leave a torn box or a buckled mast dead. We photograph and rebuild it, Inspection Bureau, Inc. (IBI) inspects the electrical work, and then the meter can be set back in.',
+        body: 'If the townhomes opposite have their porch lights on and your unit in Dent is still black, the trouble is on your equipment. Duke Energy keeps the poles, the drop and the meter; past that point the weatherhead, mast, meter box and panel are the owner’s, and the meter box catches most owners out. That split shows up after a storm, because line crews switch their own gear back on and leave a torn box or a buckled mast dead. We photograph and rebuild it, Inspection Bureau, Inc. (IBI) inspects the electrical work, and then the meter can be set back in.',
       },
       {
         title: 'Storm Safety Before the Repair in Dent',
-        body: 'In Dent, a downed wire might land across parking spaces or a footpath, and you should treat it as energised. Shepherd neighbours, children and pets away from it, and leave any branch resting on it for the crew. Call 911 first, and the utility next. A portable generator stays outdoors with its exhaust away from doors and windows, and appliances get their own cords. Wired into a socket or the panel without a transfer switch, it shoves current back up the drop toward a lineworker, which can be fatal. A main breaker that trips twice is finished. Let us know about the mast or meter before the cleanup.',
+        body: 'In Dent, a downed wire might land across parking spaces or a footpath, and you should treat it as energized. Shepherd neighbors, children and pets away from it, and leave any branch resting on it for the crew. Call 911 first, and the utility next. If you run a portable generator, it stays outdoors with its exhaust away from doors and windows, and appliances get their own cords, because wired into a socket or the panel without a transfer switch, it shoves current back up the drop toward a lineworker, which can be fatal. A main breaker that trips twice is finished, so leave it off, and let us know about the mast or meter before the cleanup.',
       },
       {
         title: 'Surge Damage After a Storm in Dent',
@@ -50,7 +50,7 @@ export const dent: LocationServiceCopy = {
       },
       {
         q: 'What will an insurance adjuster want after a storm damages our service?',
-        a: 'Adjusters in our experience ask for the same pair, a detailed itemised invoice and photos shot before the repair. Wind or lightning damage to the owner’s side gets claimed on your own policy, and the utility plays no part in paying it. Financing is offered to qualifying homeowners.',
+        a: 'In our experience adjusters ask for the same pair, a detailed itemized invoice and photos shot before the repair. Wind or lightning damage to the owner’s side gets claimed on your own policy, and the utility plays no part in paying it. Alongside the claim, financing is offered to qualifying homeowners.',
       },
       {
         q: 'How soon can you reach Dent after a bad storm?',

@@ -8,7 +8,7 @@ export const millville: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Water came into our basement in Millville in March 2026. Should we worry about the air?',
-      a: 'A properly dried basement may be fine, but a test settles it. Moisture left behind lets mold spores ride the ductwork upstairs. We read humidity and particles, and a dehumidifier on the system keeps the space dry. Leave a furnace that sat in water off until it’s inspected. Visible mold goes to our Mold Prevention & Remediation service.',
+      a: 'A properly dried basement may be fine, but a test settles it, because moisture left behind lets mold spores ride the ductwork upstairs. We read humidity and particles, and if the space stays damp, a dehumidifier on the system keeps it dry. Leave a furnace that sat in water off until it’s inspected. If you can already see mold, that goes to our Mold Prevention & Remediation service.',
     },
     {
       q: 'Can you add a humidifier to an older furnace in Millville?',
@@ -35,7 +35,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Millville',
-        body: 'July and August in Butler County are sticky, and by January the furnace has the opposite effect. A dehumidifier wired into the ductwork keeps the basement from souring and helps stop mold and mildew from returning; a humidifier puts moisture back while the heat runs. Fit a whole-home purifier or media filter at the furnace and every ducted room benefits, with pet dander and lingering odors removed.',
+        body: 'July and August in Butler County are sticky, and by January the furnace has the opposite effect, drying the air out. A dehumidifier wired into the ductwork handles the summer side, keeping the basement from souring and helping stop mold and mildew from returning, while a humidifier puts moisture back while the heat runs. For the air itself, fit a whole-home purifier or media filter at the furnace and every ducted room benefits, with pet dander and lingering odors removed.',
       },
     ],
     whyTitle: 'Why Homeowners in Millville Choose Us for Indoor Air Quality',
@@ -52,7 +52,7 @@ export const millville: LocationServiceCopy = {
       },
       {
         q: 'How often should a furnace filter in Millville be swapped?',
-        a: 'Swap it when the pleats look grey, whatever the date. Pets, a full household or the system running hard through a heat wave or cold snap all mean checking sooner. If it suddenly clogs faster than it used to, mention that during the test visit.',
+        a: 'Swap it when the pleats look gray, whatever the date on the calendar. Pets, a full household or the system running hard through a heat wave or cold snap all load the filter faster, so check sooner in those cases. If it suddenly clogs faster than it used to, mention that during the test visit, since a change like that has a cause worth finding.',
       },
     ],
   },

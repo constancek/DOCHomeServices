@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const blueAsh: LocationServiceCopy = {
   localParagraph:
-    'In Blue Ash, a tune-up is mostly about houses from the 1970s and 1980s. Census figures put 46.3% of homes in those two decades, so the furnace sits in a basement or utility room, has often been swapped once already, and needs the filter, blower, burners and safety controls checked more than any old chimney. Gas heats 54.1% of homes; most of the rest use electricity, which counts heat pumps too. Apartment owners book the closet furnaces. The price comes first, and we’ll say so if a furnace needs nothing.',
+    'In Blue Ash, a tune-up is mostly about houses from the 1970s and 1980s. Census figures put 46.3% of homes in those two decades, so the furnace sits in a basement or utility room, has often been swapped once already, and needs the filter, blower, burners and safety controls checked more than any old chimney. Gas heats 54.1% of homes, and most of the rest use electricity, which counts heat pumps too. In apartments, the closet furnaces are booked by the owner. Either way, the price comes first, and we’ll say so if a furnace needs nothing.',
   commonIntro:
     'In the 1970s and 1980s houses and apartment complexes around Blue Ash, owners usually book after noticing:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const blueAsh: LocationServiceCopy = {
       },
       {
         title: 'When Furnace Maintenance Is Worth It, and When It Isn’t',
-        body: 'Spending on a tune-up pays back when nobody can produce a service receipt, when the closing was recent, when a squeal or rattle is brand new, or when the furnace has begun quitting early in each cycle. Burnt dust that still scents the house after the heat has been on a while counts too. Complexes gain most from one fall pass. Spending is wasted on a furnace we serviced this past year that behaves, on one that already won’t heat (that’s Furnace Repair), or on one where we’ve found a crack, since that money belongs to its replacement. A heat pump or boiler home needs those services.',
+        body: 'Spending on a tune-up pays back when nobody can produce a service receipt, when the closing was recent, when a squeal or rattle is brand new, or when the furnace has begun quitting early in each cycle. Burnt dust that still scents the house after the heat has been on a while counts too. Complexes gain most from one fall pass. Spending is wasted on a furnace we serviced this past year that behaves, on one that already won’t heat (that’s Furnace Repair), or on one where we’ve found a crack, since that money belongs to its replacement. Homes that heat with a heat pump or boiler need those services instead of a furnace tune-up.',
       },
       {
         title: 'Gas and Electric Furnace Maintenance in Blue Ash',
@@ -44,7 +44,7 @@ export const blueAsh: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is furnace maintenance priced in Blue Ash?',
-        a: 'Flat, and you see it before we start. It reflects gas or electric and how easy the furnace is to reach in its closet or utility room. A worn part we find is quoted on its own and waits for your yes. A Saturday or Sunday visit costs what a weekday one does.',
+        a: 'The price is flat, and you see it before we start. It reflects gas or electric and how easy the furnace is to reach in its closet or utility room. If we find a worn part, it is quoted on its own and waits for your yes, and a Saturday or Sunday visit costs what a weekday one does.',
       },
       {
         q: 'How often should I have my furnace serviced?',

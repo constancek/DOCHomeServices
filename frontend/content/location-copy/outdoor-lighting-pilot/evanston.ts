@@ -27,15 +27,15 @@ export const evanston: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Evanston',
-        body: 'On a porch house the main fixtures run line-voltage off a household circuit, think a new porch ceiling light, matching lanterns beside the front door or a motion head over the back steps. Short walks and small gardens suit low-voltage path and step lights powered from a 12-volt transformer. Every outdoor fixture we hang is wet-location rated, because indoor ones fail outside in a season or two. LED keeps the cost of running them down. If an old porch light flickers, try a new bulb and the switch, and if the flicker stays, leave it off until we check the wiring.',
+        body: 'On a porch house the main fixtures run line-voltage off a household circuit, such as a new porch ceiling light, matching lanterns beside the front door or a motion head over the back steps. Short walks and small gardens suit low-voltage path and step lights powered from a 12-volt transformer instead. Whichever kind goes up, every outdoor fixture we hang is wet-location rated, because indoor ones fail outside in a season or two, and LED keeps the cost of running them down. If an old porch light flickers, try a new bulb and the switch, and if the flicker stays, leave it off until we check the wiring.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Evanston',
-        body: 'Narrow lots bunch porch, stoop and walk together, so one well-placed porch light plus a couple of step lights often handles the entire front. We keep light low, even and aimed downward, so it picks out each step without glare through your windows or next door’s. Out back, the route from parking to the rear door gets lit for footing and a clear view. The house itself looks better after dark as well. We walk it with you, plan it, wire it and test it, and most of these jobs finish within one day.',
+        body: 'Narrow lots bunch porch, stoop and walk together, so one well-placed porch light plus a couple of step lights often handles the entire front. We keep light low, even and aimed downward, so it picks out each step without glare through your windows or next door’s. Out back, the route from parking to the rear door gets lit for footing and a clear view, and with both ends lit, the house itself looks better after dark as well. We walk it with you, plan it, wire it and test it, and most of these jobs finish within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Evanston',
-        body: 'NOAA puts the January low near 23°F, and porch wiring as old as the house takes that cold on top of decades of use. So we test the old feed before connecting anything to it, then run outdoor-rated cable into sealed boxes behind GFCI protection, adding a dedicated circuit where the load needs one. Trenching and any new indoor switch get priced first. Inspection Bureau, Inc. (IBI) handles electrical permits in Cincinnati, and we pull one where it applies.',
+        body: 'NOAA puts the January low near 23°F, and porch wiring as old as the house takes that cold on top of decades of use. So we test the old feed before connecting anything to it, then run outdoor-rated cable into sealed boxes behind GFCI protection, adding a dedicated circuit where the load needs one. Any trenching and any new indoor switch get priced before work starts. In Cincinnati, electrical permits go through Inspection Bureau, Inc. (IBI), and we pull one wherever the job calls for it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Choose Us for Outdoor Lighting',

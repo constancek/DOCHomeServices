@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Heavy rain sets the agenda for emergency plumbing in Fairfax. Little Duck Creek splits the village into Lower and Upper Fairfax, and when a cloudburst swamps the sewers, basements on the low ground can take on dirty water fast. The houses carry age as well: Census figures put the median home at 1942 and date nearly half to before 1940, so worn cast-iron drains and galvanized lines bring trouble of their own. Our first move is stopping the water. A flat price follows, and you approve it before the repair.',
+    'Heavy rain sets the agenda for emergency plumbing in Fairfax. Little Duck Creek splits the village into Lower and Upper Fairfax, and when a cloudburst swamps the sewers, basements on the low ground can take on dirty water fast. The houses carry age as well: Census figures put the median home at 1942 and date nearly half to before 1940, so worn cast-iron drains and galvanized lines bring trouble of their own. Whichever it is, our first move is stopping the water, and only then do we set a flat price, which you approve before the repair.',
   emergencyParagraph:
-    'Sewage seeping across a basement where children play, or a burst line soaking a finished room overhead, turns uglier hourly. NOAA normals count about 100 freezing nights a year around Cincinnati, and exposed pipe beside a foundation wall can split during any of them. Most calls see a plumber arrive that same day, Saturdays and Sundays too.',
+    'Sewage seeping across a basement where children play, or a burst line soaking a finished room overhead, turns uglier hourly. Cold weather adds its own share, since NOAA normals count about 100 freezing nights a year around Cincinnati and exposed pipe beside a foundation wall can split during any of them. Most calls see a plumber arrive that same day, Saturdays and Sundays too.',
   commonIntro:
     'Rain, age and full households drive the four emergencies we see most in Fairfax.',
   localFaqs: [
@@ -37,7 +37,7 @@ export const fairfax: LocationServiceCopy = {
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Fairfax',
-        body: 'Shutting off the main comes first. Look in the basement where the service line pokes through the wall, usually beside the meter, and turn the handle until it stops. Should the basement already be flooding, skip wading past outlets or appliances and ring us instead. Leave the backed-up fixtures unused, and keep kids and pets away from sewage. Anyone who smells gas should get out and phone the gas utility or 911 from the yard.',
+        body: 'Shutting off the main comes first. Look in the basement where the service line pokes through the wall, usually beside the meter, and turn the handle until it stops. Should the basement already be flooding, skip wading past outlets or appliances and ring us instead. With the water off or the call made, leave the backed-up fixtures unused and keep kids and pets away from sewage. A gas smell outranks all of this: anyone who smells it should get out and phone the gas utility or 911 from the yard.',
       },
     ],
     whyTitle: 'Why Homeowners in Fairfax Call Us for Emergency Plumbing',

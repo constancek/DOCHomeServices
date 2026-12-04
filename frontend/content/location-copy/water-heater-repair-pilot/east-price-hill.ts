@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const eastPriceHill: LocationServiceCopy = {
   localParagraph:
-    'East Price Hill water heater calls split two ways. The blocks near Warsaw Avenue are mostly pre-war, with 40.1% of homes built in 1939 or earlier by Census figures, and their heaters sit in stone or brick basements with old flues. Further out, 1960s houses and apartment buildings put tanks in closets or utility rooms. Rentals make up 63.2% of homes, so many calls come through a landlord. Duke Energy Ohio supplies the gas here. We locate the fault and quote it before any work.',
+    'Water heater calls in East Price Hill split two ways. The blocks near Warsaw Avenue are mostly pre-war, with 40.1% of homes built in 1939 or earlier by Census figures, and their heaters sit in stone or brick basements with old flues. Further out, 1960s houses and apartment buildings put tanks in closets or utility rooms. Gas tanks in either setting run on supply from Duke Energy Ohio, and with rentals making up 63.2% of homes, many calls come through a landlord. We locate the fault and quote it before any work.',
   emergencyParagraph:
-    'Water spreading from the heater: twist the cold inlet handle above it shut, then kill its gas or circuit. Smell gas downstairs: climb out, hands off every switch, phone the utility from the yard. A carbon monoxide alarm empties the house first. Babies, older relatives and the sick are hardest hit. Same-day visits on most calls, weekends included.',
+    'If water is spreading from the heater, twist the cold inlet handle above it shut, then kill its gas or circuit. If you smell gas downstairs, climb out with your hands off every switch and phone the utility from the yard, and if a carbon monoxide alarm goes off, empty the house first. Babies, older relatives and the sick are hardest hit when the hot water stops, so most calls get a same-day visit, weekends included.',
   commonIntro:
     'East Price Hill has pre-war basements, 1960s houses and plenty of apartment buildings. These water heater calls come up most:',
   localFaqs: [
@@ -33,7 +33,7 @@ export const eastPriceHill: LocationServiceCopy = {
       },
       {
         title: 'Repair or Replace Your Water Heater in East Price Hill?',
-        body: 'A 1920s house near Warsaw Avenue may hold a tank that went in last spring, so the label decides, not the house. A thermocouple that no longer holds the pilot, a sticky gas control, a burnt-out electric element, a worn anode rod: each is one swap and counts as a repair. Steel rusting through and leaking from the shell is the end of that tank. You see the two prices side by side. Pre-war basements may vent into a brick chimney, so before a new gas heater goes in we check the flue. Plumbing permits run through the city’s Department of Buildings & Inspections, and we pull one where required.',
+        body: 'A 1920s house near Warsaw Avenue may hold a tank that went in last spring, so the label decides, not the house. A thermocouple that no longer holds the pilot, a sticky gas control, a burnt-out electric element or a worn anode rod is one swap each and counts as a repair. Steel rusting through and leaking from the shell is the end of that tank. Either way, you see the two prices side by side. If replacement wins, the old house matters again: pre-war basements may vent into a brick chimney, so before a new gas heater goes in we check the flue. Plumbing permits run through the city’s Department of Buildings & Inspections, and we pull one where required.',
       },
     ],
     whyTitle: 'Why East Price Hill Residents and Landlords Call Us for Water Heater Repair',
@@ -42,11 +42,11 @@ export const eastPriceHill: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How much is water heater repair in East Price Hill?',
-        a: 'A flat rate, set once we know the fault. Fuel matters too: a gas heater in an East Price Hill basement with a bad pilot assembly is a quicker fix than an apartment’s electric tank needing both elements. You approve the number before work begins, and Saturday or Sunday visits carry no overtime fees.',
+        a: 'A flat rate, set once we know the fault. Fuel matters too: a gas heater in a basement in East Price Hill with a bad pilot assembly is a quicker fix than an apartment’s electric tank needing both elements. You approve the number before work begins, and Saturday or Sunday visits carry no overtime fees.',
       },
       {
         q: 'Repair or replace: what makes sense in East Price Hill?',
-        a: 'Repair a sound tank with one bad part. Replace a tank that leaks from its body. The age of the house tells you little, so read the date on the heater’s label. Landlords with several tanks can get every one checked and priced on a single visit.',
+        a: 'Repair a sound tank with one bad part, and replace one that leaks from its body. The age of the house tells you little about the heater inside it, so read the date on the heater’s label instead. Landlords with several tanks can get every one checked and priced on a single visit.',
       },
       {
         q: 'Why does the hot water run out fast, or never come?',

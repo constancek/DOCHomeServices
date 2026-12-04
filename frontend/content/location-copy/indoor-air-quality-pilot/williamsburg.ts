@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const williamsburg: LocationServiceCopy = {
   localParagraph:
-    'The village mixes old houses with newer ones, and the air problems follow the age of each. More than a quarter of homes in Williamsburg, by Census figures, date from before 1940, and those tend to leak air through old windows while the basement stays damp and the ductwork, fitted long after construction, spreads dust. The newer houses seal tighter and trap stale air. More than a third of households rent. Testing comes first, the price is set before work, and if a fresh filter fixes it, we say so.',
+    'The village mixes old houses with newer ones, and the air problems follow the age of each. More than a quarter of homes in Williamsburg, by Census figures, date from before 1940, and those tend to leak air through old windows while the basement stays damp and the ductwork, fitted long after construction, spreads dust. The newer houses seal tighter and trap stale air. More than a third of households rent, so the call may come from an owner or a tenant, and either way testing comes first, the price is set before work, and if a fresh filter fixes it, we say so.',
   commonIntro:
     'Across old village houses and newer ones in Williamsburg, these are the air problems that bring the calls:',
   localFaqs: [
@@ -31,7 +31,7 @@ export const williamsburg: LocationServiceCopy = {
       },
       {
         title: 'When Indoor Air Quality Equipment Is Worth It, and When It Isn’t',
-        body: 'In Williamsburg, the spend is justified when a family member wheezes or sneezes more at home than anywhere else, when an older basement gives the first floor a mildew smell, when dusting never seems to stick, or when a newer, tighter house smells shut-in by evening. It isn’t justified when a filter thick with lint is the culprit; try a new one before anything else. A single close bedroom can often be sorted with a portable purifier. A drip feeding mold needs a plumber first. A gas smell or a carbon monoxide alarm is a reason to leave the house, not to book a test.',
+        body: 'In Williamsburg, the spend is justified when a family member wheezes or sneezes more at home than anywhere else, when an older basement gives the first floor a mildew smell, when dusting never seems to stick, or when a newer, tighter house smells shut-in by evening. It isn’t justified when a filter thick with lint is the culprit, so try a new one before anything else, and a single close bedroom can often be sorted with a portable purifier. Some problems need something else first: a drip feeding mold needs a plumber, and a gas smell or a carbon monoxide alarm is a reason to leave the house, not to book a test.',
       },
       {
         title: 'Humidity and Filtration for Homes in Williamsburg',

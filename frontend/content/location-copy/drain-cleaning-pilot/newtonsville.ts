@@ -4,7 +4,7 @@ export const newtonsville: LocationServiceCopy = {
   localParagraph:
     'Out in Wayne Township, a stopped drain in Newtonsville is usually a greasy kitchen run, a hair-packed shower or the main line between the house and the street. That last one has changed for the old village core, where septic tanks are giving way to the county sewer. Census figures show roughly nine in ten homes are detached houses, mostly built from the 1960s through the 1990s, and yard trees from those decades now reach the laterals. You see the flat rate and agree to it before any cable turns.',
   emergencyParagraph:
-    'Sewage across the basement or welling up in a bathtub is a sickness hazard, and infants, small kids and people with poor immune response are hit hardest. Every hour, more seeps into drywall and carpet. Leave the toilets alone and shut off the washer and dishwasher. We get most of these opened the day you call, weekends included.',
+    'Sewage across the basement or welling up in a bathtub is a sickness hazard, and infants, small kids and people with poor immune response are hit hardest. The damage also grows by the hour as more seeps into drywall and carpet, so the first job is to stop adding water: leave the toilets alone and shut off the washer and dishwasher. We get most of these opened the same day you reach us, weekends included.',
   commonIntro:
     'On Main Street, Pin Oak Street and the farm roads of Wayne Township, these four drain warnings come up most often around Newtonsville.',
   localFaqs: [
@@ -18,7 +18,7 @@ export const newtonsville: LocationServiceCopy = {
     },
     {
       q: 'If I rent a farmhouse or village home near Newtonsville, who arranges drain cleaning?',
-      a: 'The landlord does. Send them a written note about the slow or overflowing drain. Ohio Revised Code 5321.04 (A)(4) says landlords must keep the plumbing fixtures they provide in good and safe working order. A lease dispute isn’t ours to settle, but the pipe is, and we quote the owner.',
+      a: 'The landlord does. Send them a written note about the slow or overflowing drain, since Ohio Revised Code 5321.04 (A)(4) says landlords must keep the plumbing fixtures they provide in good and safe working order. A lease dispute isn’t ours to settle, but the pipe is, and we quote the owner.',
     },
   ],
   overrides: {
@@ -33,7 +33,7 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Newtonsville',
-        body: 'Detached houses dominate in Newtonsville, each with one building drain, so trouble tends to show up in a set order. The kitchen sink slows first as fat and disposal scraps cake the pipe. Showers and lavatories follow, thick with hair bound in soap. Toilets stop when a wad of paper or a wipe hangs up. Clear the strainer by hand and work a plunger before anything else. When the tub, the toilet and a basement drain all hesitate together, the blockage sits in the main. Removing the whole deposit brings back full flow and leaves the next clog less to grab.',
+        body: 'Detached houses dominate in Newtonsville, each with one building drain, so trouble tends to show up in a set order. The kitchen sink slows first as fat and disposal scraps cake the pipe. Showers and lavatories follow, thick with hair bound in soap. Toilets stop when a wad of paper or a wipe hangs up. For any one of those, clear the strainer by hand and work a plunger before anything else. When the tub, the toilet and a basement drain all hesitate together, though, the blockage sits in the main, and removing the whole deposit there brings back full flow and leaves the next clog less to grab.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Newtonsville',
@@ -41,7 +41,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Newtonsville',
-        body: 'Chemical drain openers burn a channel the width of a pencil and leave the rest of the clog behind. What stays in the trap keeps eating at metal joints and older pipe, which many houses around Newtonsville have plenty of. They also do nothing for roots. Keep them out of your cart. A cable or jetter removes the deposit itself.',
+        body: 'Chemical drain openers burn a channel the width of a pencil and leave the rest of the clog behind. What stays in the trap keeps eating at metal joints and older pipe, which many houses around Newtonsville have plenty of, and none of it does anything for roots. Keep them out of your cart. A cable or jetter removes the deposit itself, with nothing left behind to work on the pipe.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Drain Cleaning',

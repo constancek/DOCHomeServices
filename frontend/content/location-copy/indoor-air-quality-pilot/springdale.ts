@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const springdale: LocationServiceCopy = {
   localParagraph:
-    'Springdale is mostly a 1960s and 1970s city: Census figures put the median home at 1971, and about half went up in those two decades. Houses that age often still run their first duct layout, which gathers dust over the years, and a basement or lower floor from that era can feel close and humid in summer. About four in ten homes are rented, and those decisions sit with the landlord. The air gets tested first, the price is set before installing, and a filter-only answer gets said out loud.',
+    'Springdale is mostly a 1960s and 1970s city: Census figures put the median home at 1971, and about half went up in those two decades. Houses that age often still run their first duct layout, which gathers dust over the years, and a basement or lower floor from that era can feel close and humid in summer. About four in ten homes are rented, and those decisions sit with the landlord. Whoever decides, the air gets tested first, the price is set before installing, and if a new filter is all it needs, we say so.',
   commonIntro:
     'In the 1970s houses and apartment complexes of Springdale, poor air usually shows up as one of these.',
   localFaqs: [
@@ -35,12 +35,12 @@ export const springdale: LocationServiceCopy = {
       },
       {
         title: 'Humidity and Filtration for Homes in Springdale',
-        body: 'Summer here is humid in the usual Ohio Valley way, and lower floors feel it most; a dehumidifier on the system dries them out and helps stop mildew. Running the heat all winter leaves the air dry, which a humidifier on the furnace fixes. A whole-home purifier or media filter covers every room with a duct, trapping germs and dust.',
+        body: 'Summer here is humid in the usual Ohio Valley way, and lower floors feel it most, so a dehumidifier on the system dries them out and helps stop mildew. Months of running the heat do the reverse and leave the air dry, which a humidifier on the furnace fixes. Through both seasons, a whole-home purifier or media filter covers every room with a duct, trapping germs and dust.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Springdale Choose Us for Indoor Air Quality',
     whyParagraph:
-      'In Springdale, plenty of our visits end with us saying a new filter is enough, because the test decides. Each technician is licensed and insured and has passed a background check, and we make it right, or you don’t pay.',
+      'In Springdale, plenty of our visits end with us saying a new filter is enough, because the test results decide what we recommend. Each technician is licensed and insured and has passed a background check, and we make it right, or you don’t pay.',
     sharedFaqs: [
       {
         q: 'How much does it cost to improve indoor air in Springdale?',
@@ -48,11 +48,11 @@ export const springdale: LocationServiceCopy = {
       },
       {
         q: 'What are the signs that my indoor air is poor?',
-        a: 'Allergies that get worse indoors, a stale or musty smell, and dust that’s back right after you clean. Fogged or dripping windows mean the air is too humid. Static, nosebleeds or cracked lips in winter usually mean it’s too dry.',
+        a: 'The common signs are allergies that get worse indoors, a stale or musty smell, and dust that’s back right after you clean. Moisture gives clues in both directions: fogged or dripping windows mean the air is too humid, while static, nosebleeds or cracked lips in winter usually mean it’s too dry.',
       },
       {
         q: 'How often should a home’s air filter be replaced?',
-        a: 'When it looks dirty, which you’ll only know by checking. Pets, a lot of dust and long heating or cooling seasons fill one up faster. A filter that’s gone grey and fuzzy is ready to come out; a clean one can stay put.',
+        a: 'When it looks dirty, which you’ll only know by checking, because no single calendar fits every house. Pets, a lot of dust and long heating or cooling seasons fill one up faster. A filter that’s gone gray and fuzzy is ready to come out, while a clean one can stay put until your next look.',
       },
     ],
   },

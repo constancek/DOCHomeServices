@@ -4,7 +4,7 @@ export const taylorMill: LocationServiceCopy = {
   localParagraph:
     'Taylor Mill is mostly owner-occupied houses, about eight in ten detached, and the Census median build is 1975. The houses from the 1940s and 1950s got few receptacles per room and some still have two-slot ones, while owners of the 1980s and 1990s houses tend to call about a garage with no ground-fault protection or a deck that needs a weatherproof outlet. We look inside the box, trace its breaker and open the panel, say so when a reset is the fix, and price it before work.',
   emergencyParagraph:
-    'Phone us about a receptacle or switch giving off heat, smoke, sparks or a scorched smell, a jolt from a plate, a melted plug, or a breaker that pops again once pushed back. Most calls get us there that same day, weekends too. Cut the circuit only if you’re standing dry. With smoke, get out first and call 911.',
+    'Phone us about a receptacle or switch giving off heat, smoke, sparks or a scorched smell, a jolt from a plate, a melted plug, or a breaker that pops again once pushed back, and most calls get us there that same day, weekends too. While you wait, cut the circuit only if you’re standing dry. If there’s smoke, get out first and call 911.',
   commonIntro:
     'From the 1950s houses to the newer streets of Taylor Mill, these four bring most calls:',
   localFaqs: [
@@ -29,11 +29,11 @@ export const taylorMill: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Taylor Mill',
-        body: 'Garages, basements and decks are where ground-fault protection is most often missing in Taylor Mill, even though code wants it there as well as in kitchens and bathrooms. A GFCI sits between the hot conductor and the neutral and compares them, and when the current on one no longer equals the other, it assumes some is escaping, maybe through a person on a damp slab, and shuts the circuit down quickly. Water never registers with it; water just helps the escape. A USB receptacle in the kitchen or a teenager’s bedroom ends the hunt for charging bricks.',
+        body: 'Garages, basements and decks are where ground-fault protection is most often missing in Taylor Mill, even though code wants it there as well as in kitchens and bathrooms. A GFCI sits between the hot conductor and the neutral and compares them, and when the current on one no longer equals the other, it assumes some is escaping, maybe through a person on a damp slab, and shuts the circuit down quickly. Water never registers with it; water just helps the escape. While we’re fitting GFCIs, a USB receptacle in the kitchen or a teenager’s bedroom is an easy addition that ends the hunt for charging bricks.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Taylor Mill',
-        body: 'Try three things first. Push the reset button on each GFCI in the garage, the basement, the baths and outside, because a tripped one can quietly cut a receptacle two rooms away. Look in the panel for a handle out of line with its neighbors. Then see whether a wall switch controls the outlet, which is common in living rooms. USB ports and smart switches make life easier, but they don’t fix a fault. Heat at the cover, a buzzing sound, burn marks or sparks, or a breaker that pops right back, mean you leave it alone and call.',
+        body: 'Try three things first. Push the reset button on each GFCI in the garage, the basement, the baths and outside, because a tripped one can quietly cut a receptacle two rooms away. Next, look in the panel for a handle out of line with its neighbors. Then see whether a wall switch controls the outlet, which is common in living rooms. Upgrades like USB ports and smart switches make life easier, but they don’t fix a fault, and some signs mean you stop testing altogether: heat at the cover, a buzzing sound, burn marks or sparks, or a breaker that pops right back. Leave any of those alone and call.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Taylor Mill',

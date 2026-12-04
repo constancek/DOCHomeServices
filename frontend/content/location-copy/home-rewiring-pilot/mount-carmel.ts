@@ -31,11 +31,11 @@ export const mountCarmel: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Mount Carmel',
-        body: 'Plenty of 1970s houses here only want targeted work, and our meter is what shows it. Reviving a few failed runs, rewiring the family room, feeding a remodeled kitchen with dedicated lines or grounding leftover two-prong receptacles all stay on the small side. Cable that’s original and tired from attic to basement, or aluminum in bedroom after bedroom, earns a full-house figure beside the smaller one, folding in fresh breakers, evened-out circuits and a roomier panel if needed. Two quick checks cost you nothing. Hunt down a popped GFCI in the garage, bath, kitchen or patio, because one trip silences others. One dead receptacle usually means a worn-out receptacle.',
+        body: 'Plenty of 1970s houses here only want targeted work, and our meter is what shows it. Reviving a few failed runs, rewiring the family room, feeding a remodeled kitchen with dedicated lines or grounding leftover two-prong receptacles all stay on the small side. Cable that’s original and tired from attic to basement, or aluminum in bedroom after bedroom, earns a full-house figure beside the smaller one, folding in fresh breakers, evened-out circuits and a roomier panel if needed. Before booking, two quick checks cost you nothing. First, hunt down a popped GFCI in the garage, bath, kitchen or patio, because one trip silences others, and second, remember that one dead receptacle usually means a worn-out receptacle.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Mount Carmel',
-        body: 'Families nearly always stay home through the job. We move room to room and warn you before any outage, and the written scope shows where walls and ceilings open. Mount Carmel is unincorporated Union Township, so Clermont County Building Inspection reviews and inspects the electrical work, and its checklist asks for township zoning approval. Our team pulls the permit and schedules the county’s final.',
+        body: 'Families nearly always stay home through the job, because we move room to room and warn you before any outage, and the written scope shows where walls and ceilings open. Mount Carmel is unincorporated Union Township, so Clermont County Building Inspection reviews and inspects the electrical work, and its checklist asks for township zoning approval. Our team pulls the permit and schedules the county’s final.',
       },
     ],
     whyTitle: 'Why Homeowners in Mount Carmel Choose Us for Home Rewiring',

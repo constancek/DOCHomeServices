@@ -4,7 +4,7 @@ export const westernHills: LocationServiceCopy = {
   localParagraph:
     'Most of what we replace in Western Hills sits in the basement of a mid-century house: Census figures give 1958 as the median for 45211 and 1962 for 45238. Gas heats roughly six homes in ten. Older furnaces here tend to exhaust up a brick chimney, while a high-efficiency model pushes its exhaust through PVC to an outside wall and has to drain condensate somewhere. Expect a fixed figure before anything is disconnected, and a plain answer when fixing the old one makes more sense.',
   emergencyParagraph:
-    'January lows near 23F put infants, frail parents and sick family at risk. If you smell gas, leave without flipping switches or relighting anything, and call the gas company from the curb. If the CO alarm sounds, get everyone out. A cracked heat exchanger keeps the furnace off. Most calls get a stocked furnace installed that day, weekends included.',
+    'January lows near 23F put infants, frail parents and sick family at risk when the heat quits. If you smell gas, leave without flipping switches or relighting anything, and call the gas company from the curb. If the CO alarm sounds, get everyone out. A cracked heat exchanger keeps the furnace off, which is where replacement comes in, and most of those calls get a stocked furnace installed that day, weekends included.',
   commonIntro:
     'Across Westwood, West Price Hill, Cheviot and the Green Township side, a replacement usually follows one of these:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const westernHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Replacing a Furnace in Western Hills, and When a Repair Will Do',
-        body: 'Start with the furnace in the basement, not the year the house went up. A unit that’s still young with one bad component deserves a repair, and we’ll price it as one: an igniter, a flame sensor, the blower motor, a control board or a pressure switch. A crack in the heat exchanger changes that. Carbon monoxide can get out, so it’s shut down for good. Replacing also wins after a string of no-heat calls, once parts have dried up, or when the back rooms stay cold through every fix. A few owners would rather have it done in October than in a January emergency. Both options get written up.',
+        body: 'Start with the furnace in the basement, not the year the house went up. A unit that’s still young with one bad component deserves a repair, and we’ll price it as one: an igniter, a flame sensor, the blower motor, a control board or a pressure switch. A crack in the heat exchanger changes that, because carbon monoxide can get out, so that furnace is shut down for good. Replacing also wins after a string of no-heat calls, once parts have dried up, or when the back rooms stay cold through every fix. A few owners would rather have it done in October than in a January emergency. Both options get written up.',
       },
       {
         title: 'Choosing the Right New Furnace in Western Hills',
@@ -42,11 +42,11 @@ export const westernHills: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners and Landlords in Western Hills Choose Us for Furnace Installation',
     whyParagraph:
-      'Family owned since 1993, we check which jurisdiction a street falls in before we file anything. Our technicians are licensed and insured, and each one has passed a background check and drug test. Price first, work second.',
+      'Family owned since 1993, we check which jurisdiction a street falls in before we file anything. Our technicians are licensed and insured, each one has passed a background check and drug test, and you see the price before any work begins.',
     sharedFaqs: [
       {
         q: 'How do you price a furnace replacement in Western Hills?',
-        a: 'One flat rate. We write it after seeing the furnace, and work begins only once you’ve said yes. Fuel type, the capacity the house calls for, reusing the flue or venting new, any duct changes and the route down to the basement all move it. Financing can spread the cost.',
+        a: 'One flat rate, which we write after seeing the furnace, and work begins only once you’ve said yes. The figure moves with fuel type, the capacity the house calls for, whether the flue can be reused or needs new venting, any duct changes and the route down to the basement. Financing can spread the cost.',
       },
       {
         q: 'When does a new furnace make more sense than a repair in Western Hills?',

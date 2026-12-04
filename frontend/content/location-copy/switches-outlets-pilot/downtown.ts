@@ -4,7 +4,7 @@ export const downtown: LocationServiceCopy = {
   localParagraph:
     'Most homes in Downtown Cincinnati are apartments and condos in big buildings, and Census figures show nearly nine in ten are rented. Buildings from before 1940 can have few outlets per room and older wiring behind them, while buildings finished since 2010 tend to call for USB outlets, added GFCI protection or a new circuit in a condo. Tenants report problems to management, who books us. Our electrician meters the receptacle and panel first, says so when a reset or breaker did the job, and prices it before work.',
   emergencyParagraph:
-    'Building management needs to hear about a receptacle that’s hot, sparking or smoking, a melted plug, a jolt from a switch, or a breaker that won’t stay on. With your own unit panel and dry hands, switch that breaker off. If there’s smoke, take the stairs out and call 911. Managers can usually book us that day, weekends too.',
+    'Building management needs to hear about a receptacle that’s hot, sparking or smoking, a melted plug, a jolt from a switch, or a breaker that won’t stay on. If your unit has its own panel, switch that breaker off with dry hands, and if there’s smoke, take the stairs out and call 911. Managers can usually book us that day, weekends too.',
   commonIntro: 'Owners and condo residents call us about these four most often in Downtown Cincinnati:',
   localFaqs: [
     {
@@ -28,11 +28,11 @@ export const downtown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Downtown Cincinnati',
-        body: 'Apartments in older buildings in Downtown Cincinnati may have kitchens and baths that were never given ground-fault protection, while newer condos more often need a worn GFCI replaced. Code calls for GFCIs in kitchens, bathrooms, basements, garages and outdoors, which for a building means the units plus the laundry room, the parking level and any roof deck. The device compares outgoing and returning current and shuts off fast when they don’t match, since the gap may be flowing through a person. It doesn’t sense water. USB outlets are a practical add for owners updating units between tenants.',
+        body: 'Apartments in older buildings in Downtown Cincinnati may have kitchens and baths that were never given ground-fault protection, while newer condos more often need a worn GFCI replaced. Code calls for GFCIs in kitchens, bathrooms, basements, garages and outdoors, which for a building means the units plus the laundry room, the parking level and any roof deck. The device works by comparing outgoing and returning current and shutting off fast when they don’t match, since the gap may be flowing through a person. It doesn’t sense water, only that imbalance. For owners already updating units between tenants, USB outlets are a practical add while the covers are off.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Downtown Cincinnati',
-        body: 'Residents can rule out a few things before management sends anyone. A dead receptacle in a condo or apartment is often downstream of a GFCI that tripped in the same unit’s kitchen or bath, so push that button. Then open your unit’s breaker panel, if there is one, and look for a handle out of step. Some living rooms put a receptacle on a wall switch; flip it. If the power returns, nobody needs to come. USB receptacles and smart switches are improvements, not repairs. Warmth, humming, burn marks or sparks, or a breaker that trips straight back, goes to management and from there to us.',
+        body: 'Residents can rule out a few things before management sends anyone. A dead receptacle in a condo or apartment is often downstream of a GFCI that tripped in the same unit’s kitchen or bath, so push that button. Then open your unit’s breaker panel, if there is one, and look for a handle out of step. Some living rooms put a receptacle on a wall switch, so flip it. If the power returns, nobody needs to come. Anything you’d like added, such as USB receptacles and smart switches, counts as an improvement rather than a repair. Warmth, humming, burn marks or sparks, or a breaker that trips straight back, goes to management and from there to us.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Downtown Cincinnati',

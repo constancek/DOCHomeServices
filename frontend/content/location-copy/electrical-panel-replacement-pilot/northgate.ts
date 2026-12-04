@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'About half the homes in Northgate heat with electricity, and more than half were built in the 1960s and 1970s, by Census count. That pairing is hard on a panel. Ones from those decades were often sized before central air, an electric range and today’s appliances, and electric heat adds the year’s biggest load in January. Owners also call about a charger or a hot tub. We look at the breakers, feed wiring and meter base, say when a single fix is enough, and lock the price first.',
+    'About half the homes in Northgate heat with electricity, and more than half were built in the 1960s and 1970s, by Census count. That pairing is hard on a panel. Ones from those decades were often sized before central air, an electric range and today’s appliances, and electric heat adds the year’s biggest load in January. A charger or a hot tub piles on more, and owners call about those too. Whatever brings you to us, we look at the breakers, feed wiring and meter base, say when a single fix is enough, and lock the price first.',
   emergencyParagraph:
     'Get us out that day, weekends included, for a burning smell, sparks, a buzzing or scorched panel, a hot door, or a breaker that won’t hold after a reset. Leave a panel a leak has wet alone. Turn a breaker off only if you’re standing dry and nothing nearby is hot. With smoke, go outside and dial 911.',
   commonIntro:
@@ -41,7 +41,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Northgate',
-        body: 'Capacity is worked out for the coldest night of the year, with the electric furnace running flat out, plus whatever’s next, such as a charger. The rating of the old panel doesn’t set it. Repairs at the meter base or on the service line change the scope, and you’ll know before approving. Duke Energy Ohio owns its meter and line and shuts off and restores power. We arrange the permit and inspection.',
+        body: 'Capacity is worked out for the coldest night of the year, with the electric furnace running flat out, plus whatever’s next, such as a charger; the rating of the old panel doesn’t set it. If the meter base or service line needs repairs, that changes the scope, and you’ll know before approving. Duke Energy Ohio owns its meter and line, so it shuts off and restores power, while we arrange the permit and inspection.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Northgate Choose Us for Electrical Panel Replacement',
@@ -50,15 +50,15 @@ export const northgate: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What goes into the price of a new panel in Northgate?',
-        a: 'After the check, you get one flat rate to approve before any work. It reflects the panel, how much service an all-electric house should have, whether the meter base changes and the permit. Such a house may need more capacity than a gas one, and the quote will say so. Financing is available.',
+        a: 'After the check, you get one flat rate to approve before any work. It reflects the panel, how much service an all-electric house should have, whether the meter base changes and the permit. An all-electric house may need more capacity than a gas one, and the quote will say so when it does. Financing is available to spread that figure out.',
       },
       {
         q: 'What are the signs my panel needs replacing in Northgate?',
-        a: 'Trips on the coldest nights, lights that dim when the furnace or air conditioner starts, a burning smell, scorching, or no room for a new circuit. If only one breaker gives trouble and the rest work, a repair usually takes care of it.',
+        a: 'Trips on the coldest nights, lights that dim when the furnace or air conditioner starts, a burning smell, scorching, or no room for a new circuit all point to a panel that needs replacing. If only one breaker gives trouble and the rest work, a repair usually takes care of it, and that is what we would quote.',
       },
       {
         q: 'Is it safe to replace a panel myself in Northgate?',
-        a: 'No. Until the utility disconnects it, the feed into the panel is high voltage, and the job comes with a permit and an inspection. Hand it to a licensed electrician. Resetting a breaker or a GFCI outlet is safe for you to do, and it’s worth trying first.',
+        a: 'No. Until the utility disconnects it, the feed into the panel is high voltage, and the job comes with a permit and an inspection, so hand it to a licensed electrician. What you can safely do yourself is reset a tripped breaker or a GFCI outlet, and it’s worth trying that first, since it may bring the dead circuit back on its own.',
       },
     ],
   },

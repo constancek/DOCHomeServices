@@ -27,15 +27,15 @@ export const newtonsville: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of Rewiring a Home in Newtonsville',
-        body: 'Out here the main gain is headroom. An electric furnace, a modern kitchen and newer appliances can push wiring from the 1970s beyond what it was laid out for, and an overloaded circuit with tired insulation is how fires start. A rewire adds circuits, takes out any aluminum we find and brings the house up to today’s code. Breakers quit dropping, the system settles down, and there’s capacity for new HVAC, a bigger appliance or smart controls. Updated wiring also reads well on a buyer’s inspection report.',
+        body: 'Out here the main gain is headroom. An electric furnace, a modern kitchen and newer appliances can push wiring from the 1970s beyond what it was laid out for, and an overloaded circuit with tired insulation is how fires start. A rewire adds circuits, takes out any aluminum we find and brings the house up to today’s code. Afterward, breakers quit dropping, the system settles down, and there’s capacity for new HVAC, a bigger appliance or smart controls. When the house eventually sells, that updated wiring also reads well on a buyer’s inspection report.',
       },
       {
         title: 'Partial or Whole-Home Rewiring in Newtonsville',
-        body: 'Most of what we do around Newtonsville is partial, and testing shows which kind. Grounded outlets in place of two-slot ones, new lines for a kitchen or one bedroom’s worth of circuits all fit there. If aluminum branch wire runs through the whole house, or the original cable is failing everywhere, you see a whole-home price alongside the partial one and pick. Try two things first. Push reset on any GFCI by a sink, in the garage or outdoors, and flip the tripped breaker fully off and back on to see whether it stays. A single dead receptacle is usually just that receptacle.',
+        body: 'Most of what we do around Newtonsville is partial, and testing shows which kind of job you have. Grounded outlets in place of two-slot ones, new lines for a kitchen or one bedroom’s worth of circuits all fit there. If aluminum branch wire runs through the whole house, or the original cable is failing everywhere, you see a whole-home price alongside the partial one and pick. Before we test anything, try two things. Push reset on any GFCI by a sink, in the garage or outdoors, and flip the tripped breaker fully off and back on to see whether it stays. If only one receptacle is dead, the problem is usually just that receptacle.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Newtonsville',
-        body: 'Packing a bag isn’t part of it. The crew works through one section of the house, then the next, and you hear before the power drops. Each wall or ceiling we plan to open is named in the scope. In Wayne Township, permits go through Clermont County Building Inspection. Our office files the paperwork and books the final inspection, so chasing the county is never your job.',
+        body: 'Packing a bag isn’t part of it, because the crew works through one section of the house, then the next, and you hear before the power drops. Each wall or ceiling we plan to open is named in the scope ahead of time. In Wayne Township, permits go through Clermont County Building Inspection, and our office files the paperwork and books the final inspection, so chasing the county is never your job.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Home Rewiring',

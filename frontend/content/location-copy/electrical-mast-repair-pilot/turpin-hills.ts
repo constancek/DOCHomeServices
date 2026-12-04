@@ -14,7 +14,7 @@ export const turpinHills: LocationServiceCopy = {
     },
     {
       q: 'Why would rust or water show up at my meter in Turpin Hills?',
-      a: 'A weatherhead seal that has stiffened lets rain inside the wires that drop to the meter. That water rides the cable downward, pools in the meter housing and can reach the panel, eating at connections long before anything shows outside. On a house from 1977, the seal is the usual culprit. We reseal or swap it and redo the flashing.',
+      a: 'A weatherhead seal that has stiffened lets rain inside the wires that drop to the meter. That water rides the cable downward, pools in the meter housing and can reach the panel, eating at connections long before anything shows outside. On a house built in 1977, that dried-out seal is usually the culprit, so we reseal or swap it and redo the flashing to stop the water where it gets in.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const turpinHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Service Mast in Turpin Hills',
-        body: 'Plenty of masts around Turpin Hills need just one part fixed. Maybe a strap has let go, the weatherhead seal has hardened, or the flashing at the shingles has cracked. When the pipe is still plumb, we fix that piece alone. Bent, rusted or crushed pipe gets swapped for new. Any wire whose jacket has gone chalky or split comes out and is never taped over. To plan a full swap, we first open the panel, study the meter socket and trace the cable, because a 1977 house and a 1995 house were not set up alike. If the panel itself is tired, rewiring the home can come up then.',
+        body: 'Plenty of masts around Turpin Hills need just one part fixed: a strap that has let go, a weatherhead seal that has hardened, or flashing at the shingles that has cracked. When the pipe is still plumb, we fix that piece alone. Bent, rusted or crushed pipe can’t be saved that way and gets swapped for new, and any wire whose jacket has gone chalky or split comes out rather than being taped over. To plan a full swap, we first open the panel, study the meter socket and trace the cable, because a 1977 house and a 1995 house were not set up alike. If the panel itself is tired, rewiring the home can come up then.',
       },
       {
         title: 'Storm Damage to Service Masts in Turpin Hills',
@@ -54,7 +54,7 @@ export const turpinHills: LocationServiceCopy = {
       },
       {
         q: 'Can a storm bend the mast on a newer house?',
-        a: 'It can. A branch dropping onto the wires from the street drags the pipe sideways however new the house is, and the bend can open the flashing so rain runs inside toward the meter. Strong gusts work on it slowly too. That damage on your equipment is for your own insurer to handle, not the utility.',
+        a: 'It can. A branch dropping onto the wires from the street drags the pipe sideways however new the house is, and strong gusts work on it slowly too, a little more with each storm. Either way the bend can open the flashing so rain runs inside toward the meter. Because the mast is your equipment rather than the utility’s, that damage is for your own insurer to handle.',
       },
     ],
   },

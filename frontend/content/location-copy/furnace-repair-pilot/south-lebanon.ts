@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const southLebanon: LocationServiceCopy = {
   localParagraph:
-    'South Lebanon heating splits two ways. Census figures date about two-thirds of homes to 2000 or later, so most furnaces are the ones the builder installed, now old enough for igniters and inducer motors to wear out. Gas heats a bit more than half of homes and electricity nearly all the rest, which here usually means a heat pump or an electric furnace. The older houses near the river are their own case, with basements that can take water. We locate the failed part and price the repair before starting.',
+    'Heating in South Lebanon splits two ways. Census figures date about two-thirds of homes to 2000 or later, so most furnaces are the ones the builder installed, now old enough for igniters and inducer motors to wear out. Gas heats a bit more than half of homes and electricity nearly all the rest, which here usually means a heat pump or an electric furnace. The older houses near the river are their own case, with basements that can take water. We locate the failed part and price the repair before starting.',
   emergencyParagraph:
-    'A South Lebanon house with a dead furnace loses heat fast in January, when NOAA normals at the CVG weather station show lows near 23F. Get a baby, an older parent or anyone ill somewhere warm, and watch for freezing pipes. We repair gas and electric furnaces and heat pumps, most on the day you call, weekends too.',
+    'A house in South Lebanon with a dead furnace loses heat fast in January, when NOAA normals at the CVG weather station show lows near 23F. Get a baby, an older parent or anyone ill somewhere warm, and watch for freezing pipes while the house cools. We repair gas and electric furnaces and heat pumps, most on the day you call, weekends too.',
   commonIntro:
     'South Lebanon calls split between builder-grade furnaces in the newer subdivisions and older equipment in the houses near the Little Miami. These come up most:',
   localFaqs: [
     {
       q: 'The Little Miami flooded my South Lebanon basement. Can I run the furnace?',
-      a: 'No, not until it’s checked. The National Weather Service notes that riverfront homes along South Main, South High and King Avenue take basement water in bigger floods. Water inside a furnace can ruin the gas valve and the control board. Leave it off, and we’ll test it before it runs again.',
+      a: 'No, not until it’s checked, because water inside a furnace can ruin the gas valve and the control board. Flooding is a known risk here: the National Weather Service notes that riverfront homes along South Main, South High and King Avenue take basement water in bigger floods. Leave it off, and we’ll test it before it runs again.',
     },
     {
       q: 'My South Lebanon house was built in 2006. Is the furnace near the end?',
@@ -29,11 +29,11 @@ export const southLebanon: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Furnace Needs Repair, and When It Doesn’t',
-        body: 'In South Lebanon’s newer subdivisions, plenty of no-heat calls end before a truck rolls. Put the thermostat on heat and replace its batteries. Builders usually mounted a service switch on the furnace or at the foot of the basement stairs, and movers or kids flip it by accident. Reset the furnace breaker, put in a new filter and latch the blower door, which has to sit snug for the burner to fire. If heat comes on, cancel. For a gas odor, leave lights and switches alone, don’t relight anything, and phone the gas company once you’re outside. For a CO alarm, everyone out first. Otherwise we test, explain and quote.',
+        body: 'In South Lebanon’s newer subdivisions, plenty of no-heat calls end before a truck rolls. Put the thermostat on heat and replace its batteries. Then find the service switch, which builders usually mounted on the furnace or at the foot of the basement stairs, and which movers or kids flip by accident. Reset the furnace breaker, put in a new filter and latch the blower door, which has to sit snug for the burner to fire. If heat comes on, cancel. Two situations skip the checklist entirely: for a gas odor, leave lights and switches alone, don’t relight anything, and phone the gas company once you’re outside, and for a CO alarm, everyone out first. Otherwise we test, explain and quote.',
       },
       {
         title: 'Repair or Replace Your Furnace in South Lebanon?',
-        body: 'Base it on the furnace. A furnace from a 2007 subdivision with a worn igniter or a weak flame sensor is a small repair and well worth doing. A house near the river built before 1960 may already have had a newer furnace put in, so check the label on the unit, not the deed. A cracked heat exchanger changes the answer at any age: it can leak carbon monoxide, so we turn the furnace off and recommend replacing it, and we handle the permit. In heat pump homes, an electric bill that jumps in an ordinary month is often the first sign the backup strips are carrying the load.',
+        body: 'Base it on the furnace. A furnace from a 2007 subdivision with a worn igniter or a weak flame sensor is a small repair and well worth doing. A house near the river built before 1960 may already have had a newer furnace put in, so check the label on the unit, not the deed. A cracked heat exchanger changes the answer at any age, because it can leak carbon monoxide, so we turn the furnace off and recommend replacing it, and we handle the permit. Heat pump homes have their own early warning, since an electric bill that jumps in an ordinary month often means the backup strips are carrying the load.',
       },
     ],
     whyTitle: 'Why South Lebanon Homeowners Call Us for Heating',

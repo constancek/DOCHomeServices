@@ -27,15 +27,15 @@ export const alexandria: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Planning Recessed Lighting Placement in Alexandria',
-        body: 'Builders in the 1990s and 2000s often hung one fixture over the dinette and left the family room to lamps, so an open floor plan ends up bright in one spot and murky everywhere else. When an existing light fades, swap the bulb, test the switch, glance at the breaker, and confirm the dimmer says LED. For a room that was never lit right, we walk it with you, mark where you chop, read and cross, then plot cans over those spots. Gaps that are too wide leave shadow stripes across the floor. Bunched cans glare. From that map we suggest a count, pick housings, wire, mount and test.',
+        body: 'Builders in the 1990s and 2000s often hung one fixture over the dinette and left the family room to lamps, so an open floor plan ends up bright in one spot and murky everywhere else. If the trouble is only an existing light fading, swap the bulb, test the switch, glance at the breaker, and confirm the dimmer says LED. A room that was never lit right needs a plan instead. We walk it with you, mark where you chop, read and cross, then plot cans over those spots, spacing them with care, since gaps that are too wide leave shadow stripes across the floor and bunched cans glare. From that map we suggest a count, pick housings, wire, mount and test.',
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Alexandria',
-        body: 'Most attics here hold a thick blanket of blown insulation, so every can beneath one is IC-rated, made to stay buried without overheating. A garage ceiling under a bonus room is often built as a fire barrier, and we route around it or use a rated enclosure rather than punch through. A new string of lights usually gets its own breaker; at the least we add up what the current circuit already powers. The wiring already in the joists stays protected. Open basement framing is the quick version, and a finished drywall ceiling means small, tidy openings and patient fishing. The permit paperwork is ours.',
+        body: 'Most attics here hold a thick blanket of blown insulation, so every can beneath one is IC-rated, made to stay buried without overheating. A garage ceiling under a bonus room is often built as a fire barrier, and we route around it or use a rated enclosure rather than punch through. On the electrical side, a new string of lights usually gets its own breaker, or at the least we add up what the current circuit already powers, and the wiring already in the joists stays protected. How long it takes depends on the ceiling: open basement framing is the quick version, while a finished drywall ceiling means small, tidy openings and patient fishing. The permit paperwork is ours.',
       },
       {
         title: 'LED Recessed Lighting by Room in Alexandria',
-        body: 'In a basement with a low ceiling, LED cans give the rec room even brightness while nothing dangles near a raised hand. Above an island they drop light onto the cutting board instead of behind the cook. A primary bath takes a damp-location trim over the shower, and small accent cans can graze a stone fireplace. Long-lived LEDs suit tall great-room ceilings where a ladder comes out reluctantly.',
+        body: 'In a basement with a low ceiling, LED cans give the rec room even brightness while nothing dangles near a raised hand. Upstairs the same cans take on other jobs: above an island they drop light onto the cutting board instead of behind the cook, a primary bath takes a damp-location trim over the shower, and small accent cans can graze a stone fireplace. Long-lived LEDs earn their place in tall great-room ceilings, where a ladder comes out reluctantly.',
       },
     ],
     whyTitle: 'Why Families in Alexandria Choose Us for Recessed Lighting',
@@ -48,7 +48,7 @@ export const alexandria: LocationServiceCopy = {
       },
       {
         q: 'Is a recessed light over the shower safe in Alexandria?',
-        a: 'It is, provided the fixture is built for damp locations and goes in properly. Over a tub or shower we use a trim listed for that spot and seal the connections against steam. Newer bathrooms here usually have a vent fan close by, so we place the cans where they won’t crowd it.',
+        a: 'It is, provided the fixture is built for damp locations and goes in properly. Over a tub or shower we use a trim listed for that spot and seal the connections against steam. Placement matters as well, because newer bathrooms here usually have a vent fan close by, so we place the cans where they won’t crowd it.',
       },
       {
         q: 'Does adding recessed lighting help when selling a house in Alexandria?',

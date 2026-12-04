@@ -4,7 +4,7 @@ export const northgate: LocationServiceCopy = {
   localParagraph:
     'Trouble in Northgate tends to arrive as several drains failing together. The tub fills when the washer empties, or the toilet burbles while the kitchen sink rises, and that points to the main line under the house. Census figures date the typical home to 1969, and better than eight in ten homes are detached houses near Colerain Avenue and Springdale Road. Big apartment buildings hold much of the rest, so tenants and landlords are covered too. We halt the backup first, then settle one flat price with you.',
   emergencyParagraph:
-    'Wastewater creeping toward the corner where your children play, or a line spraying above a finished room, costs more each hour. Cincinnati logs about 100 freezing nights in an average year by NOAA normals, enough to crack pipe hugging an outside wall. On most calls in Northgate, a plumber is there the day you phone, weekends no different.',
+    'Wastewater creeping toward the corner where your children play, or a line spraying above a finished room, costs more each hour. Cold brings its own risk, since Cincinnati logs about 100 freezing nights in an average year by NOAA normals, enough to crack pipe hugging an outside wall. On most calls in Northgate, a plumber is there the day you phone, weekends no different.',
   commonIntro:
     'Detached house or big complex, these are the four calls we get most from Northgate.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const northgate: LocationServiceCopy = {
       },
       {
         title: 'Sewer Backups, Water Heaters and Other Plumbing Emergencies in Northgate',
-        body: 'Backups lead the list here. When the main line chokes, waste surfaces at the lowest opening in the house, often a shower pan or tub, and we cable the line clear, then run a camera through it if the clog keeps returning. In the big apartment buildings, a blocked stack announces itself in the bottom units first. A heater that leaks from its tank or stops making hot water gets fixed, or replaced with a tank or tankless model, the same day whenever we can. Toilets stuck running and a sudden pressure drop also get urgent attention, with the house made safe before the permanent fix.',
+        body: 'Backups lead the list here. When the main line chokes, waste surfaces at the lowest opening in the house, often a shower pan or tub. We cable the line clear, and if the clog keeps returning we run a camera through it to see what keeps catching. The big apartment buildings show the same problem from the bottom up, because a blocked stack announces itself in the bottom units first. Water heaters come next. A heater that leaks from its tank or stops making hot water gets fixed, or replaced with a tank or tankless model, the same day whenever we can. Toilets stuck running and a sudden pressure drop also get urgent attention, and in every case the house is made safe before the permanent fix goes in.',
       },
       {
         title: 'What to Do Before the Emergency Plumber Arrives in Northgate',
@@ -42,7 +42,7 @@ export const northgate: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Northgate Call Us for Emergency Plumbing',
     whyParagraph:
-      'Northgate gets licensed plumbers, each one background-checked, who pick up seven days a week and arrive at most homes the same day. We contain the damage, name a flat price with no weekend charge and repair what started it.',
+      'Homes in Northgate get licensed plumbers, each one background-checked, who pick up seven days a week and arrive at most homes the same day. Once there, we contain the damage, name a flat price with no weekend charge and repair what started it.',
     sharedFaqs: [
       {
         q: 'Which plumbing problems count as emergencies in Northgate?',

@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const northgate: LocationServiceCopy = {
   localParagraph:
-    'Coming home to a black driveway in Northgate, then a garage with one weary bulb, is what usually prompts the call. We fix both ends, with weather-rated lights outside and several fixtures spread across the garage ceiling. Census figures put the median house at 1969, with more than half built in the 1960s and 1970s and most of them single detached homes, so attached garages from that era are the common case. We check how the garage is used and its circuit, then price it.',
+    'Coming home to a black driveway in Northgate, then a garage with one weary bulb, is what usually prompts the call. Census figures put the median house at 1969, with more than half built in the 1960s and 1970s and most of them single detached homes, so attached garages from that era are the common case. We fix both ends, with weather-rated lights outside and several fixtures spread across the garage ceiling. First we check how the garage is used and the circuit feeding it, then price it.',
   commonIntro:
     'In Northgate, garage lighting calls usually come down to one of these.',
   localFaqs: [
@@ -27,11 +27,11 @@ export const northgate: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Northgate',
-        body: 'Inside, we usually fit LED shop-style or ceiling-mounted fixtures, with utility lights wherever you work. LEDs give plenty of light on less electricity than older tubes, stay cool and need replacing far less often. Cold is the other test, with about 100 nights a year at or below freezing at CVG in NOAA normals, so for an unheated garage we use cold-rated fixtures that start right away. A color of around 4000K reads clear and neutral. If a light goes out first, try a new bulb, check the switch, reset any tripped GFCI outlet and look at the breaker.',
+        body: 'Inside, we usually fit LED shop-style or ceiling-mounted fixtures, with utility lights wherever you work. LEDs give plenty of light on less electricity than older tubes, stay cool and need replacing far less often. Cold is the other test, with about 100 nights a year at or below freezing at CVG in NOAA normals, so for an unheated garage we use cold-rated fixtures that start right away. A color of around 4000K reads clear and neutral. Should one of the lights go out later, try a new bulb first, then check the switch, reset any tripped GFCI outlet and look at the breaker.',
       },
       {
         title: 'Garage Lighting Layouts in Northgate',
-        body: 'An attached garage from the 1960s or 1970s was usually given one fixture near the center, so anything along the walls sits in shadow. We plan from how you use the garage, whether that is parking, storage, a bench or a gym, then spread fixtures so each area is lit from more than one side. Better coverage shows tools, cords and the step into the house clearly, which cuts trips and dropped tools. We test every fixture once it is wired. Most installs take a few hours.',
+        body: 'An attached garage from the 1960s or 1970s was usually given one fixture near the center, so anything along the walls sits in shadow. We plan from how you use the garage, whether that is parking, storage, a bench or a gym, then spread fixtures so each area is lit from more than one side. Better coverage shows tools, cords and the step into the house clearly, which cuts trips and dropped tools. Most installs take a few hours, and every fixture gets tested once it is wired, before we pack up.',
       },
       {
         title: 'Exterior Garage Lights and Circuits in Northgate',

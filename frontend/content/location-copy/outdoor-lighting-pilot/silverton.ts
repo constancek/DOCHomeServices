@@ -12,7 +12,7 @@ export const silverton: LocationServiceCopy = {
     },
     {
       q: 'Who books outdoor lighting work if I rent in Silverton?',
-      a: 'Your landlord does, since new fixtures, circuits or yard lights on a rental need the owner’s okay and the owner schedules us. In Ohio, ORC 5321.04 (A)(4) leaves landlords answerable for the electrical fixtures they supply staying good and safe. We install lights, not leases. Putting in a new bulb is still your call.',
+      a: 'Your landlord does, since new fixtures, circuits or yard lights on a rental need the owner’s okay, and the owner is the one who schedules us. In Ohio, ORC 5321.04 (A)(4) leaves landlords answerable for keeping the electrical fixtures they supply good and safe, so the request belongs with them. We install lights, not leases, and putting in a new bulb is still your call.',
     },
   ],
   overrides: {
@@ -27,7 +27,7 @@ export const silverton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Silverton',
-        body: 'In Silverton, the typical order is a new stoop lamp first, then a light over the back door, then a motion head where the side yard meets the drive, all of it line-voltage on the house. A small patio or the front beds take a few low-voltage fixtures from a 12-volt transformer. Small rental buildings get entry and walk lights wired to a photocell. Indoor lamps mounted outside tend to rust through in a season or two, which is why ours are all wet-rated LED. When a lamp quits, a new bulb, the switch and the breaker are the first things to try.',
+        body: 'In Silverton, the typical order is a new stoop lamp first, then a light over the back door, then a motion head where the side yard meets the drive, all of it line-voltage on the house. A small patio or the front beds take a few low-voltage fixtures from a 12-volt transformer, and small rental buildings get entry and walk lights wired to a photocell. Indoor lamps mounted outside tend to rust through in a season or two, which is why ours are all wet-rated LED. Even those can go dark, and when a lamp quits, a new bulb, the switch and the breaker are the first things to try.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Silverton',

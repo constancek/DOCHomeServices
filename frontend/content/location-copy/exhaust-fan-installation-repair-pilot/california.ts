@@ -27,7 +27,7 @@ export const california: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Repair or Replace Your Exhaust Fan in California',
-        body: 'The house’s age tells us little, so we look at the fan itself. Some fans in California still date from a 1960s bathroom, and others went in recently. A newer one with a tired motor, a slack connection or a bad switch can generally be repaired, assuming the housing is secure and the duct runs outdoors. An original fan, one too weak for the room, or one installed wrong should give way to a fan sized for the bathroom. It clears steam quicker, helps prevent mold and mildew and wants less maintenance. Airflow, venting, safety and cost decide what we recommend.',
+        body: 'A house’s age says little here, so the fan itself is what we inspect. In California, some fans still date from a 1960s bathroom while others went in recently. A newer unit with a tired motor, a slack connection or a bad switch usually earns a repair, provided its housing is secure and the duct runs outdoors. An original fan, one too weak for the room or one installed wrong is better replaced with a fan sized for that bathroom, which clears steam quicker, helps prevent mold and mildew and needs less upkeep. We weigh airflow, venting, safety and cost before recommending either path.',
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in California',
@@ -35,12 +35,12 @@ export const california: LocationServiceCopy = {
       },
       {
         title: 'Kitchen Exhaust Fan Installation in California',
-        body: 'Cooking sends steam, heat and grease into the kitchen air. The steam fogs the window, and the grease settles on the cabinets as a sticky film. We repair and replace kitchen exhaust fans in California and run them outdoors, not back into the room, so a long Sunday dinner doesn’t leave the house smelling of it. Better ventilation keeps the kitchen comfortable and the surfaces cleaner.',
+        body: 'Cooking puts steam, heat and grease into the kitchen air, so the window fogs and a sticky film of grease settles on the cabinets. We repair and replace kitchen exhaust fans in California and vent them outdoors rather than back into the room, so a long Sunday dinner doesn’t leave the house smelling of it. Sending that air outside keeps the kitchen more comfortable and the cabinets and counters cleaner.',
       },
     ],
     whyTitle: 'Why Homeowners in California Choose Us for Exhaust Fans',
     whyParagraph:
-      'Every visit opens with one of our licensed electricians testing the airflow and following the duct. If repairing your fan makes more sense, we repair it. A new fan is wired and vented to code at a price you approved.',
+      'Each visit starts with one of our licensed electricians testing the airflow and tracing the duct to see whether your fan can be saved. When a repair makes more sense, that is what we do, and when it doesn’t, a new fan is wired and vented to code at a price you approved.',
     sharedFaqs: [
       {
         q: 'What should I expect to pay for bathroom fan work in California?',

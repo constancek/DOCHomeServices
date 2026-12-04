@@ -33,11 +33,11 @@ export const downtown: LocationServiceCopy = {
       },
       {
         title: 'Storm Damage to Service Masts in Downtown Cincinnati',
-        body: 'Two forces wreck masts in Downtown Cincinnati: gusting wind and limbs dropping onto the overhead wires. Weight on those wires travels toward whichever end gives first, and that is the pipe screwed to your wall, never the pole. Gusts manage the same thing given enough winters. Once the seal where the pipe pierces the roof cracks, or the wire hook pulls out of the wall, water finds the meter, and the utility won’t re-energize until it’s right. Owner-side storm damage belongs with the building’s insurance carrier. After a storm, look up from across the street for a tilted pipe, a weatherhead peeling away or meters knocked askew.',
+        body: 'Two forces wreck masts in Downtown Cincinnati: gusting wind and limbs dropping onto the overhead wires. Weight on those wires travels toward whichever end gives first, and that is the pipe screwed to your wall, never the pole. Gusts manage the same thing given enough winters. Once the seal where the pipe pierces the roof cracks, or the wire hook pulls out of the wall, water finds the meter, and the utility won’t re-energize until it’s right. Because the mast sits on the owner’s side, that storm damage belongs with the building’s insurance carrier. After a storm, look up from across the street for a tilted pipe, a weatherhead peeling away or meters knocked askew.',
       },
       {
         title: 'The Utility’s Side and Yours in Downtown Cincinnati',
-        body: 'Downtown, the utility’s share is the overhead wire coming in from the pole plus the meter. The building owner holds everything else at the service entrance, from the mast and weatherhead through the riser, conductors and meter base. The utility disconnects, our electrical work takes a single day, Inspection Bureau, Inc. (IBI) checks it for the city, and the utility reconnects. Tenants live through each step, so the permit is filed the moment the owner books.',
+        body: 'Downtown, the utility’s share is the overhead wire coming in from the pole plus the meter, and the building owner holds everything else at the service entrance, from the mast and weatherhead through the riser, conductors and meter base. Getting power back follows a fixed sequence: the utility disconnects, our electrical work takes a single day, Inspection Bureau, Inc. (IBI) checks it for the city, and the utility reconnects. Tenants live through each step, so the permit is filed the moment the owner books.',
       },
     ],
     whyTitle: 'Why Owners and Associations in Downtown Cincinnati Choose Us for Mast Repair',

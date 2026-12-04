@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const elsmere: LocationServiceCopy = {
   localParagraph:
-    'Founded in 1885 as South Erlanger, Elsmere has houses from every decade since. Census figures put the median at 1970, with about one in eight homes from before 1940 and about one in five built this century. The oldest tend to have cast iron and laterals roots have found. The newest clog at the kitchen branch and the bathroom drains. About one in four homes is rented, and tenants report clogs to the landlord. You approve a flat price before any cable goes in.',
+    'Founded in 1885 as South Erlanger, Elsmere has houses from every decade since, and the clogs we clear follow their age. Census figures put the median at 1970, with about one in eight homes from before 1940 and about one in five built this century. The oldest tend to have cast iron and laterals roots have found, while the newest clog at the kitchen branch and the bathroom drains. About one in four homes is rented, and tenants report clogs to the landlord. Whoever books, you approve a flat price before any cable goes in.',
   emergencyParagraph:
     'Sewage rising through a tub, a shower or a basement drain off Garvey Avenue needs to come out fast. It can make a baby or anyone with a weak immune system ill, and each hour more of it creeps into drywall and carpet. Stop flushing until the line is open. We clear most backups the day you call, weekends included.',
   commonIntro:
@@ -33,11 +33,11 @@ export const elsmere: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Elsmere',
-        body: 'In the older houses of Elsmere, the sewer lateral causes the worst trouble, since every fixture empties into it and roots go after its joints. If the kitchen, a toilet and a shower slow down together, that’s where to look. Kitchen branches are the most frequent single-fixture stoppage across town, packed with fat, scraps and disposal grindings. Bathroom drains fill with hair and soap fastest. Clean the strainer and plunge a slow shower. A complete cleaning strips the buildup, protects the pipe and costs less than a repair after a total blockage.',
+        body: 'In the older houses of Elsmere, the sewer lateral causes the worst trouble, since every fixture empties into it and roots go after its joints. If the kitchen, a toilet and a shower slow down together, that’s where to look. When only one fixture clogs, kitchen branches are the most frequent culprit across town, packed with fat, scraps and disposal grindings, while bathroom drains fill with hair and soap fastest. For a slow shower, clean the strainer and plunge it first. When that isn’t enough, a complete cleaning strips the buildup, protects the pipe and costs less than a repair after a total blockage.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Elsmere',
-        body: 'We look before we clear. For the sewer or a recurring stoppage, a video scope shows what’s in the pipe and where. A drum snake opens a stoppage in one spot. Hydro jetting, pressurized water against the pipe walls, takes out grease, root growth and repeat buildup in kitchen branches and sewers. A line that has cracked or bellied is a repair, and we’ll point to it on the monitor. Afterward we run water through the drains we worked on, explain the cause and offer an optional yearly cleaning.',
+        body: 'We look before we clear. For the sewer or a recurring stoppage, a video scope shows what’s in the pipe and where, and that picture decides the tool. A drum snake opens a stoppage in one spot, while hydro jetting, pressurized water against the pipe walls, takes out grease, root growth and repeat buildup in kitchen branches and sewers. A line that has cracked or bellied needs a repair rather than a cleaning, and we’ll point to it on the monitor. Afterward we run water through the drains we worked on, explain the cause and offer an optional yearly cleaning.',
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in Elsmere',
@@ -58,7 +58,7 @@ export const elsmere: LocationServiceCopy = {
       },
       {
         q: 'Why does my drain keep clogging after it’s been cleared?',
-        a: 'Usually it’s residue, fat, hair, soap and food coating the pipe and rebuilding. In older lines, roots or a cracked, bellied section can be to blame instead. A video scope shows which one, so the fix matches it.',
+        a: 'Usually it’s residue, with fat, hair, soap and food coating the pipe and rebuilding the clog after each clearing. In older lines, roots or a cracked, bellied section can be to blame instead, and clearing alone doesn’t remove those. A video scope shows which one you have, so the fix matches the cause.',
       },
     ],
   },

@@ -4,7 +4,7 @@ export const delhiHills: LocationServiceCopy = {
   localParagraph:
     'Nearly every home in Delhi Hills is a detached house its owners live in, and the Census median for year built is 1971. Families then plugged in a hi-fi and a lamp; now one living-room wall carries a TV, a game system and a router through a strip, and a basement or garage may still go without ground-fault protection. We meter from the receptacle back to the panel, tell you when a tripped breaker or button was the cure, and fix a price before work.',
   emergencyParagraph:
-    'An outlet or switch that’s too hot to touch, crackling, smelling of burning, or that shocked someone, gets switched off. A breaker that won’t latch after one reset is just as urgent. Reach into the panel only with dry hands. Visible smoke means leave and ring 911 from the yard. On most calls we arrive that day, weekends included.',
+    'Switch off any outlet or switch that’s too hot to touch, crackling, smelling of burning, or that shocked someone, and treat a breaker that won’t latch after one reset as just as urgent. If you have to reach into the panel, do it only with dry hands, and if you see smoke, leave and ring 911 from the yard. On most calls we arrive that day, weekends included.',
   commonIntro: 'Most calls we get in Delhi Hills are one of these four:',
   localFaqs: [
     {
@@ -28,15 +28,15 @@ export const delhiHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'GFCI and USB Outlet Upgrades in Delhi Hills',
-        body: 'Houses built around 1971 in Delhi Hills may have a GFCI in the bathroom and none where code now wants one too, such as the garage, the basement, the kitchen counter and outside. A GFCI keeps a running comparison between current leaving and current returning, and when part of it disappears, it assumes someone may be in that path and shuts off quickly. Moisture isn’t the trigger by itself; it’s just the usual cause of the leak. USB outlets fit well in a kitchen or a teenager’s bedroom, where chargers pile up.',
+        body: 'Houses built around 1971 in Delhi Hills may have a GFCI in the bathroom and none where code now wants one too, such as the garage, the basement, the kitchen counter and outside. Those spots are on the list because of how the device works. A GFCI keeps a running comparison between current leaving and current returning, and when part of it disappears, it assumes someone may be in that path and shuts off quickly. Moisture isn’t the trigger by itself; it’s just the usual cause of the leak, which is why damp rooms need the protection. While we’re adding it, USB outlets fit well in a kitchen or a teenager’s bedroom, where chargers pile up.',
       },
       {
         title: 'Checks to Try Before Calling About an Outlet in Delhi Hills',
-        body: 'Plenty of dead outlets in a 1970s house come back for free. Somewhere, maybe in a bathroom, the garage, the basement or on the patio, a GFCI may be feeding the quiet receptacle, and pushing its button restores it. Failing that, open the panel and look for a handle that has jumped. Some rooms in Delhi Hills have a receptacle on the switch by the door, so test that. A USB receptacle or smart switch is pleasant to have and fixes nothing. Heat, buzzing, char or sparks at a device, or a breaker that won’t hold, means it’s time to ring an electrician.',
+        body: 'Plenty of dead outlets in a 1970s house come back for free. Somewhere, maybe in a bathroom, the garage, the basement or on the patio, a GFCI may be feeding the quiet receptacle, and pushing its button restores it. Failing that, open the panel and look for a handle that has jumped. Some rooms in Delhi Hills have a receptacle on the switch by the door, so flip that switch and test again. Swapping in a USB receptacle or smart switch is pleasant to have but fixes none of this. Heat, buzzing, char or sparks at a device, or a breaker that won’t hold, means it’s time to ring an electrician.',
       },
       {
         title: 'When an Outlet Job Points to Panel or Wiring Work in Delhi Hills',
-        body: 'In Delhi Hills, a new circuit or more receptacles come only after we’ve metered the panel and traced the cable that will feed them. A full 1970s panel or tired cable gets its own line on the estimate, as Electrical Panel Replacement or Home Rewiring next to the outlet price, and you make the call. Code governs the install. Inspection Bureau, Inc. (IBI) handles electrical permits in Delhi Township, and we file one whenever the job requires it.',
+        body: 'In Delhi Hills, a new circuit or more receptacles come only after we’ve metered the panel and traced the cable that will feed them. A full 1970s panel or tired cable gets its own line on the estimate, as Electrical Panel Replacement or Home Rewiring next to the outlet price, and you make the call. Whatever goes in is installed to code, and since Inspection Bureau, Inc. (IBI) handles electrical permits in Delhi Township, we file one with them whenever the job requires it.',
       },
     ],
     whyTitle: 'Why Homeowners in Delhi Hills Choose Us for Switches and Outlets',

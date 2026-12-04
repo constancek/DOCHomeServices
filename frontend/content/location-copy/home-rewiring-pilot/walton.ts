@@ -31,7 +31,7 @@ export const walton: LocationServiceCopy = {
       },
       {
         title: 'Partial or Whole-Home Rewiring in Walton',
-        body: 'Readings make the call, and a build date only hints at where to start. Houses in the post-2000 subdivisions nearly always come out partial, perhaps a lower-level finish or appliance lines for a remodeled kitchen. An older place still on its first wiring in every room gets two quotes on one page, partial and whole-home, with the larger covering new breakers, rebalanced circuits and a roomier panel if the old one is full. You decide. One tripped GFCI in a bathroom, kitchen, garage or on an outside wall can silence other receptacles, so reset those first. A breaker that resets and stays on may need nothing more.',
+        body: 'Readings make the call, and a build date only hints at where to start. Houses in the post-2000 subdivisions nearly always come out partial, perhaps a lower-level finish or appliance lines for a remodeled kitchen. An older place still on its first wiring in every room gets two quotes on one page, partial and whole-home, with the larger covering new breakers, rebalanced circuits and a roomier panel if the old one is full, and you decide between them. Before booking any of it, reset the GFCIs, since one tripped GFCI in a bathroom, kitchen, garage or on an outside wall can silence other receptacles. A breaker that resets and stays on may need nothing more.',
       },
       {
         title: 'Permits and Living at Home During a Rewire in Walton',

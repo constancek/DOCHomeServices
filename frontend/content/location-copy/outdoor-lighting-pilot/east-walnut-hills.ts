@@ -12,7 +12,7 @@ export const eastWalnutHills: LocationServiceCopy = {
     },
     {
       q: 'Who handles lighting on the shared grounds of a condo building in East Walnut Hills?',
-      a: 'Your association or building manager approves and books anything on common paths, entries and parking. For a private balcony or patio, read the bylaws before swapping a fixture. Renters should know ORC 5321.04 (A)(4) makes Ohio landlords keep supplied electrical fixtures in good and safe working order. Leases stay between you and the owner.',
+      a: 'Your association or building manager approves and books anything on common paths, entries and parking, since those belong to the whole building. A private balcony or patio is less clear cut, so read the bylaws before swapping a fixture there. Renters are in a different position: ORC 5321.04 (A)(4) makes Ohio landlords keep supplied electrical fixtures in good and safe working order, so a broken light goes to the owner. Leases stay between you and the owner.',
     },
   ],
   overrides: {
@@ -35,7 +35,7 @@ export const eastWalnutHills: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Wiring and Circuits in East Walnut Hills',
-        body: 'Original wiring still turns up in houses this age, so we test the circuit before tapping into it for anything outdoors. New runs get outdoor-rated cable, sealed connections and GFCI protection, plus a dedicated circuit where the load justifies one. The wiring must survive about 100 nights a year at or below freezing, per NOAA. Trenching to the garden and any new indoor switch are quoted first.',
+        body: 'Original wiring still turns up in houses this age, so we test the circuit before tapping into it for anything outdoors. Outside, the wiring has to survive about 100 nights a year at or below freezing, per NOAA, so new runs get outdoor-rated cable, sealed connections and GFCI protection, plus a dedicated circuit where the load justifies one. Any trenching to the garden and any new indoor switch are quoted before we start, so the price covers the whole run.',
       },
     ],
     whyTitle: 'Why Homeowners in East Walnut Hills Choose Us for Outdoor Lighting',

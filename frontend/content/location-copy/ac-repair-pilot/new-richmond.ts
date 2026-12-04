@@ -4,13 +4,13 @@ export const newRichmond: LocationServiceCopy = {
   localParagraph:
     'New Richmond is newer than its riverfront suggests, and that changes what we find behind the house. Census figures show 33.2% of the village’s homes went up in 2000 or later, and electricity heats 56.5%, so on a newer street the likeliest system is a heat pump. Gas-heated houses usually pair an outdoor condenser with a coil on the furnace. Most residents own their homes and make the repair call themselves. We diagnose the problem and quote it before starting anything.',
   emergencyParagraph:
-    'Infants and older residents in New Richmond suffer first when a house loses cooling, more so on a sealed-up upper floor. National Weather Service data gives Cincinnati roughly 21 days per year that reach 90 degrees. We service village heat pumps and central air, and most get fixed the day you call, Saturday and Sunday included.',
+    'Infants and older residents in New Richmond suffer first when a house loses cooling, more so on a sealed-up upper floor, and hot days are common enough here that it matters: National Weather Service data gives Cincinnati roughly 21 days per year that reach 90 degrees. We service heat pumps and central air across the village, and most get fixed the day you call, Saturday and Sunday included.',
   commonIntro:
     'New Richmond homes run from a few prewar houses near the river to plenty of post-2000 builds, most of them electrically heated. The calls we answer most:',
   localFaqs: [
     {
       q: 'My New Richmond AC sat in floodwater. Can I turn it on?',
-      a: 'No. Keep the breaker off until a technician has looked. When the Ohio reaches 58 feet on the Cincinnati gauge, homes from Market Street to the river take water. A condenser that sat in it can have wet wiring, and running it wet risks a short. We test it first, and sometimes replacing it is the honest answer.',
+      a: 'No. Keep the breaker off until a technician has looked. When the Ohio reaches 58 feet on the Cincinnati gauge, homes from Market Street to the river take water, and a condenser that sat in it can have wet wiring that risks a short if you run it. We test it first, and sometimes replacing it is the honest answer.',
     },
     {
       q: 'How do I tell if my New Richmond home has a heat pump or a regular AC?',
@@ -29,16 +29,16 @@ export const newRichmond: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your AC Needs Repair, and When It Doesn’t',
-        body: 'The filter comes first, because a clogged one is behind many New Richmond calls. Then set the thermostat to cool, two or three degrees under what the room reads. If the breaker tripped, one reset is fair. Should the house start cooling, cancel the appointment and keep your money. Ring us if that breaker drops again or the outdoor unit buzzes while its fan stays still. Our technician tests the equipment, tells you plainly what broke and quotes a fixed price that you approve. When the work is finished, a thermometer in a supply vent shows you the change.',
+        body: 'The filter comes first, because a clogged one is behind many New Richmond calls. Next, set the thermostat to cool, two or three degrees under what the room reads, so the system has a clear reason to start. If the breaker tripped, one reset is fair. Should the house start cooling after any of those, cancel the appointment and keep your money. Ring us if that breaker drops again or the outdoor unit buzzes while its fan stays still, since both point to a fault inside the equipment. Our technician tests it, tells you plainly what broke and quotes a fixed price that you approve. When the work is finished, a thermometer in a supply vent shows you the change.',
       },
       {
         title: 'Repair or Replace Your AC in New Richmond?',
-        body: 'Plenty of New Richmond houses from the 1980s have been through two air conditioners, so the label on the unit matters more than the deed. One worn part on a system with service left, a blower motor for example, gets fixed. A tired compressor, or a coil that leaks for the second summer, points to replacement. Clermont County Building Inspection permits those replacements in the village, and filing that permit is part of our job. Your Duke Energy Ohio statement is often the early warning, because a heat pump short on refrigerant has to run longer to keep up.',
+        body: 'Plenty of houses in New Richmond from the 1980s have been through two air conditioners, so the label on the unit matters more than the deed. One worn part on a system with service left, a blower motor for example, gets fixed. A tired compressor, or a coil that leaks for the second summer, points to replacement. Clermont County Building Inspection permits those replacements in the village, and filing that permit is part of our job. Your Duke Energy Ohio statement is often the early warning, because a heat pump short on refrigerant has to run longer to keep up.',
       },
     ],
     whyTitle: 'Why New Richmond Homeowners Call Us',
     whyParagraph:
-      'New Richmond homeowners ask whether a repair makes sense on a newer heat pump or an older condenser. Licensed, insured technicians answer plainly, and if the fix doesn’t hold, we make it right or you don’t pay.',
+      'Homeowners in New Richmond ask whether a repair makes sense on a newer heat pump or an older condenser, and our licensed, insured technicians answer plainly. If the fix doesn’t hold, we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does AC repair cost in New Richmond?',

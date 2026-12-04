@@ -4,7 +4,7 @@ export const eastWestwood: LocationServiceCopy = {
   localParagraph:
     'In East Westwood, drain calls come from apartment buildings and from postwar houses in about equal measure. Census figures put the median home at 1958, and roughly a third went up in the 1950s alone, so many houses carry a long sewer lateral beneath trees that have had seventy years to work into it. About three in four homes are rented, and two in five sit in buildings of five or more units sharing a stack. Renters tell management, and the owner signs off on a fixed price first.',
   emergencyParagraph:
-    'Sewage pushing into a ground-floor tub or a basement near Harrison Avenue can make babies and anyone with a fragile immune system sick. Quit using water and alert management so upstairs neighbors do the same, because flooring soaks it up quickly. MSD asks for a backup report within 48 hours. Most are cleared that day, weekends included.',
+    'Sewage pushing into a ground-floor tub or a basement near Harrison Avenue can make babies and anyone with a fragile immune system sick. Quit using water and alert management so upstairs neighbors do the same, because every drain used above feeds the overflow and flooring soaks it up quickly. MSD asks for a backup report within 48 hours. Most of these backups are cleared that day, weekends included.',
   commonIntro:
     'Across the apartment blocks and postwar houses of East Westwood, these problems come up most:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const eastWestwood: LocationServiceCopy = {
     },
     {
       q: 'Do roots get into sewer lines under the older houses in East Westwood?',
-      a: 'Often. A postwar house usually has a long lateral to the street, and the trees planted when it was new are now big enough to send roots into any loose joint. Those roots snag paper and grease. A video scope settles whether that’s the cause.',
+      a: 'Often. A postwar house usually has a long lateral to the street, and the trees planted when it was new are now big enough to send roots into any loose joint. Once inside, those roots snag paper and grease, and a video scope settles whether that’s what is stopping your line.',
     },
   ],
   overrides: {
@@ -29,7 +29,7 @@ export const eastWestwood: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in East Westwood',
-        body: 'In East Westwood, apartment kitchens produce most of our calls, because fat, food and disposal grindings from many households travel one stack. Bathrooms build up hair and soap, and toilets back up once the pipe below them narrows. For a single slow shower, clean the strainer and plunge first. In the houses, several fixtures failing together usually means the lateral, frequently where roots got in. Opening the whole line restores flow, strips the coating that seeds the next stoppage and gets rid of the sour odor.',
+        body: 'In East Westwood, apartment kitchens produce most of our calls, because fat, food and disposal grindings from many households travel one stack. Bathrooms build up hair and soap, and toilets back up once the pipe below them narrows. For a single slow shower, clean the strainer and plunge first, since a clog that local often sits close to the drain. In the houses, several fixtures failing together usually means the lateral, frequently where roots got in. Opening the whole line restores flow, strips the coating that seeds the next stoppage and gets rid of the sour odor.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in East Westwood',
@@ -37,7 +37,7 @@ export const eastWestwood: LocationServiceCopy = {
       },
       {
         title: 'Why We Skip Chemical Drain Cleaners in East Westwood',
-        body: 'Jugs of caustic cleaner do little for a building’s drains. They open a thin passage, leave the rest clinging to the pipe and eat at the line with each pour. Greater Cincinnati Water Works reports its water at 126 to 140 mg/L hardness, so older pipe here carries scale that hair and soap grab onto. A real cleaning lifts that deposit out.',
+        body: 'Jugs of caustic cleaner do little for a building’s drains. They open a thin passage, leave the rest clinging to the pipe and eat at the line with each pour. That leftover matters more here, because Greater Cincinnati Water Works reports its water at 126 to 140 mg/L hardness, so older pipe carries scale that hair and soap grab onto. A real cleaning lifts that deposit out instead of punching a hole through it.',
       },
     ],
     whyTitle: 'Why Property Managers and Residents in East Westwood Choose Us for Drain Cleaning',

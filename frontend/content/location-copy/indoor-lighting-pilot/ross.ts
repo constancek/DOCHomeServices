@@ -31,7 +31,7 @@ export const ross: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Ross',
-        body: 'In Ross, the plan starts with the rooms your household uses most and fits each one to its job. Prep and cleanup areas in the kitchen get bright light trained on the counters. A family room pairs a soft overhead source with a warm wash across the fireplace wall or a shelf. Down a long hallway, recessed lights spread even light along the floor. Bedrooms and baths get fixtures in keeping with the house, and garages and basements get light into every corner. If something quits, try a new bulb, then the switch and breaker.',
+        body: 'In Ross, the plan starts with the rooms your household uses most and fits each one to its job. Prep and cleanup areas in the kitchen get bright light trained on the counters, while a family room pairs a soft overhead source with a warm wash across the fireplace wall or a shelf. Down a long hallway, recessed lights spread even light along the floor. Bedrooms and baths get fixtures in keeping with the house, and garages and basements get light into every corner. Should an existing light quit, a new bulb comes first, then the switch and breaker.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Ross',

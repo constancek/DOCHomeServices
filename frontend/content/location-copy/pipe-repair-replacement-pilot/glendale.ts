@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const glendale: LocationServiceCopy = {
   localParagraph:
-    'In Glendale, pipe repair often means working on very old plumbing. The village was laid out in 1851, and just over half its homes were built in 1939 or earlier, per the Census. Houses that old may still have iron drains and steel risers, spliced to copper or plastic from later remodels. Nearly nine in ten homes are single detached houses. We find the fault with a camera or detection gear and give you a firm written figure before cutting.',
+    'In Glendale, pipe repair often means working on very old plumbing. The village was laid out in 1851, and just over half its homes were built in 1939 or earlier, per the Census, with nearly nine in ten of them single detached houses. Houses that old may still have iron drains and steel risers, spliced to copper or plastic from later remodels. We find the fault with a camera or detection gear and give you a firm written figure before cutting.',
   emergencyParagraph:
-    'When a water line splits in an old house, water runs through plaster and down to the rooms below until the main is shut. Soaked plaster and framing invite mold, hardest on anyone with asthma. Lines in exterior walls freeze in a deep cold spell. In Glendale, we reach most bursts the same day, weekends included.',
+    'When a water line splits in an old house, water runs through plaster and down to the rooms below until the main is shut, and soaked plaster and framing invite mold, which is hardest on anyone with asthma. Lines in exterior walls are the ones that freeze in a deep cold spell. In Glendale, we reach most bursts the same day, weekends included.',
   commonIntro:
     'In Glendale, most failing pipe announces itself through one of these signs.',
   localFaqs: [
@@ -33,7 +33,7 @@ export const glendale: LocationServiceCopy = {
       },
       {
         title: 'Pipe Repair or Replacement in Glendale',
-        body: 'A lot of old pipe in Glendale is still worth repairing in sections. When the surrounding pipe is sound, we cut out the leaking joint, valve or short run and join new pipe with fittings suited to the old material. Iron or steel that is rusted through, split or caved in is replaced along that run. Under a basement floor, trenchless methods can spare digging where the layout allows. When failures turn up in several rooms, a full repipe is often the better long-term choice. You approve the written figure before any plaster or floor is opened, and we test everything.',
+        body: 'A lot of old pipe in Glendale is still worth repairing in sections. When the surrounding pipe is sound, we cut out the leaking joint, valve or short run and join new pipe with fittings suited to the old material. Iron or steel that is rusted through, split or caved in is replaced along that run, and under a basement floor, trenchless methods can spare digging where the layout allows. When failures turn up in several rooms, a full repipe is often the better long-term choice. Whatever the scope, you approve the written figure before any plaster or floor is opened, and we test everything.',
       },
       {
         title: 'Leaky Pipe Repair and Leak Detection in Glendale',
@@ -42,7 +42,7 @@ export const glendale: LocationServiceCopy = {
     ],
     whyTitle: 'Why Homeowners in Glendale Choose Us for Pipe Repair',
     whyParagraph:
-      'We locate the leak before opening plaster or digging. A licensed plumber tells you whether a section repair will hold or the run needs replacing, the firm rate is set before work and burst pipes get same-day help.',
+      'We locate the leak before opening plaster or digging, so a licensed plumber can tell you whether a section repair will hold or the run needs replacing. The firm rate is set before work, and burst pipes get same-day help.',
     sharedFaqs: [
       {
         q: 'How do you decide whether to repair or replace pipe in an old house in Glendale?',

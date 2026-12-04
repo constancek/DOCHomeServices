@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const evanston: LocationServiceCopy = {
   localParagraph:
-    'Seven in ten homes here predate 1940, by Census figures, so nearly every air conditioner we tune up in Evanston was retrofitted into a house built without it. Expect an attic air handler feeding long duct runs, or a coil riding a basement furnace, and a condenser fitted onto one of the small, narrow lots the neighborhood is known for. Landlords hold a bit under half the homes. We name the flat price before starting, and an AC that’s in good order gets left alone.',
+    'Seven in ten homes here predate 1940, by Census figures, so nearly every air conditioner we tune up in Evanston was retrofitted into a house built without it. Expect an attic air handler feeding long duct runs, or a coil riding a basement furnace, and a condenser fitted onto one of the small, narrow lots the neighborhood is known for. Landlords hold a bit under half the homes, so the call often comes from an owner who lives elsewhere. Whoever books, we name the flat price before starting, and an AC that’s in good order gets left alone.',
   commonIntro:
     'Owners in Evanston tend to pick up the phone for AC maintenance over one of these:',
   localFaqs: [
@@ -35,7 +35,7 @@ export const evanston: LocationServiceCopy = {
       },
       {
         title: 'Central Air and Heat Pump Maintenance in Evanston',
-        body: 'Gas heats about three in four homes here, which makes a gas furnace with central air the common setup, and the cooling half gets one spring visit. A heat pump, where one has replaced the furnace, works through the winter too, so it’s booked twice a year, with the fall visit testing the reversing valve and defrost controls. Ductless heads get their filters washed.',
+        body: 'Gas heats about three in four homes here, which makes a gas furnace with central air the common setup, and the cooling half gets one spring visit. A heat pump, where one has replaced the furnace, works through the winter too, so it’s booked twice a year, with the fall visit testing the reversing valve and defrost controls. Ductless heads, the third setup we see, get their filters washed.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Evanston Book AC Maintenance With Us',

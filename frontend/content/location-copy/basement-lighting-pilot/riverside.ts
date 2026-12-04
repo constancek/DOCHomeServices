@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const riverside: LocationServiceCopy = {
   localParagraph:
-    'Riverside is a thin strip pinned between River Road and the hillside, and here basements come with the houses, since many homes in the neighborhood are apartments with no cellar of their own. Census figures put the median home at 1971, yet about a quarter date from 1939 or earlier, back when Riverside was its own village. Those older houses tend to have low, beamed cellars, damp walls and a lone bulb by the stairs. About six homes in ten are rented. We check the ceiling and circuit, then quote.',
+    'Riverside is a thin strip pinned between River Road and the hillside, and here basements come with the houses, since many homes in the neighborhood are apartments with no cellar of their own. Census figures put the median home at 1971, yet about a quarter date from 1939 or earlier, back when Riverside was its own village. Those older houses tend to have low, beamed cellars, damp walls and a lone bulb by the stairs. About six homes in ten are rented, so lighting a cellar is often the landlord’s decision. We check the ceiling and circuit, then quote.',
   commonIntro:
     'Along River Road, owners of the houses and landlords of the older rentals call us about these.',
   localFaqs: [
@@ -27,7 +27,7 @@ export const riverside: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Recessed and LED Basement Lighting in Riverside',
-        body: 'Older houses in Riverside often have low cellar ceilings crowded with beams and duct runs, and flush lighting suits them. Recessed or wafer-thin LED fixtures tuck between the joists, light the floor evenly and leave nothing to bump your head on. LED gives a steady output, needs less electricity than old incandescent bulbs and runs cool in a closed basement, and it drops neatly into a recessed plan. We begin with what you do down there, then size up layout and headroom, choose each spot, plan the cable, install, test and confirm the work meets code.',
+        body: 'Older houses in Riverside often have low cellar ceilings crowded with beams and duct runs, and flush lighting suits them. Recessed or wafer-thin LED fixtures tuck between the joists, light the floor evenly and leave nothing to bump your head on. LED fits that plan well, since it gives a steady output, needs less electricity than old incandescent bulbs and runs cool in a closed basement. We begin with what you do down there, then size up layout and headroom, choose each spot, plan the cable, install, test and confirm the work meets code.',
       },
       {
         title: 'Basement Lighting Layouts in Riverside',

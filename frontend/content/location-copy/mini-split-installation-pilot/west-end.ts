@@ -35,11 +35,11 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in the West End',
-        body: 'A studio or one hot room needs a single wall head with its own condenser, while a full rowhouse usually takes several heads on one larger condenser. Each room is sized separately, because an oversized head chills briefly, quits and leaves the air heavy. Heads go up high on interior walls. Condensers go on rear-wall brackets or a yard pad, away from the street face where possible. Copper and drain lines leave through one small hole under a cover, and older buildings generally need a new breaker. Permits are handled by us, start to finish.',
+        body: 'A studio or one hot room needs a single wall head with its own condenser, while a full rowhouse usually takes several heads on one larger condenser. Each room is sized separately, because an oversized head chills briefly, quits and leaves the air heavy. Heads go up high on interior walls, and condensers go on rear-wall brackets or a yard pad, away from the street face where possible. Between the two, copper and drain lines leave through one small hole under a cover, and older buildings generally need a new breaker to carry the system. We handle the permits from start to finish.',
       },
       {
         title: 'Financing a Mini-Split in the West End',
-        body: 'Ductless in the West End can be financed. Applicants get their credit answer on the spot, and early payoff never costs a penalty. The owner signs off on the fixed price before work, so the financed sum is the quoted sum. A landlord turning a rowhouse into flats, or adding heads unit by unit in a bigger building, can finance it all under one approval.',
+        body: 'Ductless in the West End can be financed, and the approval is quick: applicants get their credit answer on the spot, and paying early never costs a penalty. Because the owner signs off on the fixed price before work, the financed sum is the quoted sum. A landlord turning a rowhouse into flats, or adding heads unit by unit in a bigger building, can finance it all under one approval.',
       },
     ],
     whyTitle: 'Why Landlords and Owners in the West End Choose Us for Mini-Split Installation',
@@ -52,7 +52,7 @@ export const westEnd: LocationServiceCopy = {
       },
       {
         q: 'How long are installers inside a unit in the West End?',
-        a: 'One head with its condenser usually takes a day in the apartment. A multi-zone rowhouse runs longer, and solid masonry walls or a long trip to the back of the lot add time. Owners get the dates in advance so tenants can plan.',
+        a: 'One head with its condenser usually takes a day in the apartment. A multi-zone rowhouse runs longer, and solid masonry walls or a long trip to the back of the lot add time too. Owners get the dates in advance so tenants can plan around the work.',
       },
       {
         q: 'Does a ductless head also heat a room in the West End?',

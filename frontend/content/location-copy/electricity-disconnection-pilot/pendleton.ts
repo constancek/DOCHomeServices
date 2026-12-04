@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const pendleton: LocationServiceCopy = {
   localParagraph:
-    'In Pendleton, a disconnection can start with a rehab whose wiring was never permitted, and so never inspected. Power comes back after our licensed electrician sets the owner’s equipment right and an inspector, in nearly every case, agrees. Census figures put four homes in five at 1939 or earlier and a smaller wave after 2010, with almost nothing between, while three in four share a building with other units. Old sockets and original panels are likelier in the older stock. We diagnose, then quote in writing.',
+    'In Pendleton, a disconnection can start with a rehab whose wiring was never permitted, and so never inspected. Power comes back after our licensed electrician sets the owner’s equipment right and an inspector, in nearly every case, agrees. The housing shapes what we find: Census figures put four homes in five at 1939 or earlier and a smaller wave after 2010, with almost nothing between, while three in four share a building with other units. Old sockets and original panels are likelier in the older stock. We diagnose, then quote in writing.',
   emergencyParagraph:
     'When the utility cuts a building in Pendleton, every flat on that service loses heat and cooling together, and the basement sump stops with them. Treat a meter box torn from the brick as live and stay back. If a line falls, 911 comes first, then Duke Energy Ohio. Most calls get an electrician that day, Saturday and Sunday too.',
   commonIntro:
@@ -14,7 +14,7 @@ export const pendleton: LocationServiceCopy = {
     },
     {
       q: 'What should a tenant in Pendleton do after a disconnection?',
-      a: 'Describe the cut in a letter or email to the landlord or management company, save a copy, and photograph whatever tag went up. ORC 5321.04 requires an Ohio landlord to keep the wiring and electrical fixtures they supplied safe and in working order. Booking the repair is the owner’s call, and we stay out of lease matters.',
+      a: 'Describe the cut in a letter or email to the landlord or management company, save a copy, and photograph whatever tag went up. ORC 5321.04 requires an Ohio landlord to keep the wiring and electrical fixtures they supplied safe and in working order, so booking the repair is the owner’s call. We do the electrical work once they book it and stay out of lease matters.',
     },
   ],
   overrides: {
@@ -29,15 +29,15 @@ export const pendleton: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Getting Your Power Reconnected in Pendleton',
-        body: 'With the building dark, our electrician works the service in order, weatherhead or wall entrance, entrance cable, meter base or bank, each panel, then ground and bond. That fixes the scope and which permit we pull. Electrical inspections for Cincinnati addresses belong to Inspection Bureau, Inc. (IBI); our request reaches them when you approve the repair, not when we finish. The failed part comes out, and grounding gets squared with current rules while we’re on site. With the inspection passed and the meter returned, the flats come back breaker by breaker, each panel gets labelled and you get notes on what to watch.',
+        body: 'With the building dark, our electrician works the service in order: weatherhead or wall entrance, entrance cable, meter base or bank, each panel, then ground and bond. That walk fixes the scope and tells us which permit we pull. Electrical inspections for Cincinnati addresses belong to Inspection Bureau, Inc. (IBI), and our request reaches them when you approve the repair, not when we finish, so the inspection isn’t left waiting on paperwork. The failed part comes out, and grounding gets squared with current rules while we’re on site. With the inspection passed and the meter returned, the flats come back breaker by breaker, each panel gets labeled and you get notes on what to watch.',
       },
       {
         title: 'Red Tags and Utility Disconnects in Pendleton',
-        body: 'Old tenement and rowhouse services here tend to be tagged for an unsafe panel, a missing ground, bare conductors or a rehab that skipped its permit. The tag is a firm refusal to energise, and making the damage look neater does nothing to it. It stays until our licensed electrician has dealt with the root fault and the inspector has signed the work. Have the hanger or tag ready for us; it usually names the reason. Leave a pulled or locked meter to the utility. In Ohio that is criminal tampering, and it would put current back into equipment the utility has refused.',
+        body: 'Old tenement and rowhouse services here tend to be tagged for an unsafe panel, a missing ground, bare conductors or a rehab that skipped its permit. The tag is a firm refusal to energize, and making the damage look neater does nothing to lift it. It stays until our licensed electrician has dealt with the root fault and the inspector has signed the work, so have the hanger or tag ready for us, since it usually names the reason. A pulled or locked meter is the utility’s to restore. In Ohio, touching it is criminal tampering, and it would put current back into equipment the utility has refused.',
       },
       {
         title: 'Vacant Homes and Service Upgrades in Pendleton',
-        body: 'Pendleton’s stock is mostly pre-1940, so a service left dead through a rehab or a vacancy gets handled gently, as its panel or ground may trail today’s code by decades. A quick check sometimes clears it; other times the panel is finished, and we say so once we’ve looked. Refitting the old service and putting in a right-sized new one cost the same in labour, permit and inspection, so both are priced.',
+        body: 'Pendleton’s stock is mostly pre-1940, so a service left dead through a rehab or a vacancy gets handled gently, as its panel or ground may trail today’s code by decades. A quick check sometimes clears it; other times the panel is finished, and we say so once we’ve looked. You see both options priced, because refitting the old service and putting in a right-sized new one cost the same in labor, permit and inspection.',
       },
     ],
     whyTitle: 'Why Owners and Landlords in Pendleton Choose Us for Disconnection Repair',

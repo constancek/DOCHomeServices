@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'A shower that has slowly lost its push is how many pipe problems announce themselves in Mount Lookout. Half the homes were built by 1939, and galvanized steel from that period clogs with its own rust. Census figures put the median construction year at 1938, with close to eight houses in ten standing detached and three owners for every renter. Wherever a lower level has been finished, a slow drip can hide behind drywall. Our plumber traces it and you approve a written flat price before anything is opened.',
+    'A shower that has slowly lost its push is how many pipe problems announce themselves in Mount Lookout. Census figures put the median construction year at 1938, with half the homes built by 1939, and galvanized steel from that period clogs with its own rust. Close to eight houses in ten stand detached, with three owners for every renter, and wherever a lower level has been finished, a slow drip can hide behind drywall. Our plumber traces it, and you approve a written flat price before anything is opened.',
   emergencyParagraph:
-    'Should a supply pipe split, water floods plaster and hardwood until the main is closed. Mold may follow in the damp, and anyone with asthma suffers most. Cincinnati’s average January low sits around 23°F, cold enough to crack a line tucked in an exterior wall. Most bursts in Mount Lookout get our plumber that same day, Saturdays and Sundays included.',
+    'Cincinnati’s average January low sits around 23°F, cold enough to crack a line tucked in an exterior wall in Mount Lookout. Once a supply pipe splits, water floods plaster and hardwood until the main is closed, and mold may follow in the damp, which is hardest on anyone with asthma. Most bursts here get our plumber that same day, Saturdays and Sundays included.',
   commonIntro:
     'Through the prewar streets of Mount Lookout, pipe trouble most often shows itself in one of the following four ways.',
   localFaqs: [
@@ -29,7 +29,7 @@ export const mountLookout: LocationServiceCopy = {
     proseSections: [
       {
         title: 'What Causes Pipe Damage in Mount Lookout',
-        body: 'Steel water lines installed in the twenties and thirties rust from inside, throttling flow and thinning the threads until a joint seeps. Iron drain stacks of the same vintage corrode where wastewater lingers and crack with time. Joints shift, and valves lose their seal. Any line running through an exterior wall risks freezing in a severe cold spell. Roots can invade an aging drain line, and harsh drain chemicals chew at old metal. Each of these failures needs a different fix, so our plumber names the cause before talking price.',
+        body: 'Steel water lines installed in the twenties and thirties rust from inside, throttling flow and thinning the threads until a joint seeps, and iron drain stacks of the same vintage corrode where wastewater lingers and crack with time. Age works on the connections as well, so joints shift and valves lose their seal. Other damage starts outside the pipe: any line running through an exterior wall risks freezing in a severe cold spell, roots can invade an aging drain line, and harsh drain chemicals chew at old metal. Each of these failures needs a different fix, so our plumber names the cause before talking price.',
       },
       {
         title: 'Pipe Repair or Replacement in Mount Lookout',
@@ -50,7 +50,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         q: 'What is involved in repairing a leaky pipe at a house in Mount Lookout?',
-        a: 'Detection instruments pinpoint the leak, we shut off that branch and open the smallest access possible. The bad length comes out and new pipe goes in. Water goes back on, each joint gets checked, and the work area is cleaned up. You agree to the flat price before anything starts.',
+        a: 'Detection instruments pinpoint the leak, then we shut off that branch and open the smallest access possible. The bad length comes out and new pipe goes in. Once water goes back on, each joint gets checked, and the work area is cleaned up before we leave. You agree to the flat price before anything starts.',
       },
       {
         q: 'Do chemical drain openers hurt the original pipes in a house in Mount Lookout?',

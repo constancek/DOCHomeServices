@@ -4,7 +4,7 @@ export const norwood: LocationServiceCopy = {
   localParagraph:
     'Two in three homes in Norwood went up in 1939 or earlier, Census figures show, and about a quarter are in doubles and buildings of three or four units. That shapes the install: a tank carried down a narrow basement stair, older gas pipe and flue, and in the bigger buildings, two to four heaters lined up along one wall. Just over half of households rent, so the person calling is often an owner deciding about several tanks. If yours only needs a part, you’ll hear that first.',
   emergencyParagraph:
-    'When a tank leaks, close the cold-water inlet on top, then the gas valve or breaker. If you smell gas, leave without touching switches or relighting anything, and call the gas company from the street. A carbon monoxide alarm means people out first. Babies, older parents and the sick can’t wait long. Same day on most calls, weekends too.',
+    'When a tank leaks, close the cold-water inlet on top, then the gas valve or breaker. If you smell gas, leave without touching switches or relighting anything and call the gas company from the street, and if a carbon monoxide alarm sounds, get people out first. Babies, older parents and the sick can’t wait long while that gets sorted, so most calls get a same-day visit, weekends too.',
   commonIntro:
     'Across the doubles and older single houses of Norwood, these are what tell us a tank has run its course:',
   localFaqs: [
@@ -14,7 +14,7 @@ export const norwood: LocationServiceCopy = {
     },
     {
       q: 'My tenant in Norwood has no hot water. How fast can you replace the heater?',
-      a: 'Same day on most calls, weekends included. Under ORC 5321.04, Ohio landlords must keep supplied appliances in good and safe working order and provide reasonable hot water, so speed matters to you as well as the tenant. We install water heaters, not leases. You approve the flat price; we work out access with you.',
+      a: 'Same day on most calls, weekends included. Under ORC 5321.04, Ohio landlords must keep supplied appliances in good and safe working order and provide reasonable hot water, so speed matters to you as well as the tenant. We install water heaters, not leases, so we deal with you as the owner: you approve the flat price, and we work out access with you.',
     },
   ],
   overrides: {
@@ -33,16 +33,16 @@ export const norwood: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New Water Heater in Norwood',
-        body: 'Each unit gets sized on its own: how many people, how many bathrooms and how heavy the busiest hour is. A single tenant upstairs and a family downstairs can need different heaters in the same building. We keep the fuel the unit already uses and check the venting and gas pipe on gas models. We pull the permit, carry the old tank up the stairs and haul it off. Tankless is possible in a few places, but we won’t push it. And if a thermocouple would do, we’ll say so.',
+        body: 'Each unit gets sized on its own: how many people, how many bathrooms and how heavy the busiest hour is, so a single tenant upstairs and a family downstairs can need different heaters in the same building. We keep the fuel the unit already uses and check the venting and gas pipe on gas models. We also pull the permit, carry the old tank up the stairs and haul it off. Tankless is possible in a few places, but we won’t push it, and if a thermocouple would do instead of a new heater, we’ll say so.',
       },
       {
         title: 'Financing a New Water Heater in Norwood',
-        body: 'Paying over time is an option on any new water heater. Approval comes with an instant credit decision and no penalty for finishing early. Many owners in Norwood have two to four units under one roof, and financing can cover several tanks in one go. The flat-rate price is approved before we start, so a tenant with a cold tap isn’t left waiting on the money.',
+        body: 'Paying over time is an option on any new water heater, with an instant credit decision and no penalty for finishing early. That helps in Norwood, where many owners have two to four units under one roof, because financing can cover several tanks in one go. The flat-rate price is approved before we start, so a tenant with a cold tap isn’t left waiting on the money.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Norwood Choose Us for Water Heater Installation',
     whyParagraph:
-      'Narrow stairs, shared basements and lines of tanks along one wall are routine for us in Norwood. Licensed and insured technicians, upfront flat-rate prices, and a family company since 1993.',
+      'Narrow stairs, shared basements and lines of tanks along one wall are routine for us in Norwood. Our licensed and insured technicians work at upfront flat-rate prices, and we have been a family company since 1993.',
     sharedFaqs: [
       {
         q: 'What does a new water heater cost in Norwood?',

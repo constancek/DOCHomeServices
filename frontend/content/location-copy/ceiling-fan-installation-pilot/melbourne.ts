@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const melbourne: LocationServiceCopy = {
   localParagraph:
-    'In Melbourne, fan work mostly means old ceilings. Census figures put the median house at 1958, and roughly three in ten date from 1939 or earlier, nearly all of them detached and owner-lived. Plaster overhead often hides a shallow pancake box meant for a hall globe, and it loosens fast under a spinning motor. Some back bedrooms were never wired for a ceiling fixture. We look behind the old light, tell you if snugging a bracket is enough, and name the price before anything is replaced.',
+    'In Melbourne, fan work mostly means old ceilings. Census figures put the median house at 1958, and roughly three in ten date from 1939 or earlier, nearly all of them detached and owner-lived. Plaster overhead often hides a shallow pancake box meant for a hall globe, and it loosens fast under a spinning motor. Some back bedrooms were never wired for a ceiling fixture at all. Since so much depends on what’s up there, we look behind the old light, tell you if snugging a bracket is enough, and name the price before anything is replaced.',
   commonIntro:
     'Near St. Anne and along Mary Ingles Highway in Melbourne, these four fan troubles show up most.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const melbourne: LocationServiceCopy = {
     },
     {
       q: 'Our back bedroom in Melbourne has no ceiling fixture. Is a fan possible?',
-      a: 'Usually. We fish new cable from a nearby circuit to a fan-rated box and give you a wall switch, or a remote where opening the wall would be messy. With a house from the 1950s, we confirm that circuit can take the added load first. Wiring and patching are in the quote.',
+      a: 'Usually. We fish new cable from a nearby circuit to a fan-rated box and give you a wall switch, or a remote where opening the wall would be messy. With a house from the 1950s, we confirm that circuit can take the added load first. The quote covers both the wiring and the patching afterward.',
     },
   ],
   overrides: {
@@ -31,7 +31,7 @@ export const melbourne: LocationServiceCopy = {
       },
       {
         title: 'DIY or a Licensed Electrician for a Ceiling Fan in Melbourne',
-        body: 'Try these yourself before anyone visits. Work around each blade and the ceiling mount with a screwdriver, then clip the balancing weights from the fan’s kit onto whichever blade needs them. A remote that won’t respond may only want a battery. See whether the pull chain is sitting on off and whether someone flipped the wall switch. A small slider on the motor reverses the spin seasonally. Hand it to an electrician once the box lacks a fan rating, a room needs cable or a switch, the ceiling is tall, or the motor starts humming, smelling hot or dimming other lights.',
+        body: 'Try these yourself before anyone visits. Work around each blade and the ceiling mount with a screwdriver, then clip the balancing weights from the fan’s kit onto whichever blade needs them. If the fan won’t start at all, a remote that won’t respond may only want a battery, and it’s worth seeing whether the pull chain is sitting on off or someone flipped the wall switch. When the season changes, a small slider on the motor reverses the spin. Hand it to an electrician once the box lacks a fan rating, a room needs cable or a switch, the ceiling is tall, or the motor starts humming, smelling hot or dimming other lights.',
       },
       {
         title: 'Running a Ceiling Fan in Winter in Melbourne',

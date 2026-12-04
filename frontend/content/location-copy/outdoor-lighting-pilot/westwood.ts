@@ -8,7 +8,7 @@ export const westwood: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Who handles outdoor lighting for an apartment in Westwood?',
-      a: 'Whoever owns or manages the building. Under Ohio’s ORC 5321.04 (A)(4), a landlord who provides electrical fixtures has to keep them in good and safe working order, so send a dated note about a dead lamp at the door or lot. Tenants may still replace a bulb. Our work is lights, not leases, and the owner schedules it.',
+      a: 'Whoever owns or manages the building. Under Ohio’s ORC 5321.04 (A)(4), a landlord who provides electrical fixtures has to keep them in good and safe working order, so send a dated note about a dead lamp at the door or lot. A tenant may still replace a bulb, but anything past that goes through the owner, who schedules the work with us, since our work is lights, not leases.',
     },
     {
       q: 'Can you mount a motion light over the back gate at my house in Westwood?',
@@ -31,7 +31,7 @@ export const westwood: LocationServiceCopy = {
       },
       {
         title: 'Outdoor Lighting Design and Placement in Westwood',
-        body: 'The routes that matter most in Westwood run from a parked car to a door, so we trace those first, from the curb or the alley to the gate, along the side of the house and up the steps. Lamps go where they wash the path evenly, with no glare thrown into the neighbor’s kitchen and no black stretch between fixtures. A lit gate and side door improve visibility and help deter unwanted activity, and the house reads as looked after once the sun is down. At apartment buildings we plan it with the owner. Most jobs wrap within one day.',
+        body: 'The routes that matter most in Westwood run from a parked car to a door, so we trace those first, from the curb or the alley to the gate, along the side of the house and up the steps. Lamps go where they wash the path evenly, with no glare thrown into the neighbor’s kitchen and no black stretch between fixtures. A lit gate and side door improve visibility and help deter unwanted activity, and the house reads as looked after once the sun is down. At apartment buildings we plan the layout with the owner, and most jobs wrap within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Westwood',

@@ -8,7 +8,7 @@ export const springGroveVillage: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Will my house in Spring Grove Village, built in the early 1900s, handle a Level 2 charger?',
-      a: 'It might, and the panel will tell us. We check the service coming into the house, list the large loads like the furnace blower and the dryer, and do the load calculation. Spare room earns the car a line of its own. A shortfall gets you priced choices rather than a shrug.',
+      a: 'It might, and the panel will tell us. We check the service coming into the house, list the large loads like the furnace blower and the dryer, and do the load calculation to see what’s left over. If there’s spare room, the car gets a line of its own. If there’s a shortfall, you get priced choices rather than a shrug.',
     },
     {
       q: 'Can I charge an EV outside my house in Spring Grove Village?',
@@ -35,7 +35,7 @@ export const springGroveVillage: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Spring Grove Village',
-        body: 'We’ve seen 1910 houses with room left and 1960s ones with none, which is why math beats guesswork. Enough capacity means a dedicated circuit. Too little means one quote for a device that holds charging back while the house is busy and another for a bigger panel or service. Inspection Bureau, Inc. (IBI) signs off electrical work for the city, and the permit is ours to file.',
+        body: 'We’ve seen 1910 houses with room left and 1960s ones with none, which is why we run the math on your panel instead of guessing from the house’s age. If the numbers show enough capacity, the charger gets a dedicated circuit. If they come up short, you get one quote for a device that holds charging back while the house is busy and another for a bigger panel or service, so you can weigh the two. Inspection Bureau, Inc. (IBI) signs off electrical work for the city, and the permit is ours to file.',
       },
     ],
     whyTitle: 'Why Homeowners in Spring Grove Village Choose Us for EV Charger Installation',
@@ -44,11 +44,11 @@ export const springGroveVillage: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of an EV charger installation in Spring Grove Village?',
-        a: 'Three variables shape our flat rate, which we give once we’ve seen the panel. They are the unit you choose, the cable distance to wherever the car sleeps, and whether the panel needs attention. In a 1930s house, that third item is likelier. Financing can spread the cost.',
+        a: 'Three variables shape our flat rate, which we give once we’ve seen the panel: the unit you choose, the cable distance to wherever the car sleeps, and whether the panel needs attention. That last one comes up more often in a 1930s house, whose panel was never planned around a charger. Financing can spread the cost.',
       },
       {
         q: 'How long is the installation of an EV charger in Spring Grove Village?',
-        a: 'Count on several hours for the usual install. A panel or service upgrade lengthens the job. You get the plan before any tools come out, including the window when lights and outlets go dark, so the household can work around it.',
+        a: 'Count on several hours for the usual install, and longer if a panel or service upgrade is part of it. Either way, you get the plan before any tools come out, including the window when lights and outlets go dark, so the household can work around it.',
       },
       {
         q: 'Is it safe to put in an EV charger myself in Spring Grove Village?',

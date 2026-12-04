@@ -8,7 +8,7 @@ export const forestPark: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Is a landlord obliged to repair a broken garage light in Forest Park?',
-      a: 'Under ORC 5321.04 (A)(4), Ohio landlords must keep the electrical fixtures they supply in good and safe working order. We hang lights rather than settle leases. Tenants can change a bulb, while new fixtures, circuits or outdoor lamps need the landlord’s approval and booking.',
+      a: 'Under ORC 5321.04 (A)(4), Ohio landlords must keep the electrical fixtures they supply in good and safe working order, so a garage light they provided falls under that duty. Tenants can change a bulb, while new fixtures, circuits or outdoor lamps need the landlord’s approval and booking. We hang lights rather than settle leases.',
     },
     {
       q: 'Will the circuit in a 1960s garage handle a workshop in Forest Park?',
@@ -27,7 +27,7 @@ export const forestPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'LED Garage Lights and Fixtures in Forest Park',
-        body: 'In Forest Park, we normally hang LED shop fixtures in rows across the ceiling and a utility lamp over the hobby bench, using slim panels where headroom runs short. An unheated garage sinks toward the January low at CVG of about 23°F (NOAA 1991 to 2020 normals), and some LEDs balk below their rating, so ours carry a cold rating. They light a shop well on modest current, run cool and far outlast fluorescent tubes. Sawdust settles on everything, so wipe the lenses now and then. Planning starts from your projects, the layout and the wiring, followed by mounting, testing and a code check.',
+        body: 'In Forest Park, we normally hang LED shop fixtures in rows across the ceiling and a utility lamp over the hobby bench, using slim panels where headroom runs short. An unheated garage sinks toward the January low at CVG of about 23°F (NOAA 1991 to 2020 normals), and some LEDs balk below their rating, so ours carry a cold rating. They light a shop well on modest current, run cool and far outlast fluorescent tubes, and keeping them bright mostly means wiping the lenses now and then, since sawdust settles on everything. Planning starts from your projects, the layout and the wiring, followed by mounting, testing and a code check.',
       },
       {
         title: 'Garage Lighting Layouts in Forest Park',

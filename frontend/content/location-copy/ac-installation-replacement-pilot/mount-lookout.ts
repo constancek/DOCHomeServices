@@ -2,15 +2,15 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const mountLookout: LocationServiceCopy = {
   localParagraph:
-    'Mount Lookout is mostly detached houses, and Census figures show 50.9% were standing by 1939, well before home air conditioning. Cooling went in later, through long supply runs from an attic air handler or one in a basement corner, with the condenser tucked against a side wall. A few houses have no ducts, which means adding them or going ductless. The 1950s and 1960s homes here are simpler. We hand you a fixed price before starting, and an honest word if one repair would carry it.',
+    'Mount Lookout is mostly detached houses, and Census figures show 50.9% were standing by 1939, well before home air conditioning. Cooling went in later, through long supply runs from an attic air handler or one in a basement corner, with the condenser tucked against a side wall. A few houses have no ducts, which means adding them or going ductless, while the 1950s and 1960s homes here are simpler. We hand you a fixed price before starting, and an honest word if one repair would carry it.',
   emergencyParagraph:
-    'July’s typical high is 86F, a National Weather Service normal, and an old top floor without cooling climbs well past it. Older relatives, babies and anyone wheezing are most exposed. Water through a ceiling from the attic unit means turn it off. If the matching unit is on hand, it usually goes in that day, weekends included.',
+    'July’s typical high is 86F, a National Weather Service normal, and an old top floor without cooling climbs well past it, which is hardest on older relatives, babies and anyone wheezing. If water comes through a ceiling from the attic unit, turn the system off. When the matching unit is on hand, it usually goes in that day, weekends included.',
   commonIntro:
     'Most AC replacements we do in Mount Lookout are in houses built without cooling, and they start with signs like these:',
   localFaqs: [
     {
       q: 'Can AC equipment that flooded in a basement in Mount Lookout be saved?',
-      a: 'Sometimes, but don’t switch on an air handler, furnace or condenser that sat in water until it’s inspected. Mount Lookout was among the neighborhoods hit hardest by the July 2026 flash flooding and sewer backups. We test the controls and motors, price repair against replacement, and you choose.',
+      a: 'Sometimes, but don’t switch on an air handler, furnace or condenser that sat in water until it’s inspected. The question comes up often here, since Mount Lookout was among the neighborhoods hit hardest by the July 2026 flash flooding and sewer backups. We test the controls and motors, price repair against replacement, and you choose.',
     },
     {
       q: 'Does replacing an AC in Mount Lookout need a city permit?',
@@ -33,7 +33,7 @@ export const mountLookout: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right New AC in Mount Lookout',
-        body: 'Cooling capacity gets calculated for this house, its windows, its attic and the way it faces the sun, and the old nameplate is ignored; an oversized machine short-cycles, leaves corners stuffy and never dries the air. Retrofit duct runs get measured and their joints sealed. Gas heats 73.1% of homes here, so the coil usually rides on a gas furnace, and the condenser must suit both. Houses without ducts can take new runs through closets and attic, or wall-mounted ductless heads. Old equipment and its refrigerant are recovered by us.',
+        body: 'Cooling capacity gets calculated for this house, its windows, its attic and the way it faces the sun, and the old nameplate is ignored; an oversized machine short-cycles, leaves corners stuffy and never dries the air. The cool air has to reach the rooms, so retrofit duct runs get measured and their joints sealed. Gas heats 73.1% of homes here, which means the coil usually rides on a gas furnace and the condenser must suit both. Houses without ducts can take new runs through closets and attic, or wall-mounted ductless heads. Once the new system is in, we recover the old equipment and its refrigerant.',
       },
       {
         title: 'Financing a New AC in Mount Lookout',

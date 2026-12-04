@@ -27,7 +27,7 @@ export const dryRun: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Dry Run',
-        body: 'Owners in Dry Run with a Level 2 charger stop planning errands around a public station. It refills the battery much faster than the 120-volt cord, so every overnight session adds real range and the car is ready when you head out. You set the hours, and some utilities bill late-night power at a discount, which often makes home charging cheaper than a public plug. Correctly sized breakers, conductors and grounding keep the line from straining. As more buyers drive EVs, a charger already on the wall is something they notice when a house in Dry Run is listed.',
+        body: 'Owners in Dry Run with a Level 2 charger stop planning errands around a public station. It refills the battery much faster than the 120-volt cord, so every overnight session adds real range and the car is ready when you head out. You set the charging hours, and since some utilities bill late-night power at a discount, home charging often ends up cheaper than a public plug. All of that depends on a circuit built for the load, with correctly sized breakers, conductors and grounding that keep the line from straining night after night. The charger keeps paying off later, too: as more buyers drive EVs, one already on the wall is something they notice when a house in Dry Run is listed.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Dry Run',
@@ -35,7 +35,7 @@ export const dryRun: LocationServiceCopy = {
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Dry Run',
-        body: 'In a house this new, room is likely, but the load calculation proves it before any equipment gets ordered. Spare capacity sends the charger onto a circuit of its own. Tight capacity gets you two prices, load management and a panel or service upgrade, and you choose. Then we file the permit and meet the inspector when the work is done.',
+        body: 'In a house this new, room in the panel is likely, but the load calculation proves it before any equipment gets ordered. Where there’s spare capacity, the charger goes onto a circuit of its own. Where capacity is tight, you get two prices, one for load management and one for a panel or service upgrade, and you choose. Whichever way it goes, we file the permit and meet the inspector when the work is done.',
       },
     ],
     whyTitle: 'Why Homeowners in Dry Run Choose Us for EV Charger Installation',
@@ -44,7 +44,7 @@ export const dryRun: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What should I expect to pay for an EV charger in Dry Run?',
-        a: 'A single flat rate, given after we inspect the panel. Charger choice, the length of the run out to where you park, and any panel work set it, though houses this young need panel work less often. Financing is available.',
+        a: 'You can expect a single flat rate, given after we inspect the panel. Charger choice, the length of the run out to where you park and any panel work set it, though houses this young need panel work less often. Financing is available for whatever the total comes to.',
       },
       {
         q: 'How long is the install for a home EV charger in Dry Run?',

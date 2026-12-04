@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const kenwood: LocationServiceCopy = {
   localParagraph:
-    'Nearly half of the housing in Kenwood, by Census count, went up between 1960 and 1979, and the median home dates to 1967. Many bathrooms here still run the fan the builder put in, which by now hums loudly, moves little and often blows into the soffit or onto the attic floor rather than outdoors. Condos and larger apartment complexes are common as well, with renters in nearly four households of every ten. Our electricians check that fan and trace the duct, then quote the repair up front.',
+    'Nearly half of the housing in Kenwood, by Census count, went up between 1960 and 1979, and the median home dates to 1967. Many bathrooms here still run the fan the builder put in, which by now hums loudly, moves little and often blows into the soffit or onto the attic floor rather than outdoors. Condos and larger apartment complexes are common as well, with renters in nearly four households of every ten, so plenty of those fans sit in units an owner controls. Whoever books, our electricians check that fan and trace the duct, then quote the repair up front.',
   commonIntro:
     'From the residential streets near Kenwood Road to the condo buildings around Montgomery Road, these signs account for most of our fan calls:',
   localFaqs: [
@@ -31,11 +31,11 @@ export const kenwood: LocationServiceCopy = {
       },
       {
         title: 'Venting an Exhaust Fan Outdoors in Kenwood',
-        body: 'Fans from this era were often ducted to the soffit, or not ducted at all, and the moist air drifts back into the attic. Over time it wets the insulation, stains the roof boards and lets mold get a start. We run the duct to a proper roof or wall cap and seal each joint. In a one-story house the bathroom is just below the attic, and a short roof run usually works. A lower-level bathroom often gets a wall vent through the rim joist. Condo work follows what the association allows outside.',
+        body: 'Fans from this era were often ducted to the soffit, or not ducted at all, and the moist air drifts back into the attic. Over time it wets the insulation, stains the roof boards and lets mold get a start. We run the duct to a proper roof or wall cap and seal each joint. Where that cap goes depends on the house. In a one-story house the bathroom is just below the attic, so a short roof run usually works, while a lower-level bathroom often gets a wall vent through the rim joist. In a condo, the route follows what the association allows on the outside of the building.',
       },
       {
         title: 'Kitchen Exhaust Fan Installation in Kenwood',
-        body: 'Frying and boiling put steam, heat and grease into the air, and if the kitchen fan only recirculates, most of it lands on the cabinets and the ceiling. Many kitchens from the 1960s and 70s still have their original hood fans. We repair and replace kitchen exhaust fans and vent them outdoors, so cooking leaves less behind and the kitchen stays more comfortable.',
+        body: 'Frying and boiling put steam, heat and grease into the air, and if the kitchen fan only recirculates, most of it lands on the cabinets and the ceiling. Many kitchens from the 1960s and 70s still have their original hood fans, and whether yours is one of those or a newer unit that just stirs the air around, we repair and replace kitchen exhaust fans and vent them outdoors, so cooking leaves less behind and the kitchen stays more comfortable.',
       },
     ],
     whyTitle: 'Why Homeowners and Condo Owners in Kenwood Choose Us for Exhaust Fans',

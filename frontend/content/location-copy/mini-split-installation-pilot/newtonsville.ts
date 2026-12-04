@@ -35,7 +35,7 @@ export const newtonsville: LocationServiceCopy = {
       },
       {
         title: 'Financing a Mini-Split in Newtonsville',
-        body: 'Financing is offered on ductless systems for homes in Newtonsville. The lender’s decision is instant, and settling up ahead of schedule carries no penalty. We sign off the flat price together before any work starts, so the loan equals the quote. Many owners begin with the room that bothers them most and add another zone later, financing each stage when it happens.',
+        body: 'Financing is offered on ductless systems for homes in Newtonsville, and the lender’s decision is instant, with no penalty for settling up ahead of schedule. Because we sign off the flat price together before any work starts, the loan amount equals the quote. That also makes it easy to build the system in steps: many owners begin with the room that bothers them most, add another zone later, and finance each stage when it happens.',
       },
     ],
     whyTitle: 'Why Homeowners in Newtonsville Choose Us for Mini-Split Installation',

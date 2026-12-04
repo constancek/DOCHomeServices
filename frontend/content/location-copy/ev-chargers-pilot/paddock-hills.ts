@@ -27,15 +27,15 @@ export const paddockHills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Benefits of a Home EV Charger in Paddock Hills',
-        body: 'A Tudor or bungalow with a Level 2 unit beside the car gets range back far quicker than any household outlet allows, which stretches each session and shortens the time plugged in. Overnight in Paddock Hills, the battery is full before you leave, with no stop at a public station and no queue. Home electricity normally costs less than public charging, and utilities often price the late-night hours lower. When the breaker, wire gauge and grounding are matched by a professional, neither the circuit nor an older panel gets overworked. A charger also helps a house stand out to buyers.',
+        body: 'A Tudor or bungalow with a Level 2 unit beside the car gets range back far quicker than any household outlet allows, which shortens the time the car spends plugged in. Overnight in Paddock Hills, the battery is full before you leave, with no stop at a public station and no queue, and home electricity normally costs less than public charging, with utilities often pricing the late-night hours lower. When the breaker, wire gauge and grounding are matched by a professional, neither the circuit nor an older panel gets overworked. Installed that way, a charger also helps a house stand out to buyers.',
       },
       {
         title: 'Level 1 or Level 2 EV Charging in Paddock Hills',
-        body: 'A resident of Paddock Hills who drives a little each day and parks near a sound outlet may be fine on the slow cord, and we’ll say so straight. Plugged into 120 volts, it adds just a few miles an hour. Daily commutes, longer drives and households with two EVs usually call for Level 2, with a 240-volt circuit reserved for it. Before calling, make sure the cord’s outlet carries nothing else and that no extension cord or worn, loose outlet is involved. Where the car parks at the curb, a home charger usually won’t work.',
+        body: 'A resident of Paddock Hills who drives a little each day and parks near a sound outlet may be fine on the slow cord, and we’ll say so straight. Plugged into 120 volts, it adds just a few miles an hour. Daily commutes, longer drives and households with two EVs usually call for Level 2, with a 240-volt circuit reserved for it. If you are using the cord now, make sure its outlet carries nothing else and that no extension cord or worn, loose outlet is involved before calling. And where the car sits at the curb, a home charger usually won’t work.',
       },
       {
         title: 'Panel Capacity and Permits for an EV Charger in Paddock Hills',
-        body: 'The decade on the deed matters less than the load calculation, which decides what fits. Capacity left over means a dedicated circuit. Capacity used up means a load-management device priced next to a panel or service upgrade, and the choice stays with you. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Paddock Hills, and we pull the permit and meet the inspector on site.',
+        body: 'The decade on the deed matters less than the load calculation, which decides what fits. If capacity is left over, the charger gets a dedicated circuit. If it is used up, you see a load-management device priced next to a panel or service upgrade, and the choice stays with you. Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits in Paddock Hills, and we pull the permit and meet the inspector on site.',
       },
     ],
     whyTitle: 'Why Homeowners and Building Owners in Paddock Hills Choose Us for EV Charger Installation',
@@ -48,7 +48,7 @@ export const paddockHills: LocationServiceCopy = {
       },
       {
         q: 'How much time does an EV charger installation need in Paddock Hills?',
-        a: 'Several hours covers most installs, with a panel upgrade adding more. The timeline comes before we begin. At an apartment building we plan the date with management, so residents hear well ahead when the power will be off.',
+        a: 'Several hours covers most installs, with a panel upgrade adding more, and you get the timeline before we begin. At an apartment building we plan the date with management, so residents hear well ahead when the power will be off.',
       },
       {
         q: 'Should a licensed electrician handle a Level 2 charger in Paddock Hills?',

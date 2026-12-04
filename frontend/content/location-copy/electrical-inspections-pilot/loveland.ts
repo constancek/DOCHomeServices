@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const loveland: LocationServiceCopy = {
   localParagraph:
-    'Most Loveland houses are young enough that the wiring itself is rarely the worry. The median home was built in 1985, and Census figures put only 5.4% before 1940. People here book an inspection before listing or buying, ahead of a finished basement or addition, or before adding an EV charger to a panel that may already run electric heat, which 39.4% of homes use. The few pre-war houses are the exception. We check the full system and quote any fix up front.',
+    'Most houses in Loveland are young enough that the wiring itself is rarely the worry. The median home was built in 1985, and Census figures put only 5.4% before 1940. People here book an inspection before listing or buying, ahead of a finished basement or addition, or before adding an EV charger to a panel that may already run electric heat, which 39.4% of homes use. The few pre-war houses are the exception to that rule. Whatever the age, we check the full system and quote any fix up front.',
   commonIntro:
     'Loveland is mostly 1980s and newer houses plus a good number of apartments, so these are the findings we see most:',
   localFaqs: [

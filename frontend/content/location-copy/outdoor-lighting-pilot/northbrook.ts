@@ -8,7 +8,7 @@ export const northbrook: LocationServiceCopy = {
   localFaqs: [
     {
       q: 'Can you redo a store-bought path light kit at my house in Northbrook?',
-      a: 'Yes. Most kits glow unevenly because the cable is undersized for the run and the stakes went wherever the ground was soft. Out it comes, replaced by wet-listed fittings, a transformer matched to the load and cable buried properly, at a price agreed before we dig.',
+      a: 'Yes. Most kits glow unevenly because the cable is undersized for the run and the stakes went wherever the ground was soft, so patching them rarely fixes the dim spots. The kit comes out and is replaced by wet-listed fittings, a transformer matched to the load and cable buried properly, all at a price agreed before we dig.',
     },
     {
       q: 'Are outdoor lights allowed on a townhouse in Northbrook?',
@@ -27,20 +27,20 @@ export const northbrook: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Outdoor Lighting Types and Fixtures in Northbrook',
-        body: 'Houses of this vintage take two families of fitting. Line-voltage pieces mount on the house, covering the front door, the garage and a motion head over the drive or patio. The yard family runs at low voltage from a 12-volt transformer, with path markers, riser lights and uplights tucked into beds and under trees. Half a century of weather shows on the originals, and any replacement without a wet-location listing gives out in a season or two. LED draws far less than the old lamps did. When a light dies, try a new bulb, then the switch, the breaker and the timer or photocell.',
+        body: 'Houses of this vintage take two families of fitting. Line-voltage pieces mount on the house, covering the front door, the garage and a motion head over the drive or patio, while the yard family runs at low voltage from a 12-volt transformer, with path markers, riser lights and uplights tucked into beds and under trees. Half a century of weather shows on the original fixtures, and any replacement without a wet-location listing gives out in a season or two. LED draws far less than the old lamps did. When a light dies, try a new bulb, then the switch, the breaker and the timer or photocell.',
       },
       {
         title: 'Outdoor Lighting Design and Placement in Northbrook',
-        body: 'Yards in Northbrook usually give us a front walk, a drive, beds along the house and a patio behind. The walk and drive get an even wash, the beds and house front get picked out without glare, and the patio gets a softer glow so it sees use after dark. Spacing matters more than raw brightness, so you won’t see hot spots or black holes. Lit entries help deter unwanted activity. We plan on site with you, install, then fine-tune after dusk. A front and back yard like this is normally lit within one day.',
+        body: 'Yards in Northbrook usually give us a front walk, a drive, beds along the house and a patio behind. The walk and drive get an even wash, the beds and house front get picked out without glare, and the patio gets a softer glow so it sees use after dark. Spacing matters more than raw brightness, so you won’t see hot spots or black holes, and entries lit that evenly also help deter unwanted activity. We plan on site with you, install, then fine-tune the aim after dusk. A front and back yard like this is normally lit within one day.',
       },
       {
         title: 'Outdoor Wiring and Circuits in Northbrook',
-        body: 'Original exterior wiring on these houses gets a test before anything new is tied in. New runs use burial-rated cable, gel-sealed splices and GFCI protection, ready for a January low of about 23°F. The transformer is matched to the load so far fittings don’t fade. In Colerain Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where the work needs it. Trenching and indoor switches get priced first.',
+        body: 'Original exterior wiring on these houses gets a test before anything new is tied in to it. New runs then go in with burial-rated cable, gel-sealed splices and GFCI protection, ready for a January low of about 23°F, and the transformer is matched to the load so far fittings don’t fade. In Colerain Township, Inspection Bureau, Inc. (IBI) handles electrical permits, and we file one where the work needs it. Trenching and indoor switches are priced before any of it starts.',
       },
     ],
     whyTitle: 'Why Homeowners in Northbrook Choose Us for Outdoor Lighting',
     whyParagraph:
-      '1960s and 1970s houses make up much of our work in Northbrook. You and a licensed electrician pick every spot, and we install wet-listed lights on cold-rated cable, to code, at the price you approved.',
+      'Houses from the 1960s and 1970s make up much of our work in Northbrook, and each yard is planned on site, with you and a licensed electrician picking every spot. We then install wet-listed lights on cold-rated cable, to code, at the price you approved.',
     sharedFaqs: [
       {
         q: 'What decides the cost of outdoor lighting for a house in Northbrook?',

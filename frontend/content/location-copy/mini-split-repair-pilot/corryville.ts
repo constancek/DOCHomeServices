@@ -4,7 +4,7 @@ export const corryville: LocationServiceCopy = {
   localParagraph:
     'Nearly every mini-split repair in Corryville is arranged by a landlord or property manager, since Census figures show 92.7% of homes here are rented. The buildings come in two kinds. Some 33.4% went up in 1939 or earlier, often old houses near Short Vine carved into flats, with a wall unit added for a top floor. Another 40.2% date from 2000 or later, many in large apartment buildings where maintenance staff take the first call. Either way, we find the fault and the owner okays the price before work.',
   emergencyParagraph:
-    'July brings a normal high of 86F, per the National Weather Service. When a top-floor flat in Corryville has a dead wall unit, elderly tenants, infants and residents with breathing problems are in danger. A soaked ceiling or a breaker that won’t hold means switch it off and tell management. Most calls are same-day, weekends too.',
+    'July brings a normal high of 86F, per the National Weather Service, and heat collects under the roof, so when a top-floor flat in Corryville has a dead wall unit, elderly tenants, infants and residents with breathing problems are in danger. If the ceiling is soaked or a breaker won’t hold, switch the unit off and tell management. Most calls are same-day, weekends too.',
   commonIntro:
     'In Corryville, the ductless systems we fix sit in subdivided old houses and in newer apartment buildings near the university, and these four problems come up most.',
   localFaqs: [
@@ -42,7 +42,7 @@ export const corryville: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'How is a mini-split repair priced in Corryville?',
-        a: 'The fault, the part and the access decide it, so a wall unit wedged above a wardrobe in a top-floor flat costs more labor than one at street level. After we read the code and confirm the cause, the owner or manager gets a flat rate to approve. No overtime charge applies.',
+        a: 'The fault, the part and the access decide it, so a wall unit wedged above a wardrobe in a top-floor flat costs more labor than one at street level. Once we read the code and confirm the cause, the owner or manager gets a flat rate to approve, and that figure is the bill, with no overtime charge added on top.',
       },
       {
         q: 'For a rental in Corryville, is it better to repair or replace a mini-split?',

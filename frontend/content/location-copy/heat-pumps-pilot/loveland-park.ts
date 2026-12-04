@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const lovelandPark: LocationServiceCopy = {
   localParagraph:
-    'Loveland Park leans electric. Census figures show 45.5% of homes heat with electricity and only 25.8% with gas, and 10.4% still burn fuel oil, which is unusual around Cincinnati. That makes all-electric heat pumps a common call, and in houses without gas the heat pump may be the main heat source. The housing splits between small lot homes from the 1920s to 1950s and houses built since 1980. We trace the fault and price the repair before starting.',
+    'Loveland Park leans electric. Census figures show 45.5% of homes heat with electricity and only 25.8% with gas, and 10.4% still burn fuel oil, which is unusual around Cincinnati. That makes all-electric heat pumps a common call, and in houses without gas the heat pump may be the main heat source. The housing splits between small lot homes from the 1920s to 1950s and houses built since 1980, and in either kind we trace the fault and price the repair before starting.',
   emergencyParagraph:
-    'At the CVG weather station, NOAA’s normal January low is about 23F. A Loveland Park home that heats only with electricity has no gas furnace to fall back on, so a failed heat pump matters most to babies, older relatives and anyone ill. We repair heat pumps and air handlers, most often the same day, weekends too.',
+    'At the CVG weather station, NOAA’s normal January low is about 23F, and a Loveland Park home that heats only with electricity has no gas furnace to fall back on in that cold. A failed heat pump therefore matters most to babies, older relatives and anyone ill, and we repair heat pumps and air handlers, most often the same day, weekends too.',
   commonIntro:
     'Loveland Park heat pump calls are mostly all-electric systems, in older lot homes and newer houses alike. These four come up most:',
   localFaqs: [
@@ -29,16 +29,16 @@ export const lovelandPark: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Signs Your Heat Pump Needs Repair, and When It Doesn’t',
-        body: 'The thermostat must read heat; on cool or off, nothing warms up. A filter caked with dust starves the system, so change it. Two breakers feed it, one outside and one for the indoor air handler; reset any that tripped. Clear fallen leaves and drifted snow off the outside unit. Vapor, thin frost and the fan resting a few minutes mean it is defrosting. If warm air returns, skip the call. Phone us if ice keeps building on the coil, the aux light stays lit or the outside fan sits still. We diagnose, walk you through it and quote a price you sign off on first.',
+        body: 'Start with the thermostat, which must read heat; on cool or off, nothing warms up. A filter caked with dust starves the system, so change it. Two breakers feed a heat pump, one outside and one for the indoor air handler, so reset any that tripped, then clear fallen leaves and drifted snow off the outside unit. Some winter behavior is normal: vapor, thin frost and the fan resting a few minutes mean it is defrosting, and if warm air returns, skip the call. Phone us if ice keeps building on the coil, the aux light stays lit or the outside fan sits still. We diagnose, walk you through it and quote a price you sign off on first.',
       },
       {
         title: 'Repair or Replace Your Heat Pump in Loveland Park?',
-        body: 'Decide by the heat pump, not the house. In an all-electric Loveland Park home, the heat pump is the main heat, so repair is usually the first choice when a younger unit loses a capacitor, contactor or fan motor. A refrigerant leak or failed compressor on an older unit is the point where we price repair and replacement together. Rising electric bills with the backup strips running longer are the classic early sign that a unit is slipping. Ask us about financing if replacement wins.',
+        body: 'Decide by the heat pump, not the house. In an all-electric home in Loveland Park, the heat pump is the main heat, so repair is usually the first choice when a younger unit loses a capacitor, contactor or fan motor. A refrigerant leak or failed compressor on an older unit is the point where we price repair and replacement together. Rising electric bills with the backup strips running longer are the classic early sign that a unit is slipping toward that point, and if replacement wins, ask us about financing.',
       },
     ],
     whyTitle: 'Why Loveland Park Homeowners Call Us',
     whyParagraph:
-      'Many Loveland Park homes have no gas, so the heat pump carries the winter. We come ready for all-electric systems. Every technician is licensed, insured and drug-tested, and we make it right or you don’t pay.',
+      'Many Loveland Park homes have no gas, so the heat pump carries the whole winter, and we come ready for all-electric systems. Every technician is licensed, insured and drug-tested, and we make it right or you don’t pay.',
     sharedFaqs: [
       {
         q: 'What does it cost to repair a heat pump in Loveland Park?',

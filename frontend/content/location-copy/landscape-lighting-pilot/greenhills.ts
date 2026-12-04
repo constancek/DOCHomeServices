@@ -27,7 +27,7 @@ export const greenhills: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Landscape Lights and Controls in Greenhills',
-        body: 'At the townhomes in Greenhills, small yards take a few low path lights and a step light at the door, and little more. The postwar houses have room for uplights under the big trees, well lights in the beds and a spotlight or wall fixture on the front. Everything we install is LED, because the current is low enough that the far end of the run isn’t dim and you aren’t replacing buried bulbs. Timers, photocells, smart control, motion sensing and dimmable zones are all options. If a section dies, start with the timer, the GFCI outlet and the breaker.',
+        body: 'At the townhomes in Greenhills, small yards take a few low path lights and a step light at the door, and little more. The postwar houses have room for uplights under the big trees, well lights in the beds and a spotlight or wall fixture on the front. Everything we install is LED, because the current is low enough that the far end of the run isn’t dim and you aren’t replacing buried bulbs. Timers, photocells, smart control, motion sensing and dimmable zones are all options, and the controls are where to start if a section dies: check the timer, the GFCI outlet and the breaker.',
       },
       {
         title: 'Landscape Lighting Design in Greenhills',
@@ -35,7 +35,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         title: 'Landscape Lighting Wiring and Transformers in Greenhills',
-        body: 'What you pay depends on fixture count and cable footage, and you get it as one fixed price. A 12-volt transformer runs nearly every yard in the village, hung where snow can’t bury it on an outlet with ground-fault protection. Cable rated for burial and joints packed with sealant keep groundwater out. Electrical permits are issued by the Village of Greenhills, and we file for one whenever line-voltage work or a new circuit needs it.',
+        body: 'What you pay depends on fixture count and cable footage, and you get it as one fixed price. A 12-volt transformer runs nearly every yard in the village, and we hang it where snow can’t bury it, on an outlet with ground-fault protection. Below ground, cable rated for burial and joints packed with sealant keep groundwater out. Some jobs reach past the transformer, and for those, electrical permits come from the Village of Greenhills, so we file for one whenever line-voltage work or a new circuit needs it.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Greenhills Choose Us for Landscape Lighting',
@@ -44,7 +44,7 @@ export const greenhills: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What does landscape lighting cost in Greenhills?',
-        a: 'Fixtures and footage of cable decide it, and a small townhome yard needs little of either. After seeing the yard we put every fixture on a sketch and give you one fixed price, with financing for qualifying homeowners.',
+        a: 'Fixtures and footage of cable decide it, and a small townhome yard needs little of either. After seeing the yard we put every fixture on a sketch, so you know exactly what the number covers, and give you one fixed price, with financing for qualifying homeowners.',
       },
       {
         q: 'Are LED fixtures the right choice for landscape lighting?',
@@ -52,7 +52,7 @@ export const greenhills: LocationServiceCopy = {
       },
       {
         q: 'What keeps landscape lights working through a winter in Greenhills?',
-        a: 'The joints decide it. Bare twist-ons in damp soil corrode within a couple of seasons, so we seal ours, lay cable meant for burial and mount a transformer with headroom up where snow won’t pile. January lows around 23°F at the airport, per NOAA, punish cheap parts.',
+        a: 'The joints decide it. Bare twist-ons in damp soil corrode within a couple of seasons, so we seal ours, lay cable meant for burial and mount a transformer with headroom up where snow won’t pile. Winter here is hard on cheap parts, with January lows around 23°F at the airport, per NOAA.',
       },
     ],
   },

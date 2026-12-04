@@ -35,11 +35,11 @@ export const mountAiry: LocationServiceCopy = {
       },
       {
         title: 'Wiring and Ceiling Work for Recessed Lighting in Mount Airy',
-        body: 'With fill sitting over the top-floor drywall, the housing choice is decided up there, since anything it touches needs an insulation-contact rating. A ceiling below a room over the garage, or one shared by apartments, may be fire-rated and gets planned around instead of simply opened. Expect a dedicated circuit, or at least a load check, especially where electric heat already leans on the panel. We guard the existing cable, choose the housing, then wire, mount and test each can. An unfinished basement is the gentle version. For city permits, Inspection Bureau, Inc. (IBI) does the electrical review.',
+        body: 'With fill sitting over the top-floor drywall, the housing choice is decided up there, since anything it touches needs an insulation-contact rating. A ceiling below a room over the garage, or one shared by apartments, may be fire-rated and gets planned around instead of simply opened. Expect a dedicated circuit, or at least a load check, especially where electric heat already leans on the panel. We guard the existing cable, choose the housing, then wire, mount and test each can. An unfinished basement is the gentle version, with open joists and no fill to work around. Where the job needs a city permit, Inspection Bureau, Inc. (IBI) does the electrical review.',
       },
       {
         title: 'LED Recessed Lighting by Room in Mount Airy',
-        body: 'LED cans fit how families use these mid-century floor plans. Kitchens gain even light from the sink to the stove, a basement rec room stops feeling like a cellar, and a bath gets a trim rated for shower damp. Draw on the meter stays low next to the incandescents they replace, and the lamps run for many years. A hall or stair lit this way stays bright from landing to landing.',
+        body: 'LED cans fit how families use these mid-century floor plans. Kitchens gain even light from the sink to the stove, a basement rec room stops feeling like a cellar, a bath gets a trim rated for shower damp, and a hall or stair lit this way stays bright from landing to landing. Through all of it, draw on the meter stays low next to the incandescents they replace, and the lamps run for many years.',
       },
     ],
     whyTitle: 'Why Residents and Landlords in Mount Airy Choose Us for Recessed Lighting',

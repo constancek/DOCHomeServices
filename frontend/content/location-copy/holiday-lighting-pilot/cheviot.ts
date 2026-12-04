@@ -31,11 +31,11 @@ export const cheviot: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Cheviot',
-        body: 'Climbing a sharp prewar roof in cold weather is the dangerous slice of this work, and our crew owns all of it in Cheviot while your household stays on the sidewalk. First comes a walk-around and a quote, next a sketch you okay, then hanging day, and a single day covers most homes. Clips are seated to ride out wind, sleet and snow. The National Weather Service marks the usual first freeze near October 25, and frozen shingles end safe roof work, so get on our list early, since our calendar fills from November.',
+        body: 'Climbing a sharp prewar roof in cold weather is the dangerous slice of this work, and our crew owns all of it in Cheviot while your household stays on the sidewalk. The job starts with a walk-around and a quote, moves to a sketch you okay, and ends with hanging day, and a single day covers most homes. Up on the roof, clips are seated to ride out wind, sleet and snow. Timing matters as much as the hardware, because the National Weather Service marks the usual first freeze near October 25 and frozen shingles end safe roof work. Our calendar fills from November, so get on our list early.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Cheviot',
-        body: 'Two porches plus a roofline can ask more of one exterior outlet than it will supply, so we divide the draw among circuits, protect each outdoor run with GFCI and seal every joint. Should a GFCI pop, push its reset and glance at the breaker. Pull the plug on any set with a cracked socket or a plug that feels warm. A dead section mid-season gets a return visit, and the January takedown is pencilled in the day you book.',
+        body: 'Two porches plus a roofline can ask more of one exterior outlet than it will supply, so we divide the draw among circuits, protect each outdoor run with GFCI and seal every joint. A GFCI can still pop on a wet night, and when one does, push its reset and glance at the breaker. Pull the plug on any set with a cracked socket or a plug that feels warm. If a section goes dead mid-season, it gets a return visit, and the January takedown is pencilled in the day you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Cheviot Choose Us for Holiday Lighting',

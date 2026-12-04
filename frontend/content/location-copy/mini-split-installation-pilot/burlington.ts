@@ -31,11 +31,11 @@ export const burlington: LocationServiceCopy = {
       },
       {
         title: 'Choosing the Right Mini-Split in Burlington',
-        body: 'A single problem room takes a single head on its own condenser. Two rooms, say a bonus room and a basement office, can share a multi-zone condenser while each keeps its own remote. We run a load figure for every room against Cincinnati-area summers; oversized heads hit the setpoint fast, cut out and leave moisture behind. Inside, heads sit high on a solid wall with open air in front. Outside, the condenser gets a leveled pad beside the foundation. Copper and the drain exit through a small hole under a cover, a breaker of its own powers the system, and Boone County gets the permit from us.',
+        body: 'A single problem room takes a single head on its own condenser. Two rooms, say a bonus room and a basement office, can share a multi-zone condenser while each keeps its own remote. Either way, we run a load figure for every room against Cincinnati-area summers, because oversized heads hit the setpoint fast, cut out and leave moisture behind. Inside, each head sits high on a solid wall with open air in front so it can push air across the room. Outside, the condenser gets a leveled pad beside the foundation, and the copper and drain exit through a small hole under a cover. A breaker of its own powers the system, and we get the permit from Boone County.',
       },
       {
         title: 'Financing a Mini-Split in Burlington',
-        body: 'In Burlington, a new ductless system can go on financing. Once you apply, the credit answer comes back right away, and settling the loan early carries no fee. Since you accept the flat price before we start, the financed total is never a guess. Owners who want the bonus room done this summer and the basement next year can finance each phase as it’s quoted.',
+        body: 'In Burlington, a new ductless system can go on financing. Once you apply, the credit answer comes back right away, and settling the loan early carries no fee. Since you accept the flat price before we start, the financed total is never a guess, which also makes it easy to work in stages: owners who want the bonus room done this summer and the basement next year can finance each phase as it’s quoted.',
       },
     ],
     whyTitle: 'Why Homeowners in Burlington Choose Us for Mini-Split Installation',

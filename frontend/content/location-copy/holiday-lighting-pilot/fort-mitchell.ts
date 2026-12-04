@@ -31,11 +31,11 @@ export const fortMitchell: LocationServiceCopy = {
       },
       {
         title: 'Safe Holiday Light Installation in Fort Mitchell',
-        body: 'Ladders, porch roofs and tree limbs are our crew’s job, so nobody from your household is working overhead in the cold. It goes in three steps, a walk-through where we sketch the layout and set the price, your sign-off on the design, then the install. Each fastener is placed to hold through winter storms and wind moving through the old trees. Most homes are a single day. NOAA puts the January low near 23°F, and an iced-over roof or porch roof is no place to stand. Book early, since our calendar fills from November.',
+        body: 'Ladders, porch roofs and tree limbs are our crew’s job, so nobody from your household is working overhead in the cold. NOAA puts the January low near 23°F, and an iced-over roof or porch roof is no place to stand. It goes in three steps, a walk-through where we sketch the layout and set the price, your sign-off on the design, then the install, which takes a single day at most homes. Each fastener is placed to hold through winter storms and wind moving through the old trees. Book early, since our calendar fills from November.',
       },
       {
         title: 'Holiday Lighting Power, Upkeep and Removal in Fort Mitchell',
-        body: 'Houses built before the 1930s were never wired for a big display outside, so we tally the draw and divide it across circuits to keep breakers on. Outdoor runs get GFCI protection and weather-rated connections. Unplug any strand with a cracked socket or a plug that feels warm. We keep the display working until New Year, and the takedown date is fixed when you book.',
+        body: 'Houses built before the 1930s were never wired for a big display outside, so we tally the draw and divide it across circuits to keep breakers on. Outdoor runs get GFCI protection and weather-rated connections, and on your side, any strand with a cracked socket or a plug that feels warm should be unplugged right away. We keep the display working until New Year, and the takedown date is fixed when you book.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Fort Mitchell Choose Us for Holiday Lighting',

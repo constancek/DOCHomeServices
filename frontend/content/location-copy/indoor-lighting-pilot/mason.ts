@@ -27,7 +27,7 @@ export const mason: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Indoor Lighting for Every Room in Mason',
-        body: 'Think of a house in Mason as a set of rooms with different jobs rather than a list of fixtures to replace. Prep space in the kitchen calls for task light aimed at the counters and island, which recessed lights or under-cabinet strips handle well. A great room wants an overhead wash plus accent light on a fireplace wall or shelves. Bonus rooms and lower levels need light spread evenly so no corner goes murky. Bedrooms and baths get fixtures chosen for style. A light that suddenly quits deserves a fresh bulb, a flip of its switch and a glance at the breaker first.',
+        body: 'Think of a house in Mason as a set of rooms with different jobs rather than a list of fixtures to replace. Prep space in the kitchen calls for task light aimed at the counters and island, which recessed lights or under-cabinet strips handle well. A great room wants an overhead wash plus accent light on a fireplace wall or shelves. Bonus rooms and lower levels need light spread evenly so no corner goes murky, and bedrooms and baths get fixtures chosen for style. If an existing light suddenly quits instead, it deserves a fresh bulb, a flip of its switch and a glance at the breaker first.',
       },
       {
         title: 'Indoor Lighting in Older Wiring in Mason',
@@ -44,7 +44,7 @@ export const mason: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What sets the price of indoor lighting work in Mason?',
-        a: 'Your choice of fixtures, the state of the boxes behind them, whether new wire or a dedicated circuit is involved, and the number of rooms. We see the house, then hand you one flat price before starting, and qualifying homeowners can finance it.',
+        a: 'In Mason, the price for indoor lighting work comes from your choice of fixtures, the state of the boxes behind them, whether the job calls for new wire or a dedicated circuit, and how many rooms are involved. Since a worn box or a missing circuit only shows up in person, we see the house first and then hand you one flat price before starting. Qualifying homeowners can finance it.',
       },
       {
         q: 'How should each room in my house be lit?',

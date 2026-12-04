@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const sedamsville: LocationServiceCopy = {
   localParagraph:
-    'Cornelius Sedam settled this stretch of riverbank in 1795, and many houses in Sedamsville still date from the 1800s. The Census puts the median at 1938, with almost three homes in four from 1939 or earlier, many of them modest worker cottages on Steiner, Fairbanks and the lanes climbing toward Price Hill. Beneath them sit low stone cellars that sweat, lit by a socket or two on old wiring. Renters occupy about two homes in three. We size up that cellar ceiling and its circuit before setting any price.',
+    'Cornelius Sedam settled this stretch of riverbank in 1795, and many houses in Sedamsville still date from the 1800s. The Census puts the median at 1938, with almost three homes in four from 1939 or earlier, many of them modest worker cottages on Steiner, Fairbanks and the lanes climbing toward Price Hill. Beneath them sit low stone cellars that sweat, lit by a socket or two on old wiring. Renters occupy about two homes in three, and whoever books the work, we size up that cellar ceiling and its circuit before setting any price.',
   commonIntro:
     'From River Road up to Mt. Hope Avenue, owners and landlords in Sedamsville call about these.',
   localFaqs: [
@@ -12,7 +12,7 @@ export const sedamsville: LocationServiceCopy = {
     },
     {
       q: 'Years ago, water got into our basement in Sedamsville. Is it safe to add lights down there?',
-      a: 'Yes, with the right hardware. The 1937 flood hit this part of the riverfront hard, and any lamp holder, box or splice that has ever sat in water is tested before the power is restored. New fixtures belong in a damp-location rating, on a GFCI-guarded line where code asks for one.',
+      a: 'Yes, with the right hardware. The 1937 flood hit this part of the riverfront hard, so we test any lamp holder, box or splice that has ever sat in water before power is restored to it. New fixtures down there should carry a damp-location rating and sit on a GFCI-guarded line where code asks for one, which keeps a damp floor from turning into a shock risk.',
     },
     {
       q: 'My double in Sedamsville has one basement for both units. Who books the lighting?',

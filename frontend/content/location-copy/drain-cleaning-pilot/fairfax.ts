@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const fairfax: LocationServiceCopy = {
   localParagraph:
-    'Around Fairfax, the drain we get sent to is usually iron, and old. Census figures date the middle house in the village to 1942, with nearly half finished before 1940, so a typical basement holds a cast-iron stack, a floor drain and an old lateral that roots have courted for generations. Almost nine houses in ten stand alone, and roughly a quarter are rentals. In Lower Fairfax, by Little Duck Creek, a cloudburst can shove water up that floor drain. Nothing gets cabled until you’ve okayed the flat rate.',
+    'Around Fairfax, the drain we get sent to is usually iron, and old. Census figures date the middle house in the village to 1942, with nearly half finished before 1940, so a typical basement holds a cast-iron stack, a floor drain and an old lateral that roots have courted for generations. Almost nine houses in ten stand alone, and roughly a quarter are rentals. In Lower Fairfax, by Little Duck Creek, a cloudburst can shove water up that floor drain. Whatever we find down there, nothing gets cabled until you’ve okayed the flat rate.',
   emergencyParagraph:
     'Sewage welling out of a floor drain in Fairfax is not something to mop and forget. It carries germs that hit toddlers and anyone with a weakened immune system hardest. Hold every flush and load of laundry, since drywall and flooring drink in more by the hour. We get most of these lines open the same day, weekends included.',
   commonIntro:
@@ -33,7 +33,7 @@ export const fairfax: LocationServiceCopy = {
     proseSections: [
       {
         title: 'Kitchen, Bathroom and Main Line Drain Cleaning in Fairfax',
-        body: 'Around Fairfax, kitchen sinks mostly choke on bacon fat, gravy and coffee grounds, which go down warm and set like candle wax in the trap arm. Upstairs, hair knots up with soap film inside the tub drain, and on cast iron that film grips harder. Once the toilet, tub and basement floor drain start sulking in unison, the trouble has moved past any one fixture and into the main line underneath. Fish the hair off the strainer and give a single slow drain a few plunges. Our cleaning pulls out the entire plug and the crust lining the pipe, so the flow comes back whole.',
+        body: 'Around Fairfax, kitchen sinks mostly choke on bacon fat, gravy and coffee grounds, which go down warm and set like candle wax in the trap arm. Upstairs, hair knots up with soap film inside the tub drain, and on cast iron that film grips harder. For a single slow drain, fish the hair off the strainer and give it a few plunges. Once the toilet, tub and basement floor drain start sulking in unison, though, the trouble has moved past any one fixture and into the main line underneath. Our cleaning pulls out the entire plug and the crust lining the pipe, so the flow comes back whole.',
       },
       {
         title: 'Drain Snaking, Hydro Jetting and Camera Inspection in Fairfax',

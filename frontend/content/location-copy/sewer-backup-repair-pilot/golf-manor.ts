@@ -2,7 +2,7 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const golfManor: LocationServiceCopy = {
   localParagraph:
-    'In Golf Manor, doubles and small multi-unit buildings crowd into a little over half a square mile, and that shapes most sewer calls there. When one lateral carries waste from several kitchens, a single root mat or grease plug sends trouble into every unit on it. By Census figures the median building in the village dates to 1954, roughly a third of units sit in three- and four-unit buildings, and about half are rented. Nothing gets cut, jetted or dug until you sign off on a written price.',
+    'In Golf Manor, doubles and small multi-unit buildings crowd into a little over half a square mile, and that shapes most sewer calls there. When one lateral carries waste from several kitchens, a single root mat or grease plug sends trouble into every unit on it. By Census figures the median building in the village dates to 1954, roughly a third of units sit in three- and four-unit buildings, and about half are rented. With that many people depending on one line, we put the price in writing first, and nothing gets cut, jetted or dug until you sign off on it.',
   emergencyParagraph:
     'Sewage on a basement floor carries germs, so the kids and pets stay upstairs. Nobody in the building should flush, shower or start a load, since every unit drains toward that opening. If the level keeps climbing and you can reach the water valve dry-footed, turn it off. Most backups get a plumber the same day, Saturday and Sunday included.',
   commonIntro:
@@ -46,7 +46,7 @@ export const golfManor: LocationServiceCopy = {
     sharedFaqs: [
       {
         q: 'What is the first thing to do when sewage backs up in Golf Manor?',
-        a: 'Get children and pets clear, then shut off every tap and appliance in both units, the washer and dishwasher included. Close the main water valve if the water is still coming and you can get to it without wading. Rugs, drywall and subfloor that drank up sewage need to be torn out, not scrubbed. Then phone us.',
+        a: 'Get children and pets clear, then shut off every tap and appliance in both units, the washer and dishwasher included, so nothing adds to the backup. Close the main water valve if the water is still coming and you can get to it without wading, then phone us. Once the line is cleared, rugs, drywall and subfloor that drank up sewage need to be torn out, not scrubbed.',
       },
       {
         q: 'How do you price sewer backup repair in Golf Manor?',

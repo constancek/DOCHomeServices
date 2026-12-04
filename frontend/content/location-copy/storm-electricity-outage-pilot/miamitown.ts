@@ -4,7 +4,7 @@ export const miamitown: LocationServiceCopy = {
   localParagraph:
     'When one apartment building in Miamitown sits dark after a storm while Harrison Pike has its lights back, the fault is usually on equipment the property owner holds, anywhere from the meter bank to the mast. About four households in five rent here, by Census figures, so a landlord or manager signs off on the work. The older houses, about a third of what’s here, still tend to have roof masts and original entrance cable. Each job starts with photos and a price the owner approves.',
   emergencyParagraph:
-    'For tenants in Miamitown, a storm outage means no heat or air conditioning and a sump pump that can’t run while the rain carries on. A line down near State Route 128 is for 911 and the utility. Owners phone the next morning, and we still get an electrician to most of them that day, Saturday and Sunday included.',
+    'For tenants in Miamitown, a storm outage means no heat or air conditioning and a sump pump that can’t run while the rain carries on. A line down near State Route 128 is for 911 and the utility. The repair on the house side is ours, and although owners all phone the next morning, we still get an electrician to most of them that day, Saturday and Sunday included.',
   commonIntro:
     'Apartment blocks and older houses near the Great Miami give us these storm repairs in Miamitown:',
   localFaqs: [
@@ -29,7 +29,7 @@ export const miamitown: LocationServiceCopy = {
     proseSections: [
       {
         title: 'When Your House Stays Dark After a Storm in Miamitown',
-        body: 'The parking lot lights come back on, the building next door is lit, and a tenant in Miamitown is still sitting in the dark. That almost always points to damage on equipment the owner holds, whether the meter bank, the mast, the weatherhead or the panel. The utility fixes its own lines and then holds off, since it won’t energise customer equipment the storm damaged until it’s repaired and an inspector has signed off. Miamitown is unincorporated Hamilton County, where Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits. We photograph the damage, carry out the repair, file with IBI and set up the reconnect for the owner.',
+        body: 'The parking lot lights come back on, the building next door is lit, and a tenant in Miamitown is still sitting in the dark. That almost always points to damage on equipment the owner holds, whether the meter bank, the mast, the weatherhead or the panel. The utility fixes its own lines and then holds off, since it won’t energize customer equipment the storm damaged until it’s repaired and an inspector has signed off. Miamitown is unincorporated Hamilton County, where Inspection Bureau, Inc. (IBI) reviews and inspects electrical permits. We photograph the damage, carry out the repair, file with IBI and set up the reconnect for the owner.',
       },
       {
         title: 'Storm Safety Before the Repair in Miamitown',
@@ -50,7 +50,7 @@ export const miamitown: LocationServiceCopy = {
       },
       {
         q: 'What will a building owner’s insurer ask for after storm damage in Miamitown?',
-        a: 'Most adjusters ask for before-repair photos and a bill that lists each part and task. Storm damage to the owner’s side of the service goes to the property’s own insurer, not the utility. We take the photos first thing, and financing is available for qualifying owners.',
+        a: 'Most adjusters ask for before-repair photos and a bill that lists each part and task. Storm damage to the owner’s side of the service goes to the property’s own insurer, not the utility, so we take the photos first thing, before any part comes off. While the claim is in progress, financing is available for qualifying owners.',
       },
       {
         q: 'How soon can an electrician reach a building in Miamitown after a storm?',

@@ -2,9 +2,9 @@ import type { LocationServiceCopy } from '@/components/LocationServicePage';
 
 export const withamsville: LocationServiceCopy = {
   localParagraph:
-    'In Withamsville, homes split between post-war houses and 1980s and 1990s apartments, and Census figures show just over half are rented. The older houses often have panels that can’t carry central air and an electric range together. Electricity is the main heat for about half the homes, which loads panels hard in cold months. We take off the cover, check each breaker and look at the feeders and meter socket. A single breaker or tightened lug may solve it, and any bigger job is priced first.',
+    'In Withamsville, homes split between post-war houses and 1980s and 1990s apartments, and Census figures show just over half are rented. The older houses often have panels that can’t carry central air and an electric range together, and the strain grows in winter, because electricity is the main heat for about half the homes. To see where yours stands, we take off the cover, check each breaker and look at the feeders and meter socket. A single breaker or tightened lug may solve it, and any bigger job is priced first.',
   emergencyParagraph:
-    'Call us that day for a hot plastic smell, a warm cover, a steady buzz, blackened breakers or sparks, and for any breaker that refuses to reset. If water from a leak has reached the panel, keep clear of it. Smoke or flames mean everyone gets out and calls 911. Same-day service on most calls, weekends included.',
+    'Call us that day for a hot plastic smell, a warm cover, a steady buzz, blackened breakers or sparks, and for any breaker that refuses to reset. If water from a leak has reached the panel, keep clear of it, and if there’s smoke or flames, everyone gets out and calls 911. We offer same-day service on most calls, weekends included.',
   commonIntro:
     'Older houses and electrically heated apartments each wear on panels differently in Withamsville. These are the signs owners bring us:',
   localFaqs: [
@@ -37,7 +37,7 @@ export const withamsville: LocationServiceCopy = {
       },
       {
         title: 'Sizing and Permits for a New Electrical Panel in Withamsville',
-        body: 'A load count of the home as it stands, plus the heat pump, charger or addition on the owner’s list, sets the size. The old panel’s rating doesn’t. If the meter socket is worn or the drop can’t bring in extra capacity, that work goes on the quote. Duke Energy Ohio removes and replaces the meter for the swap. We file with Clermont County Building Inspection and meet its inspector.',
+        body: 'The size comes from a load count of the home as it stands, plus the heat pump, charger or addition on the owner’s list, not from the old panel’s rating. If the meter socket is worn or the drop can’t bring in extra capacity, that work goes on the quote, because a bigger panel needs a service that can feed it. Duke Energy Ohio removes and replaces the meter for the swap, and on our side we file with Clermont County Building Inspection and meet its inspector.',
       },
     ],
     whyTitle: 'Why Homeowners and Landlords in Withamsville Choose Us for Electrical Panel Replacement',
