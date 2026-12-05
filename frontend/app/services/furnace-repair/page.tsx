@@ -85,7 +85,7 @@ export default function FurnaceRepairPage() {
 
       {/* Intro + sidebar */}
       <section className="py-16">
-        <MainWithSidebar mascot couponTitle="Furnace Tune-Up">
+        <MainWithSidebar stacked mascot couponTitle="Furnace Tune-Up">
           {/* One-format top section: local pros + emergency, one paragraph each */}
           <h2 className="section-title text-brand-700">
             Local Furnace Repair Pros Who Know {site.serviceArea}

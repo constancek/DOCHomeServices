@@ -141,7 +141,7 @@ export default function ElectricityDisconnectionPage() {
       />
 
       <section className="py-16">
-        <MainWithSidebar mascot couponTitle="Any Electrical Service">
+        <MainWithSidebar stacked mascot couponTitle="Any Electrical Service">
           {/* One-format top section: local pros + emergency, one paragraph each */}
           <h2 className="section-title text-brand-700">
             Local Electricity Disconnection Repair Pros Who Know {site.serviceArea}

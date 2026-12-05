@@ -9,6 +9,7 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'plumbing-installation',
   serviceName: 'Plumbing Installation',
+  localHeadingName: 'Plumbing Installation',
   eyebrow: 'Plumbing',
   hubLabel: 'Plumbing Installation',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -76,6 +77,14 @@ const config: ServiceLocationConfig = {
     { q: 'Are plumbing installations covered by warranty?', a: 'Fixtures and equipment carry their manufacturer warranties, and our workmanship is guaranteed. We will walk you through the coverage on your specific install before we begin.' },
     { q: 'Can I replace just one plumbing fixture, or do I need a full installation?', a: 'Either works. We are happy to install a single fixture or handle a complete plumbing installation — whatever your home needs.' },
   ],
+  steps: {
+    heading: 'What to Expect From a Plumbing Installation in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Look at What’s There', text: 'We check the shutoff, the supply line and the pipe the new fixture or system will connect to, then help you choose the right equipment for the house.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear the options and the price before any work starts, and nothing begins without your yes.' },
+      { icon: 'shower', title: 'Installed to Code and Leak-Tested', text: 'We make every connection to code, pressure-check the work for leaks, and confirm it all runs properly before we leave.' },
+    ],
+  },
   related: [
     { label: 'Plumbing Installation (overview)', href: '/services/plumbing-installation' },
     { label: 'Faucet Repair & Replacement', href: '/services/faucet-repair-replacement' },

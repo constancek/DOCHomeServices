@@ -96,7 +96,7 @@ export default function ACRepairPage() {
 
       {/* Intro + sidebar */}
       <section className="py-16">
-        <MainWithSidebar mascot couponTitle="Same-Day AC Repair">
+        <MainWithSidebar stacked mascot couponTitle="Same-Day AC Repair">
           {/* One-format top section: local pros + emergency, one paragraph each */}
           <h2 className="section-title text-brand-700">
             Local AC Repair Pros Who Know {site.serviceArea}

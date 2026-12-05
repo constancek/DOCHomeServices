@@ -91,8 +91,8 @@ export default function PlumbingInstallationPage() {
 
       {/* Intro + sidebar */}
       <section className="py-16">
-        <MainWithSidebar mascot>
-          {/* One-format top section: local pros + emergency, one paragraph each */}
+        <MainWithSidebar stacked mascot>
+          {/* One-format top section: one paragraph, so the bulldog and coupon sit side by side underneath */}
           <h2 className="section-title text-brand-700">
             Local Plumbing Installation Pros Who Know {site.serviceArea}
           </h2>

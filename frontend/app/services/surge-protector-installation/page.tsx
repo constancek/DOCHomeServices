@@ -97,7 +97,7 @@ export default function SurgeProtectorPage() {
 
       {/* Intro + sidebar */}
       <section className="py-16">
-        <MainWithSidebar mascot couponTitle="Any Electrical Service">
+        <MainWithSidebar stacked mascot couponTitle="Any Electrical Service">
           {/* One-format top section: local pros + emergency, one paragraph each */}
           <h2 className="section-title text-brand-700">
             Local Surge Protector Installation Pros Who Know {site.serviceArea}

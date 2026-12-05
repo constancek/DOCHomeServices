@@ -117,7 +117,7 @@ export default function SewerBackupRepairPage() {
       />
 
       <section className="py-16">
-        <MainWithSidebar mascot>
+        <MainWithSidebar stacked mascot>
           {/* One-format top section: local pros + emergency, one paragraph each */}
           <h2 className="section-title text-brand-700">
             Local Sewer Backup Repair Pros Who Know {site.serviceArea}

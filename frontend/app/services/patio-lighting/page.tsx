@@ -101,7 +101,7 @@ export default function PatioLightingPage() {
 
       {/* Intro + sidebar */}
       <section className="py-16">
-        <MainWithSidebar mascot couponTitle="Any Electrical Service">
+        <MainWithSidebar stacked mascot couponTitle="Any Electrical Service">
           {/* One-format top section: local pros, one paragraph */}
           <h2 className="section-title text-brand-700">
             Local Patio Lighting Pros Who Know {site.serviceArea}
