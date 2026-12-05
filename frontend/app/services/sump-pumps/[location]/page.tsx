@@ -9,6 +9,8 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'sump-pumps',
   serviceName: 'Sump Pumps',
+  localHeadingName: 'Sump Pump',
+  emergencyHeadingName: 'Sump Pump Repair',
   eyebrow: 'Plumbing',
   hubLabel: 'Sump Pumps',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -77,6 +79,14 @@ const config: ServiceLocationConfig = {
     { q: 'What causes sump pumps to fail?', a: 'The usual causes are a stuck float switch, a clogged or frozen discharge line, power loss during a storm, an undersized pump, or simple age and wear. A battery backup protects against the power-loss failures.' },
     { q: 'How much water can a sump pump handle?', a: 'It depends on the pump’s horsepower and how high it has to push the water. We size the pump to your home’s water volume, and a backup pump adds capacity for the heaviest storms.' },
   ],
+  steps: {
+    heading: 'What to Expect From Your Sump Pump Service in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Test the Pump in the Pit', text: 'We check the pump, the float switch, the check valve and where the discharge sends the water, so you know what actually failed.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear the repair and replacement options and the price before any part comes out of the box, and nothing starts without your yes.' },
+      { icon: 'pump', title: 'Tested With Water Before We Leave', text: 'We pour water into the pit and watch the pump run a full cycle, so you know it works before the next storm.' },
+    ],
+  },
   related: [
     { label: 'Sump Pumps (overview)', href: '/services/sump-pumps' },
     { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
