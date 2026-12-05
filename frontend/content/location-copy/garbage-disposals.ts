@@ -1,24 +1,13 @@
 import type { LocationServiceCopy } from '@/components/LocationServicePage';
 import { DEPLOYED_LOCATION_SLUGS } from '@/content/locations';
-import { part1 } from './garbage-disposals-parts/part1';
-import { part2 } from './garbage-disposals-parts/part2';
-import { part3 } from './garbage-disposals-parts/part3';
-import { part4 } from './garbage-disposals-parts/part4';
-import { part5 } from './garbage-disposals-parts/part5';
-import { part6 } from './garbage-disposals-parts/part6';
+import { garbageDisposalsPilot } from './garbage-disposals-pilot';
 
-// Per-neighborhood, garbage-disposal-specific copy, drafted from each
-// neighborhood's real local facts in content/locations.ts.
-const all: Record<string, LocationServiceCopy> = {
-  ...part1,
-  ...part2,
-  ...part3,
-  ...part4,
-  ...part5,
-  ...part6,
-};
+// Every town page is one-format copy (Dec 5, 2026), wired in by
+// garbage-disposals-pilot/build-index.mjs. No page for Queensgate
+// (industrial) or English Woods (all CMHA housing).
+const all: Record<string, LocationServiceCopy> = { ...garbageDisposalsPilot };
 
-// Dev shows all 170; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
+// Dev shows every town; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
 export const garbageDisposalsCopy: Record<string, LocationServiceCopy> =
   process.env.NODE_ENV === 'development'
     ? all
