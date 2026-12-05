@@ -9,6 +9,7 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'water-quality',
   serviceName: 'Water Quality',
+  localHeadingName: 'Water Quality',
   eyebrow: 'Plumbing',
   hubLabel: 'Water Quality',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -77,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'What is the cost of a whole-home water filtration system?', a: 'It varies with the system type and your home’s water, so we test your water and quote a flat rate before installation. Financing is available for larger systems.' },
     { q: 'What are the different types of water filtration systems?', a: 'Common options include sediment filters, carbon filters (for taste and chlorine), reverse-osmosis systems for drinking water, and water softeners or conditioners for hardness. Many homes use a combination, which we tailor to your test results.' },
   ],
+  steps: {
+    heading: 'What to Expect From Your Water Quality Service in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Test Your Water First', text: 'We check hardness, chlorine, sediment and metals at the tap, so the system we recommend matches what is actually in your water.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You see the options and the price for the system that fits your results before anything is installed, and nothing starts without your yes.' },
+      { icon: 'droplet', title: 'Installed at the Main and Tested', text: 'We install the system where the water enters the house, so every tap and appliance is covered, then test the treated water before we leave.' },
+    ],
+  },
   related: [
     { label: 'Water Quality (overview)', href: '/services/water-quality' },
     { label: 'Water Heater Installation', href: '/services/water-heater-installation' },
