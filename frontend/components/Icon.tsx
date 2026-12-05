@@ -50,7 +50,8 @@ export type IconName =
   | 'pencilRuler'
   | 'bulb'
   | 'dropletOff'
-  | 'faucet';
+  | 'faucet'
+  | 'garbageDisposal';
 
 const paths: Record<IconName, ReactNode> = {
   // breakerPanel: drawn for this site (a panel door with two rows of breakers).
@@ -69,6 +70,10 @@ const paths: Record<IconName, ReactNode> = {
   ),
   // virusOff, lungs, wind, leaf, certificate, plugConnected, fileDollar, chargingPile, pencilRuler, bulb and dropletOff: Tabler Icons (MIT), via the Iconify API.
   // faucet: coolicons (MIT), via the Iconify API.
+  // garbageDisposal: UIX Icons food-waste-caddy (MIT), via the Iconify API.
+  garbageDisposal: (
+    <path d="M5 7h14a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 19 10H5a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 5 7m1.5 0c0-4.5 11-4.5 11 0M5 10l1 10q.1 1 1 1h10q.9 0 1-1l1-10M8.75 18.25c0-4 2.5-5.5 6.5-5.5c0 4-2.5 5.5-6.5 5.5m0 0l3.5-3.5" />
+  ),
   faucet: (
     <path d="M3 6h16a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1H3zm0-2v8m4-9h6m-3 0v3m11 13a2 2 0 1 1-4 0c0-1 1-2 2-3c1 1 2 2 2 3" />
   ),

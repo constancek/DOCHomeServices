@@ -9,6 +9,7 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'garbage-disposals',
   serviceName: 'Garbage Disposal Repair & Installation',
+  localHeadingName: 'Garbage Disposal',
   eyebrow: 'Plumbing',
   hubLabel: 'Garbage Disposals',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -77,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Do I need regular maintenance on my garbage disposal?', a: 'Your garbage disposal works hard every day. Regular upkeep helps catch buildup, rust, and early wear before they turn into failures.' },
     { q: 'Can you install a new garbage disposal in a home that did not have one before?', a: 'Yes. We take care of the plumbing and electrical wiring needed to support a brand-new garbage disposal unit.' },
   ],
+  steps: {
+    heading: 'What to Expect From Garbage Disposal Repair in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find What Failed', text: 'We check the motor, the seals and the connections under the sink, then tell you whether a repair will hold or a new unit is the better buy.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear the options and the price before the old unit comes out, and nothing starts without your yes.' },
+      { icon: 'garbageDisposal', title: 'Connected and Leak-Tested', text: 'We repair or install the disposal, seal the drain and dishwasher connections, and run it to check for leaks before we leave.' },
+    ],
+  },
   related: [
     { label: 'Garbage Disposals (overview)', href: '/services/garbage-disposals' },
     { label: 'Drain Cleaning', href: '/services/drain-cleaning' },
