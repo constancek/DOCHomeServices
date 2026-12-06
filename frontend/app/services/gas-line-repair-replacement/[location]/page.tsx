@@ -9,6 +9,8 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'gas-line-repair-replacement',
   serviceName: 'Gas Line Repair & Replacement',
+  localHeadingName: 'Gas Line Repair',
+  emergencyHeadingName: 'Gas Line Repair',
   eyebrow: 'Plumbing',
   hubLabel: 'Gas Line Repair & Replacement',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -77,6 +79,14 @@ const config: ServiceLocationConfig = {
     { q: 'Is natural gas work different from other plumbing?', a: 'Yes. Qualified professionals must ensure proper sealing, safety compliance, and code adherence on every gas line job.' },
     { q: 'What causes gas line leaks?', a: 'Corrosion, loose connections, construction damage, pressure buildup, or tree root interference can all cause leaks.' },
   ],
+  steps: {
+    heading: 'What to Expect From Your Gas Line Service in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find the Leak, Not Guess at It', text: 'We isolate the section and trace the fault to the joint, connector or pipe that failed, so you know exactly what needs fixing.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear the repair and replacement options and the price before the first fitting is loosened, and nothing starts without your yes.' },
+      { icon: 'gauge', title: 'Pressure-Tested Before the Gas Goes Back On', text: 'We pressurize the line and watch it on a gauge until it holds, so the gas only comes back on to piping that is proven tight.' },
+    ],
+  },
   related: [
     { label: 'Gas Line Repair & Replacement (overview)', href: '/services/gas-line-repair-replacement' },
     { label: 'Plumbing Repair', href: '/services/plumbing-repair' },

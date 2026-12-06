@@ -1,24 +1,13 @@
 import type { LocationServiceCopy } from '@/components/LocationServicePage';
 import { DEPLOYED_LOCATION_SLUGS } from '@/content/locations';
-import { part1 } from './gas-line-repair-replacement-parts/part1';
-import { part2 } from './gas-line-repair-replacement-parts/part2';
-import { part3 } from './gas-line-repair-replacement-parts/part3';
-import { part4 } from './gas-line-repair-replacement-parts/part4';
-import { part5 } from './gas-line-repair-replacement-parts/part5';
-import { part6 } from './gas-line-repair-replacement-parts/part6';
+import { gasLinePilot } from './gas-line-repair-replacement-pilot';
 
-// Per-neighborhood, gas-line-specific copy, drafted from each
-// neighborhood's real local facts in content/locations.ts.
-const all: Record<string, LocationServiceCopy> = {
-  ...part1,
-  ...part2,
-  ...part3,
-  ...part4,
-  ...part5,
-  ...part6,
-};
+// Every town page is one-format copy (Dec 6, 2026), wired in by
+// gas-line-repair-replacement-pilot/build-index.mjs. No page for Queensgate
+// (industrial) or English Woods (all CMHA housing).
+const all: Record<string, LocationServiceCopy> = { ...gasLinePilot };
 
-// Dev shows all 170; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
+// Dev shows every town; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
 export const gasLineCopy: Record<string, LocationServiceCopy> =
   process.env.NODE_ENV === 'development'
     ? all
