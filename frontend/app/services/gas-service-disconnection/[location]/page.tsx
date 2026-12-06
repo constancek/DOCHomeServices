@@ -9,6 +9,8 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'gas-service-disconnection',
   serviceName: 'Gas Service Disconnection',
+  localHeadingName: 'Gas Service Disconnection Repair',
+  emergencyHeadingName: 'Gas Service Disconnection Repair',
   eyebrow: 'Plumbing',
   hubLabel: 'Gas Service Disconnection',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -91,6 +93,14 @@ const config: ServiceLocationConfig = {
     { q: 'Will the utility relight my furnace and water heater?', a: 'Usually not. They restore gas at the meter and leave. Relighting pilots, checking burners, and confirming the furnace and water heater run safely is our work, and it is part of the job rather than a second trip you pay for.' },
     { q: 'What does it cost?', a: 'It depends on what is being repaired and what happens afterwards, so we quote it flat-rate in writing before anything starts. Your utility may also charge its own fee for a reconnect visit, and we separate those on the estimate so you can see which is which.' },
   ],
+  steps: {
+    heading: 'What to Expect When We Restore Your Gas in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find Why the Gas Was Shut Off', text: 'We start at the meter and work in, checking the piping, connectors and appliances until we find the fault behind the shutoff.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what failed and what the repair costs in writing before any work starts, with any utility charge shown separately.' },
+      { icon: 'gauge', title: 'Pressure-Tested, Reconnected and Relit', text: 'The piping holds on a gauge, the inspection is booked where a permit applies, and we relight every appliance once the gas is back.' },
+    ],
+  },
   related: [
     { label: 'Gas Service Disconnection (overview)', href: '/services/gas-service-disconnection' },
     { label: 'Gas Line Repair & Replacement', href: '/services/gas-line-repair-replacement' },
