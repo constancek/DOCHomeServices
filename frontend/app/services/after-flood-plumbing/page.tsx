@@ -289,7 +289,7 @@ export default function AfterFloodPlumbingPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Book Your Post-Flood Plumbing Check
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Before the laundry, the dishwasher, and the showers all start again, have someone go
               through the system. It is a short visit that catches the failures a flood plants and
               leaves for later.

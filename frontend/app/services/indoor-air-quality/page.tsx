@@ -287,7 +287,7 @@ export default function IndoorAirQualityPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Your Air Quality Testing Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Indoor air problems won’t clear up on their own, so the first step is finding out
               what is in the air. Our IAQ specialists test it and recommend the best solution
               for what they find, and you can start enjoying a new purifier, humidifier, or

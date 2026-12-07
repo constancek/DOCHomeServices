@@ -357,7 +357,7 @@ export default function LocationServicePage({
               className="mx-auto -mt-[86px] mb-3 h-auto w-72 drop-shadow-xl sm:-mt-[107px] sm:w-96 lg:-mt-[139px] lg:w-[500px]"
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Need {config.serviceName} in {loc.neighborhood}?</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Call now for fast, licensed service in {place}, or request an estimate.
             </p>
             <a href={site.primaryPhone.href} className="btn-pink mt-6 text-base">

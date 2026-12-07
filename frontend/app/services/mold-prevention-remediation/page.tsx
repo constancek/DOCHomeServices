@@ -282,7 +282,7 @@ export default function MoldPreventionRemediationPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Deal With It Before It Spreads
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               If you have had water damage in the last few days, the cheapest version of this
               conversation is happening right now. Drying it properly costs a fraction of
               remediating it later.

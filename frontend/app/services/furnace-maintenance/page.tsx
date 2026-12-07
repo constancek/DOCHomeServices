@@ -362,7 +362,7 @@ export default function FurnaceMaintenancePage() {
               className="mx-auto -mt-[86px] mb-3 h-auto w-72 drop-shadow-xl sm:-mt-[107px] sm:w-96"
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your Furnace Tune-Up Today</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Do not wait for your furnace to break down before someone looks at it. Staying on
               top of annual maintenance keeps your system running smoothly, saves on energy, and
               helps you avoid the expensive repairs that build up when small wear goes

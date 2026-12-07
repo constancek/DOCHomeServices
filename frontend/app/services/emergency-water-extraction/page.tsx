@@ -285,7 +285,7 @@ export default function EmergencyWaterExtractionPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Get the Water Out Now
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Water off, power off, then call. We bring the pumps, stop the source, and start drying
               the same visit, and we will tell you if what you have is a shop vac job instead.
             </p>

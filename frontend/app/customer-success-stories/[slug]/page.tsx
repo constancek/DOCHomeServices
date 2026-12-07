@@ -166,7 +166,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           {/* CTA */}
           <div className="mt-12 rounded-3xl bg-blue-section p-8 text-center text-white">
             <h2 className="text-2xl font-extrabold sm:text-3xl">Start Your Own Success Story</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Same problem, or something else entirely? Call now or request an estimate and we will take care of it.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">

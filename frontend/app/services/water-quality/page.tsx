@@ -271,7 +271,7 @@ export default function WaterQualityPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Your Water Quality Service Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Cleaner water from every tap makes drinking safer, showers nicer, and appliances
               longer-lasting. Ready for a home water filtration system? Call now or request an
               estimate.

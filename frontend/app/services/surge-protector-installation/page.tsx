@@ -298,7 +298,7 @@ export default function SurgeProtectorPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Whole-Home Surge Protection Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Protect your home from electrical surges and excess voltage before they cause costly
               damage. Call now or request an estimate.
             </p>

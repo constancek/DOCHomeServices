@@ -350,7 +350,7 @@ export default function EmergencyPlumbingPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Call Today for Emergency Plumbing Services
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Do not wait for a small leak to turn into a full-blown emergency, because water
               that drips today can soak a ceiling or floor tomorrow. Call now for fast, reliable
               service from licensed plumbers who put homeowners first.

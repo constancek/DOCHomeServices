@@ -371,7 +371,7 @@ export default function EvChargersPage() {
               className="mx-auto -mt-[86px] mb-3 h-auto w-72 drop-shadow-xl sm:-mt-[107px] sm:w-96"
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule EV Charger Installation Today</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               {site.name} provides EV charger installation across {site.serviceArea}, starting with a
               look at your panel. Call now or request an estimate and we will tell you what it takes
               to charge your car in your own garage or driveway.

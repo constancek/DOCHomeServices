@@ -277,7 +277,7 @@ export default function BasementFloodPlumbingPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Find Out What Let the Water In
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Power off, then call. We trace the source, repair what failed, and tell you honestly
               whether the fix is inside the house or outside it.
             </p>

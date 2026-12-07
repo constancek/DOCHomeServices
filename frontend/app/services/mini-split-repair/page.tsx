@@ -364,7 +364,7 @@ export default function MiniSplitRepairPage() {
               className="mx-auto -mt-[86px] mb-3 h-auto w-72 drop-shadow-xl sm:-mt-[107px] sm:w-96"
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your Mini-Split Repair Today</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               If your ductless mini-split is not cooling or heating properly, professional repair can
               help. Call now or request an estimate.
             </p>

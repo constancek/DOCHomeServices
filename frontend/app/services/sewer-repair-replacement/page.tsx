@@ -364,7 +364,7 @@ export default function SewerPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Your Sewer Line Service Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               From a quick repair to a full trenchless replacement, we handle it with camera
               diagnosis and upfront pricing. Call now or request an estimate.
             </p>

@@ -377,7 +377,7 @@ export default function LeakDetectionRepairPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Leak Detection and Repair Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Find the leak before it finds your floors, and fix it at the source. We offer same-day
               service and upfront pricing, and we never open more of your home than the repair
               needs. Call now or request an estimate.

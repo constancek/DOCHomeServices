@@ -325,7 +325,7 @@ export default function LedLightingPage() {
               className="mx-auto -mt-[86px] mb-3 h-auto w-72 drop-shadow-xl sm:-mt-[107px] sm:w-96"
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Your LED Light Installation Today</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               If you’re ready to switch to LED, {site.name} installs energy-efficient LED
               lighting across {site.serviceArea}, and you can call now or request an estimate to
               get started.

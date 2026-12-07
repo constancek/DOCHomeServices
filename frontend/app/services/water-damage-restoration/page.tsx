@@ -300,7 +300,7 @@ export default function WaterDamageRestorationPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Get the Water Out Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Every hour water sits, it moves further into your home. We stop the source, pull the
               water, dry the structure, and document all of it, so you are dealing with one crew
               and one invoice instead of three.

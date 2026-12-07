@@ -249,7 +249,7 @@ export default function PlumbingInstallationPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Your Plumbing Installation Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               From choosing the right fixture to the final leak check, we handle every detail. Call
               now or request an estimate. We are happy to answer your questions.
             </p>

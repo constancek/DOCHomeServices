@@ -349,7 +349,7 @@ export default function ExhaustFanPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Your Exhaust Fan Service Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               If your bathroom stays humid long after showers or your ventilation is underperforming,
               the moisture is going somewhere it should not, and it may be time for service. Call now
               or request an estimate and we will find out where the air is going.

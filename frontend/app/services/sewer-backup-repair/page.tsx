@@ -283,7 +283,7 @@ export default function SewerBackupRepairPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Get the Line Cleared Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Stop running water, then call. We camera the line, show you what is in it, and price
               the repair before we start, including telling you when the problem is the city&rsquo;s
               and not yours.

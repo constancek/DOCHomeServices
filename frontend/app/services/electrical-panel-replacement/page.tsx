@@ -279,7 +279,7 @@ export default function ElectricalPanelReplacementPage() {
               className="mx-auto -mt-[86px] mb-3 h-auto w-72 drop-shadow-xl sm:-mt-[107px] sm:w-96"
             />
             <h2 className="text-2xl font-extrabold sm:text-3xl">Schedule Panel Replacement Today</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               If an aging panel has you worried, {site.name} replaces and repairs electrical panels across{' '}
               {site.serviceArea}. Call now or request an estimate and we will tell you which of the two your panel needs.
             </p>

@@ -292,7 +292,7 @@ export default function WaterHeaterRepairPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Get Fast, Reliable Water Heater Repair Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               When your water heater stops working, you need a fast, dependable repair from
               people with the experience to find the fault and the honesty to recommend only
               what it needs. Call now or request an estimate.

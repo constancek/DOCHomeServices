@@ -231,7 +231,7 @@ export default function PlumbingPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Book a Plumber in {site.serviceArea}
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Same-day service, upfront pricing, and licensed plumbers who put homeowners first. Call
               now or request an estimate.
             </p>

@@ -385,7 +385,7 @@ export default function TanklessPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Tankless Water Heater Service Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               For installation, repair or maintenance, we give clear guidance and dependable
               service, with financing options available. Call now or request an estimate.
             </p>

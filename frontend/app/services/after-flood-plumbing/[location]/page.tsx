@@ -78,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Do I need this if the water never got above the floor?', a: 'Probably not, and we will say so. If water stayed shallow, never reached the water heater base, and the drains run normally, there may be nothing here to fix. What we would still check is the sump pump, because that is the component that worked hardest during the flood.' },
     { q: 'Will insurance cover after flood plumbing repairs?', a: 'It depends on your policy and the flood source. Standard homeowners policies commonly exclude rising floodwater, which is what separate flood insurance covers, while a burst pipe inside the home is usually covered. We document what we find and what caused it so you have the record for your claim.' },
   ],
+  steps: {
+    heading: 'What to Expect From a Post-Flood Plumbing Check in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Check What the Water Reached', text: 'We start with the water heater, the gas controls, the shutoffs and the sump pump, then work out to the drains and the sewer main.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what failed and what only got wet, and you approve a flat price in writing before any repair starts.' },
+      { icon: 'droplet', title: 'Repaired and Tested Before You Use It', text: 'We fix what failed and run water through the system before you go back to laundry, dishes and showers.' },
+    ],
+  },
   related: [
     { label: 'After Flood Plumbing (overview)', href: '/services/after-flood-plumbing' },
     { label: 'Water Damage Restoration', href: '/services/water-damage-restoration' },

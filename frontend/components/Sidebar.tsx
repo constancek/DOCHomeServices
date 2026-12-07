@@ -123,7 +123,7 @@ export default function MainWithSidebar({
         <div className="mx-auto max-w-4xl">{children}</div>
         {/* No slide-in here: a larger, still bulldog beside the coupon, with a
             clear gap between them. */}
-        <div className="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-center gap-6 sm:flex-row sm:gap-12">
+        <div className="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-center gap-6 sm:flex-row sm:gap-24">
           {mascot && (
             <TradeBulldog className="h-auto w-56 sm:w-72 origin-bottom transition-transform duration-300 ease-out hover:-rotate-3 hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none" />
           )}

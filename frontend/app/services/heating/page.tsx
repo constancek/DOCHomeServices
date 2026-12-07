@@ -204,7 +204,7 @@ export default function HeatingPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Stay Warm: Book Heating Service Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Furnace or heat pump, repair or replacement: licensed technicians, upfront pricing, and
               no-heat service any day of the week. Call now or request an estimate.
             </p>

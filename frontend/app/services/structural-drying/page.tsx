@@ -292,7 +292,7 @@ export default function StructuralDryingPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Dry It Properly the First Time
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               The difference between a room that is dry and a room that feels dry shows up months
               later, in the flooring and in the smell. We measure it, log it, and show you the
               numbers before we pull the equipment.

@@ -283,7 +283,7 @@ export default function SumpPumpsPage() {
             <h2 className="text-2xl font-extrabold sm:text-3xl">
               Schedule Your Sump Pump Service Today
             </h2>
-            <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-brand-100">
+            <p className="mx-auto mt-3 max-w-xl text-[17px] leading-relaxed text-brand-100">
               Keeping your basement dry is not optional. It is as important as heat in the winter. A
               well-installed sump pump protects your space, your belongings, and your peace of mind.
               Whether your unit needs a fix or it is time for a new one, we will help you get there
