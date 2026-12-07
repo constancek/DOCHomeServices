@@ -78,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Will you dry the basement out as well?', a: 'Yes. Our water damage restoration and structural drying crews handle the extraction and the drying, and the plumbing side that caused it is our work too. Most flooded basements need both, and we would rather send one company than have you coordinate two.' },
     { q: 'How do I stop this happening again?', a: 'It depends what failed. If it was the pump, a battery backup covers the power-loss case that catches most people. If it was the main line, clearing and lining it is the fix. If it was groundwater volume, the answer may be drainage work outside rather than plumbing inside — and we will tell you if that is what you actually need.' },
   ],
+  steps: {
+    heading: 'What to Expect From a Flooded Basement Call in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find Where the Water Came In', text: 'With the power to that level off, we trace the source with a camera on the drain and discharge lines and a load test on the pump.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what failed and what the repair involves, and you approve a flat price before any work starts.' },
+      { icon: 'droplet', title: 'Fixed and Tested Under Real Flow', text: 'We repair what let the water in and run the drains under real flow to prove the fix before we leave.' },
+    ],
+  },
   related: [
     { label: 'Basement Flood Plumbing (overview)', href: '/services/basement-flood-plumbing' },
     { label: 'After Flood Plumbing', href: '/services/after-flood-plumbing' },
