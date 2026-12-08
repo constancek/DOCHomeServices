@@ -9,6 +9,8 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'emergency-water-extraction',
   serviceName: 'Emergency Water Extraction',
+  localHeadingName: 'Water Extraction',
+  emergencyHeadingName: 'Water Extraction',
   eyebrow: 'Plumbing',
   hubLabel: 'Emergency Water Extraction',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
@@ -43,6 +45,10 @@ const config: ServiceLocationConfig = {
     { slug: 'basement-flood-plumbing', title: 'Basement Flood Plumbing' },
   ],
   band1Image: '/services/water-extraction-situations.webp',
+  // Desktop: photo column cut to about 70% of the usual half width, with the photo kept at
+  // full scale from its left edge, so the dark wall on its right falls outside the box.
+  band1GridClass: 'lg:grid-cols-[11fr_20fr]',
+  band1PhotoClass: 'lg:bg-left lg:bg-[length:143%_auto]',
   band1Heading: 'When {neighborhood} Homes Need Emergency Extraction',
   commonSituations: [
     'A burst supply line that ran before anyone noticed',
@@ -76,6 +82,14 @@ const config: ServiceLocationConfig = {
     { q: 'How long does extraction take?', a: 'The extraction itself is usually a few hours, depending on volume and access. That is only the first step — drying the structure afterward typically runs three to five days with equipment in place. Extraction is what stops the damage getting worse; drying is what makes the space usable again.' },
     { q: 'Is the water contaminated?', a: 'Depends on the source. A supply line break is clean water. An appliance line carries detergent and food waste. Anything that backed up from a sewer, or came in from outside during a storm, is contaminated — that changes the protective equipment we use and means more porous material has to be removed rather than dried.' },
   ],
+  steps: {
+    heading: 'What to Expect From Emergency Water Extraction in {neighborhood}',
+    items: [
+      { icon: 'dropletOff', title: 'We Stop the Source First', text: 'A licensed plumber shuts off and repairs the failed line, fitting or water heater, so the room stops filling before the pumps go on.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear how much water there is, what it has soaked and what has to come up, and you approve one flat price before we start.' },
+      { icon: 'pump', title: 'Pumped Out and Drying the Same Visit', text: 'The standing water comes out, saturated pad comes up and air movers and dehumidifiers go in before we leave.' },
+    ],
+  },
   related: [
     { label: 'Emergency Water Extraction (overview)', href: '/services/emergency-water-extraction' },
     { label: 'Structural Drying', href: '/services/structural-drying' },
