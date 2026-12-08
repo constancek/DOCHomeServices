@@ -77,6 +77,14 @@ const config: ServiceLocationConfig = {
     { q: 'Can I just dry it out myself with fans?', a: 'Sometimes, and we will tell you when. A small clean-water spill on a tile floor caught immediately is a shop vac and a box fan. What household fans cannot do is pull water back out of framing and subfloor, which is what causes the smell and the buckled floor two months later. If water reached drywall or has been sitting more than a day, it needs real equipment.' },
     { q: 'How long does the drying process take?', a: 'Most homes take three to five days of active drying, depending on how much water there was, what materials it soaked into, and how humid it is outside. We take readings daily and pull the equipment when the numbers say the structure is dry, not on a fixed schedule.' },
   ],
+  steps: {
+    heading: 'What to Expect From Water Damage Restoration in {neighborhood}',
+    items: [
+      { icon: 'dropletOff', title: 'We Stop the Source First', text: 'Licensed plumbers shut off and repair the failed line, fitting or water heater before any drying starts.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what got wet, what can be dried and what has to come out, and you approve one flat price before work starts.' },
+      { icon: 'gauge', title: 'Dried to Measured Readings', text: 'We take moisture readings every day and pull the equipment only when the structure reads dry, with the record kept for your insurer.' },
+    ],
+  },
   related: [
     { label: 'Water Damage Restoration (overview)', href: '/services/water-damage-restoration' },
     { label: 'Emergency Water Extraction', href: '/services/emergency-water-extraction' },
