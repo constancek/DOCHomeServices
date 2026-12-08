@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import LocationServicePage, { type ServiceLocationConfig } from '@/components/LocationServicePage';
 import { getLocation, getNearby, locations } from '@/content/locations';
@@ -8,13 +9,14 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'landscape-lighting',
   serviceName: 'Landscape Lighting Installation',
+  localHeadingName: 'Landscape Lighting Installation',
   eyebrow: 'Lighting',
   hubLabel: 'Landscape Lighting',
   parentCrumb: { label: 'Outdoor Lighting', href: '/services/outdoor-lighting' },
   businessType: 'Electrician',
   schemaServiceType: 'Landscape Lighting Installation',
   ctaLine: 'Want to light up your {neighborhood} landscape? Call today',
-  heroImage: '/services/landscape-hero.jpg',
+  heroImage: '/services/landscape-hero.webp',
   introHeading: 'Landscape Lighting Installation in {neighborhood}',
   introParagraphs: [
     'A well-designed landscape lighting system changes how a {neighborhood} property looks after sunset — safer paths, highlighted trees and stonework, and a warmer feel without glare. {brand} designs and installs custom low-voltage and line-voltage lighting for homeowners across {place}, with weather-rated fixtures and safe electrical connections.',
@@ -41,7 +43,7 @@ const config: ServiceLocationConfig = {
     { slug: 'holiday-lighting', title: 'Holiday Lighting' },
     { slug: 'hot-tub-wiring', title: 'Hot Tub Wiring' },
   ],
-  band1Image: '/services/landscape-benefits.jpg',
+  band1Image: '/services/landscape-benefits.webp',
   band1Heading: 'Signs It Is Time for Landscape Lighting in {neighborhood}',
   commonSituations: [
     'Dark paths, driveways, or stairs that are a trip hazard',
@@ -53,7 +55,7 @@ const config: ServiceLocationConfig = {
     'Stonework or architectural features worth highlighting',
   ],
   trustedBanner: 'Your Local & Trusted Landscape Lighting Pros in {neighborhood}',
-  band2Image: '/services/landscape-lighting.jpg',
+  band2Image: '/services/landscape-lighting.webp',
   band2Heading: 'Our Landscape Lighting Process in {neighborhood}',
   band2Paragraphs: [
     'We start with an on-site walk-through, plan a layout that fits how you use the yard, and explain the flat-rate price before any work begins.',
@@ -66,12 +68,7 @@ const config: ServiceLocationConfig = {
     { title: 'Energy-Efficient LED Systems', body: 'Modern LED fixtures use far less power and last much longer than older bulbs, which matters on a system that runs every night. We install efficient LED landscape lighting so {neighborhood} homeowners get steady, lasting brightness with lower running costs.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
-  whyUs: [
-    { icon: 'shield', title: 'Licensed Oversight', text: 'Every system installed and inspected under licensed electrician oversight.' },
-    { icon: 'check', title: 'Code-Compliant Work', text: 'Safe wiring, proper spacing, and balanced design that meets code.' },
-    { icon: 'badge', title: 'Durable Fixtures', text: 'Weather-rated, energy-efficient fixtures built for long-term outdoor use.' },
-    { icon: 'house', title: 'Custom Design', text: 'Layered layouts tailored to how you use your property.' },
-  ],
+  whyParagraph: 'A licensed electrician oversees and inspects every landscape lighting system we put in around {neighborhood}. The wiring meets code, the fixtures are weather-rated for long-term outdoor use, and the layout follows how you actually use the yard after dark.',
   proofQuote:
     'They lit the front walk and uplit the big maples, then ran path lights along the drive. No glare, no dark stretches, and the wiring is completely hidden. It has run through two winters without a problem.',
   sharedFaqs: [
@@ -81,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Why hire professional landscape lighting installers?', a: 'Professional installers ensure safe wiring, proper spacing, and balanced design that performs reliably.' },
     { q: 'Is landscape lighting weather-resistant?', a: 'Yes. Outdoor lighting systems use weather-rated components designed to withstand moisture and seasonal conditions.' },
   ],
+  steps: {
+    heading: 'What to Expect From Landscape Lighting Installation in {neighborhood}',
+    items: [
+      { icon: 'pencilRuler', title: 'We Walk the Yard and Plan the Layout', text: 'Which trees, paths and walls to light, where the transformer goes and how far the cable runs.' },
+      { icon: 'fileDollar', title: 'You Approve the Price', text: 'What the layout needs, and a flat-rate price before any trenching.' },
+      { icon: 'bulb', title: 'Installed, Wired and Tested', text: 'Sealed connections on direct-burial cable, then every fixture tested for even light.' },
+    ],
+  },
   related: [
     { label: 'Landscape Lighting (overview)', href: '/services/landscape-lighting' },
     { label: 'Outdoor Lighting', href: '/services/outdoor-lighting' },
@@ -103,15 +108,15 @@ export async function generateMetadata({
   const loc = getLocation(location);
   if (!loc) return {};
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
-  return {
-    title: `Landscape Lighting Installation in ${loc.neighborhood}, ${loc.state} | ${site.name}`,
+  return withSocial({
+    title: `Landscape Lighting Installation in ${loc.neighborhood}, ${loc.state}`,
     description: `Landscape lighting installation in ${place} — custom, energy-efficient low-voltage systems installed by licensed electricians for safety and curb appeal. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/landscape-lighting/${loc.slug}` },
     openGraph: {
       title: `Landscape Lighting Installation in ${place} | ${site.name}`,
       description: `Licensed landscape lighting installation serving ${place} and nearby areas.`,
     },
-  };
+  });
 }
 
 export default async function LandscapeLightingLocationPage({

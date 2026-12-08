@@ -3,14 +3,16 @@ import { site } from '@/content/site';
 import { services } from '@/content/services';
 import { servicePages } from '@/content/servicePages';
 import { companyPages } from '@/content/companyPages';
-import { locations, DEPLOYED_LOCATION_SLUGS } from '@/content/locations';
+import { locations } from '@/content/locations';
+import { emergencyPlumbingCopy } from '@/content/location-copy/emergency-plumbing';
 import { acRepairCopy } from '@/content/location-copy/ac-repair';
 import { furnaceRepairCopy } from '@/content/location-copy/furnace-repair';
 import { waterHeaterRepairCopy } from '@/content/location-copy/water-heater-repair';
 import { drainCleaningCopy } from '@/content/location-copy/drain-cleaning';
 import { acInstallationCopy } from '@/content/location-copy/ac-installation-replacement';
 import { heatPumpsCopy } from '@/content/location-copy/heat-pumps';
-import { leakRepairCopy } from '@/content/location-copy/leak-repair';
+import { boilersCopy } from '@/content/location-copy/boilers';
+import { leakDetectionRepairCopy } from '@/content/location-copy/leak-detection-repair';
 import { sewerRepairCopy } from '@/content/location-copy/sewer-repair-replacement';
 import { furnaceInstallationCopy } from '@/content/location-copy/furnace-installation-replacement';
 import { acMaintenanceCopy } from '@/content/location-copy/ac-maintenance';
@@ -23,7 +25,6 @@ import { waterHeaterInstallationCopy } from '@/content/location-copy/water-heate
 import { waterHeaterMaintenanceCopy } from '@/content/location-copy/water-heater-maintenance';
 import { tanklessCopy } from '@/content/location-copy/tankless-water-heater';
 import { waterQualityCopy } from '@/content/location-copy/water-quality';
-import { miniSplitsCopy } from '@/content/location-copy/mini-splits';
 import { miniSplitInstallationCopy } from '@/content/location-copy/mini-split-installation';
 import { miniSplitRepairCopy } from '@/content/location-copy/mini-split-repair';
 import { indoorAirQualityCopy } from '@/content/location-copy/indoor-air-quality';
@@ -47,20 +48,34 @@ import { ledLightingCopy } from '@/content/location-copy/led-lighting';
 import { garageLightingCopy } from '@/content/location-copy/garage-lighting';
 import { basementLightingCopy } from '@/content/location-copy/basement-lighting';
 import { lightingFixtureCopy } from '@/content/location-copy/lighting-fixture-installation';
-import { leakDetectionCopy } from '@/content/location-copy/leak-detection';
 import { garbageDisposalsCopy } from '@/content/location-copy/garbage-disposals';
 import { gasLineCopy } from '@/content/location-copy/gas-line-repair-replacement';
 import { pipeRepairCopy } from '@/content/location-copy/pipe-repair-replacement';
 import { wholeHouseRepipingCopy } from '@/content/location-copy/whole-house-repiping';
+import { waterDamageRestorationCopy } from '@/content/location-copy/water-damage-restoration';
+import { afterFloodPlumbingCopy } from '@/content/location-copy/after-flood-plumbing';
+import { sewerBackupRepairCopy } from '@/content/location-copy/sewer-backup-repair';
+import { basementFloodPlumbingCopy } from '@/content/location-copy/basement-flood-plumbing';
+import { emergencyWaterExtractionCopy } from '@/content/location-copy/emergency-water-extraction';
+import { structuralDryingCopy } from '@/content/location-copy/structural-drying';
+import { moldPreventionRemediationCopy } from '@/content/location-copy/mold-prevention-remediation';
+import { stormElectricityOutageCopy } from '@/content/location-copy/storm-electricity-outage';
+import { electricityDisconnectionCopy } from '@/content/location-copy/electricity-disconnection';
+import { gasServiceDisconnectionCopy } from '@/content/location-copy/gas-service-disconnection';
 import { successStories } from '@/content/successStories';
 import { posts } from '@/content/posts';
 
 export const dynamic = 'force-static';
 
+// Last time the shared page templates changed (titles, headings, offers), used as
+// <lastmod> for every non-blog URL. Bump it only when page content actually
+// changes; Google ignores lastmod values that move on every deploy.
+const PAGES_LAST_UPDATED = '2026-10-06';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = site.url.replace(/\/$/, '');
 
-  const staticRoutes = ['', '/services', '/blog', '/areas', '/specials', '/free-estimate', '/comfort-club', '/heat-pump-incentives', '/about', '/careers', '/financing', '/difference', '/customer-success-stories', '/reviews', '/referrals', '/university', '/faq'].map((path) => ({
+  const staticRoutes = ['', '/services', '/blog', '/areas', '/specials', '/request-estimate', '/comfort-club', '/heat-pump-incentives', '/about', '/careers', '/financing', '/customer-success-stories', '/video-testimonials', '/reviews', '/referrals', '/university', '/faq'].map((path) => ({
     url: `${base}${path}/`,
     changeFrequency: 'weekly' as const,
     priority: path === '' ? 1 : 0.8,
@@ -85,7 +100,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const locationRoutes = locations
-    .filter((l) => DEPLOYED_LOCATION_SLUGS.includes(l.slug))
+    .filter((l) => emergencyPlumbingCopy[l.slug])
     .map((l) => ({
       url: `${base}/services/emergency-plumbing/${l.slug}/`,
       changeFrequency: 'monthly' as const,
@@ -132,6 +147,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
+  const boilersLocationRoutes = locations
+    .filter((l) => boilersCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/boilers/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
   const heatPumpsLocationRoutes = locations
     .filter((l) => heatPumpsCopy[l.slug])
     .map((l) => ({
@@ -140,10 +163,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
-  const leakRepairLocationRoutes = locations
-    .filter((l) => leakRepairCopy[l.slug])
+  const leakDetectionRepairLocationRoutes = locations
+    .filter((l) => leakDetectionRepairCopy[l.slug])
     .map((l) => ({
-      url: `${base}/services/leak-repair/${l.slug}/`,
+      url: `${base}/services/leak-detection-repair/${l.slug}/`,
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     }));
@@ -240,14 +263,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((l) => waterQualityCopy[l.slug])
     .map((l) => ({
       url: `${base}/services/water-quality/${l.slug}/`,
-      changeFrequency: 'monthly' as const,
-      priority: 0.6,
-    }));
-
-  const miniSplitsLocationRoutes = locations
-    .filter((l) => miniSplitsCopy[l.slug])
-    .map((l) => ({
-      url: `${base}/services/mini-splits/${l.slug}/`,
       changeFrequency: 'monthly' as const,
       priority: 0.6,
     }));
@@ -436,14 +451,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
-  const leakDetectionLocationRoutes = locations
-    .filter((l) => leakDetectionCopy[l.slug])
-    .map((l) => ({
-      url: `${base}/services/leak-detection/${l.slug}/`,
-      changeFrequency: 'monthly' as const,
-      priority: 0.6,
-    }));
-
   const garbageDisposalsLocationRoutes = locations
     .filter((l) => garbageDisposalsCopy[l.slug])
     .map((l) => ({
@@ -476,6 +483,86 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
+  const waterDamageRestorationLocationRoutes = locations
+    .filter((l) => waterDamageRestorationCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/water-damage-restoration/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const afterFloodPlumbingLocationRoutes = locations
+    .filter((l) => afterFloodPlumbingCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/after-flood-plumbing/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const sewerBackupRepairLocationRoutes = locations
+    .filter((l) => sewerBackupRepairCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/sewer-backup-repair/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const basementFloodPlumbingLocationRoutes = locations
+    .filter((l) => basementFloodPlumbingCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/basement-flood-plumbing/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const emergencyWaterExtractionLocationRoutes = locations
+    .filter((l) => emergencyWaterExtractionCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/emergency-water-extraction/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const structuralDryingLocationRoutes = locations
+    .filter((l) => structuralDryingCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/structural-drying/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const moldPreventionRemediationLocationRoutes = locations
+    .filter((l) => moldPreventionRemediationCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/mold-prevention-remediation/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const stormElectricityOutageLocationRoutes = locations
+    .filter((l) => stormElectricityOutageCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/storm-electricity-outage/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const electricityDisconnectionLocationRoutes = locations
+    .filter((l) => electricityDisconnectionCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/electricity-disconnection/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
+  const gasServiceDisconnectionLocationRoutes = locations
+    .filter((l) => gasServiceDisconnectionCopy[l.slug])
+    .map((l) => ({
+      url: `${base}/services/gas-service-disconnection/${l.slug}/`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    }));
+
   const successStoryRoutes = successStories.map((s) => ({
     url: `${base}/customer-success-stories/${s.slug}/`,
     changeFrequency: 'monthly' as const,
@@ -484,10 +571,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const postRoutes = posts.map((p) => ({
     url: `${base}/${p.slug}/`,
-    lastModified: p.date,
+    lastModified: p.dateModified ?? p.date,
     changeFrequency: 'monthly' as const,
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...serviceRoutes, ...subServiceRoutes, ...companyRoutes, ...locationRoutes, ...acRepairLocationRoutes, ...furnaceRepairLocationRoutes, ...waterHeaterRepairLocationRoutes, ...drainCleaningLocationRoutes, ...acInstallationLocationRoutes, ...heatPumpsLocationRoutes, ...leakRepairLocationRoutes, ...sewerRepairLocationRoutes, ...furnaceInstallationLocationRoutes, ...acMaintenanceLocationRoutes, ...furnaceMaintenanceLocationRoutes, ...plumbingRepairLocationRoutes, ...plumbingInstallationLocationRoutes, ...faucetLocationRoutes, ...sumpPumpsLocationRoutes, ...waterHeaterInstallationLocationRoutes, ...waterHeaterMaintenanceLocationRoutes, ...tanklessLocationRoutes, ...waterQualityLocationRoutes, ...miniSplitsLocationRoutes, ...miniSplitInstallationLocationRoutes, ...miniSplitRepairLocationRoutes, ...indoorAirQualityLocationRoutes, ...panelReplacementLocationRoutes, ...switchesOutletsLocationRoutes, ...mastRepairLocationRoutes, ...evChargersLocationRoutes, ...ceilingFanLocationRoutes, ...exhaustFanLocationRoutes, ...surgeProtectorLocationRoutes, ...homeRewiringLocationRoutes, ...electricalInspectionsLocationRoutes, ...hotTubWiringLocationRoutes, ...outdoorLightingLocationRoutes, ...indoorLightingLocationRoutes, ...landscapeLightingLocationRoutes, ...patioLightingLocationRoutes, ...holidayLightingLocationRoutes, ...recessedLightingLocationRoutes, ...ledLightingLocationRoutes, ...garageLightingLocationRoutes, ...basementLightingLocationRoutes, ...lightingFixtureLocationRoutes, ...leakDetectionLocationRoutes, ...garbageDisposalsLocationRoutes, ...gasLineLocationRoutes, ...pipeRepairLocationRoutes, ...wholeHouseRepipingLocationRoutes, ...successStoryRoutes, ...postRoutes];
+  const routes: MetadataRoute.Sitemap = [...staticRoutes, ...serviceRoutes, ...subServiceRoutes, ...companyRoutes, ...locationRoutes, ...acRepairLocationRoutes, ...furnaceRepairLocationRoutes, ...waterHeaterRepairLocationRoutes, ...drainCleaningLocationRoutes, ...acInstallationLocationRoutes, ...heatPumpsLocationRoutes, ...boilersLocationRoutes, ...leakDetectionRepairLocationRoutes, ...sewerRepairLocationRoutes, ...furnaceInstallationLocationRoutes, ...acMaintenanceLocationRoutes, ...furnaceMaintenanceLocationRoutes, ...plumbingRepairLocationRoutes, ...plumbingInstallationLocationRoutes, ...faucetLocationRoutes, ...sumpPumpsLocationRoutes, ...waterHeaterInstallationLocationRoutes, ...waterHeaterMaintenanceLocationRoutes, ...tanklessLocationRoutes, ...waterQualityLocationRoutes, ...miniSplitInstallationLocationRoutes, ...miniSplitRepairLocationRoutes, ...indoorAirQualityLocationRoutes, ...panelReplacementLocationRoutes, ...switchesOutletsLocationRoutes, ...mastRepairLocationRoutes, ...evChargersLocationRoutes, ...ceilingFanLocationRoutes, ...exhaustFanLocationRoutes, ...surgeProtectorLocationRoutes, ...homeRewiringLocationRoutes, ...electricalInspectionsLocationRoutes, ...hotTubWiringLocationRoutes, ...outdoorLightingLocationRoutes, ...indoorLightingLocationRoutes, ...landscapeLightingLocationRoutes, ...patioLightingLocationRoutes, ...holidayLightingLocationRoutes, ...recessedLightingLocationRoutes, ...ledLightingLocationRoutes, ...garageLightingLocationRoutes, ...basementLightingLocationRoutes, ...lightingFixtureLocationRoutes, ...garbageDisposalsLocationRoutes, ...gasLineLocationRoutes, ...pipeRepairLocationRoutes, ...wholeHouseRepipingLocationRoutes, ...waterDamageRestorationLocationRoutes, ...afterFloodPlumbingLocationRoutes, ...sewerBackupRepairLocationRoutes, ...basementFloodPlumbingLocationRoutes, ...emergencyWaterExtractionLocationRoutes, ...structuralDryingLocationRoutes, ...moldPreventionRemediationLocationRoutes, ...stormElectricityOutageLocationRoutes, ...electricityDisconnectionLocationRoutes, ...gasServiceDisconnectionLocationRoutes, ...successStoryRoutes, ...postRoutes];
+
+  return routes.map((r) => ({ ...r, lastModified: r.lastModified ?? PAGES_LAST_UPDATED }));
 }

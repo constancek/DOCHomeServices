@@ -1,0 +1,160 @@
+// Checks every one-format town file in this folder against page-format.md and
+// the Emergency Plumbing section of location-writer-pack.md.
+// Run from ./frontend:  node content/location-copy/emergency-plumbing-pilot/check.mjs [slug ...]
+// Exit code 1 if any checked town fails. Costs no tokens: run it instead of
+// asking an agent to check its own work.
+// Uniqueness is measured against every other emergency plumbing page AND every
+// Plumbing Repair, Whole-House Repiping, Pipe Repair, Sewer Repair, Sewer Backup Repair, Drain
+// Cleaning, Water Heater Repair, Water Heater Installation, Water Heater
+// Maintenance and Tankless Water Heater page, including the same town's, with
+// the unrounded score (64.6% fails).
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { strings, shingles, loadDir, otherPhrases } from './phrase-cache.mjs';
+
+const dir = path.dirname(fileURLToPath(import.meta.url));
+const SAME_SUBJECT = ['plumbing-repair-pilot', 'whole-house-repiping-pilot', 'pipe-repair-replacement-pilot', 'sewer-repair-replacement-pilot', 'sewer-backup-repair-pilot', 'drain-cleaning-pilot', 'water-heater-repair-pilot', 'water-heater-installation-pilot', 'water-heater-maintenance-pilot', 'tankless-water-heater-pilot'];
+const SERVICE_WORD = /\bEmergenc|\bPlumbing\b/; // every heading must name the service
+
+// City of Cincinnati neighborhoods (_shared.md). With Montgomery (its facts
+// file), the only towns where Greater Cincinnati Water Works is confirmed, so
+// the only pages that may use the master page's hardness figure.
+const CITY = new Set(`sedamsville sayler-park riverside east-price-hill west-price-hill lower-price-hill over-the-rhine downtown west-end
+mount-adams mount-auburn clifton corryville northside college-hill walnut-hills east-walnut-hills avondale hyde-park oakley
+mount-lookout columbia-tusculum mount-washington madisonville pleasant-ridge westwood pendleton queensgate cuf camp-washington
+south-fairmount east-end north-fairmount evanston south-cumminsville english-woods north-avondale millvale paddock-hills
+spring-grove-village linwood bond-hill villages-of-roll-hill east-westwood western-hills california carthage winton-hills
+roselawn mount-airy hartwell kennedy-heights`.split(/\s+/).filter(Boolean));
+const HARDNESS_OK = new Set();
+const HARDNESS = /\bhardness\b|\bhard water\b|mg\/L|mineral (scale|buildup)/gi;
+
+// Plumbing, fixture, chemical and store brands. Case-sensitive on purpose.
+const BRANDS = /\b(Drano|Liquid[- ]Plumr|Liquid[- ]Plumber|Roto-?Rooter|Mr\.? Rooter|Rooter-?Man|Zep|RIDGID|Ridgid|InSinkErator|Moen|Kohler|Delta|Pfister|Gerber|Fluidmaster|Korky|American Standard|Charlotte Pipe|Uponor|Wirsbo|Viega|SharkBite|Sharkbite|Mueller|NIBCO|Nibco|Zurn|Apollo|Watts|Home Depot|Lowe’?s|Menards|Ace Hardware|Rheem|A\. ?O\. Smith|Bradford White|Carrier|Trane|Lennox|Benjamin Franklin|Mr\.? Handyman)\b/;
+// Plumbing repair (location-writer-pack.md): no pipe sizes, footage, pressures
+// or flow figures; "tens of thousands of gallons" is the only gallons line; no
+// trenchless or lining; no lead pipe claims; no permit office; no historic
+// districts; no lifespans (the Pipe Repair page's claim).
+const SERVICE_BANNED = /\b\d+[- ]?(foot|feet|ft|inch|inches)\b|\b\d+ ?"|\b(one|two|three|four|five|six|eight|ten|twelve|fifty|a hundred)[- ](foot|feet|inch|inches)\b|\bpsi\b|\bgpm\b|(?<!hundreds of )\bgallons?\b|trenchless|\bCIPP\b|pipe (bursting|lining)|\blead (pipes?|service lines?|lines?|solder|plumbing)\b|\bleaded\b|Public Health|Inspection Bureau|Buildings (&|and) Inspections|permit (office|desk|counter|fee)|historic (district|designation|review)|\bEnergy Star\b|\bwater ?sense\b/i;
+// Shares, not counts: "nearly nine in ten houses", never "312 of 400 homes".
+const COUNT_PAIR = /\b\d[\d,]* (of|out of) (the |every |all )?\d[\d,]*\b/;
+const BANNED = /—|–|!|7-day|seven-day|\(513\)|586-5107|\bcall now\b|\bcall today\b|8 ?am|8 ?pm|24\/7|around the clock|day or night|midnight|\$\d|\bACS\b|\btracts?\b|block group|survey data|birth ?year|birthday|\b\d+-point\b|\bpoint inspection\b|\bAFUE\b|\bSEER2?\b|\bMERV\b|radon|\d+ ?%|\d+ ?percent|\bR-?22\b|\bR-?410A?\b|\bFreon\b|\btons?\b|\bBTUs?\b|warrant(y|ies)|adds? years|extra years|years longer|\b\d+ to \d+ years|pays? (back|for itself)|lasts? (about |up to |around )?\d+|\b\d+ ?degrees|°|\b\d+[- ]?(to \d+[- ]?)?(months?|weeks?|days?(?! a week))\b|\b\d+ ?(to \d+ ?)?(minutes?|mins?|hours?)\b|\b(two|three|four|five|six|seven|eight|ten|ninety|forty|thirty|48|forty-eight) (minutes|hours|days(?! a week))\b|half an hour|\bfinanc|\blow rates?\b|\binterest\b|\bAPR\b|0 ?%|no money down|monthly payments?|maintenance plans?|\brebates?\b|tax credits?|\bunlock|\bleverage|seamless|world-class|cutting-edge|game-changer|\belevate|\bempower|\bdelve|\bnavigat|\blandscape\b|\brealm\b|\brobust\b|\bcrucial\b|\bvital\b|\bpivotal\b|\bessential\b|peace of mind|rest assured|look no further|when it comes to|important to note|a wide range of|got you covered/i;
+const NOT_HIRE = /(don’t|don't|do not|won’t|won't|will not|may not|might not|never) (even |really |actually )?need (us|a plumber|a pro|professional|a repair)|probably (don’t|don't|do not) need|no need (for us|to call|for a plumber)|(skip|save) (yourself )?(the|a) (call|visit|trip)|(handle|do|fix|try) (this|that|it|these) yourself|before (you )?call(ing)? us|not (a job )?for us|nothing (we|a plumber) can do|(reasonable|fair|easy|simple) DIY|DIY job|do it yourself|call (us|someone) when|yours to do|(can|could) (do|fix|handle) (it |this |that )?yourself|without us\b|plenty of (homeowners|people|owners)|handle (it |this |that )?(on their own|themselves)|weekend (job|project)|needs? no plumber|no plumber (needed|required)|(don’t|don't|do not) need one\b|(doesn’t|doesn't|does not) need (us|a plumber|a pro)|some (people|homeowners|owners) (do|handle)|(it|this|that) can wait|(not|isn’t|isn't) (a |really a |really an )?(real |true )?emergency/i; // the owner wants no "when not to hire us" content on service and location pages
+const INSURANCE = /\binsur(ance|er|ers)\b/i;
+const UNIQUE_MIN = 65; // % of this town's copy (5-word phrases) not found in any other page counted above
+
+// Words allowed straight after the town name. Anything else (a noun such as
+// "homes", "calls", "subdivisions", "pipes") means the town is being used as
+// an adjective: write "homes in Hebron", not "Hebron homes".
+const AFTER_TOWN = new Set(`and or but nor so yet than then if when while where which that who whose because since as
+is are was were be been being has have had does do did can could will would should may might must
+sits sit sat lies lie runs run ran gets get got keeps keep stays stay sees see saw means mean needs need tends tend
+includes include holds hold rents rent heats heat uses use leans lean has still also itself too alone
+at in on of for from to with by near into onto through across around along between under over up down off out
+about after before until unless beyond past inside outside within without toward towards against per via
+alike a an date dates feels feel fix fixes usually often take takes call calls`.split(/\s+/).filter(Boolean));
+
+const words = t => t.trim().split(/\s+/).filter(Boolean).length;
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+const towns = loadDir(dir);
+const otherShingles = new Set([...otherPhrases(SAME_SUBJECT.map(d => [d, path.join(dir, '..', d)]), 'plumbing-repair').values()].flatMap(s => [...s]));
+// How many of this folder's towns use each phrase, counted once per town, so a
+// phrase is shared with another town when more than one town uses it.
+const townShingles = Object.fromEntries(Object.entries(towns).map(([s, x]) => [s, strings(x).flatMap(shingles)]));
+const townCount = new Map();
+for (const arr of Object.values(townShingles)) for (const x of new Set(arr)) townCount.set(x, (townCount.get(x) || 0) + 1);
+const only = process.argv.slice(2);
+let failed = 0;
+for (const [slug, c] of Object.entries(towns)) {
+  if (only.length && !only.includes(slug)) continue;
+  const o = c.overrides ?? {}; const errs = [];
+  const range = (label, t, lo, hi) => { const n = words(t ?? ''); if (n < lo || n > hi) errs.push(`${label} ${n}w (want ${lo}-${hi})`); };
+  range('localParagraph', c.localParagraph, 70, 120);
+  range('emergencyParagraph', c.emergencyParagraph, 45, 85);
+  range('whyParagraph', o.whyParagraph, 30, 55);
+  if ((o.commonSituations ?? []).length !== 4) errs.push(`commonSituations ${(o.commonSituations ?? []).length} (want 4)`);
+  const ps = o.proseSections ?? [];
+  if (ps.length !== 3) errs.push(`proseSections ${ps.length} (want 3)`);
+  if (ps[0]) range('proseSections[0] (burst pipes)', ps[0].body, 85, 150);
+  if (ps[1]) range('proseSections[1] (sewer, drain and water heater emergencies)', ps[1].body, 85, 150);
+  if (ps[2]) range('proseSections[2] (before the plumber arrives)', ps[2].body, 60, 110);
+  if (ps[0] && !/^Burst Pipes and Emergency Plumbing Repair in .+$/.test(ps[0].title)) errs.push(`proseSections[0] title should be "Burst Pipes and Emergency Plumbing Repair in [Town]"`);
+  if (ps[1] && !/^Sewer Backups, Water Heaters and Other Plumbing Emergencies in .+$/.test(ps[1].title)) errs.push(`proseSections[1] title should be "Sewer Backups, Water Heaters and Other Plumbing Emergencies in [Town]"`);
+  if (ps[2] && !/^What to Do Before the Emergency Plumber Arrives in .+$/.test(ps[2].title)) errs.push(`proseSections[2] title should be "What to Do Before the Emergency Plumber Arrives in [Town]"`);
+  const b1 = (o.band1Heading ?? '').match(/^Common Plumbing Emergencies in (.+)$/);
+  if (!b1) errs.push(`band1Heading should be "Common Plumbing Emergencies in [Town]"`);
+  if (!/^Why .+ in .+ Call Us for Emergency Plumbing$/.test(o.whyTitle ?? '')) errs.push(`whyTitle should be "Why Homeowners in [Town] Call Us for Emergency Plumbing" ("Residents", "Homeowners and Landlords" etc. allowed)`);
+  if (![2, 3].includes((c.localFaqs ?? []).length)) errs.push(`localFaqs ${(c.localFaqs ?? []).length} (want 2 or 3)`);
+  if ((o.sharedFaqs ?? []).length !== 3) errs.push(`sharedFaqs ${(o.sharedFaqs ?? []).length} (want 3)`);
+  const faqs = [...(c.localFaqs ?? []), ...(o.sharedFaqs ?? [])];
+  faqs.forEach((f, i) => range(`faq[${i}] answer`, f.a, 35, 80));
+  for (const h of [o.band1Heading, o.whyTitle, ...ps.map(p => p.title)]) if (h && !SERVICE_WORD.test(h)) errs.push(`heading lacks service: "${h}"`);
+
+  // Questions: only FAQ questions may contain "?", and each must be a full
+  // question of 4+ words.
+  faqs.forEach((f, i) => { if (!/\?$/.test(f.q ?? '') || words(f.q ?? '') < 4) errs.push(`faq[${i}] question should be a full question of 4+ words: "${f.q}"`); });
+  const faqQs = new Set(faqs.map(f => f.q));
+  for (const s of strings(c)) {
+    if (faqQs.has(s)) continue;
+    const m = s.match(/(?:^|[.!?:;]\s+|\s)([^.!?:;]{0,60}\?)/);
+    if (m) errs.push(`question in body copy (no rhetorical questions or fragments): "${m[1].trim()}" in "${s.slice(0, 50)}..."`);
+  }
+
+  // Town name used as an adjective before any noun ("Hebron homes").
+  if (b1) {
+    const town = b1[1].replace(/^the /, '');
+    const re = new RegExp(`\\b${esc(town)} ([a-z][a-z’'-]*)`, 'g');
+    for (const s of strings(c)) {
+      for (const m of s.matchAll(re)) if (!AFTER_TOWN.has(m[1])) errs.push(`town as adjective: "${town} ${m[1]}" in "${s.slice(0, 50)}..." (write "${m[1]} in ${town}")`);
+    }
+  }
+
+  // Label-and-colon openers read like a checklist, not a person.
+  for (const s of strings(c)) {
+    for (const m of s.matchAll(/(?:^|[.;!?]\s+)([A-Z][A-Za-z’']*(?: [A-Za-z0-9’'.%-]+){0,4}):\s/g)) errs.push(`label-and-colon opener (write a full sentence): "${m[1]}:" in "${s.slice(0, 50)}..."`);
+  }
+
+  for (const s of strings(c)) {
+    for (const re of [BANNED, BRANDS, SERVICE_BANNED, COUNT_PAIR, NOT_HIRE]) for (const m of s.matchAll(new RegExp(re.source, re.flags + 'g'))) errs.push(`banned text: "${m[0]}" in "${s.slice(0, 50)}..."`);
+  }
+
+  // Numbers: at most 3 figures in the localParagraph (advice, not a data sheet).
+  const figs = (c.localParagraph ?? '').match(/\d[\d,.]*/g) || [];
+  if (figs.length > 3) errs.push(`localParagraph has ${figs.length} figures (${figs.join(', ')}); keep it to 3 at most`);
+
+  const all = strings(c).join(' ');
+  const hard = all.match(HARDNESS) || [];
+  if (hard.length && !HARDNESS_OK.has(slug)) errs.push(`water hardness mentioned ("${hard[0]}"); allowed only where Greater Cincinnati Water Works is confirmed (City of Cincinnati neighborhoods, Montgomery)`);
+  const mgl = (all.match(/mg\/L/g) || []).length;
+  if (mgl > 1) errs.push(`hardness figure used ${mgl} times (once per page)`);
+  if (INSURANCE.test(all)) errs.push('insurance comes up (leave it out of emergency plumbing pages)');
+  if (/\bMSD\b|Metropolitan Sewer/.test(all)) errs.push('MSD comes up (leave it out of emergency plumbing pages)');
+  const permit = strings(c).filter(s => /\bpermits?\b/i.test(s)).length;
+  if (permit > 1) errs.push(`permits come up in ${permit} places (once per page at most)`);
+  const mold = strings(c).filter(s => /\bmold|\bmildew/i.test(s)).length;
+  if (mold > 1) errs.push(`mold comes up in ${mold} places (once per page)`);
+  const gallons = (all.match(/\bgallons?\b/gi) || []).length;
+  if (gallons > 1) errs.push(`gallons come up ${gallons} times ("hundreds of gallons", once per page)`);
+  const freeze = (all.match(/\b100\b/g) || []).length;
+  if (freeze > 1) errs.push(`the 100 freezing nights figure used ${freeze} times (once per page)`);
+  if (/\b23\b|October 25/.test(all)) errs.push('use the master page’s cold figure (about 100 freezing nights a year, NOAA), not 23°F or October 25');
+  const gas = strings(c).filter(s => /\bsmell (of )?gas|gas smell/i.test(s)).length;
+  if (gas > 1) errs.push(`the gas-smell safety line comes up in ${gas} places (once per page)`);
+  const dollars = (all.match(/thousands of dollars/gi) || []).length;
+  if (dollars > 1) errs.push(`"thousands of dollars" used ${dollars} times (once per page)`);
+  const sump = strings(c).filter(s => /\bsump/i.test(s)).length;
+  if (sump > 1) errs.push(`sump pumps come up in ${sump} places (one passing mention at most)`);
+  const orc = (all.match(/\b5321\b/g) || []).length;
+  if (orc > 1) errs.push(`ORC 5321.04 cited ${orc} times (once per page)`);
+  if (orc && /\bKY\b|Kentucky|\bIN\b|Indiana/.test(fs.readFileSync(path.join(dir, '..', '..', 'town-facts', `${slug}.md`), 'utf8').split('\n')[0])) errs.push(`ORC 5321.04 cited on a page outside Ohio`);
+
+  const mine = townShingles[slug];
+  // Unrounded comparison, so a 64.6% page can't pass as "65%".
+  const raw = mine.length ? 100 * mine.filter(x => townCount.get(x) < 2 && !otherShingles.has(x)).length / mine.length : 0;
+  if (raw < UNIQUE_MIN) errs.push(`copy uniqueness ${raw.toFixed(1)}% (want ${UNIQUE_MIN}%+, against emergency plumbing, Plumbing Repair, Repiping, Pipe Repair, Sewer Repair, Sewer Backup Repair, Drain Cleaning and the four water heater services' pages)`);
+  console.log(`${errs.length ? 'FAIL' : 'PASS'}  ${slug.padEnd(20)} unique ${raw.toFixed(1)}%${errs.length ? '\n      ' + errs.join('\n      ') : ''}`);
+  if (errs.length) failed++;
+}
+console.log(`\n${Object.keys(towns).length} one-format towns checked, ${failed} failing`);
+process.exit(failed ? 1 : 0);

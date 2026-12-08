@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import LocationServicePage, { type ServiceLocationConfig } from '@/components/LocationServicePage';
 import { getLocation, getNearby, locations } from '@/content/locations';
@@ -8,13 +9,14 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'water-quality',
   serviceName: 'Water Quality',
+  localHeadingName: 'Water Quality',
   eyebrow: 'Plumbing',
   hubLabel: 'Water Quality',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
   businessType: 'Plumber',
   schemaServiceType: 'Water Quality & Filtration',
   ctaLine: 'Water quality concerns in {neighborhood}? Call to schedule a test',
-  heroImage: '/services/wq-hero.jpg',
+  heroImage: '/services/wq-hero.webp',
   introHeading: 'Water Quality Services in {neighborhood}',
   introParagraphs: [
     'Bad taste, hard-water buildup, or staining? {brand} tests your water and installs whole-house filtration and softeners for homeowners in {place} — cleaner, better-tasting water at every tap, not just the kitchen sink.',
@@ -39,9 +41,9 @@ const config: ServiceLocationConfig = {
     { slug: 'water-heater-installation', title: 'Water Heater Installation' },
     { slug: 'plumbing-repair', title: 'Plumbing Repair' },
     { slug: 'faucet-repair-replacement', title: 'Faucet Repair & Replacement' },
-    { slug: 'leak-repair', title: 'Leak Repair' },
+    { slug: 'leak-detection-repair', title: 'Leak Detection & Repair' },
   ],
-  band1Image: '/services/wq-signs.jpg',
+  band1Image: '/services/wq-signs.webp',
   band1Heading: 'Signs of Poor Water Quality in Your {neighborhood} Home',
   commonSituations: [
     'Unpleasant taste or odor in your tap water',
@@ -53,7 +55,7 @@ const config: ServiceLocationConfig = {
     'Scale shortening the life of your water heater',
   ],
   trustedBanner: 'Your Local & Trusted Water Quality Pros in {neighborhood}',
-  band2Image: '/services/water-quality.jpg',
+  band2Image: '/services/water-quality.webp',
   band2Heading: 'What to Expect From Your Water Service in {neighborhood}',
   band2Paragraphs: [
     'We start by testing your water to see exactly what is in it — hardness, chlorine, sediment, metals — then explain the results and quote a flat rate before any work begins.',
@@ -66,12 +68,7 @@ const config: ServiceLocationConfig = {
     { title: 'Protecting Your Plumbing and Appliances', body: 'Treating the water is one of the cheapest ways to protect everything downstream of it. Less scale means fewer clogs and leaks, a water heater that lasts its full life, and a dishwasher and coffee maker that run the way they should — a real payoff for a {neighborhood} home on hard water.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
-  whyUs: [
-    { icon: 'check', title: 'Whole-House Solutions', text: 'We treat water at the main line so every tap, shower, and appliance benefits.' },
-    { icon: 'badge', title: 'Trusted Brands', text: 'Customized system recommendations using proven, reliable equipment.' },
-    { icon: 'shield', title: 'Licensed & Insured', text: 'Background-checked technicians and careful, code-compliant installation.' },
-    { icon: 'star', title: 'We Test First', text: 'We test your water so you only treat what you actually have — no guesswork.' },
-  ],
+  whyParagraph: 'We test the water in your {neighborhood} home before recommending anything, so you only treat what is actually in it. Systems go in at the main line, which covers every tap and appliance, and licensed technicians install them to code.',
   proofQuote:
     'Hard water was wrecking our fixtures and the coffee always tasted off. They tested the water, installed a softener and a carbon filter, and the difference at every tap was obvious within a day. No pressure, just straight answers.',
   sharedFaqs: [
@@ -81,12 +78,20 @@ const config: ServiceLocationConfig = {
     { q: 'What is the cost of a whole-home water filtration system?', a: 'It varies with the system type and your home’s water, so we test your water and quote a flat rate before installation. Financing is available for larger systems.' },
     { q: 'What are the different types of water filtration systems?', a: 'Common options include sediment filters, carbon filters (for taste and chlorine), reverse-osmosis systems for drinking water, and water softeners or conditioners for hardness. Many homes use a combination, which we tailor to your test results.' },
   ],
+  steps: {
+    heading: 'What to Expect From Your Water Quality Service in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Test Your Water First', text: 'We check hardness, chlorine, sediment and metals at the tap, so the system we recommend matches what is actually in your water.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You see the options and the price for the system that fits your results before anything is installed, and nothing starts without your yes.' },
+      { icon: 'droplet', title: 'Installed at the Main and Tested', text: 'We install the system where the water enters the house, so every tap and appliance is covered, then test the treated water before we leave.' },
+    ],
+  },
   related: [
     { label: 'Water Quality (overview)', href: '/services/water-quality' },
     { label: 'Water Heater Installation', href: '/services/water-heater-installation' },
     { label: 'Plumbing Repair', href: '/services/plumbing-repair' },
     { label: 'Faucet Repair & Replacement', href: '/services/faucet-repair-replacement' },
-    { label: 'Leak Repair', href: '/services/leak-repair' },
+    { label: 'Leak Detection & Repair', href: '/services/leak-detection-repair' },
   ],
 };
 
@@ -103,15 +108,15 @@ export async function generateMetadata({
   const loc = getLocation(location);
   if (!loc) return {};
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
-  return {
-    title: `Water Quality Services in ${loc.neighborhood}, ${loc.state} | ${site.name}`,
+  return withSocial({
+    title: `Water Quality Services in ${loc.neighborhood}, ${loc.state}`,
     description: `Water testing, whole-house filtration, and softeners in ${place} — cleaner, better-tasting water at every tap. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/water-quality/${loc.slug}` },
     openGraph: {
       title: `Water Quality Services in ${place} | ${site.name}`,
       description: `Water testing, filtration, and softeners serving ${place} and nearby areas.`,
     },
-  };
+  });
 }
 
 export default async function WaterQualityLocationPage({

@@ -10,15 +10,15 @@ export default function Footer() {
     <footer className="bg-navy-bar text-brand-100">
       <div className="container-page py-12">
         <div className="grid gap-10 lg:grid-cols-[1.3fr_1fr_1fr]">
-          {/* Brand + newsletter */}
+          {/* Brand */}
           <div>
-            <Link href="/" className="flex items-center gap-2.5">
+            <Link href="/" className="inline-flex flex-col items-start gap-3">
               <img
-                src="/mascot.png"
+                src="/mascot.webp"
                 alt="Degree of Comfort mascot"
-                width={48}
-                height={48}
-                className="h-12 w-12 flex-shrink-0 object-contain"
+                width={112}
+                height={112}
+                className="h-28 w-28 flex-shrink-0 object-contain"
               />
               <span className="leading-none">
                 <span className="block whitespace-nowrap font-logo text-xl font-black tracking-tight text-white">
@@ -30,30 +30,24 @@ export default function Footer() {
               </span>
             </Link>
 
-            <p className="mt-5 text-sm font-bold uppercase tracking-wide text-white">
-              Join our newsletter
-            </p>
-            <form className="mt-2 flex max-w-sm gap-2">
-              <input
-                type="email"
-                placeholder="Email address"
-                aria-label="Email address"
-                className="w-full rounded-full border border-white/20 bg-white/10 px-4 py-2.5 text-sm text-white placeholder:text-brand-300 outline-none focus:border-pink-400"
-              />
-              <button type="button" className="btn-lime px-5 py-2.5 text-xs">
-                Submit
-              </button>
-            </form>
-
-            <div className="mt-5 flex gap-2">
+            <div className="mt-5 flex gap-2.5">
               {site.social.map((s) => (
                 <a
                   key={s.label}
                   href={s.href}
-                  aria-label={s.label}
-                  className="grid h-9 w-9 place-items-center rounded-full bg-white/10 text-xs font-bold text-white transition hover:bg-pink-500"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#1877F2] py-2 pl-2.5 pr-5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#166FE5] hover:shadow-md"
                 >
-                  {s.label.slice(0, 1)}
+                  {/* Facebook's own button style: brand blue with the white mark
+                      (the "f" is cut out, so the blue shows through). */}
+                  <svg viewBox="0 0 24 24" aria-hidden="true" className="h-6 w-6 shrink-0">
+                    <path
+                      fill="#fff"
+                      d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.96H15.83c-1.49 0-1.95.93-1.95 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"
+                    />
+                  </svg>
+                  {site.name} on {s.label}
                 </a>
               ))}
             </div>
@@ -80,7 +74,7 @@ export default function Footer() {
               <li>
                 <a href={site.offices[0].mapHref} className="flex items-center gap-2.5 transition hover:text-white">
                   <Icon name="pin" className="h-4 w-4 flex-shrink-0 text-brand-300" />
-                  <span>{site.location}</span>
+                  <address className="not-italic">{site.offices[0].full}</address>
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
@@ -122,9 +116,6 @@ export default function Footer() {
           <div className="flex gap-4">
             <Link href="/sitemap.xml" className="transition hover:text-white">
               Site Map
-            </Link>
-            <Link href="/" className="transition hover:text-white">
-              Privacy Policy
             </Link>
           </div>
         </div>

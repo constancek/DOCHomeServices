@@ -6,6 +6,8 @@ import { part3 } from './pipe-repair-replacement-parts/part3';
 import { part4 } from './pipe-repair-replacement-parts/part4';
 import { part5 } from './pipe-repair-replacement-parts/part5';
 import { part6 } from './pipe-repair-replacement-parts/part6';
+// Fully localized towns (one format), wired in by pipe-repair-replacement-pilot/build-index.mjs.
+import { pipeRepairReplacementPilot } from './pipe-repair-replacement-pilot';
 
 // Per-neighborhood, pipe-repair-specific copy, drafted from each
 // neighborhood's real local facts in content/locations.ts.
@@ -16,6 +18,7 @@ const all: Record<string, LocationServiceCopy> = {
   ...part4,
   ...part5,
   ...part6,
+  ...pipeRepairReplacementPilot,
 };
 
 // Dev shows all 170; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.

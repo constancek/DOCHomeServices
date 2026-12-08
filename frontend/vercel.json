@@ -1,0 +1,76 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "redirects": [
+    {
+      "source": "/difference",
+      "destination": "/customer-success-stories",
+      "permanent": true
+    },
+    {
+      "source": "/difference/",
+      "destination": "/customer-success-stories",
+      "permanent": true
+    },
+    {
+      "source": "/free-estimate",
+      "destination": "/request-estimate/",
+      "permanent": true
+    },
+    {
+      "source": "/free-estimate/",
+      "destination": "/request-estimate/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-detection",
+      "destination": "/services/leak-detection-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-detection/",
+      "destination": "/services/leak-detection-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-detection/:town",
+      "destination": "/services/leak-detection-repair/:town/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-detection/:town/",
+      "destination": "/services/leak-detection-repair/:town/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-repair",
+      "destination": "/services/leak-detection-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-repair/",
+      "destination": "/services/leak-detection-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-repair/:town",
+      "destination": "/services/leak-detection-repair/:town/",
+      "permanent": true
+    },
+    {
+      "source": "/services/leak-repair/:town/",
+      "destination": "/services/leak-detection-repair/:town/",
+      "permanent": true
+    }
+  ]
+}

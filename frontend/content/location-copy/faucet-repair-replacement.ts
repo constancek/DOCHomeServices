@@ -1,24 +1,13 @@
 import type { LocationServiceCopy } from '@/components/LocationServicePage';
 import { DEPLOYED_LOCATION_SLUGS } from '@/content/locations';
-import { part1 } from './faucet-repair-replacement-parts/part1';
-import { part2 } from './faucet-repair-replacement-parts/part2';
-import { part3 } from './faucet-repair-replacement-parts/part3';
-import { part4 } from './faucet-repair-replacement-parts/part4';
-import { part5 } from './faucet-repair-replacement-parts/part5';
-import { part6 } from './faucet-repair-replacement-parts/part6';
+import { faucetRepairReplacementPilot } from './faucet-repair-replacement-pilot';
 
-// Per-neighborhood, faucet-repair-and-replacement-specific copy, drafted from
-// each neighborhood's real local facts in content/locations.ts.
-const all: Record<string, LocationServiceCopy> = {
-  ...part1,
-  ...part2,
-  ...part3,
-  ...part4,
-  ...part5,
-  ...part6,
-};
+// Every town page is one-format copy (Dec 4, 2026), wired in by
+// faucet-repair-replacement-pilot/build-index.mjs. No page for Queensgate
+// (industrial) or English Woods (all CMHA housing).
+const all: Record<string, LocationServiceCopy> = { ...faucetRepairReplacementPilot };
 
-// Dev shows all 170; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
+// Dev shows every town; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
 export const faucetCopy: Record<string, LocationServiceCopy> =
   process.env.NODE_ENV === 'development'
     ? all

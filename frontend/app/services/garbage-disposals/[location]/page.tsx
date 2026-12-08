@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import LocationServicePage, { type ServiceLocationConfig } from '@/components/LocationServicePage';
 import { getLocation, getNearby, locations } from '@/content/locations';
@@ -8,13 +9,14 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'garbage-disposals',
   serviceName: 'Garbage Disposal Repair & Installation',
+  localHeadingName: 'Garbage Disposal',
   eyebrow: 'Plumbing',
   hubLabel: 'Garbage Disposals',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
   businessType: 'Plumber',
   schemaServiceType: 'Garbage Disposal Repair & Installation',
   ctaLine: 'Garbage disposal jammed or leaking in {neighborhood}? Call today',
-  heroImage: '/services/disposal-hero.jpg',
+  heroImage: '/services/disposal-hero.webp',
   introHeading: 'Garbage Disposal Repair & Installation in {neighborhood}',
   introParagraphs: [
     'A working garbage disposal keeps a {neighborhood} kitchen clean and the drains clear — and when it jams, leaks, or quits, everyday cleanup turns into a hassle. {brand} repairs, replaces, and installs disposals for homeowners in {place}, with proper drain and dishwasher connections, leak-tested before we leave.',
@@ -41,7 +43,7 @@ const config: ServiceLocationConfig = {
     { slug: 'faucet-repair-replacement', title: 'Faucet Repair' },
     { slug: 'plumbing-installation', title: 'Plumbing Installation' },
   ],
-  band1Image: '/services/disposal-signs.jpg',
+  band1Image: '/services/disposal-signs.webp',
   band1Heading: 'Signs of a Failing Garbage Disposal in {neighborhood}',
   commonSituations: [
     'Rattling or unusually loud noises',
@@ -53,7 +55,7 @@ const config: ServiceLocationConfig = {
     'Adding a disposal to a sink that never had one',
   ],
   trustedBanner: 'Your Local & Trusted Garbage Disposal Pros in {neighborhood}',
-  band2Image: '/services/garbage-disposals.jpg',
+  band2Image: '/services/garbage-disposals.webp',
   band2Heading: 'Our Garbage Disposal Process in {neighborhood}',
   band2Paragraphs: [
     'We find out what is wrong — motor, pipe, gasket, or connection — and explain the flat-rate price and whether repair or replacement is the better call before any work begins.',
@@ -66,12 +68,7 @@ const config: ServiceLocationConfig = {
     { title: 'Adding a Disposal Where There Was None', body: 'Putting a disposal in a sink that never had one takes both plumbing and electrical work. We handle the wiring and the drain tie-in for {neighborhood} homes and test the finished install end to end.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
-  whyUs: [
-    { icon: 'shield', title: 'Licensed & Insured', text: 'Experienced plumbers who install and repair disposals safely.' },
-    { icon: 'check', title: 'Repair First', text: 'We recommend repair before replacement when it is the better value.' },
-    { icon: 'badge', title: 'Right-Sized Models', text: 'Help choosing a disposal that fits your sink and household.' },
-    { icon: 'house', title: 'Leak-Tested', text: 'Proper connections, tested before we leave.' },
-  ],
+  whyParagraph: 'If repairing your disposal is the better value, that’s what we recommend. When a {neighborhood} kitchen does need a new unit, experienced plumbers size it to your sink and household, then test the connections for leaks before leaving.',
   proofQuote:
     'Disposal was humming but not spinning and leaking at the bottom. They cleared the jam, found the gasket was shot, and swapped the unit for a quieter one. Connected it to the dishwasher line, leak-tested it, and cleaned up. Done in one visit.',
   sharedFaqs: [
@@ -81,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Do I need regular maintenance on my garbage disposal?', a: 'Your garbage disposal works hard every day. Regular upkeep helps catch buildup, rust, and early wear before they turn into failures.' },
     { q: 'Can you install a new garbage disposal in a home that did not have one before?', a: 'Yes. We take care of the plumbing and electrical wiring needed to support a brand-new garbage disposal unit.' },
   ],
+  steps: {
+    heading: 'What to Expect From Garbage Disposal Repair in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find What Failed', text: 'We check the motor, the seals and the connections under the sink, then tell you whether a repair will hold or a new unit is the better buy.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear the options and the price before the old unit comes out, and nothing starts without your yes.' },
+      { icon: 'garbageDisposal', title: 'Connected and Leak-Tested', text: 'We repair or install the disposal, seal the drain and dishwasher connections, and run it to check for leaks before we leave.' },
+    ],
+  },
   related: [
     { label: 'Garbage Disposals (overview)', href: '/services/garbage-disposals' },
     { label: 'Drain Cleaning', href: '/services/drain-cleaning' },
@@ -103,15 +108,15 @@ export async function generateMetadata({
   const loc = getLocation(location);
   if (!loc) return {};
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
-  return {
-    title: `Garbage Disposal Repair & Installation in ${loc.neighborhood}, ${loc.state} | ${site.name}`,
+  return withSocial({
+    title: `Garbage Disposal Repair & Installation in ${loc.neighborhood}, ${loc.state}`,
     description: `Garbage disposal repair, replacement, and installation in ${place} — licensed plumbers with proper drain and dishwasher connections, leak-tested. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/garbage-disposals/${loc.slug}` },
     openGraph: {
       title: `Garbage Disposal Repair & Installation in ${place} | ${site.name}`,
       description: `Licensed garbage disposal service serving ${place} and nearby areas.`,
     },
-  };
+  });
 }
 
 export default async function GarbageDisposalsLocationPage({

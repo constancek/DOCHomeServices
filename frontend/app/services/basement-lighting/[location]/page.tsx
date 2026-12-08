@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import LocationServicePage, { type ServiceLocationConfig } from '@/components/LocationServicePage';
 import { getLocation, getNearby, locations } from '@/content/locations';
@@ -8,13 +9,14 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'basement-lighting',
   serviceName: 'Basement Lighting Installation',
+  localHeadingName: 'Basement Lighting Installation',
   eyebrow: 'Lighting',
   hubLabel: 'Basement Lighting',
   parentCrumb: { label: 'Indoor Lighting', href: '/services/indoor-lighting' },
   businessType: 'Electrician',
   schemaServiceType: 'Basement Lighting Installation',
   ctaLine: 'Want to turn a dim {neighborhood} basement into usable space? Call today',
-  heroImage: '/services/basement-hero.jpg',
+  heroImage: '/services/basement-hero.webp',
   introHeading: 'Basement Lighting Installation in {neighborhood}',
   introParagraphs: [
     'Basements get little natural light, so the right lighting is what turns a dim {neighborhood} lower level into real living space. {brand} installs recessed and LED basement lighting across {place} — even, bright coverage for finished rooms, work areas, and storage, all wired safely.',
@@ -41,7 +43,7 @@ const config: ServiceLocationConfig = {
     { slug: 'led-lighting', title: 'LED Lighting' },
     { slug: 'lighting-fixture-installation', title: 'Lighting Fixtures' },
   ],
-  band1Image: '/services/basement-signs.jpg',
+  band1Image: '/services/basement-signs.webp',
   band1Heading: 'Signs It Is Time to Upgrade Basement Lighting in {neighborhood}',
   commonSituations: [
     'Dark corners or uneven lighting',
@@ -53,7 +55,7 @@ const config: ServiceLocationConfig = {
     'A newly finished lower level with no real lighting plan',
   ],
   trustedBanner: 'Your Local & Trusted Basement Lighting Pros in {neighborhood}',
-  band2Image: '/services/basement-lighting.jpg',
+  band2Image: '/services/basement-lighting.webp',
   band2Heading: 'Our Basement Lighting Process in {neighborhood}',
   band2Paragraphs: [
     'We review how the basement will be used, plan fixture placement for even brightness, and explain the flat-rate price before any work begins.',
@@ -66,12 +68,7 @@ const config: ServiceLocationConfig = {
     { title: 'Safe Wiring and Circuit Capacity', body: 'Adding lighting to a {neighborhood} basement can push an older circuit past its limit. We check the panel, add capacity where it is needed, and wire every fixture to code so the system runs reliably without nuisance trips.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
-  whyUs: [
-    { icon: 'shield', title: 'Licensed Electricians', text: 'Experienced indoor-lighting pros handling every connection safely.' },
-    { icon: 'check', title: 'Code-Compliant Work', text: 'Wiring and fixtures installed to current electrical code.' },
-    { icon: 'badge', title: 'Quality Fixtures', text: 'Durable fixtures and energy-efficient LED basement lights.' },
-    { icon: 'house', title: 'Layout-Specific Design', text: 'Lighting planned around how you actually use the basement.' },
-  ],
+  whyParagraph: 'We plan the lighting around how you actually use your {neighborhood} basement, then fit durable, energy-efficient LED fixtures. Licensed electricians make every connection and install the wiring to current electrical code.',
   proofQuote:
     'Our finished basement always felt like a cave. They ran recessed LED cans across the whole ceiling, added task lighting at the desk, and put it on its own circuit. It is bright and even now, and the low ceiling still feels open. Clean work.',
   sharedFaqs: [
@@ -81,6 +78,14 @@ const config: ServiceLocationConfig = {
     { q: 'Do you handle wiring and electrical work as part of the installation?', a: 'Yes. Our electricians complete all required electrical work, including wiring and fixture installation.' },
     { q: 'How long will the installation take?', a: 'Most basement lighting installations can be completed within one day, depending on the number of fixtures and the layout of the space.' },
   ],
+  steps: {
+    heading: 'What to Expect From Basement Lighting Installation in {neighborhood}',
+    items: [
+      { icon: 'pencilRuler', title: 'We Look at the Ceiling and Circuit First', text: 'What sits above the ceiling, how damp the room gets and the circuit the lights will run on.' },
+      { icon: 'fileDollar', title: 'You Approve the Price', text: 'What the job needs, and a flat-rate price before any work begins.' },
+      { icon: 'bulb', title: 'Installed, Wired and Tested', text: 'Each fixture wired to code, then tested for even light across the basement.' },
+    ],
+  },
   related: [
     { label: 'Basement Lighting (overview)', href: '/services/basement-lighting' },
     { label: 'Indoor Lighting', href: '/services/indoor-lighting' },
@@ -103,15 +108,15 @@ export async function generateMetadata({
   const loc = getLocation(location);
   if (!loc) return {};
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
-  return {
-    title: `Basement Lighting Installation in ${loc.neighborhood}, ${loc.state} | ${site.name}`,
+  return withSocial({
+    title: `Basement Lighting Installation in ${loc.neighborhood}, ${loc.state}`,
     description: `Basement lighting installation in ${place} — recessed and LED basement lighting installed by licensed electricians to brighten finished and unfinished spaces. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/basement-lighting/${loc.slug}` },
     openGraph: {
       title: `Basement Lighting Installation in ${place} | ${site.name}`,
       description: `Licensed basement lighting installation serving ${place} and nearby areas.`,
     },
-  };
+  });
 }
 
 export default async function BasementLightingLocationPage({

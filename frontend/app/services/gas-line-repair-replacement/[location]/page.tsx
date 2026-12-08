@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { withSocial } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import LocationServicePage, { type ServiceLocationConfig } from '@/components/LocationServicePage';
 import { getLocation, getNearby, locations } from '@/content/locations';
@@ -8,13 +9,15 @@ import { site } from '@/content/site';
 const config: ServiceLocationConfig = {
   slug: 'gas-line-repair-replacement',
   serviceName: 'Gas Line Repair & Replacement',
+  localHeadingName: 'Gas Line Repair',
+  emergencyHeadingName: 'Gas Line Repair',
   eyebrow: 'Plumbing',
   hubLabel: 'Gas Line Repair & Replacement',
   parentCrumb: { label: 'Plumbing', href: '/services/plumbing' },
   businessType: 'Plumber',
   schemaServiceType: 'Gas Line Repair & Replacement',
   ctaLine: 'Suspect a gas line problem in {neighborhood}? Call today',
-  heroImage: '/services/gasline-hero.jpg',
+  heroImage: '/services/gasline-hero.webp',
   introHeading: 'Gas Line Repair & Replacement in {neighborhood}',
   introParagraphs: [
     'Gas lines power some of a {neighborhood} home’s most important appliances, and a damaged or aging line leaves no room for error. {brand} diagnoses, repairs, replaces, and installs gas lines for homeowners in {place} — completed to code and pressure-tested before the job is done.',
@@ -41,7 +44,7 @@ const config: ServiceLocationConfig = {
     { slug: 'plumbing-installation', title: 'Plumbing Installation' },
     { slug: 'emergency-plumbing', title: 'Emergency Plumbing' },
   ],
-  band1Image: '/services/gasline-signs.jpg',
+  band1Image: '/services/gasline-signs.webp',
   band1Heading: 'Signs of a Gas Line Problem in Your {neighborhood} Home',
   commonSituations: [
     'A rotten-egg or sulfur smell near appliances or the line',
@@ -53,7 +56,7 @@ const config: ServiceLocationConfig = {
     'Damage from nearby digging or construction',
   ],
   trustedBanner: 'Your Local & Trusted Gas Line Pros in {neighborhood}',
-  band2Image: '/services/gas-line-repair-replacement.jpg',
+  band2Image: '/services/gas-line-repair-replacement.webp',
   band2Heading: 'Our Gas Line Process in {neighborhood}',
   band2Paragraphs: [
     'We assess the home layout and appliance requirements, select the right piping and connectors, and explain the flat-rate price before any work begins.',
@@ -66,12 +69,7 @@ const config: ServiceLocationConfig = {
     { title: 'New Lines for Appliances and Additions', body: 'Adding a gas range, a generator, a fireplace, or a water heater means running a properly sized line. We plan and install new gas lines for {neighborhood} homes to handle the load safely and pass inspection.' },
   ],
   whyTitle: 'Why {neighborhood} Homeowners Call Us',
-  whyUs: [
-    { icon: 'shield', title: 'Safety-First Work', text: 'Qualified pros who follow strict gas safety protocols.' },
-    { icon: 'check', title: 'Code-Compliant', text: 'Proper sealing, materials, and pressure testing every time.' },
-    { icon: 'badge', title: 'Repair or Replace', text: 'Honest guidance on the right fix for your situation.' },
-    { icon: 'clock', title: 'Fast Response', text: 'Prompt service when you suspect a gas line problem.' },
-  ],
+  whyParagraph: 'We respond promptly when a {neighborhood} homeowner suspects a gas line problem, and qualified pros follow strict safety protocols. Every repair uses proper materials and sealing, then a pressure test, and you get honest advice on repair versus replacement.',
   proofQuote:
     'Smelled gas near the water heater and the bill had crept up. They found a corroded section, walked us through repair versus replacement, and re-ran that line. Pressure-tested it, confirmed no leaks, and explained everything. Felt safe the whole time.',
   sharedFaqs: [
@@ -81,6 +79,14 @@ const config: ServiceLocationConfig = {
     { q: 'Is natural gas work different from other plumbing?', a: 'Yes. Qualified professionals must ensure proper sealing, safety compliance, and code adherence on every gas line job.' },
     { q: 'What causes gas line leaks?', a: 'Corrosion, loose connections, construction damage, pressure buildup, or tree root interference can all cause leaks.' },
   ],
+  steps: {
+    heading: 'What to Expect From Your Gas Line Service in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find the Leak, Not Guess at It', text: 'We isolate the section and trace the fault to the joint, connector or pipe that failed, so you know exactly what needs fixing.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear the repair and replacement options and the price before the first fitting is loosened, and nothing starts without your yes.' },
+      { icon: 'gauge', title: 'Pressure-Tested Before the Gas Goes Back On', text: 'We pressurize the line and watch it on a gauge until it holds, so the gas only comes back on to piping that is proven tight.' },
+    ],
+  },
   related: [
     { label: 'Gas Line Repair & Replacement (overview)', href: '/services/gas-line-repair-replacement' },
     { label: 'Plumbing Repair', href: '/services/plumbing-repair' },
@@ -103,15 +109,15 @@ export async function generateMetadata({
   const loc = getLocation(location);
   if (!loc) return {};
   const place = loc.city ? `${loc.neighborhood}, ${loc.city}, ${loc.state}` : `${loc.neighborhood}, ${loc.state}`;
-  return {
-    title: `Gas Line Repair & Replacement in ${loc.neighborhood}, ${loc.state} | ${site.name}`,
+  return withSocial({
+    title: `Gas Line Repair & Replacement in ${loc.neighborhood}, ${loc.state}`,
     description: `Gas line repair, replacement, and installation in ${place} — licensed plumbers, code-compliant and pressure-tested work. Call ${site.primaryPhone.number}.`,
     alternates: { canonical: `/services/gas-line-repair-replacement/${loc.slug}` },
     openGraph: {
       title: `Gas Line Repair & Replacement in ${place} | ${site.name}`,
       description: `Licensed gas line service serving ${place} and nearby areas.`,
     },
-  };
+  });
 }
 
 export default async function GasLineLocationPage({
