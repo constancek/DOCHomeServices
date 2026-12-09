@@ -32,7 +32,7 @@ const config: ServiceLocationConfig = {
     {
       title: 'Testing, and When It Is Worth It',
       body: [
-        'Often it is not. If you can see growth and know where the water came from, testing tells you what you already know and delays the work. It earns its cost when you smell mold but cannot find it, when the extent behind walls has to be established, or when there is a dispute — a claim, a sale, a tenancy. In those cases we recommend an independent testing company rather than testing our own work.',
+        'Often it is not. If you can see growth and know where the water came from, testing tells you what you already know and delays the work. It earns its cost when you smell mold but cannot find it, when the extent behind walls has to be established, or when there is a dispute — a claim, a sale, a tenancy. In those cases we recommend an independent test rather than testing our own work.',
       ],
     },
   ],
@@ -72,11 +72,19 @@ const config: ServiceLocationConfig = {
   sharedFaqs: [
     { q: 'How quickly can mold start after water damage?', a: 'Mold can begin establishing in damp material within roughly 24 to 48 hours, given the right temperature and something organic to grow on — which describes drywall paper and framing exactly. This is the entire reason we push so hard on drying speed. Most mold remediation we do could have been prevented by drying that started a day or two earlier.' },
     { q: 'Can I just clean mold off with bleach?', a: 'On a hard, non-porous surface like tile or sealed metal, a small patch of surface growth cleans off and stays off, provided you also fix whatever kept it wet. On porous material — drywall, framing, carpet — bleach kills what is on the surface while the growth inside the material continues. That is why remediation removes material rather than scrubbing it.' },
-    { q: 'Do I need testing before remediation?', a: 'Often not. If you can see growth and you know where the water came from, testing tells you what you already know and delays the work. Testing is genuinely useful when you smell mold but cannot find it, when you need to establish the extent behind walls, or when there is a dispute — an insurance claim, a sale, a tenancy. In those cases we recommend an independent testing company rather than testing our own work.' },
+    { q: 'Do I need testing before remediation?', a: 'Often not. If you can see growth and you know where the water came from, testing tells you what you already know and delays the work. Testing is genuinely useful when you smell mold but cannot find it, when you need to establish the extent behind walls, or when there is a dispute — an insurance claim, a sale, a tenancy. In those cases we recommend an independent test rather than testing our own work.' },
     { q: 'Is the mold in my house the dangerous kind?', a: 'The practical answer is that the species matters less than most people expect. Any significant indoor mold growth is a problem worth removing, and remediation is handled essentially the same way regardless of type. If someone in the house has asthma, an allergy, or a compromised immune system, treat any growth as worth acting on quickly and talk to a doctor about symptoms.' },
     { q: 'Will insurance cover mold remediation?', a: 'It depends heavily on the cause and the policy. Mold arising from a sudden covered event, like a burst pipe, is more often covered — frequently up to a capped limit specific to mold. Mold from a long-running leak or ongoing humidity is usually excluded as a maintenance issue. Our documentation of the source and timeline is what supports the claim either way.' },
     { q: 'How do I stop it coming back?', a: 'Remove the water, not just the mold. That means repairing the leak, drying to measured readings rather than to touch, and controlling humidity in the space afterward — often a dehumidifier in a basement, sometimes better ventilation in a bathroom. Mold that returns to the same spot means the moisture source was never actually fixed.' },
   ],
+  steps: {
+    heading: 'What to Expect From Mold Remediation in {neighborhood}',
+    items: [
+      { icon: 'search', title: 'We Find the Moisture Source', text: 'We trace the leak, drip or damp spot feeding the growth with a moisture meter, because mold comes back wherever the water does.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what has to come out, what can be cleaned and kept, and how the source gets repaired, and you approve one flat price before any material is cut out.' },
+      { icon: 'virusOff', title: 'Contained, Removed and Dried', text: 'Sheeting and negative air keep spores in the work area while the damaged material comes out, then HEPA filtration, treatment and drying to measured readings finish the job.' },
+    ],
+  },
   related: [
     { label: 'Mold Prevention & Remediation (overview)', href: '/services/mold-prevention-remediation' },
     { label: 'Water Damage Restoration', href: '/services/water-damage-restoration' },

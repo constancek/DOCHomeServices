@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: 'Do I need testing before remediation?',
-    a: 'Often not. If you can see growth and you know where the water came from, testing tells you what you already know and delays the work. Testing is genuinely useful when you smell mold but cannot find it, when you need to establish the extent behind walls, or when there is a dispute: an insurance claim, a sale, a tenancy. In those cases we recommend an independent testing company rather than testing our own work.',
+    a: 'Often not. If you can see growth and you know where the water came from, testing tells you what you already know and delays the work. Testing is genuinely useful when you smell mold but cannot find it, when you need to establish the extent behind walls, or when there is a dispute: an insurance claim, a sale, a tenancy. In those cases we recommend an independent test rather than testing our own work.',
   },
   {
     q: 'Is the mold in my house the dangerous kind?',
