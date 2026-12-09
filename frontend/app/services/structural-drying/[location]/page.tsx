@@ -79,6 +79,14 @@ const config: ServiceLocationConfig = {
     { q: 'Will my insurance pay for the drying?', a: 'Where the water event itself is covered, drying normally is too, and it is the part adjusters most expect to see documented. The daily reading log we produce is what supports that. Coverage of the underlying event is still your insurer’s decision.' },
     { q: 'Is drying really necessary if the water is already gone?', a: 'It depends entirely on what the water touched. Clean water on a sealed floor wiped up within the hour needs nothing. Water that reached carpet, drywall, framing, or subfloor is a different matter — that material stays wet long after the room looks normal, and mold can begin establishing in damp material within roughly 24 to 48 hours. A meter reading settles the question in a couple of minutes.' },
   ],
+  steps: {
+    heading: 'What to Expect From Structural Drying in {neighborhood}',
+    items: [
+      { icon: 'gauge', title: 'We Map the Moisture', text: 'Meters, and thermal imaging where it helps, show how far the water traveled into the subfloor, framing and drywall before any equipment is placed.' },
+      { icon: 'fileDollar', title: 'You Approve the Flat Rate', text: 'You hear what is still wet, what can be dried in place and what has to come out, and you approve one flat price before the equipment goes in.' },
+      { icon: 'calendarClock', title: 'Read Daily Until It Is Dry', text: 'We take the same readings in the same spots every day and pull the equipment when they match a dry part of your home, with the log handed to you.' },
+    ],
+  },
   related: [
     { label: 'Structural Drying (overview)', href: '/services/structural-drying' },
     { label: 'Emergency Water Extraction', href: '/services/emergency-water-extraction' },

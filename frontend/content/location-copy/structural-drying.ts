@@ -1,24 +1,13 @@
 import type { LocationServiceCopy } from '@/components/LocationServicePage';
 import { DEPLOYED_LOCATION_SLUGS } from '@/content/locations';
-import { part1 } from './structural-drying-parts/part1';
-import { part2 } from './structural-drying-parts/part2';
-import { part3 } from './structural-drying-parts/part3';
-import { part4 } from './structural-drying-parts/part4';
-import { part5 } from './structural-drying-parts/part5';
-import { part6 } from './structural-drying-parts/part6';
+import { structuralDryingPilot } from './structural-drying-pilot';
 
-// Per-neighborhood structural drying copy, drafted from each neighborhood's
-// real local facts in content/locations.ts.
-const all: Record<string, LocationServiceCopy> = {
-  ...part1,
-  ...part2,
-  ...part3,
-  ...part4,
-  ...part5,
-  ...part6,
-};
+// Every town page is one-format copy (Dec 9, 2026), wired in by
+// structural-drying-pilot/build-index.mjs. No page for Queensgate
+// (industrial) or English Woods (all CMHA housing).
+const all: Record<string, LocationServiceCopy> = { ...structuralDryingPilot };
 
-// Dev shows all 170; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
+// Dev shows every town; production build ships only the DEPLOYED_LOCATION_SLUGS cohort.
 export const structuralDryingCopy: Record<string, LocationServiceCopy> =
   process.env.NODE_ENV === 'development'
     ? all
