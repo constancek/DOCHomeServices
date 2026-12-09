@@ -144,7 +144,10 @@ export default function Header() {
 
                   {/* Dropdown — long menus run in columns (Plumbing three, Electrical two) */}
                   <div
-                    className={`absolute left-1/2 top-full z-50 -translate-x-1/2 pt-1 transition-all duration-150 ${
+                    className={`absolute top-full z-50 pt-1 transition-all duration-150 ${
+                      // Plumbing opens from its left edge so the flyout has room on the left
+                      item.columns === 3 ? 'left-0' : 'left-1/2 -translate-x-1/2'
+                    } ${
                       openMenu === item.label
                         ? 'visible translate-y-0 opacity-100'
                         : 'invisible pointer-events-none translate-y-1 opacity-0'
@@ -163,7 +166,7 @@ export default function Header() {
                         child.children ? (
                           <div
                             key={child.label}
-                            className={`${item.buttons ? '' : 'relative'} ${
+                            className={`${item.buttons && item.columns !== 3 ? '' : 'relative'} ${
                               item.buttons
                                 ? ''
                                 : item.columns === 2 && ci % 2 === 0
@@ -195,20 +198,29 @@ export default function Header() {
                                     openSub === child.label ? 'bg-white text-pink-500' : 'bg-pink-500 text-white'
                                   }`}
                                 >
-                                  <Icon name="chevron" className="h-3 w-3 rotate-180 stroke-[3]" />
+                                  <Icon
+                                    name="chevron"
+                                    className={`h-3 w-3 stroke-[3] ${item.columns === 3 ? 'rotate-90' : 'rotate-180'}`}
+                                  />
                                 </span>
                               ) : (
                                 <Icon name="chevron" className="h-3.5 w-3.5 flex-shrink-0 rotate-180" />
                               )}
                             </Link>
-                            {/* Nested flyout — opens away from the panel edge */}
+                            {/* Nested flyout — Plumbing drops it under its own button, other menus open it away from the panel edge */}
                             <div
-                              className={`absolute z-50 w-72 transition-all duration-150 ${item.buttons ? '-top-px' : 'top-0'} ${
+                              className={`absolute z-50 transition-all duration-150 ${
+                                item.buttons && item.columns === 3
+                                  ? 'inset-x-0 top-full pt-1.5'
+                                  : `w-72 ${item.buttons ? '-top-px' : 'top-0'}`
+                              } ${
                                 openSub === child.label
                                   ? 'visible opacity-100'
                                   : 'invisible pointer-events-none opacity-0'
                               } ${
-                                item.buttons
+                                item.buttons && item.columns === 3
+                                  ? ''
+                                  : item.buttons
                                   ? 'right-[calc(100%+1px)]'
                                   : item.columns === 2 && ci % 2 === 1
                                   ? 'left-full'
@@ -216,8 +228,12 @@ export default function Header() {
                               }`}
                             >
                               <div
-                                className={`border border-brand-100 bg-white shadow-card ${
-                                  item.buttons
+                                className={`border shadow-card ${
+                                  item.buttons && item.columns === 3 ? 'border-pink-500 bg-pink-500' : 'border-brand-100 bg-white'
+                                } ${
+                                  item.buttons && item.columns === 3
+                                    ? 'relative grid gap-2 rounded-lg p-2'
+                                    : item.buttons
                                     ? 'relative grid gap-3 rounded-bl-lg p-4'
                                     : item.columns === 2 && ci % 2 === 1
                                     ? 'ml-px rounded-r-lg'
@@ -301,7 +317,9 @@ export default function Header() {
                                       href={sub.href}
                                       onMouseEnter={() => hoverSub(null)}
                                       className={
-                                        item.buttons
+                                        item.buttons && item.columns === 3
+                                          ? 'flex items-center justify-center rounded-lg border border-white bg-white px-3 py-2.5 text-center text-sm font-semibold leading-snug text-brand-900 transition hover:border-pink-700 hover:bg-pink-700 hover:text-white'
+                                          : item.buttons
                                           ? 'flex items-center justify-center rounded-lg border border-brand-200 bg-brand-50 px-3 py-2.5 text-center text-sm font-semibold leading-snug text-brand-900 transition hover:border-pink-500 hover:bg-pink-500 hover:text-white'
                                           : 'flex items-center justify-between border-b border-brand-100 px-5 py-2.5 text-sm font-semibold text-brand-900 transition last:border-b-0 hover:bg-brand-50 hover:text-pink-500'
                                       }
