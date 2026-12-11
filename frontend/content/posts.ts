@@ -7632,6 +7632,106 @@ export const posts: Post[] = [
       { q: 'What should I do if my boiler smells like gas?', a: 'Get everyone out of the house, then call Duke Energy at 1-800-634-4300 or 911 from outside. Don’t try to troubleshoot the boiler until the gas company or the fire department says the house is safe.' },
     ],
   },
+{
+    slug: 'water-heater-no-hot-water-cincinnati',
+    title: 'Water Heater Not Heating? Causes and Fixes in Cincinnati',
+    seoTitle: 'Water Heater Not Heating? Causes and Fixes in Cincinnati',
+    category: 'Plumbing',
+    excerpt:
+      'Water heater not making hot water in Cincinnati? Gas and electric causes, safe checks to try first, current repair costs, and when to repair or replace.',
+    date: '2026-12-11',
+    dateModified: '2026-12-11',
+    readMinutes: 8,
+    author: maurice,
+    image: '/blog/water-heater-no-hot-water-hero.webp',
+    imageAlt: 'Gas tank water heater and furnace in an unfinished basement with white-painted brick walls',
+    content: [
+      {
+        kind: 'takeaways',
+        items: [
+          [{ strong: 'No hot water usually means one part, not a dead heater' }, '. On gas it’s the pilot, thermocouple or gas valve. On electric it’s the breaker, the reset button or the upper element.'],
+          [{ strong: 'Shorter hot water in December can be normal' }, '. Colder incoming water means the same tank gives fewer hot gallons.'],
+          [{ strong: 'Most repairs cost $150 to $750' }, ', with a national average of $450, according to Fixr.'],
+          [{ strong: 'Past 10 years, plan to replace' }, '. ENERGY STAR says to replace a tank that old before it fails.'],
+        ],
+      },
+      { kind: 'p', spans: ['When a water heater stops making hot water, the cause is usually one part. On a gas heater, check the gas control knob, the pilot light and the thermocouple that keeps the pilot lit. On an electric heater, check the breaker, the red reset button and the upper heating element. Several of those checks are free and take five minutes.'] },
+
+      { kind: 'h2', text: 'Why Your Water Heater Has No Hot Water' },
+      { kind: 'p', spans: ['The symptom at the tap points to the part.'] },
+      { kind: 'table', head: ['What you notice', 'Gas water heater', 'Electric water heater'], rows: [
+        ['No hot water at all', 'Pilot out, bad thermocouple, gas valve off or failed', 'Tripped breaker, tripped reset (ECO), failed upper element or thermostat'],
+        ['Lukewarm water', 'Thermostat set low, broken dip tube', 'Thermostats set low or unequal, broken dip tube'],
+        ['Hot water runs out fast', 'Sediment, dip tube, cold winter inlet water', 'Failed lower element, sediment, cold winter inlet water'],
+        ['Reset keeps tripping', 'Not applicable', 'Stuck thermostat or shorted element'],
+        ['Pilot won’t stay lit', 'Thermocouple, dirty pilot, draft', 'Not applicable'],
+        ['Hot at some taps only', 'Not the heater: a shower cartridge or mixing valve', 'Not the heater'],
+      ] },
+      { kind: 'p', spans: ['A gas tank heats water with a burner lit by a small pilot flame, and the thermocouple tells the gas valve the pilot is lit. An electric tank has two elements. The upper one heats first, then hands power to the lower one, so a dead upper element means no hot water at all.'] },
+
+      { kind: 'h2', text: 'Safety Checks First: Gas Smell or Water on the Floor' },
+      { kind: 'p', spans: ['If you smell gas, don’t relight anything, flip switches or use your phone inside. Get everyone out and call Duke Energy’s gas emergency line at 1-800-634-4300, or 911, from outside. In Southeast Indiana, call your gas utility. Our post on ', { link: 'what a gas leak smells like', href: '/what-does-a-gas-leak-smell-like/' }, ' covers the signs.'] },
+      { kind: 'p', spans: ['If there is water around the tank, turn off its power or gas and close the cold water valve on top. Our post on ', { link: 'why a water heater leaks', href: '/why-is-my-water-heater-leaking-water/' }, ' walks through where it’s coming from.'] },
+
+      { kind: 'h2', text: 'Gas Water Heater Not Heating in Cincinnati: Pilot, Thermocouple and Gas Valve' },
+      { kind: 'p', spans: [{ strong: 'Check the knob and the dial.' }, ' The gas control knob reads OFF, PILOT and ON, and the temperature dial usually has a VAC (vacation) setting. If either got bumped, the pilot can stay lit while the burner never fires. Set the knob to ON and the dial back to its normal mark.'] },
+      { kind: 'p', spans: [{ strong: 'Look at the pilot.' }, ' If it’s out, follow the lighting steps on the tank’s label, once. If it lights but goes out when you let go of the knob, the thermocouple is the usual cause, and that’s a repair.'] },
+      { kind: 'p', spans: [{ strong: 'Newer tanks are different.' }, ' Many use an electronic igniter and a sealed burner, plus a flammable vapor safety system that can lock the burner out. If a status light is blinking a code, note the pattern for the technician instead of opening the burner.'] },
+      { kind: 'p', spans: ['If the knob is on and the pilot is lit but the burner won’t fire, the gas valve or burner is the likely problem. Both are jobs for a licensed technician.'] },
+
+      { kind: 'h2', text: 'Electric Water Heater Not Heating: Breaker, Reset Button and Elements' },
+      { kind: 'p', spans: [{ strong: 'Check the breaker.' }, ' Electric water heaters have their own double breaker. Reset it once. If it trips again, leave it off and call.'] },
+      { kind: 'p', spans: [{ strong: 'Press the reset button.' }, ' Turn the breaker off, remove the upper access panel, fold back the insulation, and press the red button above the upper thermostat. That’s the high-limit cutoff, often labeled ECO, and it trips when the water gets too hot. If it trips again within days, stop resetting it. A repeat trip usually means a stuck thermostat or a shorted element.'] },
+      { kind: 'p', spans: [{ strong: 'Suspect the elements.' }, ' A failed upper element or thermostat is the usual cause of no hot water. A failed lower element is the usual cause of hot water that runs out fast. Testing them means working with 240 volts.'] },
+      { kind: 'p', spans: ['One warning from our technicians: if you ever drain an electric tank, refill it completely before the power goes back on. Run a hot tap until the water flows with no air sputtering. An element switched on out of water burns out almost right away.'] },
+
+      { kind: 'h2', text: 'Lukewarm Water or Running Out Fast in a Cincinnati Winter' },
+      { kind: 'h3', text: 'Colder Incoming Water' },
+      { kind: 'p', spans: ['In December 2022, Greater Cincinnati Water Works told WVXU the Ohio River was between 50 and 55 degrees, and that water doesn’t lose much temperature moving through the system. Your heater has to lift colder water further, so the same tank gives fewer hot gallons in January than in July and takes longer to recover. If your hot water got shorter in late fall and nothing else changed, that is often all it is.'] },
+      { kind: 'h3', text: 'Sediment From Hard Water' },
+      { kind: 'p', spans: ['Greater Cincinnati Water Works’ 2025 water quality report puts hardness at 126 to 140 mg per liter, about 7 to 8 grains per gallon. Those minerals settle on the bottom of the tank. The University of Maryland Extension says sediment reduces efficiency and tank capacity, and recommends draining a little water from the bottom once or twice a year in hard water areas. On a tank never flushed in 10 years, the drain valve may not close again, so leave that one to a technician.'] },
+      { kind: 'h3', text: 'A Broken Dip Tube' },
+      { kind: 'p', spans: ['The dip tube carries cold water to the bottom of the tank. When it cracks, cold water mixes in near the top where hot water leaves, and you get lukewarm water that runs out fast.'] },
+      { kind: 'h3', text: 'The Temperature Setting' },
+      { kind: 'p', spans: ['The ', { link: 'U.S. Consumer Product Safety Commission', href: 'https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf' }, ' recommends 120 degrees and says both thermostats on an electric heater should be set the same. Don’t fix short hot water by cranking it up. CPSC says water at 140 degrees can cause a third-degree burn in 6 seconds.'] },
+
+      { kind: 'h2', text: 'Water Heater Repair Costs in Cincinnati' },
+      { kind: 'p', spans: ['These are national ranges from ', { link: 'Fixr’s water heater repair cost guide', href: 'https://www.fixr.com/costs/water-heater-repair' }, ', updated August 2025, including parts and labor. They aren’t our price list, but they’re a fair guide.'] },
+      { kind: 'table', head: ['Repair', 'Typical cost'], rows: [
+        ['Average water heater repair', '$150 to $750 ($450 average)'],
+        ['Heating element (electric)', '$200 to $750'],
+        ['Thermostat replacement', '$100 to $250'],
+        ['Thermocouple (gas)', '$150 to $325'],
+        ['Gas control valve', '$150 to $300'],
+        ['Dip tube', '$100 to $250'],
+      ], caption: 'National ranges from Fixr, updated August 2025.' },
+      { kind: 'p', spans: ['A replacement is a different number. Fixr’s 2026 guide puts a 40-gallon tank at $700 to $2,300 installed, with an average of $1,650.'] },
+
+      { kind: 'h2', text: 'Repair or Replace a Water Heater in Cincinnati' },
+      { kind: 'p', spans: ['Age decides most of these. ', { link: 'ENERGY STAR', href: 'https://www.energystar.gov/sites/default/files/asset/document/GasWH_FactSheet_021518.pdf' }, ' says that if your water heater is over 10 years old, replace it before it fails.'] },
+      { kind: 'p', spans: ['Here is our view: once a tank passes 10 years, don’t spend the $450 average repair on it. That’s more than a quarter of the $1,650 average replacement, on a tank whose next failure could be the tank itself. Under 10 years with no leak, repair it. Thermocouples, elements and thermostats are made to be replaced.'] },
+      { kind: 'p', spans: ['Trevor Allen’s water heater was more than 20 years old and kept running out of hot water. We replaced it with a tankless unit, and his hot water no longer runs out mid-shower. Read ', { link: 'how Trevor Allen replaced his 20-year-old tank', href: '/customer-success-stories/trevor-allen-tankless-water-heater/' }, '.'] },
+
+      { kind: 'h2', text: 'When You Don’t Need a Plumber for No Hot Water' },
+      { kind: 'p', spans: ['If one of these fixes it, you don’t need us:'] },
+      { kind: 'p', spans: [{ strong: 'The gas knob or dial got bumped.' }, ' Set the knob to ON and the dial off VAC.'] },
+      { kind: 'p', spans: [{ strong: 'The breaker or reset button tripped once.' }, ' Reset it. If it holds, it was probably a one-off.'] },
+      { kind: 'p', spans: [{ strong: 'The thermostat got turned down.' }, ' Set it back to 120 degrees, both thermostats the same on electric.'] },
+      { kind: 'p', spans: [{ strong: 'The hot water is just shorter in winter.' }, ' If it’s still hot, stagger showers or run the dishwasher overnight.'] },
+      { kind: 'p', spans: ['Call when the pilot won’t stay lit, when the reset or breaker trips a second time, when there’s water around the tank, or when the tank is over 10 years old and acting up.'] },
+
+      { kind: 'h2', text: 'Water Heater Repair in Cincinnati' },
+      { kind: 'p', spans: ['Degree of Comfort handles ', { link: 'water heater repair', href: '/services/water-heater-repair/' }, ' for gas and electric tanks across Cincinnati and the Tri-State, including Northern Kentucky and Southeast Indiana. Our licensed technicians find the failed part, tell you whether the tank is worth fixing, and give you an upfront, flat-rate price before any work starts. Most calls are handled the same day, 8 a.m. to 8 p.m., seven days a week.'] },
+      { kind: 'p', spans: ['Call ', { strong: '(513) 586-5107' }, ' or ', { link: 'request an estimate', href: '/request-estimate/' }, '.'] },
+    ],
+    faqs: [
+      { q: 'Why is my water heater not making hot water?', a: 'On a gas heater, it’s usually a pilot that has gone out, a failed thermocouple, or a knob or dial left on PILOT or VAC. On an electric heater, it’s usually a tripped breaker, a tripped reset button or a failed upper element.' },
+      { q: 'Why is my hot water only lukewarm?', a: 'A thermostat set too low, or two electric thermostats set to different temperatures, is the most common cause. A broken dip tube or heavy sediment can also do it, and colder winter water cuts how much hot water a tank delivers.' },
+      { q: 'How do I reset an electric water heater?', a: 'Turn the breaker off, remove the upper access panel, and press the red button above the upper thermostat. Close it up and turn the breaker back on. If it trips again, call a technician.' },
+      { q: 'How much does it cost to fix a water heater in Cincinnati?', a: 'Fixr puts most water heater repairs at $150 to $750, with a $450 national average. A replacement 40-gallon tank runs $700 to $2,300 installed.' },
+      { q: 'Should I repair or replace a 10-year-old water heater?', a: 'ENERGY STAR recommends replacing a water heater over 10 years old before it fails. Under 10 years with no leak, repairing the failed part usually makes sense.' },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
