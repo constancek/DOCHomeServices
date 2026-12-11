@@ -5,10 +5,11 @@ import { posts, type Post } from '@/content/posts';
 import { site } from '@/content/site';
 
 function formatDate(iso: string) {
-  // Month and year only, matching the blog index.
+  // Full date (December 11, 2026), matching the blog index.
   return new Date(iso).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
+    day: 'numeric',
     timeZone: 'UTC',
   });
 }

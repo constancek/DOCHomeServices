@@ -162,12 +162,13 @@ function PostBlockView({ block }: { block: PostBlock }) {
   );
 }
 
-// Readers see month and year only; the full ISO dates stay in the schema and
-// sitemap for search engines. UTC keeps "2026-10-01" from rendering as September.
+// Full date, e.g. December 11, 2026. UTC keeps "2026-10-01" from rendering as
+// September 30.
 function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
+    day: 'numeric',
     timeZone: 'UTC',
   });
 }

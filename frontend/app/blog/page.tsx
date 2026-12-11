@@ -16,10 +16,11 @@ export const metadata: Metadata = withSocial({
 });
 
 function formatDate(iso: string) {
-  // Month and year only; full dates stay in each post's schema and the sitemap.
+  // Full date, e.g. December 11, 2026.
   return new Date(iso).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
+    day: 'numeric',
     timeZone: 'UTC',
   });
 }

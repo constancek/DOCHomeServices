@@ -229,7 +229,7 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'Air purifiers help with dust in Cincinnati homes, and true HEPA models catch particles down to 0.3 microns. Here’s how they work and when they’re worth it.',
-    date: '2026-04-17',
+    date: '2026-04-18',
     dateModified: '2026-04-29',
     readMinutes: 7,
     author: maurice,
@@ -345,8 +345,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Yes. A heat pump can add roughly $10,400 to $17,000 to resale value and often pays for itself in 5 to 10 years. What that means for Cincinnati homes.',
-    date: '2026-01-07',
-    dateModified: '2026-01-07',
+    date: '2026-01-05',
+    dateModified: '2026-08-02',
     readMinutes: 8,
     author: maurice,
     image: '/blog/does-a-heat-pump-increase-home-value-hero.webp',
@@ -506,7 +506,7 @@ export const posts: Post[] = [
     excerpt:
       'When your furnace stops working in Cincinnati, check the thermostat, breaker, switch and air filter. Most no-heat calls trace back to one of them.',
     date: '2025-12-23',
-    dateModified: '2026-01-16',
+    dateModified: '2026-01-17',
     readMinutes: 7,
     author: maurice,
     image: '/blog/furnace-not-working-troubleshooting-tips-hero.webp',
@@ -614,7 +614,7 @@ export const posts: Post[] = [
     category: 'Cooling',
     excerpt:
       'Air conditioners in Cincinnati last 10 to 15 years, and a well-maintained unit can run closer to 20. Sizing, upkeep and summer workload set the number.',
-    date: '2026-03-18',
+    date: '2026-03-17',
     dateModified: '2026-03-18',
     readMinutes: 8,
     author: maurice,
@@ -668,7 +668,7 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'How long a water heater lasts in Cincinnati: tank units run about 8 to 12 years, tankless 15 to 20 or more. Here’s what shortens or stretches that life.',
-    date: '2025-11-26',
+    date: '2025-11-25',
     dateModified: '2025-11-26',
     readMinutes: 7,
     author: maurice,
@@ -1087,7 +1087,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Signs of heater failure in Cincinnati homes: cold or weak air from the vents, banging or squealing noises, rising bills, short cycling and what to do next.',
-    date: '2026-01-29',
+    date: '2026-01-28',
     dateModified: '2026-01-29',
     readMinutes: 8,
     author: maurice,
@@ -1213,7 +1213,7 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'Using your HVAC for better sleep in Cincinnati: set the bedroom to 60–67°F, keep humidity at 40–50% and run a fan for steady noise. Small changes help.',
-    date: '2026-05-21',
+    date: '2026-05-19',
     dateModified: '2026-05-21',
     readMinutes: 7,
     author: maurice,
@@ -1265,8 +1265,8 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'A gas leak smells like rotten eggs or sulfur, from mercaptan added to odorless gas. If you smell it in your Cincinnati home, leave and call from outside.',
-    date: '2025-09-19',
-    dateModified: '2025-09-19',
+    date: '2025-09-20',
+    dateModified: '2025-09-20',
     readMinutes: 7,
     author: maurice,
     image: '/blog/what-does-a-gas-leak-smell-like-hero.webp',
@@ -1323,8 +1323,8 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'What happens if you don’t clean your air ducts in Cincinnati: dustier air, higher energy bills and an HVAC system working harder, and when it matters.',
-    date: '2026-05-22',
-    dateModified: '2026-05-22',
+    date: '2026-05-23',
+    dateModified: '2026-05-23',
     readMinutes: 7,
     author: maurice,
     image: '/blog/what-happens-if-you-dont-clean-your-air-ducts-hero.webp',
@@ -1431,7 +1431,7 @@ export const posts: Post[] = [
     category: 'Cooling',
     excerpt:
       'AC fan mode runs the blower without cooling. In Cincinnati it evens out room temperatures on mild days but works against you in humid weather.',
-    date: '2026-05-28',
+    date: '2026-05-27',
     dateModified: '2026-05-28',
     readMinutes: 7,
     author: maurice,
@@ -1487,7 +1487,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'High-efficiency furnace venting uses sealed PVC pipe out a sidewall, not a metal flue up the chimney. Why 90%-plus furnaces in Cincinnati homes need it.',
-    date: '2026-02-02',
+    date: '2026-02-01',
     dateModified: '2026-02-02',
     readMinutes: 7,
     author: maurice,
@@ -1546,7 +1546,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'What is included in a furnace tune-up in Cincinnati: a 60 to 90 minute inspection, cleaning and safety test that catches small heating problems early.',
-    date: '2026-01-14',
+    date: '2026-01-13',
     dateModified: '2026-01-14',
     readMinutes: 7,
     author: maurice,
@@ -1727,7 +1727,7 @@ export const posts: Post[] = [
     category: 'Cooling',
     excerpt:
       'If your AC keeps turning off every few minutes, it is short cycling, often from a dirty filter, low refrigerant or a bad thermostat. Fixes in Cincinnati.',
-    date: '2026-06-05',
+    date: '2026-06-04',
     dateModified: '2026-06-05',
     readMinutes: 8,
     author: maurice,
@@ -1850,8 +1850,8 @@ export const posts: Post[] = [
     category: 'Cooling',
     excerpt:
       'Most AC water leaks in Cincinnati homes trace to a clogged drain line, a dirty filter that froze the coil, or a rusted drain pan. How to tell which.',
-    date: '2026-06-19',
-    dateModified: '2026-06-19',
+    date: '2026-06-20',
+    dateModified: '2026-06-20',
     readMinutes: 8,
     author: maurice,
     image: '/blog/why-is-my-air-conditioner-leaking-water-hero.webp',
@@ -1964,8 +1964,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'A furnace blowing cold air usually has the thermostat fan set to ON instead of AUTO, or a clogged filter. How to find the cause in a Cincinnati home.',
-    date: '2026-01-16',
-    dateModified: '2026-01-16',
+    date: '2026-01-17',
+    dateModified: '2026-01-17',
     readMinutes: 7,
     author: maurice,
     image: '/blog/why-is-my-furnace-blowing-cold-air-hero.webp',
@@ -2125,7 +2125,7 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'Degree of Comfort University is a paid apprenticeship in Cincinnati that trains HVAC, plumbing and electrical pros, with no experience needed.',
-    date: '2025-08-04',
+    date: '2025-08-03',
     dateModified: '2025-08-04',
     readMinutes: 6,
     author: maurice,
@@ -2180,7 +2180,7 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'How to lower humidity in your Cincinnati home: five ways to reach the 30 to 50 percent range, from better ventilation to a whole-house dehumidifier.',
-    date: '2026-05-08',
+    date: '2026-05-09',
     dateModified: '2026-06-09',
     readMinutes: 7,
     author: maurice,
@@ -2238,7 +2238,7 @@ export const posts: Post[] = [
     category: 'Cooling',
     excerpt:
       'Air conditioners improve indoor air quality in Cincinnati homes partly: they filter dust and pollen and pull humidity, but were built to cool, not purify.',
-    date: '2026-04-29',
+    date: '2026-04-27',
     dateModified: '2026-05-06',
     readMinutes: 7,
     author: maurice,
@@ -2293,7 +2293,7 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'Seven signs your home air filter needs changing in Cincinnati, from dusty vents to climbing bills, plus how often each type of filter should be replaced.',
-    date: '2026-02-27',
+    date: '2026-02-28',
     dateModified: '2026-06-01',
     readMinutes: 8,
     author: maurice,
@@ -2424,7 +2424,7 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'How much water a whole-home dehumidifier collects: one test pulled 96 ounces in 4 hours and cut humidity 15%. What affects the total in a Cincinnati home.',
-    date: '2026-05-06',
+    date: '2026-05-05',
     dateModified: '2026-06-09',
     readMinutes: 7,
     author: maurice,
@@ -2532,7 +2532,7 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'Ways to prevent basement flooding in Cincinnati this summer: a working sump pump, a sound foundation, water managed outside, and proper waterproofing.',
-    date: '2026-06-09',
+    date: '2026-06-08',
     dateModified: '2026-06-09',
     readMinutes: 9,
     author: maurice,
@@ -2595,7 +2595,7 @@ export const posts: Post[] = [
     category: 'Cooling',
     excerpt:
       'An AC blowing warm air in Cincinnati usually comes down to the thermostat, a clogged filter, low refrigerant or a dirty outdoor unit. Causes and fixes.',
-    date: '2026-06-01',
+    date: '2026-05-31',
     dateModified: '2026-06-01',
     readMinutes: 8,
     author: maurice,
@@ -2660,7 +2660,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Heating safety and efficiency tips for fall in Cincinnati: five steps, from a tune-up to carbon monoxide detectors, that keep your home warm and safe.',
-    date: '2025-09-17',
+    date: '2025-09-16',
     dateModified: '2025-09-17',
     readMinutes: 7,
     author: maurice,
@@ -2836,8 +2836,8 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'A whole-home humidifier adds moisture through your HVAC system, treating every room of your Cincinnati home at once. How it works and why humidity matters.',
-    date: '2025-12-26',
-    dateModified: '2026-03-20',
+    date: '2025-12-27',
+    dateModified: '2026-03-21',
     readMinutes: 8,
     author: maurice,
     image: '/blog/whole-home-humidifier-hero.webp',
@@ -2899,7 +2899,7 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'Snaking vs. hydro jetting: snaking punches through a clog, jetting scours the pipe clean. How Cincinnati homeowners choose by clog, pipe age and repeats.',
-    date: '2025-10-10',
+    date: '2025-10-09',
     dateModified: '2025-10-10',
     readMinutes: 7,
     author: maurice,
@@ -3029,8 +3029,8 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'Tips to keep your pipes from freezing in Cincinnati. A frozen pipe can flood a home in minutes, and preventing one is cheap. Five steps before the cold.',
-    date: '2025-11-07',
-    dateModified: '2025-11-07',
+    date: '2025-11-08',
+    dateModified: '2025-11-08',
     readMinutes: 7,
     author: maurice,
     image: '/blog/prevent-frozen-pipes-hero.webp',
@@ -3147,7 +3147,7 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'Why a toilet leaks: water at the base means the wax ring, a constant run means the flapper or fill valve. How to find and fix it in Cincinnati homes.',
-    date: '2025-12-16',
+    date: '2025-12-15',
     dateModified: '2025-12-16',
     readMinutes: 8,
     author: maurice,
@@ -3270,8 +3270,8 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'A main drain cleanout is the capped access point to a Cincinnati home’s sewer line, and the difference between a quick clog fix and tearing into walls.',
-    date: '2025-09-26',
-    dateModified: '2025-09-26',
+    date: '2025-09-28',
+    dateModified: '2025-09-28',
     readMinutes: 8,
     author: maurice,
     image: '/blog/main-drain-cleanout-hero.webp',
@@ -3390,8 +3390,8 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'The plumbing upgrades that raise home value in Cincinnati: water heaters, water quality, fixtures and pipes, and which ones are worth doing first.',
-    date: '2025-11-28',
-    dateModified: '2025-11-28',
+    date: '2025-11-29',
+    dateModified: '2025-11-29',
     readMinutes: 9,
     author: maurice,
     image: '/blog/plumbing-upgrades-hero.webp',
@@ -3458,8 +3458,8 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'Air purifier benefits in a Cincinnati home: fewer allergy triggers, better sleep and neutralized odors. What a purifier does and whether it is worth it.',
-    date: '2026-03-20',
-    dateModified: '2026-03-20',
+    date: '2026-03-21',
+    dateModified: '2026-03-21',
     readMinutes: 8,
     author: maurice,
     image: '/blog/air-purifier-benefits-hero.webp',
@@ -3661,7 +3661,7 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'Switching to a tankless water heater pays off for many Cincinnati homes: endless hot water, lower bills and a longer lifespan. How to tell if yours is one.',
-    date: '2025-11-18',
+    date: '2025-11-17',
     dateModified: '2025-11-18',
     readMinutes: 9,
     author: maurice,
@@ -4160,8 +4160,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Change your furnace filter every 1 to 3 months in most Cincinnati homes. What changes that schedule, how to read MERV ratings, and signs it is overdue.',
-    date: '2025-09-05',
-    dateModified: '2025-09-05',
+    date: '2025-09-06',
+    dateModified: '2025-09-06',
     readMinutes: 9,
     author: maurice,
     image: '/blog/furnace-filter-hero.webp',
@@ -4240,7 +4240,7 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'How to prepare your water heater for a Cincinnati winter: five steps to take before the cold hits, so you are not stuck with a cold shower in January.',
-    date: '2025-10-24',
+    date: '2025-10-25',
     dateModified: '2025-10-31',
     readMinutes: 8,
     author: maurice,
@@ -4525,7 +4525,7 @@ export const posts: Post[] = [
     category: 'Cooling',
     excerpt:
       'Air conditioner not turning on in the Cincinnati heat: five things to check yourself before you call, and the warning signs that mean it is time for a pro.',
-    date: '2025-07-08',
+    date: '2025-07-07',
     dateModified: '2025-07-08',
     readMinutes: 6,
     author: maurice,
@@ -4880,7 +4880,7 @@ export const posts: Post[] = [
     category: 'Electrical',
     excerpt:
       'The real dangers of DIY electrical work in Cincinnati homes, from shock and fire to code and insurance problems, and why a licensed pro is the safer call.',
-    date: '2025-08-26',
+    date: '2025-08-25',
     dateModified: '2025-08-26',
     readMinutes: 7,
     author: maurice,
@@ -4967,8 +4967,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'What Cincinnati landlords must do when a tenant has no heat, step by step, plus the Ohio and Kentucky heat laws and fines that apply to rental properties.',
-    date: '2026-08-03',
-    dateModified: '2026-10-02',
+    date: '2026-07-13',
+    dateModified: '2026-10-21',
     readMinutes: 8,
     author: maurice,
     image: '/blog/tenant-no-heat-landlord-guide-hero.webp',
@@ -5042,7 +5042,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Cold upstairs, one freezing room, a warm first floor: why older Cincinnati homes heat unevenly, what you can check yourself, and which fixes actually work.',
-    date: '2026-08-06',
+    date: '2026-07-17',
     dateModified: '2026-09-29',
     readMinutes: 7,
     author: maurice,
@@ -5120,7 +5120,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Boilers give quieter, more even heat. Furnaces cost less and share ducts with central air. How to choose in Cincinnati, and why switching rarely pays.',
-    date: '2026-08-08',
+    date: '2026-07-21',
     dateModified: '2026-09-29',
     readMinutes: 8,
     author: maurice,
@@ -5189,7 +5189,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'What annual boiler maintenance covers in Cincinnati: safety controls, the burner, water pressure, and venting. Plus what you can do, and when to skip it.',
-    date: '2026-08-11',
+    date: '2026-07-25',
     dateModified: '2026-09-30',
     readMinutes: 9,
     author: maurice,
@@ -5269,7 +5269,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'A furnace that turns on then shuts off is short cycling. How to read the timing, the usual causes in Cincinnati homes, and what to check before you call.',
-    date: '2026-08-13',
+    date: '2026-07-29',
     dateModified: '2026-09-30',
     readMinutes: 9,
     author: maurice,
@@ -5349,7 +5349,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Yes. Cincinnati averages a January low of 23.1°F, well within a modern heat pump’s range. What happens on the coldest nights, and when dual fuel makes sense.',
-    date: '2026-08-16',
+    date: '2026-08-02',
     dateModified: '2026-09-30',
     readMinutes: 10,
     author: maurice,
@@ -5431,7 +5431,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Turn the thermostat back, seal the attic, compare your gas price, and use Duke’s assistance programs. What each step saves on a Cincinnati heating bill this winter.',
-    date: '2026-08-18',
+    date: '2026-08-06',
     dateModified: '2026-09-30',
     readMinutes: 10,
     author: maurice,
@@ -5508,7 +5508,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Why a Carrier furnace stops heating, what its status light codes mean, and what you can fix yourself before calling a Cincinnati technician.',
-    date: '2026-08-21',
+    date: '2026-08-10',
     dateModified: '2026-09-30',
     readMinutes: 10,
     author: maurice,
@@ -5586,7 +5586,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'A 10-step pre-winter HVAC checklist for Cincinnati landlords: tune-ups, filters, CO alarms, boilers, vacant units and tenant instructions before winter.',
-    date: '2026-08-23',
+    date: '2026-08-14',
     dateModified: '2026-09-30',
     readMinutes: 10,
     author: maurice,
@@ -5663,7 +5663,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'How Cincinnati landlords can plan furnace replacements across rentals: an age inventory, a yearly reserve per unit, off-season timing and tax rules.',
-    date: '2026-08-26',
+    date: '2026-08-18',
     dateModified: '2026-09-30',
     readMinutes: 10,
     author: maurice,
@@ -5736,7 +5736,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Which Ohio rentals need carbon monoxide detectors, where they go and who maintains them, plus what the Ohio Fire Code rule means for Cincinnati landlords.',
-    date: '2026-08-28',
+    date: '2026-08-22',
     dateModified: '2026-09-30',
     readMinutes: 9,
     author: maurice,
@@ -5813,7 +5813,7 @@ export const posts: Post[] = [
     category: 'Home Tips',
     excerpt:
       'What to check between tenants in a Cincinnati rental: heating and cooling, water heater, toilets, drains, sewer line, outlets, GFCIs, the panel, and dryer vent.',
-    date: '2026-08-31',
+    date: '2026-08-26',
     dateModified: '2026-09-30',
     readMinutes: 10,
     author: maurice,
@@ -5903,7 +5903,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Signs your boiler needs repair before winter in Cincinnati: cold radiators, dropping pressure, a dripping relief valve, kettling, leaks and a yellow flame.',
-    date: '2026-09-02',
+    date: '2026-08-30',
     dateModified: '2026-09-30',
     readMinutes: 9,
     author: maurice,
@@ -5980,7 +5980,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'What a preventive HVAC maintenance plan covers for Cincinnati rental properties, what skipping it costs, a yearly schedule, and when you don’t need one.',
-    date: '2026-09-05',
+    date: '2026-09-03',
     dateModified: '2026-10-02',
     readMinutes: 9,
     author: maurice,
@@ -6148,7 +6148,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Furnace filter changes in a Cincinnati rental fall to whoever the lease names. What Ohio law says, sample lease wording, and filter systems that work.',
-    date: '2026-09-10',
+    date: '2026-09-11',
     dateModified: '2026-10-02',
     readMinutes: 10,
     author: maurice,
@@ -6240,7 +6240,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Boiler replacement cost in Cincinnati: 2026 national ranges, steam vs hot water, condensing vs standard, permits, and what a fair quote lists.',
-    date: '2026-09-12',
+    date: '2026-09-15',
     dateModified: '2026-10-02',
     readMinutes: 9,
     author: maurice,
@@ -6340,7 +6340,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Individual furnaces vs. a central boiler for Cincinnati multi-unit buildings: upfront cost, who pays the gas, the city heat rule, and a decision checklist.',
-    date: '2026-09-15',
+    date: '2026-09-19',
     dateModified: '2026-10-02',
     readMinutes: 10,
     author: maurice,
@@ -6435,7 +6435,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Heating options for Cincinnati duplexes and small apartment buildings: furnaces, boilers, mini-splits, PTACs, baseboard, and who ends up paying for heat.',
-    date: '2026-09-17',
+    date: '2026-09-23',
     dateModified: '2026-10-02',
     readMinutes: 9,
     author: maurice,
@@ -6520,7 +6520,7 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'How to prevent frozen pipes in vacant rental units in Cincinnati: heat settings, when to winterize, insurance vacancy clauses, check visits, and sensors.',
-    date: '2026-09-20',
+    date: '2026-09-27',
     dateModified: '2026-10-02',
     readMinutes: 10,
     author: maurice,
@@ -6614,7 +6614,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'How to bleed radiators in a Cincinnati home: the tools, the right order, the pressure check after, why steam radiators differ, and when to call a pro.',
-    date: '2026-09-22',
+    date: '2026-10-01',
     dateModified: '2026-10-02',
     readMinutes: 10,
     author: maurice,
@@ -6705,8 +6705,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Space heater safety rules for Cincinnati rentals: the fire numbers, a tenant-ready list, older wiring limits, lease bans, and what heavy heater use tells you.',
-    date: '2026-09-25',
-    dateModified: '2026-10-02',
+    date: '2026-10-05',
+    dateModified: '2026-10-05',
     readMinutes: 9,
     author: maurice,
     image: '/blog/space-heater-rental-hero.webp',
@@ -6796,8 +6796,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Which heating upgrades pay back in an older Cincinnati rental, ranked by payback, with who pays the gas bill as the deciding factor, plus what to skip.',
-    date: '2026-09-27',
-    dateModified: '2026-10-02',
+    date: '2026-10-09',
+    dateModified: '2026-10-13',
     readMinutes: 10,
     author: maurice,
     image: '/blog/older-rental-heating-upgrades-hero.webp',
@@ -6893,8 +6893,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Whether to keep or convert the old heating system in a historic Cincinnati home: steam, hot water, mini-splits, asbestos, and historic district approvals.',
-    date: '2026-09-30',
-    dateModified: '2026-10-02',
+    date: '2026-10-13',
+    dateModified: '2026-10-13',
     readMinutes: 10,
     author: maurice,
     image: '/blog/historic-home-heating-hero.webp',
@@ -6980,8 +6980,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Cincinnati landlord heating requirements under Ohio law: reasonable heat, the city’s 70-degree rule, tenant rent deposits, and why shutting off heat is illegal.',
-    date: '2026-10-02',
-    dateModified: '2026-10-02',
+    date: '2026-10-21',
+    dateModified: '2026-10-21',
     readMinutes: 10,
     author: maurice,
     image: '/blog/landlord-heating-law-hero.webp',
@@ -7078,8 +7078,8 @@ export const posts: Post[] = [
     category: 'Plumbing',
     excerpt:
       'Tankless water heater cost in Cincinnati for 2026: installed price ranges, gas vs electric, conversion costs, hard water upkeep, and when it pays back.',
-    date: '2026-10-02',
-    dateModified: '2026-10-02',
+    date: '2026-10-17',
+    dateModified: '2026-10-17',
     readMinutes: 9,
     author: maurice,
     image: '/blog/tankless-cost-hero.webp',
@@ -7169,8 +7169,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Furnace repair cost in Cincinnati for 2026: national prices by repair, service call fees, warranty rules, and when a repair isn’t worth paying for.',
-    date: '2026-10-03',
-    dateModified: '2026-10-03',
+    date: '2026-10-25',
+    dateModified: '2026-10-25',
     readMinutes: 7,
     author: maurice,
     image: '/blog/furnace-repair-cost-hero.webp',
@@ -7257,8 +7257,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'Furnace making noise in your Cincinnati home: what banging, squealing, rattling, buzzing, clicking and whistling mean, which are normal, and repair costs.',
-    date: '2026-10-13',
-    dateModified: '2026-10-13',
+    date: '2026-10-29',
+    dateModified: '2026-10-29',
     readMinutes: 7,
     author: maurice,
     image: '/blog/furnace-making-noise-hero.webp',
@@ -7355,8 +7355,8 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'No heat in your Cincinnati house: rule out gas and CO first, then do 5-minute checks for furnaces, boilers and heat pumps, and keep pipes and people safe.',
-    date: '2026-11-20',
-    dateModified: '2026-11-20',
+    date: '2026-11-24',
+    dateModified: '2026-11-24',
     readMinutes: 6,
     author: maurice,
     image: '/blog/no-heat-in-house-hero.webp',
@@ -7535,7 +7535,7 @@ export const posts: Post[] = [
     category: 'Heating',
     excerpt:
       'A boiler service call in Cincinnati: what to check first, what the technician tests in order, how long it takes, and what repair visits cost nationally.',
-    date: '2026-11-20',
+    date: '2026-11-16',
     dateModified: '2026-11-20',
     readMinutes: 13,
     author: maurice,
